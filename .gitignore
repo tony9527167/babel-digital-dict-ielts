@@ -1,0 +1,14 @@
+# cspell
+/node_modules/
+
+# IDE
+!.vscode/
+
+# Temporary files
+.DS_Store
+*.swp
+*.bak
+*~
+TODO.*
+
+.issues/
