@@ -1,0 +1,5148 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: gain
+    topics:
+      - Behaviour and Actions
+    ipa: "gein"
+    word_forms:
+      - form: gained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gains
+        kind: plural
+        part_of_speech: noun
+
+      - form: gained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gaining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gain.1
+            definition: The amount by which the revenue of a business exceeds its cost of operating.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增益, 获得, 利润, 收获, 增加
+
+            examples:
+              - text: They reported a financial gain.
+
+      - part_of_speech: verb
+        senses:
+          - id: gain.2
+            definition: Obtain advantages, such as points, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 得到, 增进, 赚到；获利, 增加
+
+            examples:
+              - text: We gain useful experience.
+
+          - id: gain.3
+            definition: Increase or develop.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 得到, 增进, 赚到；获利, 增加
+
+            examples:
+              - text: The idea began to gain support.
+
+          - id: gain.4
+            definition: Earn on some commercial or business transaction; earn as salary or wages.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 得到, 增进, 赚到；获利, 增加
+
+            examples:
+              - text: They gain income from sales.
+
+  - headword: galaxy
+    topics:
+      - Space Exploration
+    ipa: "'gælәksi"
+    word_forms:
+      - form: galaxies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: galaxy.2
+            definition: (astronomy) a collection of star systems; any of the billions of systems each
+              having many stars and nebulae and dust.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 银河, 星系, 一群(显赫的人物)
+
+            examples:
+              - text: Our galaxy contains billions of stars.
+
+          - id: galaxy.1
+            definition: A splendid assemblage (especially of famous people).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 银河, 星系, 一群(显赫的人物)
+
+            examples:
+              - text: A galaxy of performers attended.
+
+  - headword: gale
+    topics:
+      - Physical Geography
+    ipa: "geil"
+    word_forms:
+      - form: gales
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gale.1
+            definition: A strong wind moving 45-90 knots; force 7 to 10 on Beaufort scale.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狂风, 大风, 定期租金
+
+            examples:
+              - text: The gale damaged roofs.
+
+  - headword: gallery
+    topics:
+      - Entertainment and Sports
+    ipa: "'gælәri"
+    word_forms:
+      - form: galleries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gallery.1
+            definition: Spectators at a golf or tennis match.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 走廊, 最高楼座, 画廊, 收集, 图库
+
+            examples:
+              - text: We visited the gallery.
+
+          - id: gallery.2
+            definition: A room or series of rooms where works of art are exhibited.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 走廊, 最高楼座, 画廊, 收集, 图库
+
+            examples:
+              - text: The gallery displays local art.
+
+          - id: gallery.3
+            definition: A long usually narrow room used for some specific purpose.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 走廊, 最高楼座, 画廊, 收集, 图库
+
+            examples:
+              - text: The long gallery held archives.
+
+          - id: gallery.4
+            definition: A covered corridor (especially one extending along the wall of a building and
+              supported with arches or columns).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 走廊, 最高楼座, 画廊, 收集, 图库
+
+            examples:
+              - text: We walked through the covered gallery.
+
+  - headword: gamble
+    topics:
+      - Behaviour and Actions
+    ipa: "'gæmbl"
+    word_forms:
+      - form: gambled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gambling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gambles
+        kind: plural
+        part_of_speech: noun
+
+      - form: gambled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gambles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: gamble.3
+            definition: Take a risk in the hope of a favorable outcome.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赌博, 孤注一掷
+
+            examples:
+              - text: Do not gamble your savings.
+
+          - id: gamble.4
+            definition: Play games for money.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赌博, 孤注一掷
+
+            examples:
+              - text: They gamble occasionally.
+
+      - part_of_speech: noun
+        senses:
+          - id: gamble.1
+            definition: Money that is risked for possible monetary gain.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赌博, 冒险
+
+            examples:
+              - text: The gamble cost him money.
+
+          - id: gamble.2
+            definition: A risky act or venture.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赌博, 冒险
+
+            examples:
+              - text: The investment was a gamble.
+
+  - headword: gang
+    topics:
+      - Social Roles
+    ipa: "gæŋ"
+    word_forms:
+      - form: gangs
+        kind: plural
+        part_of_speech: noun
+
+      - form: ganging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ganged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: ganged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gangs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gang.1
+            definition: An association of criminals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 队, 群, 帮
+
+            examples:
+              - text: The gang escaped.
+
+          - id: gang.2
+            definition: An organized group of workmen.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 队, 群, 帮
+
+            examples:
+              - text: A gang repaired the track.
+
+          - id: gang.3
+            definition: Tool consisting of a combination of implements arranged to work together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 队, 群, 帮
+
+            examples:
+              - text: The plough carries a gang of blades.
+
+      - part_of_speech: verb
+        senses:
+          - id: gang.4
+            definition: Act as an organized group.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 成群结队, 结成一伙；使成群结队
+
+            examples:
+              - text: They gang together against newcomers.
+
+  - headword: gap
+    topics:
+      - Physical Geography
+    ipa: "gæp"
+    word_forms:
+      - form: gaps
+        kind: plural
+        part_of_speech: noun
+
+      - form: gapping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gapped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gapped
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gap.1
+            definition: A conspicuous disparity or difference as between two figures.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 缝隙, 缺口, 间断, 间距, 通用汇编程序
+
+            examples:
+              - text: A gap appeared.
+
+          - id: gap.2
+            definition: A narrow opening.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 缝隙, 缺口, 间断, 间距, 通用汇编程序
+
+            examples:
+              - text: A gap opened in the fence.
+
+          - id: gap.3
+            definition: A difference (especially an unfortunate difference) between two opinions or two
+              views or two situations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 缝隙, 缺口, 间断, 间距, 通用汇编程序
+
+            examples:
+              - text: The gap between incomes widened.
+
+      - part_of_speech: verb
+        senses:
+          - id: gap.4
+            definition: Make an opening or gap in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打开缺口, 造成缝隙；豁开
+
+            examples:
+              - text: Storm damage could gap the wall.
+
+  - headword: garage
+    topics:
+      - Transport and Travel
+    ipa: "gә'rɑ:ʒ. 'gærɑ:ʒ"
+    word_forms:
+      - form: garages
+        kind: plural
+        part_of_speech: noun
+
+      - form: garaging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: garaged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: garaged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: garages
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: garage.1
+            definition: An outbuilding (or part of a building) for housing automobiles.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 车库, 汽车修理厂, 机库
+
+            examples:
+              - text: Park in the garage.
+
+          - id: garage.2
+            definition: A repair shop where cars and trucks are serviced and repaired.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 车库, 汽车修理厂, 机库
+
+            examples:
+              - text: The garage repaired our brakes.
+
+      - part_of_speech: verb
+        senses:
+          - id: garage.3
+            definition: Keep or store in a garage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 把车送入修车场
+
+            examples:
+              - text: They garage the car overnight.
+
+  - headword: garbage
+    topics:
+      - Objects and Materials
+    ipa: "'gɑ:bidʒ"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: garbage.1
+            definition: Food that is discarded (as from a kitchen).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾, 废物
+
+            examples:
+              - text: Please collect the garbage.
+
+          - id: garbage.2
+            definition: A receptacle where waste can be discarded.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾, 废物
+
+            examples:
+              - text: Put the scraps in the garbage.
+
+  - headword: gardener
+    topics:
+      - Social Roles
+    ipa: "'gɑ:dәnә"
+    word_forms:
+      - form: gardeners
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gardener.1
+            definition: Someone who takes care of a garden.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 园丁, 花匠, 园艺家
+
+            examples:
+              - text: The gardener planted roses.
+
+          - id: gardener.2
+            definition: Someone employed to work in a garden.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 园丁, 花匠, 园艺家
+
+            examples:
+              - text: The gardener trimmed the hedge.
+
+  - headword: garlic
+    topics:
+      - Diet and Health
+    ipa: "'gɑ:lik"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: garlic.1
+            definition: Bulbous herb of southern Europe widely naturalized; bulb breaks up into separate
+              strong-flavored cloves.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大蒜
+
+            examples:
+              - text: Garlic grows well in this sunny bed.
+
+          - id: garlic.2
+            definition: Aromatic bulb used as seasoning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大蒜
+
+            examples:
+              - text: The sauce contains garlic.
+
+  - headword: garment
+    topics:
+      - Fashion Trends
+    ipa: "'gɑ:mәnt"
+    word_forms:
+      - form: garments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: garment.1
+            definition: An article of clothing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 衣服, 衣装, 外表
+
+            examples:
+              - text: The garment needs washing.
+
+  - headword: gas
+    topics:
+      - Physical Geography
+    ipa: "gæs"
+    word_forms:
+      - form: gases
+        kind: plural
+        part_of_speech: noun
+
+      - form: gassing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gassed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gasses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gassed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gas.1
+            definition: 'The state of matter distinguished from the solid and liquid states by: relatively
+              low density and viscosity; relatively great expansion and contraction with changes in pressure
+              and temperature; the ability to diffuse readily; and the spontaneous tendency to become
+              distributed uniformly throughout any container.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 气体, 汽油, 瓦斯
+
+            examples:
+              - text: Gas filled the tank.
+
+          - id: gas.2
+            definition: A fluid in the gaseous state having neither independent shape nor volume and being
+              able to expand indefinitely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 气体, 汽油, 瓦斯
+
+            examples:
+              - text: The gas expands when heated.
+
+      - part_of_speech: verb
+        senses:
+          - id: gas.3
+            definition: Attack with gas; subject to gas fumes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 气体, 汽油, 瓦斯
+
+            examples:
+              - text: The report condemns attempts to gas civilians.
+
+  - headword: gasoline
+    topics:
+      - Physical Geography
+    ipa: "'gæsәli:n"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gasoline.1
+            definition: A volatile flammable mixture of hydrocarbons (hexane and heptane and octane etc.)
+              derived from petroleum; used mainly as a fuel in internal-combustion engines.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汽油
+
+            examples:
+              - text: The car needs gasoline.
+
+  - headword: gather
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'gæðә"
+    word_forms:
+      - form: gathered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gathered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gathering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gathers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: gather.3
+            definition: Assemble or get together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 聚集, 集合, 渐增；使聚集, 搜集, 积聚
+
+            examples:
+              - text: We gather here weekly.
+
+          - id: gather.4
+            definition: Conclude from evidence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 聚集, 集合, 渐增；使聚集, 搜集, 积聚
+
+            examples:
+              - text: I gather that plans changed.
+
+      - part_of_speech: noun
+        senses:
+          - id: gather.1
+            definition: Sewing consisting of small folds or puckers made by pulling tight a thread in
+              a line of stitching.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 集合, 聚集
+
+            examples:
+              - text: A gather shapes the sleeve.
+
+          - id: gather.2
+            definition: The act of gathering something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 集合, 聚集
+
+            examples:
+              - text: The gather of the harvest continued.
+
+  - headword: gauge
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "geidʒ"
+    word_forms:
+      - form: gauges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gauge.1
+            definition: A measuring instrument for measuring and indicating a quantity such as the thickness
+              of wire or the amount of rain etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标准度量, 计量器
+
+            examples:
+              - text: Check the pressure gauge.
+
+          - id: gauge.2
+            definition: Accepted or approved instance or example of a quantity or quality against which
+              others are judged or measured or compared.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标准度量, 计量器
+
+            examples:
+              - text: Their work became a gauge of quality.
+
+          - id: gauge.3
+            definition: The distance between the rails of a railway or between the wheels of a train.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标准度量, 计量器
+
+            examples:
+              - text: The railway uses standard gauge.
+
+          - id: gauge.4
+            definition: The thickness of wire.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标准度量, 计量器
+
+            examples:
+              - text: Check the wire's gauge.
+
+  - headword: gay
+    topics:
+      - Social Roles
+    ipa: "gei"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: gay.1
+            definition: Full of or showing high-spirited merriment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢快的, 艳丽的, 快乐的, 放荡的
+
+            examples:
+              - text: He is openly gay.
+
+          - id: gay.2
+            definition: Given to social pleasures often including dissipation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢快的, 艳丽的, 快乐的, 放荡的
+
+            examples:
+              - text: The novel depicts a gay social life.
+
+          - id: gay.3
+            definition: Offering fun and gaiety.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢快的, 艳丽的, 快乐的, 放荡的
+
+            examples:
+              - text: Bright music created a gay atmosphere.
+
+          - id: gay.4
+            definition: Homosexual or arousing homosexual desires.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢快的, 艳丽的, 快乐的, 放荡的
+
+            examples:
+              - text: The organisation supports gay people.
+
+  - headword: gaze
+    topics:
+      - Behaviour and Actions
+    ipa: "geiz"
+    word_forms:
+      - form: gazed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gazing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gazes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gazed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gazes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gaze.1
+            definition: A long fixed look.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 注视, 凝视
+
+            examples:
+              - text: Her gaze followed him.
+
+      - part_of_speech: verb
+        senses:
+          - id: gaze.2
+            definition: Look at with fixed eyes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 注视, 凝视
+
+            examples:
+              - text: We gaze at the stars.
+
+  - headword: gear
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "giә"
+    word_forms:
+      - form: geared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gears
+        kind: plural
+        part_of_speech: noun
+
+      - form: geared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gearing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gears
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gear.1
+            definition: A toothed wheel that engages another toothed mechanism in order to change the
+              speed or direction of transmitted motion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 齿轮, 工具
+
+            examples:
+              - text: Select the lowest gear.
+
+          - id: gear.2
+            definition: A mechanism for transmitting motion for some specific purpose (as the steering
+              gear of a vehicle).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 齿轮, 工具
+
+            examples:
+              - text: The steering gear needs attention.
+
+          - id: gear.3
+            definition: Equipment consisting of miscellaneous articles needed for a particular operation
+              or sport etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 齿轮, 工具
+
+            examples:
+              - text: Pack your climbing gear.
+
+      - part_of_speech: verb
+        senses:
+          - id: gear.4
+            definition: Set the level or character of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 以齿轮连起, 开动, 使适应, 安排；连接上, 适合
+
+            examples:
+              - text: We gear the course to beginners.
+
+  - headword: gem
+    topics:
+      - Fashion Trends
+    ipa: "dʒem"
+    word_forms:
+      - form: gems
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gem.1
+            definition: Art highly prized for its beauty or perfection.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 珠宝, 宝石, 珍贵之物
+
+            examples:
+              - text: The gem sparkled.
+
+          - id: gem.2
+            definition: A crystalline rock that can be cut and polished for jewelry.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 珠宝, 宝石, 珍贵之物
+
+            examples:
+              - text: The jeweller polished the gem.
+
+  - headword: gender
+    topics:
+      - Social Roles
+    ipa: "'dʒendә"
+    word_forms:
+      - form: genders
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gender.1
+            definition: A grammatical category in inflected languages governing the agreement between
+              nouns and pronouns and adjectives; in some languages it is quite arbitrary but in Indo-European
+              languages it is usually based on sex or animateness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 性
+
+            examples:
+              - text: The survey records gender.
+
+  - headword: gene
+    topics:
+      - Animal Protection
+    ipa: "dʒi:n"
+    word_forms:
+      - form: genes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gene.1
+            definition: (genetics) a segment of DNA that is involved in producing a polypeptide chain;
+              it can include regions preceding and following the coding DNA as well as introns between
+              the exons; it is considered a unit of heredity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 基因
+
+            examples:
+              - text: Scientists identified the gene.
+
+  - headword: general
+    topics:
+      - War and Conflict
+    ipa: "'dʒenәrәl"
+    word_forms:
+      - form: generals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: general.1
+            definition: A general officer of the highest rank.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一般, 将军, 大体；常规
+
+            examples:
+              - text: The general addressed troops.
+
+          - id: general.2
+            definition: The head of a religious order or congregation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一般, 将军, 大体；常规
+
+            examples:
+              - text: The general addressed the religious order.
+
+          - id: general.3
+            definition: A fact about the whole (as opposed to particular).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一般, 将军, 大体；常规
+
+            examples:
+              - text: We should move from the general to the particular.
+
+      - part_of_speech: verb
+        senses:
+          - id: general.4
+            definition: Command as a general.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一般, 将军, 大体；常规；全面的, 大体的, 总的, 一般的, 普遍的
+
+            examples:
+              - text: The memoir describes how he would general an army.
+
+  - headword: generation
+    topics:
+      - Social Roles
+    ipa: ".dʒenә'reiʃәn"
+    word_forms:
+      - form: generations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: generation.1
+            definition: Group of genetically related organisms constituting a single step in the line
+              of descent.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一代, 一世, 产生
+
+            examples:
+              - text: Each generation faces challenges.
+
+          - id: generation.2
+            definition: The normal time between successive generations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一代, 一世, 产生
+
+            examples:
+              - text: Change took a generation.
+
+          - id: generation.3
+            definition: A stage of technological development or innovation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一代, 一世, 产生
+
+            examples:
+              - text: The next generation performs better.
+
+          - id: generation.4
+            definition: The production of heat or electricity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一代, 一世, 产生
+
+            examples:
+              - text: The plant supports electricity generation.
+
+  - headword: generator
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'dʒenәreitә"
+    word_forms:
+      - form: generators
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: generator.1
+            definition: An apparatus that produces a vapor or gas.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 产生器, 发电机, 生产者
+
+            examples:
+              - text: The generator supplies electricity.
+
+          - id: generator.2
+            definition: Engine that converts mechanical energy into electrical energy by electromagnetic
+              induction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 产生器, 发电机, 生产者
+
+            examples:
+              - text: The generator converts mechanical energy.
+
+          - id: generator.3
+            definition: Someone who originates or causes or initiates something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 产生器, 发电机, 生产者
+
+            examples:
+              - text: She was a generator of ideas.
+
+          - id: generator.4
+            definition: An electronic device for producing a signal voltage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 产生器, 发电机, 生产者
+
+            examples:
+              - text: Connect the signal generator.
+
+  - headword: generous
+    topics:
+      - Physical and Mental Health
+    ipa: "'dʒenәrәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: generous.1
+            definition: Willing to give and share unstintingly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 慷慨的, 有雅量的, 大量的, 丰富的
+
+            examples:
+              - text: She made a generous donation.
+
+          - id: generous.2
+            definition: Not petty in character and mind.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 慷慨的, 有雅量的, 大量的, 丰富的
+
+            examples:
+              - text: Her response was generous.
+
+          - id: generous.3
+            definition: More than adequate.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 慷慨的, 有雅量的, 大量的, 丰富的
+
+            examples:
+              - text: The portions were generous.
+
+  - headword: genetics
+    topics:
+      - Plant Studies
+    ipa: "dʒi'netiks"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: genetics.1
+            definition: The branch of biology that studies heredity and variation in organisms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 遗传学
+
+            examples:
+              - text: He studies genetics.
+
+  - headword: genius
+    topics:
+      - School Education
+    ipa: "'dʒi:njәs"
+    word_forms:
+      - form: geniuses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: genius.1
+            definition: Someone who has exceptional intellectual ability and originality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天才, 天赋, 精神, 神魔
+
+            examples:
+              - text: Her musical genius amazed us.
+
+          - id: genius.2
+            definition: Exceptional creative ability.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天才, 天赋, 精神, 神魔
+
+            examples:
+              - text: His genius transformed the field.
+
+  - headword: gentle
+    topics:
+      - Physical and Mental Health
+    ipa: "'dʒentl"
+    word_forms:
+      - form: gentled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gentling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gentled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gentles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: gentle.2
+            definition: Soft and mild; not harsh or stern or severe.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 温和的, 文雅的
+
+            examples:
+              - text: A gentle breeze blew.
+
+          - id: gentle.3
+            definition: Having or showing a kindly or tender nature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 温和的, 文雅的
+
+            examples:
+              - text: She has a gentle manner.
+
+          - id: gentle.4
+            definition: Quiet and soothing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 温和的, 文雅的
+
+            examples:
+              - text: The music was gentle.
+
+      - part_of_speech: verb
+        senses:
+          - id: gentle.1
+            definition: Stroke soothingly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 温和的, 文雅的
+
+            examples:
+              - text: He will gentle the anxious horse.
+
+  - headword: genuine
+    topics:
+      - Laws and Regulations
+    ipa: "'dʒenjuin"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: genuine.1
+            definition: Not fake or counterfeit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 真正的, 真实的, 诚恳的
+
+            examples:
+              - text: The signature is genuine.
+
+          - id: genuine.2
+            definition: Not pretended; sincerely felt or expressed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 真正的, 真实的, 诚恳的
+
+            examples:
+              - text: Her concern was genuine.
+
+  - headword: geography
+    topics:
+      - School Education
+    ipa: "dʒi'ɒgrәfi"
+    word_forms:
+      - form: geographies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: geography.1
+            definition: Study of the earth's surface; includes people's responses to topography and climate
+              and soil and vegetation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地理学, 地理
+
+            examples:
+              - text: She teaches geography.
+
+  - headword: geology
+    topics:
+      - Physical Geography
+    ipa: "dʒi'ɒlәdʒi"
+    word_forms:
+      - form: geologies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: geology.1
+            definition: A science that deals with the history of the earth as recorded in rocks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地质学, 地质情况
+
+            examples:
+              - text: Geology examines Earth's structure.
+
+  - headword: geometry
+    topics:
+      - School Education
+    ipa: "dʒi'ɒmәtri"
+    word_forms:
+      - form: geometries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: geometry.1
+            definition: The pure mathematics of points and lines and curves and surfaces.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 几何学
+
+            examples:
+              - text: We studied geometry.
+
+  - headword: germ
+    topics:
+      - Animal Protection
+    ipa: "dʒә:m"
+    word_forms:
+      - form: germs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: germ.1
+            definition: A small apparently simple structure (as a fertilized egg) from which new tissue
+              can develop into a complete organism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 细菌, 种子, 生殖细胞, 根源
+
+            examples:
+              - text: The germ spread rapidly.
+
+  - headword: Germany
+    topics:
+      - Countries and Government
+    ipa: "'dʒә:mәni"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: Germany.1
+            definition: A republic in central Europe; split into East Germany and West Germany after World
+              War II and reunited in 1990.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 德国
+
+            examples:
+              - text: They moved to Germany.
+
+  - headword: germinate
+    topics:
+      - Plant Studies
+    ipa: "'dʒә:mineit"
+    word_forms:
+      - form: germinated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: germinated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: germinating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: germinates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: germinate.1
+            definition: Cause to grow or sprout.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发芽, 萌芽, 开始发育；使发芽, 使发育
+
+            examples:
+              - text: Seeds germinate in moist soil.
+
+  - headword: gesture
+    topics:
+      - Language Evolution
+    ipa: "'dʒestʃә"
+    word_forms:
+      - form: gestures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gesture.1
+            definition: Motion of hands or body to emphasize or help to express a thought or feeling.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 手势, 姿态
+
+            examples:
+              - text: His gesture reassured us.
+
+          - id: gesture.2
+            definition: The use of movements (especially of the hands) to communicate familiar or prearranged
+              signals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 手势, 姿态
+
+            examples:
+              - text: Gesture helps communicate across languages.
+
+          - id: gesture.3
+            definition: Something done as an indication of intention.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 手势, 姿态
+
+            examples:
+              - text: The gift was a friendly gesture.
+
+  - headword: ginger
+    topics:
+      - Diet and Health
+    ipa: "'dʒindʒә"
+    word_forms:
+      - form: gingers
+        kind: plural
+        part_of_speech: noun
+
+      - form: gingered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gingering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gingered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gingers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ginger.3
+            definition: Pungent rhizome of the common ginger plant; used fresh as a seasoning especially
+              in Asian cookery.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 姜, 精力, 姜黄色
+
+            examples:
+              - text: Add fresh ginger.
+
+          - id: ginger.1
+            definition: Perennial plants having thick branching aromatic rhizomes and leafy reedlike stems.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 姜, 精力, 姜黄色
+
+            examples:
+              - text: Ginger grows in the greenhouse.
+
+          - id: ginger.2
+            definition: Dried ground gingerroot.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 姜, 精力, 姜黄色
+
+            examples:
+              - text: Add ground ginger.
+
+      - part_of_speech: verb
+        senses:
+          - id: ginger.4
+            definition: Add ginger to in order to add flavor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用姜调味, 使活泼, 使有生气
+
+            examples:
+              - text: Please ginger the sauce lightly.
+
+  - headword: gist
+    topics:
+      - School Education
+    ipa: "dʒist"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gist.1
+            definition: The central meaning or theme of a speech or literary work.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 要点, 要旨, 依据
+
+            examples:
+              - text: I understood the gist.
+
+          - id: gist.2
+            definition: The choicest or most essential or most vital part of some idea or experience.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 要点, 要旨, 依据
+
+            examples:
+              - text: The gist of the problem became clear.
+
+  - headword: gizmo
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'gizmәu"
+    word_forms:
+      - form: gizmos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gizmo.1
+            definition: Something unspecified whose name is either forgotten or not known.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小发明, 小玩意儿
+
+            examples:
+              - text: This gizmo measures distance.
+
+          - id: gizmo.2
+            definition: A device or control that is very useful for a particular job.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小发明, 小玩意儿
+
+            examples:
+              - text: The gizmo adjusts the screen.
+
+  - headword: glacier
+    topics:
+      - Physical Geography
+    ipa: "'gleiʃә"
+    word_forms:
+      - form: glaciers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glacier.1
+            definition: A slowly moving mass of ice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰川
+
+            examples:
+              - text: The glacier is melting.
+
+  - headword: glance
+    topics:
+      - Behaviour and Actions
+    ipa: "'glɑ:ns"
+    word_forms:
+      - form: glanced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glancing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glances
+        kind: plural
+        part_of_speech: noun
+
+      - form: glances
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: glanced
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glance.1
+            definition: A quick look.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一瞥, 闪光, 掠过, 辉矿类
+
+            examples:
+              - text: She took a quick glance.
+
+      - part_of_speech: verb
+        senses:
+          - id: glance.2
+            definition: Throw a glance at; take a brief look at.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 扫视, 闪光, 掠过, 提到, 略说；扫视, 反射, 使掠过
+
+            examples:
+              - text: Please glance at the notice.
+
+          - id: glance.3
+            definition: Hit at an angle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 扫视, 闪光, 掠过, 提到, 略说；扫视, 反射, 使掠过
+
+            examples:
+              - text: The stone may glance off the wall.
+
+  - headword: gland
+    topics:
+      - Physical and Mental Health
+    ipa: "glænd"
+    word_forms:
+      - form: glands
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gland.1
+            definition: Any of various organs that synthesize substances needed by the body and release
+              it through ducts or directly into the bloodstream.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 腺, 密封套
+
+            examples:
+              - text: The gland produces hormones.
+
+  - headword: glare
+    topics:
+      - Behaviour and Actions
+    ipa: "glєә"
+    word_forms:
+      - form: glared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glaring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glares
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: glares
+        kind: plural
+        part_of_speech: noun
+
+      - form: glared
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glare.1
+            definition: A light within the field of vision that is brighter than the brightness to which
+              the eyes are adapted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闪耀光, 刺眼
+
+            examples:
+              - text: Sunlight caused distracting glare.
+
+          - id: glare.2
+            definition: An angry stare.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闪耀光, 刺眼
+
+            examples:
+              - text: He gave a stern glare.
+
+      - part_of_speech: verb
+        senses:
+          - id: glare.3
+            definition: Be sharply reflected.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发眩光, 瞪视；瞪眼表示
+
+            examples:
+              - text: Light began to glare from the wet road.
+
+          - id: glare.4
+            definition: Shine intensely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发眩光, 瞪视；瞪眼表示
+
+            examples:
+              - text: Headlamps glare in the darkness.
+
+  - headword: glass
+    topics:
+      - Diet and Health
+    ipa: "glɑ:s"
+    word_forms:
+      - form: glasses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glass.1
+            definition: A brittle transparent solid with irregular atomic structure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 玻璃, 玻璃杯, 透镜
+
+            examples:
+              - text: The glass broke.
+
+          - id: glass.2
+            definition: A container for holding liquids while drinking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 玻璃, 玻璃杯, 透镜
+
+            examples:
+              - text: Pass me a glass.
+
+          - id: glass.3
+            definition: The quantity a glass will hold.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 玻璃, 玻璃杯, 透镜
+
+            examples:
+              - text: She drank a glass of water.
+
+          - id: glass.4
+            definition: Glassware collectively.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 玻璃, 玻璃杯, 透镜
+
+            examples:
+              - text: Handle the glass carefully.
+
+  - headword: glide
+    topics:
+      - Entertainment and Sports
+    ipa: "glaid"
+    word_forms:
+      - form: gliding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glided
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glides
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: glides
+        kind: plural
+        part_of_speech: noun
+
+      - form: glided
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: glide.2
+            definition: Move smoothly and effortlessly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滑动, 滑翔, 溜走, 流逝；使滑动
+
+            examples:
+              - text: Swans glide across the lake.
+
+          - id: glide.3
+            definition: Fly in or as if in a glider plane.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滑动, 滑翔, 溜走, 流逝；使滑动
+
+            examples:
+              - text: We glide above the valley.
+
+          - id: glide.4
+            definition: Cause to move or pass silently, smoothly, or imperceptibly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滑动, 滑翔, 溜走, 流逝；使滑动
+
+            examples:
+              - text: Please glide the panel into place.
+
+      - part_of_speech: noun
+        senses:
+          - id: glide.1
+            definition: The activity of flying a glider.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滑动, 滑过, 流水
+
+            examples:
+              - text: The glide ended smoothly.
+
+  - headword: glimpse
+    topics:
+      - Behaviour and Actions
+    ipa: "glimps"
+    word_forms:
+      - form: glimpses
+        kind: plural
+        part_of_speech: noun
+
+      - form: glimpsed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glimpsed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: glimpsing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glimpses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glimpse.1
+            definition: A brief or incomplete view.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一瞥, 一闪
+
+            examples:
+              - text: We caught a glimpse.
+
+          - id: glimpse.2
+            definition: A vague indication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一瞥, 一闪
+
+            examples:
+              - text: The interview offered a glimpse of her plans.
+
+      - part_of_speech: verb
+        senses:
+          - id: glimpse.3
+            definition: Catch a glimpse of or see briefly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投以一瞥, 闪烁不定；瞥见
+
+            examples:
+              - text: We glimpse the sea between trees.
+
+  - headword: glitter
+    topics:
+      - War and Conflict
+    ipa: "'glitә"
+    word_forms:
+      - form: glittered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glittering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glitters
+        kind: plural
+        part_of_speech: noun
+
+      - form: glitters
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: glittered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: glitter.3
+            definition: Be shiny, as if wet.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灿烂, 闪烁, 辉耀
+
+            examples:
+              - text: Stars glitter overhead.
+
+      - part_of_speech: noun
+        senses:
+          - id: glitter.1
+            definition: The quality of shining with a bright reflected light.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灿烂, 闪烁, 辉耀
+
+            examples:
+              - text: The glitter of the sequins caught the light.
+
+          - id: glitter.2
+            definition: The occurrence of a small flash or spark.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灿烂, 闪烁, 辉耀
+
+            examples:
+              - text: A glitter appeared on the water.
+
+  - headword: global
+    topics:
+      - Countries and Government
+    ipa: "'glәubl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: global.1
+            definition: Involving the entire earth; not limited or provincial in scope.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 通用的, 全球的, 球形的, 综合的, 普遍的
+
+            examples:
+              - text: The problem requires global cooperation.
+
+  - headword: globe
+    topics:
+      - Physical Geography
+    ipa: "glәub"
+    word_forms:
+      - form: globes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: globe.1
+            definition: A sphere on which a map (especially of the earth) is represented.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 球, 球状物, 地球仪, 天体
+
+            examples:
+              - text: She spun the globe.
+
+  - headword: gloomy
+    topics:
+      - Physical and Mental Health
+    ipa: "'glu:mi"
+    word_forms:
+      - form: gloomier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: gloomiest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: gloomy.1
+            definition: Filled with melancholy and despondency.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抑沉的, 忧闷的, 黑暗的, 悲观的
+
+            examples:
+              - text: The room looked gloomy.
+
+  - headword: glorious
+    topics:
+      - War and Conflict
+    ipa: "'glɒ:riәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: glorious.1
+            definition: Having or deserving or conferring glory.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 光荣的
+
+            examples:
+              - text: We enjoyed glorious sunshine.
+
+          - id: glorious.2
+            definition: Having great beauty and splendor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 光荣的
+
+            examples:
+              - text: The sunset was glorious.
+
+  - headword: glove
+    topics:
+      - Fashion Trends
+    ipa: "glʌv"
+    word_forms:
+      - form: gloves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glove.1
+            definition: 'Handwear: covers the hand and wrist.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 手套
+
+            examples:
+              - text: He lost a glove.
+
+  - headword: glow
+    topics:
+      - War and Conflict
+    ipa: "glәu"
+    word_forms:
+      - form: glowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: glows
+        kind: plural
+        part_of_speech: noun
+
+      - form: glowed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: glow.3
+            definition: Emit a steady even light without flames.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发红光, 红光焕发, 发热, 洋溢, 激动
+
+            examples:
+              - text: The embers glow softly.
+
+          - id: glow.4
+            definition: Have a complexion with a strong bright color, such as red or pink.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发红光, 红光焕发, 发热, 洋溢, 激动
+
+            examples:
+              - text: Her cheeks glow after exercise.
+
+      - part_of_speech: noun
+        senses:
+          - id: glow.1
+            definition: A feeling of considerable warmth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赤热, 光辉, 热情, 热烈, 红光
+
+            examples:
+              - text: A glow of warmth spread through her.
+
+          - id: glow.2
+            definition: A steady even light without flames.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赤热, 光辉, 热情, 热烈, 红光
+
+            examples:
+              - text: The lamp gave a steady glow.
+
+  - headword: glue
+    topics:
+      - Objects and Materials
+    ipa: "glu:"
+    word_forms:
+      - form: glued
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: glued
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glues
+        kind: plural
+        part_of_speech: noun
+
+      - form: gluing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glues
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: glue.1
+            definition: Cement consisting of a sticky substance that is used as an adhesive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 胶, 粘性物
+
+            examples:
+              - text: Use waterproof glue.
+
+      - part_of_speech: verb
+        senses:
+          - id: glue.2
+            definition: Join or attach with or as if with glue.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 粘合, 胶合
+
+            examples:
+              - text: Please glue the pieces together.
+
+          - id: glue.3
+            definition: Be fixed as if by glue.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 粘合, 胶合
+
+            examples:
+              - text: His eyes seem to glue themselves to the screen.
+
+  - headword: goal
+    topics:
+      - Entertainment and Sports
+    ipa: "gәul"
+    word_forms:
+      - form: goals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: goal.3
+            definition: A successful attempt at scoring.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 目标, 终点, 得分, 球门, 守门员
+
+            examples:
+              - text: She scored a goal.
+
+          - id: goal.1
+            definition: The state of affairs that a plan is intended to achieve and that (when achieved)
+              terminates behavior intended to achieve it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 目标, 终点, 得分, 球门, 守门员
+
+            examples:
+              - text: Our goal is reliable access.
+
+          - id: goal.2
+            definition: Game equipment consisting of the place toward which players of a game try to advance
+              a ball or puck in order to score points.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 目标, 终点, 得分, 球门, 守门员
+
+            examples:
+              - text: The ball struck the goal.
+
+  - headword: golf
+    topics:
+      - Entertainment and Sports
+    ipa: "gɒlf"
+    word_forms:
+      - form: golfs
+        kind: plural
+        part_of_speech: noun
+
+      - form: golfing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: golfed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: golfs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: golfed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: golf.1
+            definition: A game played on a large open course with 9 or 18 holes; the object is use as
+              few strokes as possible in playing all the holes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 高尔夫球
+
+            examples:
+              - text: We play golf.
+
+      - part_of_speech: verb
+        senses:
+          - id: golf.2
+            definition: Play golf.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打高尔夫球
+
+            examples:
+              - text: We golf on Sundays.
+
+  - headword: goods
+    topics:
+      - Society and Economy
+    ipa: "guds"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: goods.1
+            definition: Benefit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货物
+
+            examples:
+              - text: The goods arrived safely.
+
+          - id: goods.2
+            definition: Moral excellence or admirableness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货物
+
+            examples:
+              - text: The essay asks what goods a society should value.
+
+          - id: goods.3
+            definition: That which is pleasing or valuable or useful.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货物
+
+            examples:
+              - text: The policy aims to preserve common goods.
+
+          - id: goods.4
+            definition: Articles of commerce.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货物
+
+            examples:
+              - text: The goods were ready for delivery.
+
+  - headword: goose
+    topics:
+      - Animal Protection
+    ipa: "gu:s"
+    word_forms:
+      - form: geese
+        kind: plural
+        part_of_speech: noun
+
+      - form: goosed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: goosed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: goosing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gooses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: goose.1
+            definition: Web-footed long-necked typically gregarious migratory aquatic birds usually larger
+              and less aquatic than ducks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鹅, 雌鹅, 鹅肉, 弯把熨斗
+
+            examples:
+              - text: A goose crossed the road.
+
+          - id: goose.2
+            definition: Flesh of a goose (domestic or wild).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鹅, 雌鹅, 鹅肉, 弯把熨斗
+
+            examples:
+              - text: The restaurant serves roast goose.
+
+      - part_of_speech: verb
+        senses:
+          - id: goose.3
+            definition: Pinch in the buttocks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 与...性交, 突然加大油门, 使生色, 喝倒彩
+
+            examples:
+              - text: The story condemns his attempt to goose a colleague.
+
+          - id: goose.4
+            definition: Prod into action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 与...性交, 突然加大油门, 使生色, 喝倒彩
+
+            examples:
+              - text: The deadline should goose the team into action.
+
+  - headword: gorge
+    topics:
+      - Physical and Mental Health
+    ipa: "gɒ:dʒ"
+    word_forms:
+      - form: gorges
+        kind: plural
+        part_of_speech: noun
+
+      - form: gorging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gorged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gorged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gorges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gorge.1
+            definition: A deep ravine (usually with a river running through it).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 峡谷, 凹槽, 塞饱, 咽喉
+
+            examples:
+              - text: The river carved a gorge.
+
+      - part_of_speech: verb
+        senses:
+          - id: gorge.2
+            definition: Overeat or eat immodestly; make a pig of oneself.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狼吞虎咽；塞饱, 狼吞虎咽地吃
+
+            examples:
+              - text: Do not gorge on sweets.
+
+  - headword: gossip
+    topics:
+      - Entertainment and Sports
+    ipa: "'gɒsip"
+    word_forms:
+      - form: gossips
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gossip.1
+            definition: A report (often malicious) about the behavior of other people.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闲聊, 随笔, 流言, 爱讲闲话的人
+
+            examples:
+              - text: Do not spread gossip.
+
+          - id: gossip.2
+            definition: A person given to gossiping and divulging personal information about others.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闲聊, 随笔, 流言, 爱讲闲话的人
+
+            examples:
+              - text: The novel portrays her as a gossip.
+
+  - headword: gourmet
+    topics:
+      - Diet and Health
+    ipa: "'guәmei"
+    word_forms:
+      - form: gourmets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gourmet.1
+            definition: A person devoted to refined sensuous enjoyment (especially good food and drink).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 美食家
+
+            examples:
+              - text: The restaurant serves gourmet food.
+
+  - headword: government
+    topics:
+      - Countries and Government
+    ipa: "'gʌvәnmәnt"
+    word_forms:
+      - form: governments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: government.1
+            definition: The organization that is the governing authority of a political unit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 政府, 内阁
+
+            examples:
+              - text: The government announced reforms.
+
+          - id: government.2
+            definition: The act of governing; exercising authority.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 政府, 内阁
+
+            examples:
+              - text: Good government requires accountability.
+
+          - id: government.3
+            definition: (government) the system or form by which a community or other political unit is
+              governed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 政府, 内阁
+
+            examples:
+              - text: The constitution defines their government.
+
+  - headword: gown
+    topics:
+      - Fashion Trends
+    ipa: "gaun"
+    word_forms:
+      - form: gowns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gown.1
+            definition: A woman's dress, usually with a close-fitting bodice and a long flared skirt,
+              often worn on formal occasions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 睡衣, 法衣, 大学全体师生
+
+            examples:
+              - text: She wore a silk gown.
+
+          - id: gown.2
+            definition: The members of a university as distinguished from the other residents of the town
+              in which the university is located.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 睡衣, 法衣, 大学全体师生
+
+            examples:
+              - text: Relations between town and gown improved.
+
+          - id: gown.3
+            definition: Protective garment worn by surgeons during operations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 睡衣, 法衣, 大学全体师生
+
+            examples:
+              - text: The surgeon wore a sterile gown.
+
+          - id: gown.4
+            definition: Outerwear consisting of a long flowing garment used for official or ceremonial
+              occasions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 睡衣, 法衣, 大学全体师生
+
+            examples:
+              - text: Graduates wore an academic gown.
+
+  - headword: grab
+    topics:
+      - Behaviour and Actions
+    ipa: "græb"
+    word_forms:
+      - form: grabbed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grabbing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grabbed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grabs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: grabs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: grab.2
+            definition: Make a grasping or snatching motion with the hand.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抓取, 抢去；攫取, 捕获, 霸占
+
+            examples:
+              - text: Please grab the handle.
+
+          - id: grab.3
+            definition: Obtain illegally or unscrupulously.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抓取, 抢去；攫取, 捕获, 霸占
+
+            examples:
+              - text: The developer tried to grab public land.
+
+          - id: grab.4
+            definition: Take or grasp suddenly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抓取, 抢去；攫取, 捕获, 霸占
+
+            examples:
+              - text: Please grab the falling folder.
+
+      - part_of_speech: noun
+        senses:
+          - id: grab.1
+            definition: A mechanical device for gripping an object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抓握, 掠夺, 强占, 东方沿岸帆船
+
+            examples:
+              - text: The crane's grab lifted debris.
+
+  - headword: grace
+    topics:
+      - Fashion Trends
+    ipa: "greis"
+    word_forms:
+      - form: graces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grace.2
+            definition: Elegance and beauty of movement or expression.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 优雅, 风度, 慈悲, 恩惠, 体面, 赦免, 恩典, 谢恩祷告
+
+            examples:
+              - text: She danced with grace.
+
+          - id: grace.1
+            definition: (Christian theology) a state of sanctification by God; the state of one who is
+              under such divine influence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 优雅, 风度, 慈悲, 恩惠, 体面, 赦免, 恩典, 谢恩祷告
+
+            examples:
+              - text: The sermon explores divine grace.
+
+          - id: grace.3
+            definition: A disposition to kindness and compassion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 优雅, 风度, 慈悲, 恩惠, 体面, 赦免, 恩典, 谢恩祷告
+
+            examples:
+              - text: Her grace towards strangers impressed us.
+
+          - id: grace.4
+            definition: (Greek mythology) one of three sisters who were the givers of beauty and charm;
+              a favorite subject for sculptors.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 优雅, 风度, 慈悲, 恩惠, 体面, 赦免, 恩典, 谢恩祷告
+
+            examples:
+              - text: The statue represents a Grace.
+
+  - headword: grade
+    topics:
+      - School Education
+    ipa: "greid"
+    word_forms:
+      - form: grades
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grade.1
+            definition: A relative position or degree of value in a graded group.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 等级, 年级, 阶段, 成绩, 程度, 坡度, 斜坡
+
+            examples:
+              - text: He earned a good grade.
+
+          - id: grade.2
+            definition: The gradient of a slope or road or other surface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 等级, 年级, 阶段, 成绩, 程度, 坡度, 斜坡
+
+            examples:
+              - text: The road has a gentle grade.
+
+          - id: grade.3
+            definition: A degree of ablaut.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 等级, 年级, 阶段, 成绩, 程度, 坡度, 斜坡
+
+            examples:
+              - text: The lesson compares vowel grades.
+
+          - id: grade.4
+            definition: The height of the ground on which something stands.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 等级, 年级, 阶段, 成绩, 程度, 坡度, 斜坡
+
+            examples:
+              - text: The entrance sits above grade.
+
+  - headword: graduate
+    topics:
+      - School Education
+    ipa: "'grædʒueit"
+    word_forms:
+      - form: graduates
+        kind: plural
+        part_of_speech: noun
+
+      - form: graduated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: graduating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: graduated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: graduates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: graduate.2
+            definition: Receive an academic degree upon completion of one's studies.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 毕业, 得学位, 逐渐变为；准予...毕业, 授予...学位, 分等级, 刻刻度
+
+            examples:
+              - text: She hopes to graduate soon.
+
+          - id: graduate.3
+            definition: Confer an academic degree upon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 毕业, 得学位, 逐渐变为；准予...毕业, 授予...学位, 分等级, 刻刻度
+
+            examples:
+              - text: The university will graduate the class tomorrow.
+
+      - part_of_speech: noun
+        senses:
+          - id: graduate.1
+            definition: A measuring instrument for measuring fluid volume; a glass container (cup or cylinder
+              or flask) whose sides are marked with or divided into amounts.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 毕业生, 量杯
+
+            examples:
+              - text: Measure the liquid in a graduate.
+
+      - part_of_speech: adjective
+        senses:
+          - id: graduate.4
+            definition: Of or relating to studies beyond a bachelor's degree.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 已得学位的, 研究生的, 毕业的
+
+            examples:
+              - text: She began graduate studies.
+
+  - headword: grain
+    topics:
+      - Diet and Health
+    ipa: "grein"
+    word_forms:
+      - form: grains
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grain.1
+            definition: A relatively small granular particle of a substance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 谷粒, 颗粒, 谷类, 纹理, 本质
+
+            examples:
+              - text: Farmers store grain.
+
+          - id: grain.2
+            definition: Foodstuff prepared from the starchy grains of cereal grasses.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 谷粒, 颗粒, 谷类, 纹理, 本质
+
+            examples:
+              - text: They cook whole grain.
+
+          - id: grain.3
+            definition: The side of leather from which the hair has been removed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 谷粒, 颗粒, 谷类, 纹理, 本质
+
+            examples:
+              - text: The leather's grain feels smooth.
+
+          - id: grain.4
+            definition: 'A weight unit used for pearls or diamonds: 50 mg or 1/4 carat.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 谷粒, 颗粒, 谷类, 纹理, 本质
+
+            examples:
+              - text: The pearl weighs several grains.
+
+  - headword: grammar
+    topics:
+      - Language Evolution
+    ipa: "'græmә"
+    word_forms:
+      - form: grammars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grammar.1
+            definition: The branch of linguistics that deals with syntax and morphology (and sometimes
+              also deals with semantics).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 语法学, 入门书
+
+            examples:
+              - text: Please check your grammar.
+
+  - headword: grand
+    topics:
+      - Physical Geography
+    ipa: "grænd"
+    word_forms:
+      - form: grander
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: grandest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: grand.1
+            definition: Large and impressive in physical size or extent.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庄重的, 壮观的, 显赫的, 重大的, 最高的, 雄伟的, 宏大的, 豪华的, 傲慢的
+
+            examples:
+              - text: The palace has a grand entrance.
+
+          - id: grand.2
+            definition: The most important and magnificent in adornment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庄重的, 壮观的, 显赫的, 重大的, 最高的, 雄伟的, 宏大的, 豪华的, 傲慢的
+
+            examples:
+              - text: The grand hall reopened.
+
+  - headword: grandfather
+    topics:
+      - Social Roles
+    ipa: "'grændfɑ:ðә"
+    word_forms:
+      - form: grandfathers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grandfather.1
+            definition: The father of your father or mother.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 祖父, 始祖
+
+            examples:
+              - text: My grandfather grows vegetables.
+
+  - headword: granite
+    topics:
+      - Physical Geography
+    ipa: "'grænit"
+    word_forms:
+      - form: granites
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: granite.1
+            definition: Plutonic igneous rock having visibly crystalline texture; generally composed of
+              feldspar and mica and quartz.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 花岗岩
+
+            examples:
+              - text: The steps are granite.
+
+          - id: granite.2
+            definition: Something having the quality of granite (unyielding firmness).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 花岗岩
+
+            examples:
+              - text: Her resolve was granite.
+
+  - headword: grant
+    topics:
+      - School Education
+    ipa: "grænt"
+    word_forms:
+      - form: grants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grant.1
+            definition: Any monetary aid.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 授予, 授予物, 允许
+
+            examples:
+              - text: The grant funded research.
+
+          - id: grant.2
+            definition: The act of providing a subsidy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 授予, 授予物, 允许
+
+            examples:
+              - text: The grant of funding was approved.
+
+          - id: grant.3
+            definition: (law) a transfer of property by deed of conveyance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 授予, 授予物, 允许
+
+            examples:
+              - text: The solicitor checked the land grant.
+
+          - id: grant.4
+            definition: Scottish painter; cousin of Lytton Strachey and member of the Bloomsbury Group
+              (1885-1978).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 授予, 授予物, 允许
+
+            examples:
+              - text: The gallery exhibited Grant's paintings.
+
+  - headword: grape
+    topics:
+      - Diet and Health
+    ipa: "greip"
+    word_forms:
+      - form: grapes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grape.1
+            definition: Any of various juicy fruit of the genus Vitis with green or purple skins; grow
+              in clusters.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 葡萄, 葡萄树
+
+            examples:
+              - text: She tasted a grape.
+
+          - id: grape.2
+            definition: Any of numerous woody vines of genus Vitis bearing clusters of edible berries.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 葡萄, 葡萄树
+
+            examples:
+              - text: The grape climbs the trellis.
+
+  - headword: graph
+    topics:
+      - School Education
+    ipa: "græf"
+    word_forms:
+      - form: graphs
+        kind: plural
+        part_of_speech: noun
+
+      - form: graphing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: graphed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: graphs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: graphed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: graph.1
+            definition: A visual representation of the relations between certain quantities plotted with
+              reference to a set of axes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 曲线图, 图表, 图形
+
+            examples:
+              - text: The graph shows growth.
+
+      - part_of_speech: verb
+        senses:
+          - id: graph.2
+            definition: Represent by means of a graph.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 曲线图, 图表, 图形
+
+            examples:
+              - text: Please graph these measurements.
+
+          - id: graph.3
+            definition: Plot upon a graph.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 曲线图, 图表, 图形
+
+            examples:
+              - text: Graph the points precisely.
+
+  - headword: grasp
+    topics:
+      - Behaviour and Actions
+    ipa: "græsp"
+    word_forms:
+      - form: grasped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grasped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grasping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grasps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: grasp.1
+            definition: Hold firmly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抓住, 紧握, 领会；抓
+
+            examples:
+              - text: Please grasp the handle.
+
+  - headword: grass
+    topics:
+      - Plant Studies
+    ipa: "græs"
+    word_forms:
+      - form: grasses
+        kind: plural
+        part_of_speech: noun
+
+      - form: grassed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grassed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grassing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grasses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grass.1
+            definition: 'Narrow-leaved green herbage: grown as lawns; used as pasture for grazing animals;
+              cut and dried as hay.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 草, 草原, 牧场
+
+            examples:
+              - text: The grass needs cutting.
+
+          - id: grass.2
+            definition: German writer of novels and poetry and plays (born 1927).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 草, 草原, 牧场
+
+            examples:
+              - text: Grass wrote novels and poems.
+
+      - part_of_speech: verb
+        senses:
+          - id: grass.3
+            definition: Shoot down, of birds.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 草, 草原, 牧场
+
+            examples:
+              - text: The old memoir describes hunters who grass birds.
+
+          - id: grass.4
+            definition: Cover with grass.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 草, 草原, 牧场
+
+            examples:
+              - text: They plan to grass the bare area.
+
+  - headword: grateful
+    topics:
+      - Physical and Mental Health
+    ipa: "'greitful"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: grateful.1
+            definition: Feeling or showing gratitude.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 感谢的, 感激的, 令人快意的, 受欢迎的
+
+            examples:
+              - text: We are grateful for help.
+
+          - id: grateful.2
+            definition: Affording comfort or pleasure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 感谢的, 感激的, 令人快意的, 受欢迎的
+
+            examples:
+              - text: The shade offered grateful relief.
+
+  - headword: gratitude
+    topics:
+      - Physical and Mental Health
+    ipa: "'grætitju:d"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gratitude.1
+            definition: A feeling of thankfulness and appreciation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 感激之情
+
+            examples:
+              - text: She expressed her gratitude.
+
+  - headword: grave
+    topics:
+      - War and Conflict
+    ipa: "greiv"
+    word_forms:
+      - form: graves
+        kind: plural
+        part_of_speech: noun
+
+      - form: gravest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: graver
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grave.1
+            definition: Death of a person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 墓穴, 坟墓, 终结, 死亡
+
+            examples:
+              - text: Flowers covered the grave.
+
+          - id: grave.2
+            definition: A place for the burial of a corpse (especially beneath the ground and marked by
+              a tombstone).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 墓穴, 坟墓, 终结, 死亡
+
+            examples:
+              - text: Flowers covered the grave.
+
+      - part_of_speech: adjective
+        senses:
+          - id: grave.3
+            definition: Dignified and somber in manner or character and committed to keeping promises.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庄重的, 严肃的, 重大的, 低沉的
+
+            examples:
+              - text: His manner was grave.
+
+          - id: grave.4
+            definition: Of great gravity or crucial import; requiring serious thought.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庄重的, 严肃的, 重大的, 低沉的
+
+            examples:
+              - text: The report raised grave concerns.
+
+  - headword: gravity
+    topics:
+      - School Education
+    ipa: "'græviti"
+    word_forms:
+      - form: gravities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gravity.1
+            definition: (physics) the force of attraction between all masses in the universe; especially
+              the attraction of the earth's mass for bodies near its surface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地心引力, 重力
+
+            examples:
+              - text: Gravity attracts objects.
+
+          - id: gravity.2
+            definition: A solemn and dignified feeling.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地心引力, 重力
+
+            examples:
+              - text: She spoke with gravity.
+
+  - headword: gray
+    topics:
+      - Fashion Trends
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gray.7
+            definition: The SI unit of energy absorbed from ionizing radiation; equal to the absorption
+              of one joule of radiation energy by one kilogram of matter; one gray equals 100 rad.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色, 暗淡
+
+            examples:
+              - text: The absorbed dose measured one gray.
+
+          - id: gray.8
+            definition: English radiobiologist in whose honor the gray (the SI unit of energy for the
+              absorbed dose of radiation) was named (1905-1965).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色, 暗淡
+
+            examples:
+              - text: The unit honours Gray's work.
+
+          - id: gray.9
+            definition: English poet best known for his elegy written in a country churchyard (1716-1771).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色, 暗淡
+
+            examples:
+              - text: Gray's elegy remains widely studied.
+
+    ipa: "grei"
+    word_forms:
+      - form: grays
+        kind: plural
+        part_of_speech: noun
+
+  - headword: greedy
+    topics:
+      - Physical and Mental Health
+    ipa: "'gri:di"
+    word_forms:
+      - form: greedier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: greediest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: greedy.1
+            definition: Wanting to eat or drink more than one can reasonably consume.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 贪婪的, 贪得的, 贪吃的
+
+            examples:
+              - text: The greedy child wanted everything.
+
+  - headword: Greek
+    topics:
+      - Countries and Government
+    ipa: "gri:k"
+    word_forms:
+      - form: greeks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: Greek.3
+            definition: Of or relating to or characteristic of Greece or the Greeks or the Greek language.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 希腊的, 希腊人的
+
+            examples:
+              - text: She studies Greek history.
+
+      - part_of_speech: noun
+        senses:
+          - id: Greek.1
+            definition: The Hellenic branch of the Indo-European family of languages.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 希腊人, 希腊语
+
+            examples:
+              - text: She reads Greek.
+
+          - id: Greek.2
+            definition: A native or inhabitant of Greece.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 希腊人, 希腊语
+
+            examples:
+              - text: A Greek joined the discussion.
+
+  - headword: greenhouse
+    topics:
+      - Physical Geography
+    ipa: "'gri:nhaus"
+    word_forms:
+      - form: greenhouses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: greenhouse.1
+            definition: A building with glass walls and roof; for the cultivation and exhibition of plants
+              under controlled conditions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 温室
+
+            examples:
+              - text: The greenhouse protects seedlings.
+
+      - part_of_speech: adjective
+        senses:
+          - id: greenhouse.2
+            definition: Of or relating to or caused by the greenhouse effect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 温室
+
+            examples:
+              - text: Greenhouse warming affects climate.
+
+  - headword: greet
+    topics:
+      - Behaviour and Actions
+    ipa: "gri:t"
+    word_forms:
+      - form: greeted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: greeted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: greeting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: greets
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: greet.1
+            definition: Express greetings upon meeting someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 问候, 致敬, 欢迎, 映入眼帘
+
+            examples:
+              - text: Please greet our visitors.
+
+          - id: greet.2
+            definition: Send greetings to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 问候, 致敬, 欢迎, 映入眼帘
+
+            examples:
+              - text: Please greet them from me.
+
+          - id: greet.3
+            definition: React to in a certain way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 问候, 致敬, 欢迎, 映入眼帘
+
+            examples:
+              - text: We greet the proposal cautiously.
+
+          - id: greet.4
+            definition: Be perceived by.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 问候, 致敬, 欢迎, 映入眼帘
+
+            examples:
+              - text: A pleasant smell will greet visitors.
+
+  - headword: grey
+    topics:
+      - Fashion Trends
+    ipa: "grei"
+    word_forms:
+      - form: greys
+        kind: plural
+        part_of_speech: noun
+
+      - form: grays
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grey.1
+            definition: United States writer of western adventure novels (1875-1939).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色
+
+            examples:
+              - text: The library displayed Grey's western novels.
+
+          - id: grey.2
+            definition: Queen of England for nine days in 1553; she was quickly replaced by Mary Tudor
+              and beheaded for treason (1537-1554).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色
+
+            examples:
+              - text: The exhibition recounts Grey's nine-day reign.
+
+          - id: grey.3
+            definition: Englishman who as Prime Minister implemented social reforms including the abolition
+              of slavery throughout the British Empire (1764-1845).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色
+
+            examples:
+              - text: The seminar examines Grey's reforms.
+
+          - id: grey.4
+            definition: Any organization or party whose uniforms or badges are grey.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色
+
+            examples:
+              - text: The historical account describes the greys assembling.
+
+          - id: grey.6
+            definition: A neutral achromatic color midway between white and black.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色, 暗淡
+
+            examples:
+              - text: Add a little grey.
+
+      - part_of_speech: adjective
+        senses:
+          - id: grey.5
+            definition: Having a colour between black and white.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灰色的
+
+            examples:
+              - text: The sky turned grey.
+
+  - headword: grid
+    topics:
+      - Buildings and Places
+    ipa: "grid"
+    word_forms:
+      - form: grids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grid.1
+            definition: A pattern of regularly spaced horizontal and vertical lines.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 格子, 栅格
+
+            examples:
+              - text: The grid supplies electricity.
+
+          - id: grid.2
+            definition: A perforated or corrugated metal plate used in a storage battery as a conductor
+              and support for the active material.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 格子, 栅格
+
+            examples:
+              - text: The battery's grid was damaged.
+
+          - id: grid.3
+            definition: An electrode placed between the cathode and anode of a vacuum tube to control
+              the flow of electrons through the tube.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 格子, 栅格
+
+            examples:
+              - text: The grid controls electron flow.
+
+          - id: grid.4
+            definition: A cooking utensil of parallel metal bars; used to grill fish or meat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 格子, 栅格
+
+            examples:
+              - text: Place the fish on the grid.
+
+  - headword: grief
+    topics:
+      - Physical and Mental Health
+    ipa: "gri:f"
+    word_forms:
+      - form: griefs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grief.1
+            definition: Intense sorrow caused by loss of a loved one (especially by death).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤心, 忧愁, 悲痛, 不幸, 灾难
+
+            examples:
+              - text: His grief was overwhelming.
+
+          - id: grief.2
+            definition: Something that causes great unhappiness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤心, 忧愁, 悲痛, 不幸, 灾难
+
+            examples:
+              - text: The loss became a lasting grief.
+
+  - headword: grieve
+    topics:
+      - Physical and Mental Health
+    ipa: "gri:v"
+    word_forms:
+      - form: grieves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: grieved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grieving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grieved
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: grieve.1
+            definition: Feel grief.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使悲伤；悲痛, 伤心
+
+            examples:
+              - text: Families grieve their losses.
+
+          - id: grieve.2
+            definition: Cause to feel sorrow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使悲伤；悲痛, 伤心
+
+            examples:
+              - text: The news will grieve her.
+
+  - headword: grind
+    topics:
+      - Diet and Health
+    ipa: "graind"
+    word_forms:
+      - form: ground
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: ground
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grinding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grinds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: grinds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: grind.3
+            definition: Dance by rotating the pelvis in an erotically suggestive way, often while in contact
+              with one's partner such that the dancers' legs are interlaced.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 磨擦, 磨碎, 磨光, 折磨, 压榨；磨, 磨碎, 苦干
+
+            examples:
+              - text: Please grind the coffee.
+
+          - id: grind.4
+            definition: Reduce to small pieces or particles by pounding or abrading.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 磨擦, 磨碎, 磨光, 折磨, 压榨；磨, 磨碎, 苦干
+
+            examples:
+              - text: Please grind the spices finely.
+
+      - part_of_speech: noun
+        senses:
+          - id: grind.1
+            definition: The grade of particle fineness to which a substance is ground.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 磨, 碾, 苦差, 摩擦声, 用功的学生
+
+            examples:
+              - text: Choose a finer grind.
+
+          - id: grind.2
+            definition: The act of grinding to a powder or dust.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 磨, 碾, 苦差, 摩擦声, 用功的学生
+
+            examples:
+              - text: The final grind produced powder.
+
+  - headword: grip
+    topics:
+      - Behaviour and Actions
+    ipa: "grip"
+    word_forms:
+      - form: gripped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grips
+        kind: plural
+        part_of_speech: noun
+
+      - form: gripping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gripped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grips
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grip.1
+            definition: The friction between a body and the surface on which it moves (as between an automobile
+              tire and the road).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紧握, 柄, 握力, 握手方式, 手提包, 掌握, 支配, 控制
+
+            examples:
+              - text: Keep a firm grip.
+
+          - id: grip.2
+            definition: Worker who moves the camera around while a film or television show is being made.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紧握, 柄, 握力, 握手方式, 手提包, 掌握, 支配, 控制
+
+            examples:
+              - text: The grip repositioned the camera.
+
+          - id: grip.3
+            definition: An intellectual hold or understanding.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紧握, 柄, 握力, 握手方式, 手提包, 掌握, 支配, 控制
+
+            examples:
+              - text: She has a firm grip on the subject.
+
+      - part_of_speech: verb
+        senses:
+          - id: grip.4
+            definition: Hold fast or firmly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抓紧, 抱住, 吸住, 掌握；握牢, 有吸引力
+
+            examples:
+              - text: Grip the handle securely.
+
+  - headword: grocery
+    topics:
+      - Society and Economy
+    ipa: "'grәusәri"
+    word_forms:
+      - form: groceries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: grocery.1
+            definition: (usually plural) consumer goods sold by a grocer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 食品杂货店, 食品杂货业
+
+            examples:
+              - text: The grocery sells fresh vegetables.
+
+  - headword: groom
+    topics:
+      - Social Roles
+    ipa: "gru:m"
+    word_forms:
+      - form: grooms
+        kind: plural
+        part_of_speech: noun
+
+      - form: groomed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grooming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: groomed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grooms
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: groom.1
+            definition: A man participant in his own marriage ceremony.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马夫, 新郎, 男仆
+
+            examples:
+              - text: The groom greeted guests.
+
+          - id: groom.2
+            definition: A man who has recently been married.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马夫, 新郎, 男仆
+
+            examples:
+              - text: The groom thanked the guests.
+
+      - part_of_speech: verb
+        senses:
+          - id: groom.3
+            definition: Care for one's external appearance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 喂马, 使...整洁, 推荐；打扮, 穿戴
+
+            examples:
+              - text: Horses need regular grooming.
+
+  - headword: gross
+    topics:
+      - Society and Economy
+    ipa: "grәus"
+    word_forms:
+      - form: grossed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grossed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grosser
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: grossing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grossest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: grosses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: gross.4
+            definition: Before any deductions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总共的, 未打折扣的, 恶劣的, 粗野的
+
+            examples:
+              - text: We calculated gross income.
+
+      - part_of_speech: noun
+        senses:
+          - id: gross.1
+            definition: Twelve dozen.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总数, 总量
+
+            examples:
+              - text: They ordered a gross of screws.
+
+          - id: gross.2
+            definition: The entire amount of income before any deductions are made.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总数, 总量
+
+            examples:
+              - text: The gross exceeded expectations.
+
+      - part_of_speech: verb
+        senses:
+          - id: gross.3
+            definition: Earn before taxes, expenses, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总共收入
+
+            examples:
+              - text: The film may gross millions.
+
+  - headword: growth
+    topics:
+      - Society and Economy
+    ipa: "grәuθ"
+    word_forms:
+      - form: growths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: growth.1
+            definition: (biology) the process of an individual organism growing organically; a purely
+              biological unfolding of events involved in an organism changing gradually from a simple
+              to a more complex level.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生长, 栽培, 增长
+
+            examples:
+              - text: Growth has slowed.
+
+          - id: growth.2
+            definition: A progression from simpler to more complex forms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生长, 栽培, 增长
+
+            examples:
+              - text: The course explores personal growth.
+
+          - id: growth.3
+            definition: Vegetation that has grown.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生长, 栽培, 增长
+
+            examples:
+              - text: New growth covered the slope.
+
+          - id: growth.4
+            definition: (pathology) an abnormal proliferation of tissue (as in a tumor).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生长, 栽培, 增长
+
+            examples:
+              - text: The doctor examined the growth.
+
+  - headword: guarantee
+    topics:
+      - Society and Economy
+    ipa: ".gærәn'ti:"
+    word_forms:
+      - form: guaranteed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: guarantees
+        kind: plural
+        part_of_speech: noun
+
+      - form: guarantees
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: guaranteeing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: guaranteed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: guarantee.1
+            definition: A written assurance that some product or service will be provided or will meet
+              certain specifications.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 担保, 抵押品, 保证书
+
+            examples:
+              - text: The guarantee covers repairs.
+
+          - id: guarantee.2
+            definition: An unconditional commitment that something will happen or that something is true.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 担保, 抵押品, 保证书
+
+            examples:
+              - text: We received a guarantee of payment.
+
+          - id: guarantee.3
+            definition: A collateral agreement to answer for the debt of another in case that person defaults.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 担保, 抵押品, 保证书
+
+            examples:
+              - text: The bank required a loan guarantee.
+
+      - part_of_speech: verb
+        senses:
+          - id: guarantee.4
+            definition: Give surety or assume responsibility.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 保证, 担保
+
+            examples:
+              - text: They guarantee the work.
+
+  - headword: guard
+    topics:
+      - War and Conflict
+    ipa: "gɑ:d"
+    word_forms:
+      - form: guards
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: guard.1
+            definition: A person who keeps watch over something or someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 守卫者, 警戒, 护卫队, 防护装置
+
+            examples:
+              - text: The guard checked tickets.
+
+          - id: guard.2
+            definition: The person who plays that position on a football team.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 守卫者, 警戒, 护卫队, 防护装置
+
+            examples:
+              - text: The guard blocked the opposing player.
+
+          - id: guard.3
+            definition: A device designed to prevent injury or accidents.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 守卫者, 警戒, 护卫队, 防护装置
+
+            examples:
+              - text: Replace the blade guard.
+
+          - id: guard.4
+            definition: A posture of defence in boxing or fencing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 守卫者, 警戒, 护卫队, 防护装置
+
+            examples:
+              - text: Keep your guard up.
+
+  - headword: guardian
+    topics:
+      - Culture and History
+    ipa: "'gɑ:diәn"
+    word_forms:
+      - form: guardians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: guardian.1
+            definition: A person who cares for persons or property.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看守者, 监护人, 保护人
+
+            examples:
+              - text: Her guardian signed the form.
+
+  - headword: guest
+    topics:
+      - Social Roles
+    ipa: "gest"
+    word_forms:
+      - form: guests
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: guest.1
+            definition: A visitor to whom hospitality is extended.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客人, 来宾, 旅客
+
+            examples:
+              - text: Our guest arrived early.
+
+          - id: guest.2
+            definition: United States journalist (born in England) noted for his syndicated homey verse
+              (1881-1959).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客人, 来宾, 旅客
+
+            examples:
+              - text: Guest wrote widely syndicated verse.
+
+          - id: guest.3
+            definition: A customer of a hotel or restaurant etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客人, 来宾, 旅客
+
+            examples:
+              - text: The hotel welcomed another guest.
+
+  - headword: guideline
+    topics:
+      - Countries and Government
+    ipa: "'gaidlain"
+    word_forms:
+      - form: guidelines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: guideline.1
+            definition: A light line that is used in lettering to help align the letters.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 指导路线, 方针, 指标
+
+            examples:
+              - text: The guideline recommends regular checks.
+
+  - headword: guilty
+    topics:
+      - Physical and Mental Health
+    ipa: "'gilti"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: guilty.1
+            definition: Responsible for or chargeable with a reprehensible act.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪的, 有过失的, 自觉有错的, 心虚的
+
+            examples:
+              - text: The jury found him guilty.
+
+          - id: guilty.2
+            definition: Showing a sense of guilt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪的, 有过失的, 自觉有错的, 心虚的
+
+            examples:
+              - text: His expression looked guilty.
+
+  - headword: guitar
+    topics:
+      - Entertainment and Sports
+    ipa: "gi'tɑ:"
+    word_forms:
+      - form: guitars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: guitar.1
+            definition: A stringed instrument usually having six strings; played by strumming or plucking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吉他
+
+            examples:
+              - text: She plays the guitar.
+
+  - headword: gulf
+    topics:
+      - Physical Geography
+    ipa: "gʌlf"
+    word_forms:
+      - form: gulfs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gulf.1
+            definition: An arm of a sea or ocean partly enclosed by land; larger than a bay.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 海湾, 深渊, 漩涡, 隔阂
+
+            examples:
+              - text: They sailed across the gulf.
+
+          - id: gulf.2
+            definition: An unbridgeable disparity (as from a failure of understanding).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 海湾, 深渊, 漩涡, 隔阂
+
+            examples:
+              - text: A gulf separated their views.
+
+          - id: gulf.3
+            definition: A deep wide chasm.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 海湾, 深渊, 漩涡, 隔阂
+
+            examples:
+              - text: They crossed the deep gulf.
+
+  - headword: gum
+    topics:
+      - Diet and Health
+    ipa: "gʌm"
+    word_forms:
+      - form: gums
+        kind: plural
+        part_of_speech: noun
+
+      - form: gumming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gummed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gummed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gums
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gum.1
+            definition: Any of various substances (soluble in water) that exude from certain plants; they
+              are gelatinous when moist but harden on drying.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 树胶, 橡皮, 橡皮糖, 牙床, 老天
+
+            examples:
+              - text: He chewed gum.
+
+      - part_of_speech: verb
+        senses:
+          - id: gum.2
+            definition: Cover, fill, fix or smear with or as if with gum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涂以树胶, 用胶粘, 使有粘性；分泌树胶, 发粘
+
+            examples:
+              - text: Please gum the label lightly.
+
+          - id: gum.3
+            definition: Become sticky.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涂以树胶, 用胶粘, 使有粘性；分泌树胶, 发粘
+
+            examples:
+              - text: The mechanism may gum up.
+
+          - id: gum.4
+            definition: Exude or form gum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涂以树胶, 用胶粘, 使有粘性；分泌树胶, 发粘
+
+            examples:
+              - text: Damaged trees sometimes gum.
+
+  - headword: gunpowder
+    topics:
+      - War and Conflict
+    ipa: "'gʌnpaudә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gunpowder.1
+            definition: A mixture of potassium nitrate, charcoal, and sulfur in a 75:15:10 ratio which
+              is used in gunnery, time fuses, and fireworks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 火药
+
+            examples:
+              - text: Gunpowder ignited suddenly.
+
+  - headword: gush
+    topics:
+      - Physical Geography
+    ipa: "gʌʃ"
+    word_forms:
+      - form: gushed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gushing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gushes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gushes
+        kind: plural
+        part_of_speech: noun
+
+      - form: gushed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: gush.5
+            definition: Issue in a jet; come out in a jet; stream or spring forth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涌出, 迸出, 滔滔不绝的讲话
+
+            examples:
+              - text: Water began to gush out.
+
+          - id: gush.3
+            definition: Gush forth in a sudden stream or jet.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涌出, 迸出, 滔滔不绝的讲话
+
+            examples:
+              - text: Water may gush from the pipe.
+
+          - id: gush.4
+            definition: Praise enthusiastically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涌出, 迸出, 滔滔不绝的讲话
+
+            examples:
+              - text: She began to gush about the performance.
+
+      - part_of_speech: noun
+        senses:
+          - id: gush.1
+            definition: A sudden rapid flow (as of water).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涌出, 滔滔不绝地讲话
+
+            examples:
+              - text: A gush of water escaped.
+
+          - id: gush.2
+            definition: An unrestrained expression of emotion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涌出, 滔滔不绝地讲话
+
+            examples:
+              - text: Her thanks came in a gush.
+
+  - headword: gust
+    topics:
+      - Physical Geography
+    ipa: "gʌst"
+    word_forms:
+      - form: gusts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gust.1
+            definition: A strong current of air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 突然一阵, 趣味, 爱好
+
+            examples:
+              - text: A gust slammed the door.
+
+  - headword: gym
+    topics:
+      - Entertainment and Sports
+    ipa: "dʒim"
+    word_forms:
+      - form: gyms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: gym.1
+            definition: Athletic facility equipped for sports or physical training.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: +体育馆, 体育训练, 体育课, 体操
+
+            examples:
+              - text: The gym opens early.

@@ -1,0 +1,4196 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: oar
+    topics:
+      - Transport and Travel
+    ipa: "ɒ:"
+    word_forms:
+      - form: oars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: oar.1
+            definition: An implement used to propel or steer a boat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 桨, 桨手, 搅棒
+
+            examples:
+              - text: The oar broke.
+
+  - headword: oasis
+    topics:
+      - Physical Geography
+    ipa: "әu'eisis"
+    word_forms:
+      - form: oases
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: oasis.1
+            definition: A fertile tract in a desert (where the water table approaches the surface).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 绿洲, 舒适的地方
+
+            examples:
+              - text: They reached an oasis.
+
+  - headword: oath
+    topics:
+      - Behaviour and Actions
+    ipa: "әuθ"
+    word_forms:
+      - form: oaths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: oath.1
+            definition: A commitment to tell the truth (especially in a court of law); to lie under oath
+              is to become subject to prosecution for perjury.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 誓约, 誓言, 咒骂
+
+            examples:
+              - text: She took an oath.
+
+          - id: oath.2
+            definition: A solemn promise, usually invoking a divine witness, regarding your future acts
+              or behavior.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 誓约, 誓言, 咒骂
+
+            examples:
+              - text: She took an oath of service.
+
+  - headword: obesity
+    topics:
+      - Physical and Mental Health
+    ipa: "әu'bi:siti"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: obesity.1
+            definition: More than average fatness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肥胖
+
+            examples:
+              - text: Obesity increases health risks.
+
+  - headword: obey
+    topics:
+      - Laws and Regulations
+    ipa: "ә'bei"
+    word_forms:
+      - form: obeyed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: obeyed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: obeying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: obeys
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: obey.1
+            definition: Be obedient to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 服从, 遵从, 顺从；服从
+
+            examples:
+              - text: Please obey the rules.
+
+  - headword: object
+    topics:
+      - School Education
+    ipa: "'ɒbdʒekt"
+    word_forms:
+      - form: objects
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: object.1
+            definition: A tangible and visible entity; an entity that can cast a shadow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 物体, 目标, 目的, 对象, 宾语, 客体
+
+            examples:
+              - text: The object fell.
+
+          - id: object.2
+            definition: (grammar) a constituent that is acted upon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 物体, 目标, 目的, 对象, 宾语, 客体
+
+            examples:
+              - text: Identify the verb's object.
+
+          - id: object.3
+            definition: The focus of cognitions or feelings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 物体, 目标, 目的, 对象, 宾语, 客体
+
+            examples:
+              - text: The painting became an object of fascination.
+
+          - id: object.4
+            definition: (computing) a discrete item that provides a description of virtually anything
+              known to a computer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 物体, 目标, 目的, 对象, 宾语, 客体
+
+            examples:
+              - text: The object stores customer details.
+
+  - headword: objective
+    topics:
+      - Behaviour and Actions
+    ipa: "әb'dʒektiv"
+    word_forms:
+      - form: objectives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: objective.1
+            definition: The lens or system of lenses in a telescope or microscope that is nearest the
+              object being viewed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 目的, 目标, 宗旨, 宾格, 实物
+
+            examples:
+              - text: Our objective is clear.
+
+      - part_of_speech: adjective
+        senses:
+          - id: objective.2
+            definition: Undistorted by emotion or personal bias; based on observable phenomena.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客观的, 如实的, 无偏见的, 宾格的
+
+            examples:
+              - text: We need an objective assessment.
+
+          - id: objective.3
+            definition: Serving as or indicating the object of a verb or of certain prepositions and used
+              for certain other purposes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客观的, 如实的, 无偏见的, 宾格的
+
+            examples:
+              - text: The pronoun has objective case.
+
+          - id: objective.4
+            definition: Emphasizing or expressing things as perceived without distortion of personal feelings,
+              insertion of fictional matter, or interpretation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客观的, 如实的, 无偏见的, 宾格的
+
+            examples:
+              - text: Her objective description avoided speculation.
+
+  - headword: obligation
+    topics:
+      - Laws and Regulations
+    ipa: ".ɒbli'geiʃәn"
+    word_forms:
+      - form: obligations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: obligation.1
+            definition: The state of being obligated to do or pay something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 义务, 责任, 约束, 契约, 恩惠, 债务
+
+            examples:
+              - text: He fulfilled his obligation.
+
+          - id: obligation.2
+            definition: A personal relation in which one is indebted for a service or favor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 义务, 责任, 约束, 契约, 恩惠, 债务
+
+            examples:
+              - text: She felt an obligation to help.
+
+          - id: obligation.3
+            definition: A legal agreement specifying a payment or action and the penalty for failure to
+              comply.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 义务, 责任, 约束, 契约, 恩惠, 债务
+
+            examples:
+              - text: The agreement creates an obligation.
+
+  - headword: oblige
+    topics:
+      - War and Conflict
+    ipa: "ә'blaidʒ"
+    word_forms:
+      - form: obliged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: obliged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: obliges
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: obliging
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: oblige.1
+            definition: Bind by an obligation; cause to be indebted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 强制, 施恩惠于, 使感激；施恩惠, 帮忙
+
+            examples:
+              - text: These rules oblige employers to act.
+
+          - id: oblige.2
+            definition: Provide a service or favor for someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 强制, 施恩惠于, 使感激；施恩惠, 帮忙
+
+            examples:
+              - text: Could you oblige us with directions?
+
+  - headword: oblivious
+    topics:
+      - Physical and Mental Health
+    ipa: "ә'bliviәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: oblivious.1
+            definition: (followed by `to' or `of') lacking conscious awareness of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 遗忘的, 健忘的, 不知不觉的
+
+            examples:
+              - text: She seemed oblivious to danger.
+
+  - headword: obscure
+    topics:
+      - School Education
+    ipa: "әb'skjuә"
+    word_forms:
+      - form: obscured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: obscures
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: obscuring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: obscured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: obscurer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: obscure.1
+            definition: Difficult to understand or not clearly expressed.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 晦涩的；难懂的
+
+            examples:
+              - text: The explanation was obscure.
+
+      - part_of_speech: verb
+        senses:
+          - id: obscure.2
+            definition: Make less visible or unclear.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使变暗, 隐藏, 使变模糊, 使难解
+
+            examples:
+              - text: Smoke can obscure the view.
+
+          - id: obscure.3
+            definition: Make obscure or unclear.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使变暗, 隐藏, 使变模糊, 使难解
+
+            examples:
+              - text: Technical language may obscure the issue.
+
+          - id: obscure.4
+            definition: Reduce a vowel to a neutral one, such as a schwa.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使变暗, 隐藏, 使变模糊, 使难解
+
+            examples:
+              - text: Speakers sometimes obscure an unstressed vowel.
+
+          - id: obscure.5
+            definition: Make undecipherable or imperceptible by obscuring or concealing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使变暗, 隐藏, 使变模糊, 使难解
+
+            examples:
+              - text: Encryption will obscure the message.
+
+  - headword: observatory
+    topics:
+      - Space Exploration
+    ipa: "әb'zә:vәtәri"
+    word_forms:
+      - form: observatories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: observatory.1
+            definition: A building designed and equipped to observe astronomical phenomena.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天文台, 气象台, 了望台
+
+            examples:
+              - text: We visited the observatory.
+
+  - headword: observe
+    topics:
+      - School Education
+    ipa: "әb'zә:v"
+    word_forms:
+      - form: observed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: observed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: observing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: observes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: observe.1
+            definition: Watch attentively.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 觉察到, 遵守, 注意到, 庆祝；注意, 评论
+
+            examples:
+              - text: Please observe the birds quietly.
+
+          - id: observe.2
+            definition: Behave as expected during of holidays or rites.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 觉察到, 遵守, 注意到, 庆祝；注意, 评论
+
+            examples:
+              - text: They observe the annual festival.
+
+          - id: observe.3
+            definition: Stick to correctly or closely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 觉察到, 遵守, 注意到, 庆祝；注意, 评论
+
+            examples:
+              - text: Please observe the procedure closely.
+
+          - id: observe.4
+            definition: Conform one's action or practice to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 觉察到, 遵守, 注意到, 庆祝；注意, 评论
+
+            examples:
+              - text: We observe local customs.
+
+  - headword: obsess
+    topics:
+      - Behaviour and Actions
+    ipa: "әb'ses"
+    word_forms:
+      - form: obsesses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: obsessed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: obsessed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: obsessing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: obsess.1
+            definition: Be preoccupied with something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 迷住, 使困扰
+
+            examples:
+              - text: Do not obsess over details.
+
+  - headword: obstacle
+    topics:
+      - War and Conflict
+    ipa: "'ɒbstәkl"
+    word_forms:
+      - form: obstacles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: obstacle.1
+            definition: Something immaterial that stands in the way and must be circumvented or surmounted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 障碍, 妨害物, 阻碍
+
+            examples:
+              - text: The fence became an obstacle.
+
+          - id: obstacle.2
+            definition: An obstruction that stands in the way (and must be removed or surmounted or circumvented).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 障碍, 妨害物, 阻碍
+
+            examples:
+              - text: A fallen tree became an obstacle.
+
+  - headword: obstruct
+    topics:
+      - Buildings and Places
+    ipa: "әb'strʌkt"
+    word_forms:
+      - form: obstructing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: obstructed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: obstructs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: obstructed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: obstruct.1
+            definition: Hinder or prevent the progress or accomplishment of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 阻隔, 妨碍, 阻塞, 遮没；设障碍
+
+            examples:
+              - text: Do not obstruct the entrance.
+
+          - id: obstruct.2
+            definition: Block passage through.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 阻隔, 妨碍, 阻塞, 遮没；设障碍
+
+            examples:
+              - text: Debris could obstruct the pipe.
+
+          - id: obstruct.3
+            definition: Shut out from view or get in the way so as to hide from sight.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 阻隔, 妨碍, 阻塞, 遮没；设障碍
+
+            examples:
+              - text: Do not obstruct the window.
+
+  - headword: obtain
+    topics:
+      - Behaviour and Actions
+    ipa: "әb'tein"
+    word_forms:
+      - form: obtained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: obtaining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: obtained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: obtains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: obtain.1
+            definition: Come into possession of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 获得, 达到；流行, 得到公认
+
+            examples:
+              - text: Please obtain written permission.
+
+  - headword: obtrusive
+    topics:
+      - Physical and Mental Health
+    ipa: "әb'tru:siv"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: obtrusive.1
+            definition: Undesirably noticeable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 强迫人的, 冒失的, 莽撞的, 伸出的
+
+            examples:
+              - text: The sign was obtrusive.
+
+          - id: obtrusive.2
+            definition: Sticking out; protruding.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 强迫人的, 冒失的, 莽撞的, 伸出的
+
+            examples:
+              - text: The fitting looked obtrusive.
+
+  - headword: occasion
+    topics:
+      - War and Conflict
+    ipa: "ә'keiʒәn"
+    word_forms:
+      - form: occasions
+        kind: plural
+        part_of_speech: noun
+
+      - form: occasioned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: occasioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: occasioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: occasions
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: occasion.1
+            definition: Reason.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 场合, 时机, 机会, 诱因, 理由
+
+            examples:
+              - text: The occasion deserved celebration.
+
+          - id: occasion.2
+            definition: The time of a particular event.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 场合, 时机, 机会, 诱因, 理由
+
+            examples:
+              - text: I remember the occasion clearly.
+
+          - id: occasion.3
+            definition: An opportunity to do something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 场合, 时机, 机会, 诱因, 理由
+
+            examples:
+              - text: The visit provided an occasion to talk.
+
+      - part_of_speech: verb
+        senses:
+          - id: occasion.4
+            definition: Give occasion to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 惹起, 引起
+
+            examples:
+              - text: The delay may occasion difficulties.
+
+  - headword: occupation
+    topics:
+      - Society and Economy
+    ipa: ".ɒkju'peiʃәn"
+    word_forms:
+      - form: occupations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: occupation.1
+            definition: The principal activity in your life that you do to earn money.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 职业, 占有, 占有期, 占领, 占领军
+
+            examples:
+              - text: State your occupation.
+
+          - id: occupation.2
+            definition: The control of a country by military forces of a foreign power.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 职业, 占有, 占有期, 占领, 占领军
+
+            examples:
+              - text: The museum examines the occupation.
+
+          - id: occupation.3
+            definition: Any activity that occupies a person's attention.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 职业, 占有, 占有期, 占领, 占领军
+
+            examples:
+              - text: Gardening became her favourite occupation.
+
+          - id: occupation.4
+            definition: The act of occupying or taking possession of a building.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 职业, 占有, 占有期, 占领, 占领军
+
+            examples:
+              - text: Occupation of the building began Monday.
+
+  - headword: occur
+    topics:
+      - War and Conflict
+    ipa: "ә'kә:"
+    word_forms:
+      - form: occurs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: occurred
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: occurred
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: occurring
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: occur.1
+            definition: Come to one's mind; suggest itself.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发生, 被想到, 存在
+
+            examples:
+              - text: Errors can occur.
+
+          - id: occur.2
+            definition: To be found to exist.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发生, 被想到, 存在
+
+            examples:
+              - text: These plants occur naturally here.
+
+  - headword: ocean
+    topics:
+      - Physical Geography
+    ipa: "'әuʃәn"
+    word_forms:
+      - form: oceans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ocean.1
+            definition: A large body of water constituting a principal part of the hydrosphere.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 海洋, 广阔, 许多, 一大片
+
+            examples:
+              - text: The ocean looked calm.
+
+          - id: ocean.2
+            definition: Anything apparently limitless in quantity or volume.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 海洋, 广阔, 许多, 一大片
+
+            examples:
+              - text: An ocean of information awaited us.
+
+  - headword: Oceania
+    topics:
+      - Physical Geography
+    ipa: ".әuʃi'æniә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: Oceania.1
+            definition: A large group of islands in the south Pacific including Melanesia and Micronesia
+              and Polynesia (and sometimes Australasia and the Malay Archipelago).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大洋洲
+
+            examples:
+              - text: They travelled across Oceania.
+
+  - headword: odd
+    topics:
+      - School Education
+    ipa: "ɒd"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: odd.1
+            definition: Not divisible by two.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奇数的, 古怪的, 剩余的, 零散的, 各种各样的, 少量的
+
+            examples:
+              - text: His behaviour seemed odd.
+
+          - id: odd.2
+            definition: Not easily explained.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奇数的, 古怪的, 剩余的, 零散的, 各种各样的, 少量的
+
+            examples:
+              - text: The result seemed odd.
+
+          - id: odd.3
+            definition: An indefinite quantity more than that specified.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奇数的, 古怪的, 剩余的, 零散的, 各种各样的, 少量的
+
+            examples:
+              - text: Twenty-odd people attended.
+
+          - id: odd.4
+            definition: Of the remaining member of a pair, of socks e.g.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奇数的, 古怪的, 剩余的, 零散的, 各种各样的, 少量的
+
+            examples:
+              - text: She found an odd sock.
+
+  - headword: offend
+    topics:
+      - War and Conflict
+    ipa: "ә'fend"
+    word_forms:
+      - form: offended
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: offended
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: offends
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: offending
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: offend.1
+            definition: Cause to feel resentment or indignation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪, 冒犯, 违反, 进攻
+
+            examples:
+              - text: Careless words can offend people.
+
+          - id: offend.2
+            definition: Act in disregard of laws, rules, contracts, or promises.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪, 冒犯, 违反, 进攻
+
+            examples:
+              - text: Repeat offenders may offend again.
+
+          - id: offend.3
+            definition: Strike with disgust or revulsion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪, 冒犯, 违反, 进攻
+
+            examples:
+              - text: The smell began to offend visitors.
+
+          - id: offend.4
+            definition: Hurt the feelings of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪, 冒犯, 违反, 进攻
+
+            examples:
+              - text: His remark could offend her.
+
+  - headword: offer
+    topics:
+      - Behaviour and Actions
+    ipa: "'ɒfә"
+    word_forms:
+      - form: offered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: offers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: offering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: offered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: offers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: offer.1
+            definition: The verbal act of offering.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给予(物), 出价, 提议, 意图, 报价
+
+            examples:
+              - text: We accepted the offer.
+
+          - id: offer.2
+            definition: Something offered (as a proposal or bid).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给予(物), 出价, 提议, 意图, 报价
+
+            examples:
+              - text: We received a written offer.
+
+      - part_of_speech: verb
+        senses:
+          - id: offer.3
+            definition: Make available or accessible, provide or furnish.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 提供, 出价, 奉献, 试图, 使出现, 演出；出现, 献祭, 提议, 求婚
+
+            examples:
+              - text: They offer free repairs.
+
+          - id: offer.4
+            definition: Present for acceptance or rejection.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 提供, 出价, 奉献, 试图, 使出现, 演出；出现, 献祭, 提议, 求婚
+
+            examples:
+              - text: May I offer an alternative?
+
+  - headword: office
+    topics:
+      - Countries and Government
+    ipa: "'ɒfis"
+    word_forms:
+      - form: offices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: office.1
+            definition: Place of business where professional or clerical duties are performed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 办公室, 部, 公职, 职责
+
+            examples:
+              - text: The office opens soon.
+
+          - id: office.2
+            definition: (of a government or government official) holding an office means being in power.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 办公室, 部, 公职, 职责
+
+            examples:
+              - text: She took office in June.
+
+          - id: office.3
+            definition: Professional or clerical workers in an office.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 办公室, 部, 公职, 职责
+
+            examples:
+              - text: The office celebrated together.
+
+          - id: office.4
+            definition: A religious rite or service prescribed by ecclesiastical authorities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 办公室, 部, 公职, 职责
+
+            examples:
+              - text: The choir sang the evening office.
+
+  - headword: official
+    topics:
+      - Laws and Regulations
+    ipa: "ә'fiʃәl"
+    word_forms:
+      - form: officials
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: official.1
+            definition: A worker who holds or is invested with an office.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 官员, 公务员, 职员
+
+            examples:
+              - text: The official checked documents.
+
+          - id: official.2
+            definition: Someone who administers the rules of a game or sport.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 官员, 公务员, 职员
+
+            examples:
+              - text: The official checked the score.
+
+      - part_of_speech: adjective
+        senses:
+          - id: official.3
+            definition: Having official authority or sanction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 公务的, 官方的, 正式的
+
+            examples:
+              - text: We need official approval.
+
+          - id: official.4
+            definition: Of or relating to an office.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 公务的, 官方的, 正式的
+
+            examples:
+              - text: The report concerns official duties.
+
+  - headword: offset
+    topics:
+      - Behaviour and Actions
+    ipa: "'ɒ:fset"
+    word_forms:
+      - form: offsets
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: offsetting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: offsets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: offset.2
+            definition: Compensate for or counterbalance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弥补, 抵消, 胶印；装支管
+
+            examples:
+              - text: Savings offset the expense.
+
+          - id: offset.3
+            definition: Cause (printed matter) to transfer or smear onto another surface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弥补, 抵消, 胶印；装支管
+
+            examples:
+              - text: Wet ink may offset onto another sheet.
+
+          - id: offset.4
+            definition: Create an offset in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弥补, 抵消, 胶印；装支管
+
+            examples:
+              - text: The bend will offset the pipe.
+
+      - part_of_speech: noun
+        senses:
+          - id: offset.1
+            definition: A plate makes an inked impression on a rubber-blanketed cylinder, which in turn
+              transfers it to the paper.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抵消, 把...并列, 旁系, 支管, 用胶印法印；偏移量
+
+            examples:
+              - text: The poster was printed by offset.
+
+  - headword: offspring
+    topics:
+      - Animal Protection
+    ipa: "'ɒ:fspriŋ"
+    word_forms:
+      - form: offsprings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: offspring.1
+            definition: The immediate descendants of a person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 子孙, 后代, 产物
+
+            examples:
+              - text: The bird fed its offspring.
+
+          - id: offspring.2
+            definition: Something that comes into existence as a result.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 子孙, 后代, 产物
+
+            examples:
+              - text: The project was an offspring of collaboration.
+
+  - headword: olive
+    topics:
+      - Plant Studies
+    ipa: "'ɒliv"
+    word_forms:
+      - form: olives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: olive.1
+            definition: Small ovoid fruit of the European olive tree; important food and source of oil.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 橄榄, 橄榄树, 橄榄色, 橄榄枝
+
+            examples:
+              - text: She tasted an olive.
+
+          - id: olive.2
+            definition: Evergreen tree cultivated in the Mediterranean region since antiquity and now
+              elsewhere; has edible shiny black fruits.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 橄榄, 橄榄树, 橄榄色, 橄榄枝
+
+            examples:
+              - text: The olive thrives in warmth.
+
+          - id: olive.3
+            definition: Hard yellow often variegated wood of an olive tree; used in cabinetwork.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 橄榄, 橄榄树, 橄榄色, 橄榄枝
+
+            examples:
+              - text: The bowl is carved from olive.
+
+          - id: olive.4
+            definition: One-seeded fruit of the European olive tree usually pickled and used as a relish.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 橄榄, 橄榄树, 橄榄色, 橄榄枝
+
+            examples:
+              - text: She tasted a pickled olive.
+
+  - headword: Olympic
+    topics:
+      - Entertainment and Sports
+    ipa: "әu'limpik"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: Olympic.1
+            definition: Of or relating to the Olympic Games.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奥林匹亚的, 奥林匹斯山的, 强有力的, 巨大的
+
+            examples:
+              - text: The Olympic stadium reopened.
+
+  - headword: omit
+    topics:
+      - Behaviour and Actions
+    ipa: "әu'mit"
+    word_forms:
+      - form: omitted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: omitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: omitted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: omits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: omit.1
+            definition: Prevent from being included or considered or accepted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 省略, 删除, 疏忽, 遗漏
+
+            examples:
+              - text: Please omit unnecessary details.
+
+          - id: omit.2
+            definition: Leave undone or leave out.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 省略, 删除, 疏忽, 遗漏
+
+            examples:
+              - text: Do not omit the final check.
+
+  - headword: ongoing
+    topics:
+      - Time and Dates
+    ipa: "'ɒngәuiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: ongoing.1
+            definition: Currently happening.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 前进的, 进行的, 不间断的
+
+            examples:
+              - text: The investigation is ongoing.
+
+  - headword: onion
+    topics:
+      - Diet and Health
+    ipa: "'ʌnjәn"
+    word_forms:
+      - form: onions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: onion.1
+            definition: The bulb of an onion plant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洋葱
+
+            examples:
+              - text: Chop the onion.
+
+          - id: onion.2
+            definition: Bulbous plant having hollow leaves cultivated worldwide for its rounded edible
+              bulb.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洋葱
+
+            examples:
+              - text: The onion grows underground.
+
+          - id: onion.3
+            definition: An aromatic flavorful vegetable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洋葱
+
+            examples:
+              - text: The stew contains onion.
+
+  - headword: ooze
+    topics:
+      - Behaviour and Actions
+    ipa: "u:z"
+    word_forms:
+      - form: oozing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: oozed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: oozes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: oozes
+        kind: plural
+        part_of_speech: noun
+
+      - form: oozed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: ooze.3
+            definition: Pass gradually or leak through or as if through small openings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 渗出, 泄漏
+
+            examples:
+              - text: Mud began to ooze out.
+
+          - id: ooze.4
+            definition: Release (a liquid) in drops or small quantities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 渗出, 泄漏
+
+            examples:
+              - text: The wound may ooze fluid.
+
+      - part_of_speech: noun
+        senses:
+          - id: ooze.1
+            definition: Any thick, viscous matter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 渗流, 分泌物
+
+            examples:
+              - text: Thick ooze covered the bank.
+
+          - id: ooze.2
+            definition: The process of seeping.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 渗流, 分泌物
+
+            examples:
+              - text: A slow ooze continued.
+
+  - headword: opacity
+    topics:
+      - Objects and Materials
+    ipa: "әu'pæsiti"
+    word_forms:
+      - form: opacities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: opacity.1
+            definition: The phenomenon of not permitting the passage of electromagnetic radiation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不透明, 电波不透过, 不透明体
+
+            examples:
+              - text: The opacity concealed the contents.
+
+          - id: opacity.2
+            definition: Incomprehensibility resulting from obscurity of meaning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不透明, 电波不透过, 不透明体
+
+            examples:
+              - text: The argument's opacity confused readers.
+
+          - id: opacity.3
+            definition: The quality of being opaque to a degree; the degree to which something reduces
+              the passage of light.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不透明, 电波不透过, 不透明体
+
+            examples:
+              - text: Measure the glass's opacity.
+
+  - headword: opening
+    topics:
+      - Time and Dates
+    ipa: "'әupәniŋ"
+    word_forms:
+      - form: openings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: opening.1
+            definition: An open or empty space in or between things.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开始, 口子, 穴, 揭幕
+
+            examples:
+              - text: The opening was narrow.
+
+          - id: opening.2
+            definition: A ceremony accompanying the start of some enterprise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开始, 口子, 穴, 揭幕
+
+            examples:
+              - text: The opening attracted residents.
+
+          - id: opening.3
+            definition: Becoming open or being made open.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开始, 口子, 穴, 揭幕
+
+            examples:
+              - text: Opening the valve reduced pressure.
+
+          - id: opening.4
+            definition: The first performance (as of a theatrical production).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开始, 口子, 穴, 揭幕
+
+            examples:
+              - text: The play's opening sold out.
+
+  - headword: opera
+    topics:
+      - Entertainment and Sports
+    ipa: "'ɒpәrә"
+    word_forms:
+      - form: operas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: opera.1
+            definition: A drama set to music; consists of singing with orchestral accompaniment and an
+              orchestral overture and interludes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 歌剧
+
+            examples:
+              - text: She enjoys opera.
+
+          - id: opera.2
+            definition: A commercial browser.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 歌剧
+
+            examples:
+              - text: She opened the page in Opera.
+
+          - id: opera.3
+            definition: A building where musical dramas are performed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 歌剧
+
+            examples:
+              - text: The opera reopened after repairs.
+
+  - headword: operate
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'ɒpәreit"
+    word_forms:
+      - form: operating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: operated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: operates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: operated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: operate.1
+            definition: Direct or control; projects, businesses, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 运转, 动手术, 活动
+
+            examples:
+              - text: Please operate the machine carefully.
+
+          - id: operate.2
+            definition: Handle and cause to function.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 运转, 动手术, 活动
+
+            examples:
+              - text: Please operate the controls carefully.
+
+          - id: operate.3
+            definition: Happen.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 运转, 动手术, 活动
+
+            examples:
+              - text: The rule will operate automatically.
+
+  - headword: operation
+    topics:
+      - Physical and Mental Health
+    ipa: ".ɒpә'reiʃәn"
+    word_forms:
+      - form: operations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: operation.1
+            definition: The state of being in effect or being operative.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 动作, 手术, 运算, 作用, 业务
+
+            examples:
+              - text: The operation was successful.
+
+          - id: operation.2
+            definition: A business especially one run on a large scale.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 动作, 手术, 运算, 作用, 业务
+
+            examples:
+              - text: The operation employs hundreds.
+
+          - id: operation.3
+            definition: A planned activity involving many people performing various actions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 动作, 手术, 运算, 作用, 业务
+
+            examples:
+              - text: The rescue operation began.
+
+          - id: operation.4
+            definition: (computer science) data processing in which the result is completely specified
+              by a rule (especially the processing that results from a single instruction).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 操作, 动作, 手术, 运算, 作用, 业务
+
+            examples:
+              - text: The processor completed the operation.
+
+  - headword: opinion
+    topics:
+      - School Education
+    ipa: "ә'pinjәn"
+    word_forms:
+      - form: opinions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: opinion.1
+            definition: A personal belief or judgment that is not founded on proof or certainty.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意见, 评价, 主张
+
+            examples:
+              - text: Your opinion matters.
+
+          - id: opinion.2
+            definition: A message expressing a belief about something; the expression of a belief that
+              is held with confidence but not substantiated by positive knowledge or proof.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意见, 评价, 主张
+
+            examples:
+              - text: She offered an opinion.
+
+          - id: opinion.3
+            definition: The legal document stating the reasons for a judicial decision.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意见, 评价, 主张
+
+            examples:
+              - text: The court published its opinion.
+
+          - id: opinion.4
+            definition: The reason for a court's judgment (as opposed to the decision itself).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意见, 评价, 主张
+
+            examples:
+              - text: The opinion explains the judgment.
+
+  - headword: opportunity
+    topics:
+      - Society and Economy
+    ipa: ".ɒpә'tju:niti"
+    word_forms:
+      - form: opportunities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: opportunity.1
+            definition: A possibility due to a favorable combination of circumstances.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 机会, 时机
+
+            examples:
+              - text: The opportunity inspired her.
+
+  - headword: oppose
+    topics:
+      - War and Conflict
+    ipa: "ә'pәuz"
+    word_forms:
+      - form: opposed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: opposed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: opposing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: opposes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: oppose.1
+            definition: Be against; express opposition to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 反对, 以...对抗, 抗争；反对
+
+            examples:
+              - text: Residents oppose the development.
+
+          - id: oppose.2
+            definition: Contrast with equal weight or force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 反对, 以...对抗, 抗争；反对
+
+            examples:
+              - text: We oppose each argument with evidence.
+
+          - id: oppose.3
+            definition: Be resistant to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 反对, 以...对抗, 抗争；反对
+
+            examples:
+              - text: The material will oppose compression.
+
+  - headword: oppress
+    topics:
+      - War and Conflict
+    ipa: "ә'pres"
+    word_forms:
+      - form: oppressed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: oppressed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: oppressing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: oppresses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: oppress.1
+            definition: Come down on or keep down by unjust use of one's authority.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压迫, 压抑, 使烦恼
+
+            examples:
+              - text: Unjust laws oppress minorities.
+
+  - headword: opt
+    topics:
+      - Entertainment and Sports
+    ipa: "ɒpt"
+    word_forms:
+      - form: opting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: opted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: opted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: opts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: opt.1
+            definition: Select as an alternative over another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 选择
+
+            examples:
+              - text: You can opt for delivery.
+
+  - headword: optical
+    topics:
+      - Animal Protection
+    ipa: "'ɒptikl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: optical.1
+            definition: Of or relating to or involving light or optics.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 眼睛的, 视觉的, 光学的
+
+            examples:
+              - text: The optical system needs adjustment.
+
+  - headword: optics
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'ɒptiks"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: optics.1
+            definition: The branch of physics that studies the physical properties of light.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 光学
+
+            examples:
+              - text: He studies optics.
+
+          - id: optics.2
+            definition: Optical properties.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 光学
+
+            examples:
+              - text: The lens has excellent optics.
+
+  - headword: optimal
+    topics:
+      - Plant Studies
+    ipa: "'ɒptimәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: optimal.1
+            definition: Most desirable possible under a restriction expressed or implied.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 最佳的, 最理想的
+
+            examples:
+              - text: Conditions were optimal.
+
+  - headword: optimistic
+    topics:
+      - Physical and Mental Health
+    ipa: ".ɒpti'mistik"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: optimistic.1
+            definition: Expecting the best in this best of all possible worlds.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 乐观的, 乐观主义的, 乐天的
+
+            examples:
+              - text: We remain optimistic.
+
+  - headword: optimum
+    topics:
+      - Plant Studies
+    ipa: "'ɒptimәm"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: optimum.2
+            definition: Most desirable possible under a restriction expressed or implied.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 最优的, 最适宜的
+
+            examples:
+              - text: The optimum temperature varies.
+
+      - part_of_speech: noun
+        senses:
+          - id: optimum.1
+            definition: Most favorable conditions or greatest degree or amount possible under given circumstances.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 最适条件, 最佳效果
+
+            examples:
+              - text: The temperature reached its optimum.
+
+  - headword: oral
+    topics:
+      - Language Evolution
+    ipa: "'ɒ:rәl"
+    word_forms:
+      - form: orals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: oral.2
+            definition: Using speech rather than writing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口头的, 口述的, 口部的
+
+            examples:
+              - text: She passed the oral examination.
+
+          - id: oral.3
+            definition: Of or relating to or affecting or for use in the mouth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口头的, 口述的, 口部的
+
+            examples:
+              - text: The medicine is for oral use.
+
+          - id: oral.4
+            definition: Of or involving the mouth or mouth region or the surface on which the mouth is
+              located.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口头的, 口述的, 口部的
+
+            examples:
+              - text: The examination found an oral lesion.
+
+      - part_of_speech: noun
+        senses:
+          - id: oral.1
+            definition: An examination conducted by spoken communication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口试
+
+            examples:
+              - text: Her oral is tomorrow.
+
+  - headword: orange
+    topics:
+      - Diet and Health
+    ipa: "'ɒ:rindʒ"
+    word_forms:
+      - form: oranges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: orange.1
+            definition: Round yellow to orange fruit of any of several citrus trees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柑橘, 桔子, 橘色
+
+            examples:
+              - text: He peeled an orange.
+
+          - id: orange.2
+            definition: Orange color or pigment; any of a range of colors between red and yellow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柑橘, 桔子, 橘色
+
+            examples:
+              - text: Add orange to the design.
+
+          - id: orange.3
+            definition: Any citrus tree bearing oranges.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柑橘, 桔子, 橘色
+
+            examples:
+              - text: The orange blossoms in spring.
+
+          - id: orange.4
+            definition: Any pigment producing the orange color.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柑橘, 桔子, 橘色
+
+            examples:
+              - text: The painter mixed an orange.
+
+  - headword: orbit
+    topics:
+      - Space Exploration
+    ipa: "'ɒ:bit"
+    word_forms:
+      - form: orbits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: orbit.1
+            definition: The (usually elliptical) path described by one celestial body in its revolution
+              about another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轨道, 常轨, 眼眶
+
+            examples:
+              - text: The satellite entered orbit.
+
+          - id: orbit.2
+            definition: The path of an electron around the nucleus of an atom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轨道, 常轨, 眼眶
+
+            examples:
+              - text: The diagram shows the electron's orbit.
+
+  - headword: orchestra
+    topics:
+      - Entertainment and Sports
+    ipa: "'ɒ:kistrә"
+    word_forms:
+      - form: orchestras
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: orchestra.1
+            definition: A musical organization consisting of a group of instrumentalists including string
+              players.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 管弦乐队, 乐队演奏处
+
+            examples:
+              - text: The orchestra performed beautifully.
+
+          - id: orchestra.2
+            definition: Seating on the main floor in a theater.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 管弦乐队, 乐队演奏处
+
+            examples:
+              - text: Our seats were in the orchestra.
+
+  - headword: order
+    topics:
+      - Diet and Health
+      - War and Conflict
+    ipa: "'ɒ:dә"
+    word_forms:
+      - form: orders
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: order.1
+            definition: (often plural) a command given by a superior (e.g., a military or law enforcement
+              officer) that must be obeyed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次序, 规则, 命令；顺序, 阶数
+
+            examples:
+              - text: Your order has arrived.
+
+          - id: order.2
+            definition: A degree in a continuum of size or quantity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次序, 规则, 命令；顺序, 阶数
+
+            examples:
+              - text: The quantity is of the same order.
+
+          - id: order.3
+            definition: Established customary state (especially of society).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次序, 规则, 命令；顺序, 阶数
+
+            examples:
+              - text: The reform changed the social order.
+
+          - id: order.4
+            definition: A commercial document used to request someone to supply something in return for
+              payment and providing specifications and quantities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次序, 规则, 命令；顺序, 阶数
+
+            examples:
+              - text: Please approve the purchase order.
+
+  - headword: ore
+    topics:
+      - Physical Geography
+    ipa: "ɒ:"
+    word_forms:
+      - form: ores
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ore.1
+            definition: A mineral that contains metal that is valuable enough to be mined.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 矿石
+
+            examples:
+              - text: The mine produces iron ore.
+
+          - id: ore.2
+            definition: A monetary subunit in Denmark and Norway and Sweden; 100 ore equal 1 krona.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 矿石
+
+            examples:
+              - text: The collection includes an old ore coin.
+
+  - headword: organ
+    topics:
+      - Physical and Mental Health
+    ipa: "'ɒ:gәn"
+    word_forms:
+      - form: organs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: organ.1
+            definition: A fully differentiated structural and functional unit in an animal that is specialized
+              for some particular function.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风琴, 器官, 元件, 机构, 机关
+
+            examples:
+              - text: The heart is an organ.
+
+          - id: organ.2
+            definition: A government agency or instrument devoted to the performance of some specific
+              function.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风琴, 器官, 元件, 机构, 机关
+
+            examples:
+              - text: The board became an organ of government.
+
+          - id: organ.3
+            definition: A periodical that is published by a special interest group.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风琴, 器官, 元件, 机构, 机关
+
+            examples:
+              - text: The newspaper served as the association's organ.
+
+          - id: organ.4
+            definition: Wind instrument whose sound is produced by means of pipes arranged in sets supplied
+              with air from a bellows and controlled from a large complex musical keyboard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风琴, 器官, 元件, 机构, 机关
+
+            examples:
+              - text: She plays the organ.
+
+  - headword: organisation
+    topics:
+      - Countries and Government
+    ipa: ",ɔ: ^әnaizeiʃən; - ni'z-"
+    word_forms:
+      - form: organisations
+        kind: plural
+        part_of_speech: noun
+
+      - form: organizations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: organisation.1
+            definition: The persons (or committees or departments etc.) who make up a body for the purpose
+              of administering something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: The organisation supports research.
+
+          - id: organisation.2
+            definition: A group of people who work together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: The organisation supports research.
+
+          - id: organisation.3
+            definition: An organized structure for arranging or classifying.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: The organisation of the files is clear.
+
+          - id: organisation.4
+            definition: An ordered manner; orderliness by virtue of being methodical and well organized.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: His organisation saved time.
+
+          - id: organisation.5
+            definition: The act of organizing a business or an activity related to a business.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: Organisation of the event took months.
+
+          - id: organisation.6
+            definition: The activity or result of distributing or disposing persons or things properly
+              or methodically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: The organisation of the work improved.
+
+          - id: organisation.7
+            definition: The act of forming or establishing something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组织, 团体, 体制, 编制
+
+            examples:
+              - text: Organisation of the new body began.
+
+  - headword: organism
+    topics:
+      - Plant Studies
+    ipa: "'ɒ:gәnizm"
+    word_forms:
+      - form: organisms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: organism.1
+            definition: A living thing that has (or can develop) the ability to act or function independently.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生物, 有机体, 社会组织
+
+            examples:
+              - text: The organism requires oxygen.
+
+          - id: organism.2
+            definition: A system considered analogous in structure or function to a living body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生物, 有机体, 社会组织
+
+            examples:
+              - text: The city functions as an organism.
+
+  - headword: organization
+    ref: organisation
+
+  - headword: oriental
+    topics:
+      - Physical Geography
+    ipa: ".ɒ:ri'entl"
+    word_forms:
+      - form: orientals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: oriental.2
+            definition: Denoting or characteristic of countries of Asia.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 东方诸国的, 亚洲的, 东方的
+
+            examples:
+              - text: The museum displays Oriental ceramics.
+
+      - part_of_speech: noun
+        senses:
+          - id: oriental.1
+            definition: A member of an Oriental race; the term is regarded as offensive by Asians (especially
+              by Asian Americans).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 东方人, 亚洲人
+
+            examples:
+              - text: The old novel uses Oriental as a now-offensive label for an Asian person.
+
+  - headword: orientation
+    topics:
+      - School Education
+    ipa: ".ɒ:rien'teiʃәn"
+    word_forms:
+      - form: orientations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: orientation.1
+            definition: The act of orienting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 定方位, 适应, 向东方；方向
+
+            examples:
+              - text: New students attend orientation.
+
+          - id: orientation.2
+            definition: An integrated set of attitudes and beliefs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 定方位, 适应, 向东方；方向
+
+            examples:
+              - text: Her orientation favours practical solutions.
+
+          - id: orientation.3
+            definition: Position or alignment relative to points of the compass or other specific directions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 定方位, 适应, 向东方；方向
+
+            examples:
+              - text: Check the antenna's orientation.
+
+          - id: orientation.4
+            definition: A person's awareness of self with regard to position and time and place and personal
+              relationships.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 定方位, 适应, 向东方；方向
+
+            examples:
+              - text: The assessment checked his orientation.
+
+  - headword: originate
+    topics:
+      - Animal Protection
+    ipa: "ә'ridʒineit"
+    word_forms:
+      - form: originated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: originating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: originated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: originates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: originate.1
+            definition: Come into existence; take on form or shape.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创始, 发明, 发起；发源, 发生, 起航
+
+            examples:
+              - text: These traditions originate here.
+
+          - id: originate.2
+            definition: Bring into being.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创始, 发明, 发起；发源, 发生, 起航
+
+            examples:
+              - text: The team hopes to originate new methods.
+
+          - id: originate.3
+            definition: Begin a trip at a certain point, as of a plane, train, bus, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创始, 发明, 发起；发源, 发生, 起航
+
+            examples:
+              - text: The train will originate here.
+
+  - headword: ornament
+    topics:
+      - Fashion Trends
+    ipa: "'ɒ:nәmәnt"
+    word_forms:
+      - form: ornaments
+        kind: plural
+        part_of_speech: noun
+
+      - form: ornamented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: ornamenting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ornamented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: ornaments
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ornament.1
+            definition: An object used for decoration.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 装饰品
+
+            examples:
+              - text: The ornament fell.
+
+      - part_of_speech: verb
+        senses:
+          - id: ornament.2
+            definition: Be an ornament to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 装饰, 修饰
+
+            examples:
+              - text: The sculpture ornaments the entrance.
+
+  - headword: orphan
+    topics:
+      - Social Roles
+    ipa: "'ɒ:fәn"
+    word_forms:
+      - form: orphans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: orphan.1
+            definition: A child who has lost both parents.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孤儿
+
+            examples:
+              - text: The orphan found a home.
+
+          - id: orphan.2
+            definition: Someone or something who lacks support or care or supervision.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孤儿
+
+            examples:
+              - text: The abandoned project became an orphan.
+
+          - id: orphan.3
+            definition: The first line of a paragraph that is set as the last line of a page or column.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孤儿
+
+            examples:
+              - text: The editor removed the orphan.
+
+          - id: orphan.4
+            definition: A young animal without a mother.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孤儿
+
+            examples:
+              - text: The orphan needed hand-feeding.
+
+  - headword: ounce
+    topics:
+      - School Education
+    ipa: "auns"
+    word_forms:
+      - form: ounces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ounce.1
+            definition: A unit of apothecary weight equal to 480 grains or one twelfth of a pound.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 盎司, 少量, 雪豹
+
+            examples:
+              - text: Add an ounce of butter.
+
+          - id: ounce.2
+            definition: A unit of weight equal to one sixteenth of a pound or 16 drams or 28.349 grams.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 盎司, 少量, 雪豹
+
+            examples:
+              - text: The packet weighs one ounce.
+
+  - headword: outcome
+    topics:
+      - Plant Studies
+    ipa: "'autkʌm"
+    word_forms:
+      - form: outcomes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: outcome.1
+            definition: Something that results.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结果, 出口
+
+            examples:
+              - text: The outcome surprised us.
+
+          - id: outcome.2
+            definition: A phenomenon that follows and is caused by some previous phenomenon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结果, 出口
+
+            examples:
+              - text: The outcome followed the intervention.
+
+  - headword: outdoor
+    topics:
+      - Entertainment and Sports
+    ipa: "'autdɒ:"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: outdoor.2
+            definition: Pertaining to or concerning the outdoors or outdoor activities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 户外的, 屋外的, 露天的
+
+            examples:
+              - text: We enjoy outdoor activities.
+
+          - id: outdoor.1
+            definition: Located, suited for, or taking place in the open air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 户外的, 屋外的, 露天的
+
+            examples:
+              - text: The school offers outdoor lessons.
+
+  - headword: outfit
+    topics:
+      - Objects and Materials
+    ipa: "'autfit"
+    word_forms:
+      - form: outfits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: outfit.1
+            definition: Any cohesive unit such as a military company.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用具, 配备, 机构
+
+            examples:
+              - text: Her outfit looked elegant.
+
+          - id: outfit.2
+            definition: A set of clothing (with accessories).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用具, 配备, 机构
+
+            examples:
+              - text: She selected an outfit.
+
+  - headword: outline
+    topics:
+      - School Education
+    ipa: "'autlain"
+    word_forms:
+      - form: outlines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: outline.1
+            definition: The line that appears to bound an object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大纲, 轮廓, 概要；大纲, 分级, 轮廓
+
+            examples:
+              - text: Please provide an outline.
+
+          - id: outline.2
+            definition: A sketchy summary of the main points of an argument or theory.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大纲, 轮廓, 概要；大纲, 分级, 轮廓
+
+            examples:
+              - text: The outline summarises the argument.
+
+          - id: outline.3
+            definition: A schematic or preliminary plan.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大纲, 轮廓, 概要；大纲, 分级, 轮廓
+
+            examples:
+              - text: They approved the initial outline.
+
+  - headword: outlook
+    topics:
+      - Countries and Government
+    ipa: "'autluk"
+    word_forms:
+      - form: outlooks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: outlook.1
+            definition: A habitual or characteristic mental attitude that determines how you will interpret
+              and respond to situations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 观点, 景色, 前途, 了望
+
+            examples:
+              - text: The outlook has improved.
+
+          - id: outlook.2
+            definition: Belief about (or mental picture of) the future.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 观点, 景色, 前途, 了望
+
+            examples:
+              - text: Her outlook remained hopeful.
+
+          - id: outlook.3
+            definition: The act of looking out.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 观点, 景色, 前途, 了望
+
+            examples:
+              - text: The tower allows an uninterrupted outlook.
+
+  - headword: outset
+    topics:
+      - School Education
+    ipa: "'autset"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: outset.1
+            definition: The time at which something is supposed to begin.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 着手, 开头, 最初
+
+            examples:
+              - text: We agreed at the outset.
+
+  - headword: outside
+    topics:
+      - Buildings and Places
+    ipa: "'aut'said"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: outside.1
+            definition: In or to a place beyond a building or enclosed area.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在外面；向外
+
+            examples:
+              - text: Please wait outside.
+
+      - part_of_speech: noun
+        senses:
+          - id: outside.2
+            definition: The region that is outside of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外面, 外表, 外界
+
+            examples:
+              - text: We cleaned the outside.
+
+          - id: outside.3
+            definition: The outer side or surface of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外面, 外表, 外界
+
+            examples:
+              - text: The outside feels rough.
+
+      - part_of_speech: adjective
+        senses:
+          - id: outside.4
+            definition: Relating to or being on or near the outer side or limit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外面的, 外表的, 外界的
+
+            examples:
+              - text: Use the outside entrance.
+
+          - id: outside.5
+            definition: Originating or belonging beyond some bounds:"the outside world".
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外面的, 外表的, 外界的
+
+            examples:
+              - text: They sought outside advice.
+
+  - headword: outskirts
+    topics:
+      - Physical Geography
+    ipa: "'autskә:ts"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: outskirts.1
+            definition: Outlying areas (as of a city or town).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 近郊, 市郊
+
+            examples:
+              - text: They live on the outskirts.
+
+  - headword: outstanding
+    topics:
+      - School Education
+    ipa: ".aut'stændiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: outstanding.1
+            definition: Distinguished from others in excellence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杰出的, 突出的, 未偿付的, 未决定的
+
+            examples:
+              - text: Her results were outstanding.
+
+          - id: outstanding.2
+            definition: Having a quality that thrusts itself into attention.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杰出的, 突出的, 未偿付的, 未决定的
+
+            examples:
+              - text: The tower is an outstanding landmark.
+
+          - id: outstanding.3
+            definition: Owed as a debt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杰出的, 突出的, 未偿付的, 未决定的
+
+            examples:
+              - text: The invoice remains outstanding.
+
+  - headword: outward
+    topics:
+      - Buildings and Places
+    ipa: "'autwәd"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: outward.2
+            definition: Toward the outside.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 向外, 在外, 表面
+
+            examples:
+              - text: The gate swings outward.
+
+      - part_of_speech: adjective
+        senses:
+          - id: outward.1
+            definition: Relating to physical reality rather than with thoughts or the mind.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 向外的, 表面的, 外服的
+
+            examples:
+              - text: His outward appearance seemed calm.
+
+  - headword: oven
+    topics:
+      - Diet and Health
+    ipa: "'ʌvәn"
+    word_forms:
+      - form: ovens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: oven.1
+            definition: Kitchen appliance used for baking or roasting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 烤箱, 灶, 子宫
+
+            examples:
+              - text: Preheat the oven.
+
+  - headword: overall
+    topics:
+      - Fashion Trends
+    ipa: "'әuvәrɒ:l"
+    word_forms:
+      - form: overalls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: overall.3
+            definition: Involving only main features.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 全部的, 全体的, 从头至尾的, 一切在内的
+
+            examples:
+              - text: The overall cost fell.
+
+          - id: overall.4
+            definition: Including everything.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 全部的, 全体的, 从头至尾的, 一切在内的
+
+            examples:
+              - text: The overall total increased.
+
+      - part_of_speech: noun
+        senses:
+          - id: overall.1
+            definition: (usually plural) work clothing consisting of denim trousers (usually with a bib
+              and shoulder straps).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 罩衫, 工作服
+
+            examples:
+              - text: Workers wore denim overalls.
+
+          - id: overall.2
+            definition: A loose protective coverall or smock worn over ordinary clothing for dirty work.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 罩衫, 工作服
+
+            examples:
+              - text: Wear an overall when painting.
+
+  - headword: overcoat
+    topics:
+      - Fashion Trends
+    ipa: "'әuvәkәut"
+    word_forms:
+      - form: overcoats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: overcoat.1
+            definition: An additional protective coating (as of paint or varnish).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外套大衣
+
+            examples:
+              - text: He wore an overcoat.
+
+  - headword: overestimate
+    topics:
+      - School Education
+    ipa: ".әuvәr'estimeit"
+    word_forms:
+      - form: overestimated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: overestimated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: overestimating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: overestimates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: overestimates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: overestimate.3
+            definition: Make too high an estimate of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 评价过高, 过高估价
+
+            examples:
+              - text: Do not overestimate demand.
+
+      - part_of_speech: noun
+        senses:
+          - id: overestimate.1
+            definition: An appraisal that is too high.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 估计过高, 评价过高
+
+            examples:
+              - text: His estimate of demand was an overestimate.
+
+          - id: overestimate.2
+            definition: A calculation that results in an estimate that is too high.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 估计过高, 评价过高
+
+            examples:
+              - text: The calculation produced an overestimate.
+
+  - headword: overlap
+    topics:
+      - School Education
+    ipa: ".әuvә'læp"
+    word_forms:
+      - form: overlapping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: overlaps
+        kind: plural
+        part_of_speech: noun
+
+      - form: overlaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: overlapped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: overlapped
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: overlap.3
+            definition: Coincide partially or wholly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 重叠, 重复, 与...同时发生；迭盖, 部分的同时发生
+
+            examples:
+              - text: Our responsibilities overlap.
+
+          - id: overlap.4
+            definition: Extend over and cover a part of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 重叠, 重复, 与...同时发生；迭盖, 部分的同时发生
+
+            examples:
+              - text: The panels overlap slightly.
+
+      - part_of_speech: noun
+        senses:
+          - id: overlap.1
+            definition: A representation of common ground between theories or phenomena.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 重叠, 重复, 部分的同时发生
+
+            examples:
+              - text: The theories have substantial overlap.
+
+          - id: overlap.2
+            definition: The property of partial coincidence in time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 重叠, 重复, 部分的同时发生
+
+            examples:
+              - text: The sessions have a short overlap.
+
+  - headword: overlook
+    topics:
+      - Physical Geography
+    ipa: ".әuvә'luk"
+    word_forms:
+      - form: overlooking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: overlooked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: overlooks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: overlooked
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: overlook.2
+            definition: Look past, fail to notice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 俯瞰, 远眺, 没注意到
+
+            examples:
+              - text: Do not overlook small errors.
+
+          - id: overlook.3
+            definition: Watch over.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 俯瞰, 远眺, 没注意到
+
+            examples:
+              - text: The manager will overlook the work closely, as the older manual puts it.
+
+      - part_of_speech: noun
+        senses:
+          - id: overlook.1
+            definition: A high place affording a good view.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 眺望, 俯瞰到的景色
+
+            examples:
+              - text: We stopped at the overlook.
+
+  - headword: overnight
+    topics:
+      - Time and Dates
+    ipa: "'әuvәnait"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: overnight.1
+            definition: During or for the length of one night.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在前一夜, 整夜, 昨晚一晚上
+
+            examples:
+              - text: We stayed overnight.
+
+          - id: overnight.2
+            definition: Happening in a short time or with great speed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在前一夜, 整夜, 昨晚一晚上
+
+            examples:
+              - text: The product became an overnight success.
+
+  - headword: overseas
+    topics:
+      - Countries and Government
+    ipa: "'әuvә'si:z"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: overseas.1
+            definition: In a place across an ocean.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在海外, 在国外
+
+            examples:
+              - text: They work overseas.
+
+  - headword: oversee
+    topics:
+      - Laws and Regulations
+    ipa: ".әuvә'si:"
+    word_forms:
+      - form: overseeing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: oversees
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: oversaw
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: overseen
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: oversee.1
+            definition: Watch and direct.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 向下看, 了望, 监督, 偷看到
+
+            examples:
+              - text: Managers oversee daily operations.
+
+  - headword: overshadow
+    topics:
+      - Behaviour and Actions
+    ipa: ".әuvә'ʃædәu"
+    word_forms:
+      - form: overshadowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: overshadowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: overshadows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: overshadowing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: overshadow.1
+            definition: Be greater in significance than.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 遮阴, 使阴暗, 使失色, 使相形见绌, 使蒙上阴影
+
+            examples:
+              - text: Debt can overshadow achievements.
+
+          - id: overshadow.2
+            definition: Cast a shadow upon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 遮阴, 使阴暗, 使失色, 使相形见绌, 使蒙上阴影
+
+            examples:
+              - text: Tall trees overshadow the garden.
+
+  - headword: overtake
+    topics:
+      - Behaviour and Actions
+    ipa: ".әuvә'teik"
+    word_forms:
+      - form: overtaken
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: overtook
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: overtaking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: overtakes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: overtake.1
+            definition: Catch up with and possibly overtake.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赶上, 突然降临于, 压倒, 代替
+
+            examples:
+              - text: Do not overtake here.
+
+  - headword: overweight
+    topics:
+      - Physical and Mental Health
+    ipa: "'әuvә'weit"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: overweight.2
+            definition: Usually describes a large person who is fat but has a large frame to carry it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 超过重量的, 超重的
+
+            examples:
+              - text: The suitcase is overweight.
+
+      - part_of_speech: noun
+        senses:
+          - id: overweight.1
+            definition: The property of excessive fatness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 超过重量, 过重, 优势
+
+            examples:
+              - text: The report examines the effects of overweight.
+
+  - headword: overwhelming
+    topics:
+      - Space Exploration
+    ipa: ".әuvә'hwelmiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: overwhelming.5
+            definition: So strong as to be irresistible.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压倒性的, 无法抵抗的
+
+            examples:
+              - text: The response was overwhelming.
+
+          - id: overwhelming.6
+            definition: Very intense.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压倒性的, 无法抵抗的
+
+            examples:
+              - text: She felt overwhelming relief.
+
+      - part_of_speech: verb
+        senses:
+          - id: overwhelming.1
+            definition: Overcome, as with emotions or perceptual stimuli.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压倒性的, 无法抵抗的
+
+            examples:
+              - text: The noise was overwhelming him.
+
+          - id: overwhelming.2
+            definition: Charge someone with too many tasks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压倒性的, 无法抵抗的
+
+            examples:
+              - text: The workload was overwhelming staff.
+
+          - id: overwhelming.3
+            definition: Cover completely or make imperceptible.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压倒性的, 无法抵抗的
+
+            examples:
+              - text: The fog was overwhelming the view.
+
+          - id: overwhelming.4
+            definition: Overcome by superior force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 压倒性的, 无法抵抗的
+
+            examples:
+              - text: The larger force was overwhelming the defenders.
+
+  - headword: overwork
+    topics:
+      - Physical and Mental Health
+    ipa: ".әuvә'wә:k"
+    word_forms:
+      - form: overworked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: overworking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: overworked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: overworks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: overwork.2
+            definition: Use too much.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: (使)工作过度, 使过分劳累
+
+            examples:
+              - text: Do not overwork yourself.
+
+          - id: overwork.3
+            definition: Work excessively hard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: (使)工作过度, 使过分劳累
+
+            examples:
+              - text: Please do not overwork during recovery.
+
+      - part_of_speech: noun
+        senses:
+          - id: overwork.1
+            definition: The act of working too much or too long.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 过度操劳的工作, 额外工作
+
+            examples:
+              - text: Overwork damaged his health.
+
+  - headword: owe
+    topics:
+      - War and Conflict
+    ipa: "әu"
+    word_forms:
+      - form: owing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: owed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: owes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: owed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: owe.1
+            definition: Be obliged to pay or repay.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亏欠, 负...债, 归功于, 怀有, 应给予, 感恩；欠钱
+
+            examples:
+              - text: I owe you money.
+
+          - id: owe.2
+            definition: Be indebted to, in an abstract or intellectual sense.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亏欠, 负...债, 归功于, 怀有, 应给予, 感恩；欠钱
+
+            examples:
+              - text: We owe these ideas to earlier researchers.
+
+          - id: owe.3
+            definition: Be in debt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亏欠, 负...债, 归功于, 怀有, 应给予, 感恩；欠钱
+
+            examples:
+              - text: The company still owes its suppliers.
+
+  - headword: owl
+    topics:
+      - Animal Protection
+    ipa: "aul"
+    word_forms:
+      - form: owls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: owl.1
+            definition: Nocturnal bird of prey with hawk-like beak and claws and large head with front-facing
+              eyes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 猫头鹰
+
+            examples:
+              - text: An owl called softly.
+
+  - headword: ownership
+    topics:
+      - Laws and Regulations
+    ipa: "'әunәʃip"
+    word_forms:
+      - form: ownerships
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ownership.1
+            definition: The relation of an owner to the thing possessed; possession with the right to
+              transfer possession to others.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 所有权, 物主身份
+
+            examples:
+              - text: Ownership passed to her daughter.
+
+          - id: ownership.2
+            definition: The state or fact of being an owner.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 所有权, 物主身份
+
+            examples:
+              - text: Ownership was formally transferred.
+
+  - headword: ox
+    topics:
+      - Animal Protection
+    ipa: "ɒks"
+    word_forms:
+      - form: oxen
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ox.1
+            definition: An adult castrated bull of the genus Bos; especially Bos taurus.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 牛
+
+            examples:
+              - text: The ox pulled a cart.
+
+          - id: ox.2
+            definition: Any of various wild bovines especially of the genera Bos or closely related Bibos.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 牛
+
+            examples:
+              - text: The exhibit includes a wild ox.
+
+  - headword: oxide
+    topics:
+      - Physical Geography
+    ipa: "'ɒksaid"
+    word_forms:
+      - form: oxides
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: oxide.1
+            definition: Any compound of oxygen with another element or a radical.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 氧化物
+
+            examples:
+              - text: The surface contains iron oxide.
+
+  - headword: oxygen
+    topics:
+      - Physical Geography
+    ipa: "'ɒksәdʒәn"
+    word_forms:
+      - form: oxygens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: oxygen.1
+            definition: A nonmetallic bivalent element that is normally a colorless odorless tasteless
+              nonflammable diatomic gas; constitutes 21 percent of the atmosphere by volume; the most
+              abundant element in the earth's crust.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 氧
+
+            examples:
+              - text: Plants release oxygen.
+
+  - headword: ozone
+    topics:
+      - School Education
+    ipa: "'әuzәun"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ozone.1
+            definition: A colorless gas (O3) soluble in alkalis and cold water; a strong oxidizing agent;
+              can be produced by electric discharge in oxygen or by the action of ultraviolet radiation
+              on oxygen in the stratosphere (where it acts as a screen for ultraviolet radiation).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 新鲜的空气, 臭氧, 使人愉快的影响
+
+            examples:
+              - text: Ozone absorbs ultraviolet radiation.

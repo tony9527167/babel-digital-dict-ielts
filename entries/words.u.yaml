@@ -1,0 +1,1711 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: ugly
+    topics:
+      - Fashion Trends
+    ipa: "'ʌgli"
+    word_forms:
+      - form: ugliest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: uglier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: ugly.1
+            definition: Displeasing to the senses.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 丑陋的, 邪恶的, 险恶的, 不祥的
+
+            examples:
+              - text: The damage looked ugly.
+
+  - headword: ultraviolet
+    topics:
+      - Space Exploration
+    ipa: ".ʌltrә'vaiәlit"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: ultraviolet.2
+            definition: Having or employing wavelengths shorter than light but longer than X-rays; lying
+              outside the visible spectrum at its violet end.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紫外线的
+
+            examples:
+              - text: Ultraviolet radiation can damage skin.
+
+      - part_of_speech: noun
+        senses:
+          - id: ultraviolet.1
+            definition: Radiation lying in the ultraviolet range; wave lengths shorter than light but
+              longer than X rays.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紫外线的
+
+            examples:
+              - text: The coating blocks ultraviolet.
+
+  - headword: umbrella
+    topics:
+      - Objects and Materials
+    ipa: "ʌm'brelә"
+    word_forms:
+      - form: umbrellas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: umbrella.1
+            definition: A lightweight handheld collapsible canopy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伞, 雨伞, 保护伞
+
+            examples:
+              - text: Take your umbrella.
+
+          - id: umbrella.2
+            definition: A formation of military planes maintained over ground operations or targets.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伞, 雨伞, 保护伞
+
+            examples:
+              - text: The operation relied on an umbrella of aircraft.
+
+          - id: umbrella.3
+            definition: Having the function of uniting a group of similar things.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伞, 雨伞, 保护伞
+
+            examples:
+              - text: Several charities work under the same umbrella.
+
+      - part_of_speech: adjective
+        senses:
+          - id: umbrella.4
+            definition: Covering or applying simultaneously to a number of similar items or elements or
+              groups.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伞的, 包罗万象的
+
+            examples:
+              - text: The new policy provides umbrella coverage.
+
+  - headword: umpire
+    topics:
+      - Social Roles
+    ipa: "'ʌmpaiә"
+    word_forms:
+      - form: umpires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: umpire.1
+            definition: An official at a baseball game.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 裁判员, 仲裁人
+
+            examples:
+              - text: The umpire stopped play.
+
+  - headword: uncomfortable
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'kʌmfәtәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: uncomfortable.1
+            definition: Conducive to or feeling mental discomfort.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不舒服的, 不自在的, 不安的
+
+            examples:
+              - text: The seat was uncomfortable.
+
+          - id: uncomfortable.2
+            definition: Providing or experiencing physical discomfort.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不舒服的, 不自在的, 不安的
+
+            examples:
+              - text: The stiff chair made him uncomfortable.
+
+  - headword: unconscious
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'kɒnʃәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unconscious.1
+            definition: Not conscious; lacking awareness and the capacity for sensory perception as if
+              asleep or dead.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 未意识到的, 无意识的, 无知觉的
+
+            examples:
+              - text: The patient remained unconscious.
+
+          - id: unconscious.2
+            definition: Without conscious volition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 未意识到的, 无意识的, 无知觉的
+
+            examples:
+              - text: The movement was an unconscious response.
+
+          - id: unconscious.3
+            definition: (followed by `of') not knowing or perceiving.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 未意识到的, 无意识的, 无知觉的
+
+            examples:
+              - text: She remained unconscious of the danger.
+
+  - headword: uncover
+    topics:
+      - Scientific and Technological Inventions
+    ipa: ".ʌn'kʌvә"
+    word_forms:
+      - form: uncovered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: uncovered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: uncovering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: uncovers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: uncover.1
+            definition: Make visible.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 揭露, 揭开, 暴露, 脱帽致敬；脱帽致敬, 揭去盖子
+
+            examples:
+              - text: Investigators uncover new evidence.
+
+          - id: uncover.2
+            definition: Remove all or part of one's clothes to show one's body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 揭露, 揭开, 暴露, 脱帽致敬；脱帽致敬, 揭去盖子
+
+            examples:
+              - text: Please uncover your arm for the examination.
+
+  - headword: underestimate
+    topics:
+      - School Education
+    ipa: ".ʌndәr'estimeit"
+    word_forms:
+      - form: underestimated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: underestimating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: underestimated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: underestimates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: underestimates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: underestimate.2
+            definition: Make too low an estimate of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 低估, 看轻
+
+            examples:
+              - text: Do not underestimate the cost.
+
+      - part_of_speech: noun
+        senses:
+          - id: underestimate.1
+            definition: An estimation that is too low; an estimate that is less than the true or actual
+              value.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 低估
+
+            examples:
+              - text: Our first estimate was an underestimate.
+
+  - headword: undergo
+    topics:
+      - Animal Protection
+    ipa: ".ʌndә'gәu"
+    word_forms:
+      - form: undergoing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: undergone
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: underwent
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: undergoes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: undergo.1
+            definition: Pass through.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 遭受, 经历, 忍受
+
+            examples:
+              - text: Patients undergo regular tests.
+
+  - headword: underground
+    topics:
+      - Transport and Travel
+    ipa: "'ʌndәgraund"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: underground.2
+            definition: In or into hiding or secret operation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在地下, 秘密地
+
+            examples:
+              - text: The train runs underground.
+
+          - id: underground.3
+            definition: Beneath the surface of the earth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在地下, 秘密地
+
+            examples:
+              - text: The railway runs through an underground tunnel.
+
+      - part_of_speech: noun
+        senses:
+          - id: underground.1
+            definition: A secret group organized to overthrow a government or occupation force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地下, 地铁, 地道, 秘密活动
+
+            examples:
+              - text: The memorial honours members of the underground.
+
+  - headword: undermine
+    topics:
+      - Plant Studies
+    ipa: ".ʌndә'main"
+    word_forms:
+      - form: undermined
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: undermining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: undermines
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: undermined
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: undermine.1
+            definition: Destroy property or hinder normal operations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在...下面挖, 渐渐破坏, 暗地里破坏
+
+            examples:
+              - text: Errors undermine public trust.
+
+          - id: undermine.2
+            definition: Hollow out as if making a cave or opening.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在...下面挖, 渐渐破坏, 暗地里破坏
+
+            examples:
+              - text: Water began to undermine the riverbank.
+
+  - headword: understand
+    topics:
+      - School Education
+    ipa: ".ʌndә'stænd"
+    word_forms:
+      - form: understood
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: understood
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: understanding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: understands
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: understand.1
+            definition: Know and comprehend the nature or meaning of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理解, 了解, 领会, 听说, 懂；懂得, 认为
+
+            examples:
+              - text: I understand your concern.
+
+          - id: understand.2
+            definition: Perceive (an idea or situation) mentally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理解, 了解, 领会, 听说, 懂；懂得, 认为
+
+            examples:
+              - text: I understand why the decision matters.
+
+          - id: understand.3
+            definition: Make sense of a language.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理解, 了解, 领会, 听说, 懂；懂得, 认为
+
+            examples:
+              - text: She can understand spoken Spanish.
+
+          - id: understand.4
+            definition: Believe to be the case.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理解, 了解, 领会, 听说, 懂；懂得, 认为
+
+            examples:
+              - text: I understand that the meeting has moved.
+
+  - headword: undertake
+    topics:
+      - Behaviour and Actions
+    ipa: ".ʌndә'teik"
+    word_forms:
+      - form: undertaken
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: undertook
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: undertaking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: undertakes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: undertake.1
+            definition: Enter upon an activity or enterprise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 试图, 从事, 保证, 承担, 同意, 接受
+
+            examples:
+              - text: We undertake repairs.
+
+          - id: undertake.2
+            definition: Accept as a challenge.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 试图, 从事, 保证, 承担, 同意, 接受
+
+            examples:
+              - text: They agreed to undertake the difficult climb.
+
+          - id: undertake.3
+            definition: Promise to do or accomplish.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 试图, 从事, 保证, 承担, 同意, 接受
+
+            examples:
+              - text: We undertake to complete the work by Friday.
+
+          - id: undertake.4
+            definition: Accept as a charge.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 试图, 从事, 保证, 承担, 同意, 接受
+
+            examples:
+              - text: She will undertake responsibility for the records.
+
+  - headword: undertaking
+    topics:
+      - Society and Economy
+    ipa: ".ʌndә'teikiŋ"
+    word_forms:
+      - form: undertakings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: undertaking.1
+            definition: Any piece of work that is undertaken or attempted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 事业, 企业, 保证
+
+            examples:
+              - text: The undertaking requires careful planning.
+
+          - id: undertaking.2
+            definition: The trade of a funeral director.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 事业, 企业, 保证
+
+            examples:
+              - text: The family business specialises in undertaking.
+
+  - headword: undo
+    topics:
+      - Behaviour and Actions
+    ipa: ".ʌn'du:"
+    word_forms:
+      - form: undone
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: undid
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: undoing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: undoes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: undo.1
+            definition: Cancel, annul, or reverse an action or its effect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 解开, 取消, 破坏, 毁灭, 扰乱；松开
+
+            examples:
+              - text: Please undo the knot.
+
+          - id: undo.2
+            definition: Cause the ruin or downfall of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 解开, 取消, 破坏, 毁灭, 扰乱；松开
+
+            examples:
+              - text: Careless spending could undo years of progress.
+
+  - headword: uneasy
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'i:zi"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: uneasy.1
+            definition: Lacking a sense of security or affording no ease or reassurance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 心神不安的, 不自在的, 不稳定的, 不舒服的
+
+            examples:
+              - text: She felt uneasy.
+
+          - id: uneasy.2
+            definition: Relating to bodily unease that causes discomfort.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 心神不安的, 不自在的, 不稳定的, 不舒服的
+
+            examples:
+              - text: He spent an uneasy night with back pain.
+
+  - headword: uniform
+    topics:
+      - Fashion Trends
+    ipa: "'ju:nifɒ:m"
+    word_forms:
+      - form: uniforms
+        kind: plural
+        part_of_speech: noun
+
+      - form: uniforming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: uniformed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: uniforms
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: uniformed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: uniform.1
+            definition: Clothing of distinctive design worn by members of a particular group as a means
+              of identification.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 制服
+
+            examples:
+              - text: Please wear your uniform.
+
+      - part_of_speech: verb
+        senses:
+          - id: uniform.2
+            definition: Provide with uniforms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 制服；统一的, 一律的, 始终如一的
+
+            examples:
+              - text: The company will uniform its new staff.
+
+      - part_of_speech: adjective
+        senses:
+          - id: uniform.3
+            definition: Always the same; showing a single form or character in all occurrences.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 统一的, 一律的, 始终如一的
+
+            examples:
+              - text: The samples have a uniform appearance.
+
+          - id: uniform.4
+            definition: Evenly spaced.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 统一的, 一律的, 始终如一的
+
+            examples:
+              - text: The holes are drilled at uniform intervals.
+
+  - headword: union
+    topics:
+      - Countries and Government
+    ipa: "'ju:njәn"
+    word_forms:
+      - form: unions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: union.1
+            definition: An organization of employees formed to bargain with the employer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联盟, 联合, 结合, 工会
+
+            examples:
+              - text: The union represents workers.
+
+          - id: union.2
+            definition: The United States (especially the northern states during the American Civil War).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联盟, 联合, 结合, 工会
+
+            examples:
+              - text: The museum examines the Union during the Civil War.
+
+          - id: union.3
+            definition: The state of being joined or united or linked.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联盟, 联合, 结合, 工会
+
+            examples:
+              - text: The union of these groups strengthened the campaign.
+
+          - id: union.4
+            definition: Healing process involving the growing together of the edges of a wound or the
+              growing together of broken bones.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联盟, 联合, 结合, 工会
+
+            examples:
+              - text: The scan showed good union of the fracture.
+
+  - headword: unique
+    topics:
+      - Countries and Government
+    ipa: "ju:'ni:k"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unique.1
+            definition: (followed by `to') applying exclusively to a given category or condition or locality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 独一无二的, 独特的, 稀罕的
+
+            examples:
+              - text: Each pattern is unique.
+
+          - id: unique.2
+            definition: Highly unusual or rare but not the single instance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 独一无二的, 独特的, 稀罕的
+
+            examples:
+              - text: The building has a unique character.
+
+  - headword: unite
+    topics:
+      - Countries and Government
+    ipa: "ju:'nait"
+    word_forms:
+      - form: united
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: united
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: unites
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: uniting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: unite.3
+            definition: Bring together for a common purpose or action or ideology or in a shared situation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联合, 接合, 混合；使联合, 统一, 使粘合, 使结合
+
+            examples:
+              - text: Shared goals unite people.
+
+          - id: unite.1
+            definition: Act in concert or unite in a common purpose or belief.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联合, 接合, 混合；使联合, 统一, 使粘合, 使结合
+
+            examples:
+              - text: The organisations will unite to protect the wetland.
+
+          - id: unite.2
+            definition: Have or possess in combination.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联合, 接合, 混合；使联合, 统一, 使粘合, 使结合
+
+            examples:
+              - text: The design can unite strength with lightness.
+
+          - id: unite.4
+            definition: Join or combine.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 联合, 接合, 混合；使联合, 统一, 使粘合, 使结合
+
+            examples:
+              - text: We unite the two sections with a bracket.
+
+  - headword: universe
+    topics:
+      - Space Exploration
+    ipa: "'ju:nivә:s"
+    word_forms:
+      - form: universes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: universe.1
+            definition: Everything that exists anywhere.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 宇宙, 星系, (思想等)范围
+
+            examples:
+              - text: The universe continues expanding.
+
+          - id: universe.2
+            definition: Everything stated or assumed in a given discussion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 宇宙, 星系, (思想等)范围
+
+            examples:
+              - text: Define the universe of possible outcomes first.
+
+  - headword: university
+    topics:
+      - School Education
+    ipa: ".ju:ni'vә:siti"
+    word_forms:
+      - form: universities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: university.1
+            definition: The body of faculty and students at a university.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大学
+
+            examples:
+              - text: The university gathered to welcome new students.
+
+          - id: university.2
+            definition: Establishment where a seat of higher learning is housed, including administrative
+              and living quarters as well as facilities for research and teaching.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大学
+
+            examples:
+              - text: The university occupies the whole hillside.
+
+          - id: university.3
+            definition: A large and diverse institution of higher learning created to educate for life
+              and for a profession and to grant degrees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大学
+
+            examples:
+              - text: The university awards degrees in several fields.
+
+  - headword: unkind
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'kaind"
+    word_forms:
+      - form: unkindest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unkind.1
+            definition: Lacking kindness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不仁慈的, 不亲切的
+
+            examples:
+              - text: His words were unkind.
+
+  - headword: unpleasant
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'pleznt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unpleasant.1
+            definition: Disagreeable to the senses, to the mind, or feelings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使人不愉快的, 使人厌恶的, 煞风景的
+
+            examples:
+              - text: The smell was unpleasant.
+
+  - headword: unsatisfactory
+    topics:
+      - Physical and Mental Health
+    ipa: "'ʌn.sætis'fæktәri"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unsatisfactory.1
+            definition: Not giving satisfaction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不令人满意的
+
+            examples:
+              - text: The results were unsatisfactory.
+
+  - headword: unstable
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'steibl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unstable.1
+            definition: Lacking stability or fixity or firmness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不稳定的
+
+            examples:
+              - text: The ladder feels unstable.
+
+          - id: unstable.2
+            definition: Highly or violently reactive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不稳定的
+
+            examples:
+              - text: The compound is chemically unstable.
+
+          - id: unstable.3
+            definition: Disposed to psychological variability.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不稳定的
+
+            examples:
+              - text: The report describes his increasingly unstable mood.
+
+  - headword: unsuitable
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'sju:tәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unsuitable.1
+            definition: Not meant or adapted for a particular purpose.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不适合的
+
+            examples:
+              - text: The location was unsuitable.
+
+          - id: unsuitable.2
+            definition: Not conducive to good moral development.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不适合的
+
+            examples:
+              - text: They considered the material unsuitable for children.
+
+  - headword: unwilling
+    topics:
+      - Physical and Mental Health
+    ipa: ".ʌn'wiliŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: unwilling.1
+            definition: Not disposed or inclined toward.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不愿意的, 勉强的
+
+            examples:
+              - text: He seemed unwilling to help.
+
+          - id: unwilling.2
+            definition: In spite of contrary volition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不愿意的, 勉强的
+
+            examples:
+              - text: He became an unwilling participant in the dispute.
+
+  - headword: up-to-date
+    topics:
+      - Time and Dates
+    ipa: "'ʌptә'deit"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: up-to-date.1
+            definition: Reflecting the latest information or changes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直到现在的, 最近的, 现代化的
+
+            examples:
+              - text: The report is up-to-date.
+
+          - id: up-to-date.2
+            definition: In accord with the most fashionable ideas or style.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直到现在的, 最近的, 现代化的
+
+            examples:
+              - text: The shop offers up-to-date designs.
+
+  - headword: update
+    topics:
+      - Behaviour and Actions
+    ipa: "ʌp'deit"
+    word_forms:
+      - form: updated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: updating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: updates
+        kind: plural
+        part_of_speech: noun
+
+      - form: updated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: updates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: update.2
+            definition: Modernize or bring up to date.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 更新, 使现代化
+
+            examples:
+              - text: Please update the records.
+
+          - id: update.3
+            definition: Bring up to date; supply with recent information.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 更新, 使现代化
+
+            examples:
+              - text: Please update us on the investigation.
+
+          - id: update.4
+            definition: Bring to the latest state of technology.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 更新, 使现代化
+
+            examples:
+              - text: We will update the system this weekend.
+
+      - part_of_speech: noun
+        senses:
+          - id: update.1
+            definition: News that updates your information.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 更新
+
+            examples:
+              - text: Here is the latest update on the repairs.
+
+  - headword: upgrade
+    topics:
+      - Physical Geography
+    ipa: "'ʌpgreid"
+    word_forms:
+      - form: upgrades
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: upgrade.1
+            definition: Software that provides better performance than an earlier version did.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 上坡, 升级, 上升
+
+            examples:
+              - text: The upgrade improved performance.
+
+          - id: upgrade.2
+            definition: A reservation that is improved.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 上坡, 升级, 上升
+
+            examples:
+              - text: The airline offered a seat upgrade.
+
+          - id: upgrade.3
+            definition: The property possessed by a slope or surface that rises.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 上坡, 升级, 上升
+
+            examples:
+              - text: The road's steep upgrade slowed the cyclists.
+
+          - id: upgrade.4
+            definition: Hardware that provides better performance than an earlier version did.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 上坡, 升级, 上升
+
+            examples:
+              - text: The memory upgrade improved performance.
+
+  - headword: uphold
+    topics:
+      - Behaviour and Actions
+    ipa: "ʌp'hәuld"
+    word_forms:
+      - form: upholding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: upholds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: upheld
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: upheld
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: uphold.1
+            definition: Stand up for; stick up for; of causes, principles, or ideals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 支撑, 赞成, 鼓励, 举起, 坚持
+
+            examples:
+              - text: Courts uphold the law.
+
+          - id: uphold.2
+            definition: Support against an opponent.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 支撑, 赞成, 鼓励, 举起, 坚持
+
+            examples:
+              - text: We will uphold her right to appeal.
+
+  - headword: upset
+    topics:
+      - Behaviour and Actions
+    ipa: "ʌp'set"
+    word_forms:
+      - form: upsetting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: upsets
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: upsets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: upset.1
+            definition: The act of disturbing the mind or body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弄翻的, 混乱的, 心烦的；弄翻, 颠覆, 推翻, 打乱, 使不适, 使心烦；翻倒
+
+            examples:
+              - text: The news caused upset.
+
+          - id: upset.2
+            definition: A tool used to thicken or spread metal (the end of a bar or a rivet etc.) by forging
+              or hammering or swaging.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弄翻的, 混乱的, 心烦的；弄翻, 颠覆, 推翻, 打乱, 使不适, 使心烦；翻倒
+
+            examples:
+              - text: The blacksmith selected an upset for shaping the rivet.
+
+          - id: upset.3
+            definition: The act of upsetting something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弄翻的, 混乱的, 心烦的；弄翻, 颠覆, 推翻, 打乱, 使不适, 使心烦；翻倒
+
+            examples:
+              - text: The upset of the tray spilled every cup.
+
+      - part_of_speech: verb
+        senses:
+          - id: upset.4
+            definition: Disturb the balance or stability of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 弄翻, 颠覆, 推翻, 打乱, 使不适, 使心烦；翻倒
+
+            examples:
+              - text: Sudden movement could upset the boat.
+
+  - headword: uptake
+    topics:
+      - Plant Studies
+    ipa: "'ʌpteik"
+    word_forms:
+      - form: uptakes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: uptake.1
+            definition: A process of taking up or using up or consuming.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举起, 拿起, 理解, 上风井, 摄入, 吸收
+
+            examples:
+              - text: Roots regulate water uptake.
+
+  - headword: urban
+    topics:
+      - Buildings and Places
+    ipa: "'ә:bәn"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: urban.1
+            definition: Relating to or concerned with a city or densely populated area.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 都市的, 住在都市的, 习惯于都市的
+
+            examples:
+              - text: Urban transport needs investment.
+
+          - id: urban.2
+            definition: Located in or characteristic of a city or city life.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 都市的, 住在都市的, 习惯于都市的
+
+            examples:
+              - text: She enjoys an urban lifestyle.
+
+  - headword: urge
+    topics:
+      - Behaviour and Actions
+    ipa: "ә:dʒ"
+    word_forms:
+      - form: urged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: urging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: urged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: urges
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: urges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: urge.3
+            definition: Force or impel in an indicated direction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 驱策, 力劝, 竭力主张, 推动；强烈要求
+
+            examples:
+              - text: We urge immediate action.
+
+      - part_of_speech: noun
+        senses:
+          - id: urge.1
+            definition: An instinctive motive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冲动, 推动力, 迫切的要求
+
+            examples:
+              - text: The urge to protect others guided her.
+
+          - id: urge.2
+            definition: A strong restless desire.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冲动, 推动力, 迫切的要求
+
+            examples:
+              - text: He felt an urge to leave immediately.
+
+  - headword: usage
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'ju:sidʒ"
+    word_forms:
+      - form: usages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: usage.1
+            definition: The customary manner in which a language (or a form of a language) is spoken or
+              written.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用法, 使用, 习惯, 惯用法, 习惯法
+
+            examples:
+              - text: Check the word's usage.
+
+  - headword: usual
+    topics:
+      - Physical and Mental Health
+    ipa: "'ju:ʒuәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: usual.1
+            definition: Occurring or encountered or experienced or observed frequently or in accordance
+              with regular practice or procedure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 平常的, 通常的
+
+            examples:
+              - text: We followed our usual route.
+
+  - headword: utensil
+    topics:
+      - Objects and Materials
+    ipa: "ju:'tensl"
+    word_forms:
+      - form: utensils
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: utensil.1
+            definition: An implement for practical use (especially in a household).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 器皿, 用具
+
+            examples:
+              - text: Wash each utensil.
+
+  - headword: utilise
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'ju:tilaiz"
+    word_forms:
+      - form: utilised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: utilising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: utilises
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: utilised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: utilized
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: utilizing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: utilized
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: utilizes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: utilise.1
+            definition: Put into service; make work or employ for a particular purpose or for its inherent
+              or natural purpose.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 利用, 运用, 使用
+
+            examples:
+              - text: We utilise recycled materials.
+
+          - id: utilise.2
+            definition: Convert (from an investment trust to a unit trust).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 利用
+
+            examples:
+              - text: We utilise recycled materials.
+
+  - headword: utilize
+    ref: utilise
+
+  - headword: utterance
+    topics:
+      - Language Evolution
+    ipa: "'ʌtәrәns"
+    word_forms:
+      - form: utterances
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: utterance.1
+            definition: The use of uttered sounds for auditory communication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发声, 言辞, 表达, 说话的方式, 死
+
+            examples:
+              - text: Her utterance surprised us.

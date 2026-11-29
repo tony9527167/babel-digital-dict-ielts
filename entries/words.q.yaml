@@ -1,0 +1,1024 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: quadruple
+    topics:
+      - School Education
+    ipa: "'kwɒdrupl"
+    word_forms:
+      - form: quadrupled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quadrupled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quadrupling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quadruples
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: quadruple.2
+            definition: Increase fourfold.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使成四倍；成为四倍
+
+            examples:
+              - text: Sales may quadruple.
+
+      - part_of_speech: noun
+        senses:
+          - id: quadruple.1
+            definition: A quantity that is four times as great as another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四倍
+
+            examples:
+              - text: The final amount was a quadruple of the original estimate.
+
+      - part_of_speech: adjective
+        senses:
+          - id: quadruple.3
+            definition: Having four units or components.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四倍的, 四重的, 四部分组成的
+
+            examples:
+              - text: The device has a quadruple camera system.
+
+          - id: quadruple.4
+            definition: Four times as great or many.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四倍的, 四重的, 四部分组成的
+
+            examples:
+              - text: Sales reached quadruple their previous level.
+
+  - headword: qualify
+    topics:
+      - School Education
+    ipa: "'kwɒlifai"
+    word_forms:
+      - form: qualified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: qualified
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: qualifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: qualifying
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: qualify.1
+            definition: Prove capable or fit; meet requirements.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 取得资格, 有资格；使有资格, 使合格, 限定, 限制, 准予
+
+            examples:
+              - text: Training helps you qualify.
+
+          - id: qualify.2
+            definition: Pronounce fit or able.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 取得资格, 有资格；使有资格, 使合格, 限定, 限制, 准予
+
+            examples:
+              - text: The examiners will qualify her for independent practice.
+
+          - id: qualify.3
+            definition: Make more specific.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 取得资格, 有资格；使有资格, 使合格, 限定, 限制, 准予
+
+            examples:
+              - text: Please qualify your statement with the relevant exceptions.
+
+          - id: qualify.4
+            definition: Make fit or prepared.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 取得资格, 有资格；使有资格, 使合格, 限定, 限制, 准予
+
+            examples:
+              - text: These courses qualify applicants for technical work.
+
+  - headword: quality
+    topics:
+      - School Education
+    ipa: "'kwɒlәti"
+    word_forms:
+      - form: qualities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quality.1
+            definition: An essential and distinguishing attribute of something or someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 品质, 特性, 才能, 质量
+
+            examples:
+              - text: Quality matters.
+
+          - id: quality.2
+            definition: A degree or grade of excellence or worth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 品质, 特性, 才能, 质量
+
+            examples:
+              - text: The fabric is of excellent quality.
+
+          - id: quality.3
+            definition: A characteristic property that defines the apparent individual nature of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 品质, 特性, 才能, 质量
+
+            examples:
+              - text: Flexibility is a useful quality in this role.
+
+          - id: quality.4
+            definition: High social status.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 品质, 特性, 才能, 质量
+
+            examples:
+              - text: The historian studied how people of quality shaped local politics.
+
+  - headword: quantity
+    topics:
+      - School Education
+    ipa: "'kwɒntәti"
+    word_forms:
+      - form: quantities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quantity.1
+            definition: An adequate or large amount.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 量, 数量, 总量
+
+            examples:
+              - text: Check the quantity.
+
+          - id: quantity.2
+            definition: The concept that something has a magnitude and can be represented in mathematical
+              expressions by a constant or a variable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 量, 数量, 总量
+
+            examples:
+              - text: Represent the unknown quantity with a variable.
+
+  - headword: quantum
+    topics:
+      - Space Exploration
+    ipa: "'kwɒntәm"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quantum.2
+            definition: (physics) the smallest discrete quantity of some physical property that a system
+              can possess (according to quantum theory).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 量, 量子
+
+            examples:
+              - text: She studies quantum physics.
+
+          - id: quantum.1
+            definition: A discrete amount of something that is analogous to the quantities in quantum
+              theory.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 量, 量子
+
+            examples:
+              - text: The detector registered a single quantum of energy.
+
+  - headword: quarantine
+    topics:
+      - Physical and Mental Health
+    ipa: "'kwɒrәnti:n"
+    word_forms:
+      - form: quarantined
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quarantines
+        kind: plural
+        part_of_speech: noun
+
+      - form: quarantined
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quarantining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quarantines
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quarantine.1
+            definition: Enforced isolation of patients suffering from a contagious disease in order to
+              prevent the spread of disease.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 隔离, 封锁交通, 检疫期
+
+            examples:
+              - text: The animals entered quarantine.
+
+          - id: quarantine.2
+            definition: Isolation to prevent the spread of infectious disease.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 隔离, 封锁交通, 检疫期
+
+            examples:
+              - text: The animals remained in quarantine for two weeks.
+
+      - part_of_speech: verb
+        senses:
+          - id: quarantine.3
+            definition: Place into enforced isolation, as for medical reasons.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 隔离, 排斥
+
+            examples:
+              - text: Officials will quarantine the imported plants.
+
+  - headword: quarrel
+    topics:
+      - Behaviour and Actions
+    ipa: "'kwɒrәl"
+    word_forms:
+      - form: quarrels
+        kind: plural
+        part_of_speech: noun
+
+      - form: quarrelled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quarrelling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quarrelled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quarrels
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quarrel.1
+            definition: An angry dispute.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吵架, 反目, 怨言, 方头凿
+
+            examples:
+              - text: They had a quarrel.
+
+          - id: quarrel.2
+            definition: An arrow that is shot from a crossbow; has a head with four edges.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吵架, 反目, 怨言, 方头凿
+
+            examples:
+              - text: The museum displayed a medieval quarrel beside its crossbow.
+
+      - part_of_speech: verb
+        senses:
+          - id: quarrel.3
+            definition: Have a disagreement over something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吵架, 争论, 挑剔
+
+            examples:
+              - text: Please do not quarrel over the seating plan.
+
+  - headword: quarterly
+    topics:
+      - Time and Dates
+    ipa: "'kwɔ:tәli"
+    word_forms:
+      - form: quarterlies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: quarterly.2
+            definition: Of or relating to or consisting of a quarter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 季度的, 按季度的, 每季的
+
+            examples:
+              - text: We publish quarterly reports.
+
+      - part_of_speech: noun
+        senses:
+          - id: quarterly.1
+            definition: A periodical that is published every quarter (or four issues per year).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 季刊
+
+            examples:
+              - text: She edits a quarterly on public health.
+
+      - part_of_speech: adverb
+        senses:
+          - id: quarterly.3
+            definition: In diagonally opposed quarters of an escutcheon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 按季, 每三个月, 每季一次
+
+            examples:
+              - text: The heraldic shield displays its colours quarterly.
+
+          - id: quarterly.4
+            definition: In three month intervals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 按季, 每三个月, 每季一次
+
+            examples:
+              - text: Interest is paid quarterly.
+
+  - headword: quartz
+    topics:
+      - Physical Geography
+    ipa: "kwɒ:ts"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quartz.1
+            definition: A hard glossy mineral consisting of silicon dioxide in crystal form; present in
+              most rocks (especially sandstone and granite); yellow sand is quartz with iron oxide impurities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 石英
+
+            examples:
+              - text: The rock contains quartz.
+
+  - headword: queen
+    topics:
+      - Culture and History
+    ipa: "'kwi:n"
+    word_forms:
+      - form: queens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: queen.1
+            definition: The only fertile female in a colony of social insects such as bees and ants and
+              termites; its function is to lay eggs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 王后, 女王
+
+            examples:
+              - text: The queen addressed parliament.
+
+          - id: queen.2
+            definition: A female sovereign ruler.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 王后, 女王
+
+            examples:
+              - text: The queen opened the new hospital.
+
+          - id: queen.3
+            definition: The wife or widow of a king.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 王后, 女王
+
+            examples:
+              - text: The exhibition includes portraits of the queen beside her husband.
+
+          - id: queen.4
+            definition: Something personified as a woman who is considered the best or most important
+              of her kind.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 王后, 女王
+
+            examples:
+              - text: The rose remains the queen of the garden.
+
+  - headword: query
+    topics:
+      - School Education
+    ipa: "'kwiәri"
+    word_forms:
+      - form: queries
+        kind: plural
+        part_of_speech: noun
+
+      - form: queried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: queried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: querying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: queries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: query.1
+            definition: An instance of questioning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疑问, 疑问号, 质问, 查询
+
+            examples:
+              - text: Please answer this query.
+
+      - part_of_speech: verb
+        senses:
+          - id: query.2
+            definition: Pose a question.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 询问, 质问
+
+            examples:
+              - text: Please query any charge you do not recognise.
+
+  - headword: questionnaire
+    topics:
+      - School Education
+    ipa: "kwestʃә'nєә"
+    word_forms:
+      - form: questionnaires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: questionnaire.1
+            definition: A form containing a set of questions; submitted to people to gain statistical
+              information.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 调查表, 问卷
+
+            examples:
+              - text: Complete the questionnaire.
+
+  - headword: queue
+    topics:
+      - School Education
+    ipa: "kju:"
+    word_forms:
+      - form: queues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: queue.1
+            definition: A line of people or vehicles waiting for something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 辫子, 一队人, 队列
+
+            examples:
+              - text: Please join the queue.
+
+          - id: queue.2
+            definition: (information processing) an ordered list of tasks to be performed or messages
+              to be transmitted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 辫子, 一队人, 队列
+
+            examples:
+              - text: The printer added the document to its queue.
+
+          - id: queue.3
+            definition: A braid of hair at the back of the head.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 辫子, 一队人, 队列
+
+            examples:
+              - text: The portrait shows a long queue hanging down his back.
+
+  - headword: quiet
+    topics:
+      - Physical and Mental Health
+    ipa: "'kwaiәt"
+    word_forms:
+      - form: quieter
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: quietest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: quiet.1
+            definition: Characterized by an absence or near absence of agitation or activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安静的, 静止的, 寂静的, 朴素的, 从容的, 暗中的
+
+            examples:
+              - text: The room was quiet.
+
+          - id: quiet.2
+            definition: Free of noise or uproar; or making little if any sound.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安静的, 静止的, 寂静的, 朴素的, 从容的, 暗中的
+
+            examples:
+              - text: We found a quiet place to work.
+
+          - id: quiet.3
+            definition: Not showy or obtrusive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安静的, 静止的, 寂静的, 朴素的, 从容的, 暗中的
+
+            examples:
+              - text: She chose quiet colours for the office.
+
+          - id: quiet.4
+            definition: Of the sun characterized by a low level of surface phenomena like sunspots e.g.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安静的, 静止的, 寂静的, 朴素的, 从容的, 暗中的
+
+            examples:
+              - text: Researchers observed the sun during a quiet phase.
+
+  - headword: quilt
+    topics:
+      - Objects and Materials
+    ipa: "kwilt"
+    word_forms:
+      - form: quilts
+        kind: plural
+        part_of_speech: noun
+
+      - form: quilting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quilted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quilted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quilts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quilt.1
+            definition: Bedding made of two layers of cloth filled with stuffing and stitched together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 棉被
+
+            examples:
+              - text: The quilt kept her warm.
+
+      - part_of_speech: verb
+        senses:
+          - id: quilt.2
+            definition: Stitch or sew together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加软衬料后缝制, 东拼西凑地编；缝被子
+
+            examples:
+              - text: She will quilt the layers together.
+
+          - id: quilt.3
+            definition: Create by stitching together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加软衬料后缝制, 东拼西凑地编；缝被子
+
+            examples:
+              - text: They quilt blankets for local families.
+
+  - headword: quit
+    topics:
+      - War and Conflict
+    ipa: "kwit"
+    word_forms:
+      - form: quitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: quit.1
+            definition: Put an end to a state or an activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 离开, 辞职, 停止；离开, 放弃, 使解除, 停止
+
+            examples:
+              - text: He decided to quit.
+
+          - id: quit.2
+            definition: Give up or retire from a position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 离开, 辞职, 停止；离开, 放弃, 使解除, 停止
+
+            examples:
+              - text: She will quit her position in June.
+
+          - id: quit.3
+            definition: Go away or leave.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 离开, 辞职, 停止；离开, 放弃, 使解除, 停止
+
+            examples:
+              - text: Please quit the building before the alarm test.
+
+          - id: quit.4
+            definition: Turn away from; give up.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 离开, 辞职, 停止；离开, 放弃, 使解除, 停止
+
+            examples:
+              - text: He hopes to quit smoking this year.
+
+          - id: quit.5
+            definition: Give up in the face of defeat of lacking hope; admit defeat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 离开, 辞职, 停止；离开, 放弃, 使解除, 停止
+
+            examples:
+              - text: Despite the setback, the team refused to quit.
+
+  - headword: quiz
+    topics:
+      - School Education
+    ipa: "kwiz"
+    word_forms:
+      - form: quizzed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quizzed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quizzing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quizzes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quiz.1
+            definition: An examination consisting of a few short questions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 考查, 课堂测验, 恶作剧, 智力测验
+
+            examples:
+              - text: We enjoyed the quiz.
+
+      - part_of_speech: verb
+        senses:
+          - id: quiz.2
+            definition: Examine someone's knowledge of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 戏弄, 考查, 恶作剧
+
+            examples:
+              - text: The teacher will quiz us on vocabulary.
+
+  - headword: quota
+    topics:
+      - Society and Economy
+    ipa: "'kwәutә"
+    word_forms:
+      - form: quotas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: quota.3
+            definition: A limitation on imports.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 配额, 限额
+
+            examples:
+              - text: The quota limits imports.
+
+          - id: quota.1
+            definition: A prescribed number.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 配额, 限额
+
+            examples:
+              - text: Each class has a quota of twenty pupils.
+
+          - id: quota.2
+            definition: A proportional share assigned to each participant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 配额, 限额
+
+            examples:
+              - text: Every region received its quota of the funding.
+
+  - headword: quote
+    topics:
+      - School Education
+    ipa: "kwәut"
+    word_forms:
+      - form: quoted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quoted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quoting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quotes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: quote.1
+            definition: Repeat a passage from.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引述, 举证, 报(价)；引用
+
+            examples:
+              - text: Please quote the original text.
+
+          - id: quote.2
+            definition: Name the price of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引述, 举证, 报(价)；引用
+
+            examples:
+              - text: The supplier will quote a price tomorrow.
+
+          - id: quote.3
+            definition: Refer to for illustration or proof.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引述, 举证, 报(价)；引用
+
+            examples:
+              - text: The report will quote earlier research in support of its argument.
+
+          - id: quote.4
+            definition: Put quote marks around.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引述, 举证, 报(价)；引用
+
+            examples:
+              - text: Please quote the phrase to distinguish it from your own wording.

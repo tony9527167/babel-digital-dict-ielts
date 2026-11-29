@@ -1,0 +1,3287 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: vacation
+    topics:
+      - Entertainment and Sports
+    ipa: "vei'keiʃәn"
+    word_forms:
+      - form: vacations
+        kind: plural
+        part_of_speech: noun
+
+      - form: vacationing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vacationed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vacations
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vacationed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vacation.1
+            definition: Leisure time away from work devoted to rest or pleasure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 假期, 休假
+
+            examples:
+              - text: We enjoyed our vacation.
+
+          - id: vacation.2
+            definition: The act of making something legally void.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 假期, 休假
+
+            examples:
+              - text: The court ordered vacation of the earlier judgment.
+
+      - part_of_speech: verb
+        senses:
+          - id: vacation.3
+            definition: Spend or take a vacation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 假期, 休假
+
+            examples:
+              - text: They vacation beside the coast.
+
+  - headword: vaccinate
+    topics:
+      - Physical and Mental Health
+    ipa: "'væksineit"
+    word_forms:
+      - form: vaccinated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vaccinated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vaccinating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vaccinates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: vaccinate.1
+            definition: Perform vaccinations or produce immunity in by inoculation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 预防接种
+
+            examples:
+              - text: Vets vaccinate pets.
+
+  - headword: vacuum
+    topics:
+      - Objects and Materials
+    ipa: "''vækjuәm"
+    word_forms:
+      - form: vacuums
+        kind: plural
+        part_of_speech: noun
+
+      - form: vacuums
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vacuuming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vacuumed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vacuumed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vacuum.1
+            definition: The absence of matter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 真空, 空间, 真空吸尘器
+
+            examples:
+              - text: The pump creates a vacuum.
+
+          - id: vacuum.2
+            definition: A region that is devoid of matter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 真空, 空间, 真空吸尘器
+
+            examples:
+              - text: The chamber contains a near-perfect vacuum.
+
+          - id: vacuum.3
+            definition: An electrical home appliance that cleans by suction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 真空, 空间, 真空吸尘器
+
+            examples:
+              - text: The vacuum needs a new filter.
+
+      - part_of_speech: verb
+        senses:
+          - id: vacuum.4
+            definition: Clean with a vacuum cleaner.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用吸尘器打扫
+
+            examples:
+              - text: Please vacuum the carpet.
+
+  - headword: vague
+    topics:
+      - Physical and Mental Health
+    ipa: "veig"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vague.1
+            definition: Not clearly understood or expressed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 含糊的, 不清楚的, 茫然的
+
+            examples:
+              - text: The instructions were vague.
+
+          - id: vague.2
+            definition: Not precisely limited, determined, or distinguished.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 含糊的, 不清楚的, 茫然的
+
+            examples:
+              - text: They set only vague limits.
+
+          - id: vague.3
+            definition: Lacking clarity or distinctness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 含糊的, 不清楚的, 茫然的
+
+            examples:
+              - text: Her memory of the event was vague.
+
+  - headword: valley
+    topics:
+      - Physical Geography
+    ipa: "'væli"
+    word_forms:
+      - form: valleys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: valley.1
+            definition: A long depression in the surface of the land that usually contains a river.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 山谷, 溪谷, 流域, 凹地
+
+            examples:
+              - text: Mist filled the valley.
+
+  - headword: valuable
+    topics:
+      - Society and Economy
+    ipa: "'væljuәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: valuable.2
+            definition: Having great material or monetary value especially for use or exchange.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有价值的, 贵重的, 宝贵的, 可估价的
+
+            examples:
+              - text: Your advice was valuable.
+
+          - id: valuable.3
+            definition: Having worth or merit or value.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有价值的, 贵重的, 宝贵的, 可估价的
+
+            examples:
+              - text: Her experience remains valuable.
+
+      - part_of_speech: noun
+        senses:
+          - id: valuable.1
+            definition: Something of value.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有价值的, 贵重的, 宝贵的, 可估价的
+
+            examples:
+              - text: Keep each valuable in the safe.
+
+  - headword: van
+    topics:
+      - Transport and Travel
+    ipa: "væn"
+    word_forms:
+      - form: vans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: van.1
+            definition: (Great Britain) a closed railroad car that carries baggage or freight.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货车, 篷车, 先锋, 前驱, 前卫
+
+            examples:
+              - text: The van arrived.
+
+          - id: van.2
+            definition: A camper equipped with living quarters.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货车, 篷车, 先锋, 前驱, 前卫
+
+            examples:
+              - text: They toured the coast in a van.
+
+          - id: van.3
+            definition: A truck with an enclosed cargo space.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 货车, 篷车, 先锋, 前驱, 前卫
+
+            examples:
+              - text: The delivery van carried furniture.
+
+  - headword: vanilla
+    topics:
+      - Diet and Health
+    ipa: "vә'nilә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vanilla.1
+            definition: Any of numerous climbing plants of the genus Vanilla having fleshy leaves and
+              clusters of large waxy highly fragrant white or green or topaz flowers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 香草, 香子兰
+
+            examples:
+              - text: She added vanilla.
+
+          - id: vanilla.2
+            definition: A flavoring prepared from vanilla beans macerated in alcohol (or imitating vanilla
+              beans).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 香草, 香子兰
+
+            examples:
+              - text: Add a little vanilla to the mixture.
+
+          - id: vanilla.3
+            definition: A distinctive fragrant flavor characteristic of vanilla beans.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 香草, 香子兰
+
+            examples:
+              - text: The dessert has a gentle vanilla flavour.
+
+  - headword: vanish
+    topics:
+      - Transport and Travel
+    ipa: "'væniʃ"
+    word_forms:
+      - form: vanished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vanished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vanishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vanishing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: vanish.1
+            definition: Become invisible or unnoticeable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 消失, 不见, 成为零
+
+            examples:
+              - text: Stars vanish at dawn.
+
+          - id: vanish.2
+            definition: Cease to exist.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 消失, 不见, 成为零
+
+            examples:
+              - text: Their doubts began to vanish.
+
+          - id: vanish.3
+            definition: Decrease rapidly and disappear.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 消失, 不见, 成为零
+
+            examples:
+              - text: The remaining funds quickly vanish.
+
+  - headword: vapor
+    ref: vapour
+
+  - headword: vapour
+    topics:
+      - Physical Geography
+    ipa: "'veipә"
+    word_forms:
+      - form: vapours
+        kind: plural
+        part_of_speech: noun
+
+      - form: vapors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vapour.1
+            definition: A visible suspension in the air of particles of some substance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汽, 蒸气
+
+            examples:
+              - text: Water vapour condensed.
+
+          - id: vapour.2
+            definition: The process of becoming a vapor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汽, 蒸气
+
+            examples:
+              - text: Heat promotes vapour formation.
+
+  - headword: variable
+    topics:
+      - School Education
+    ipa: "'vєәriәbl"
+    word_forms:
+      - form: variables
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: variable.4
+            definition: Liable to or capable of change.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可变的, 不定的, 易变的, 变量的
+
+            examples:
+              - text: Costs remain variable.
+
+      - part_of_speech: noun
+        senses:
+          - id: variable.1
+            definition: Something that is likely to vary; something that is subject to variation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 易变的事物, 变数, 可变物, 变量
+
+            examples:
+              - text: Weather is the main variable.
+
+          - id: variable.2
+            definition: A quantity that can assume any of a set of values.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 易变的事物, 变数, 可变物, 变量
+
+            examples:
+              - text: Temperature is the experiment's independent variable.
+
+          - id: variable.3
+            definition: A symbol (like x or y) that is used in mathematical or logical expressions to
+              represent a variable quantity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 易变的事物, 变数, 可变物, 变量
+
+            examples:
+              - text: Represent the variable with x.
+
+  - headword: variation
+    topics:
+      - Plant Studies
+    ipa: ".vєәri'eiʃәn"
+    word_forms:
+      - form: variations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: variation.1
+            definition: An instance of change; the rate or magnitude of change.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变更, 变化, 变种, 变奏
+
+            examples:
+              - text: We observed seasonal variation.
+
+          - id: variation.2
+            definition: An activity that varies from a norm or standard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变更, 变化, 变种, 变奏
+
+            examples:
+              - text: The variation from normal practice needs explaining.
+
+          - id: variation.3
+            definition: A repetition of a musical theme in which it is modified or embellished.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变更, 变化, 变种, 变奏
+
+            examples:
+              - text: The pianist played a variation on the theme.
+
+          - id: variation.4
+            definition: An artifact that deviates from a norm or standard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变更, 变化, 变种, 变奏
+
+            examples:
+              - text: This variation has a smaller handle.
+
+  - headword: vase
+    topics:
+      - Plant Studies
+    ipa: "veis"
+    word_forms:
+      - form: vases
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vase.1
+            definition: An open jar of glass or porcelain used as an ornament or to hold flowers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 花瓶, 瓶
+
+            examples:
+              - text: The vase broke.
+
+  - headword: vault
+    topics:
+      - Buildings and Places
+    ipa: "vɒ:lt"
+    word_forms:
+      - form: vaults
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vault.1
+            definition: A burial chamber (usually underground).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拱顶, 窖, 地下室, 撑竿跳, 穹窿
+
+            examples:
+              - text: They secured the bank vault.
+
+          - id: vault.2
+            definition: A strongroom or compartment (often made of steel) for safekeeping of valuables.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拱顶, 窖, 地下室, 撑竿跳, 穹窿
+
+            examples:
+              - text: They placed the documents in the vault.
+
+          - id: vault.3
+            definition: An arched brick or stone ceiling or roof.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拱顶, 窖, 地下室, 撑竿跳, 穹窿
+
+            examples:
+              - text: The stone vault spans the hall.
+
+          - id: vault.4
+            definition: The act of jumping over an obstacle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拱顶, 窖, 地下室, 撑竿跳, 穹窿
+
+            examples:
+              - text: Her vault cleared the bar.
+
+  - headword: vegetable
+    topics:
+      - Diet and Health
+    ipa: "'vedʒәtәbl"
+    word_forms:
+      - form: vegetables
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vegetable.1
+            definition: Edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits
+              of any of numerous herbaceous plant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蔬菜, 植物, 无精打采之人
+
+            examples:
+              - text: Choose a fresh vegetable.
+
+          - id: vegetable.2
+            definition: Any of various herbaceous plants cultivated for an edible part such as the fruit
+              or the root of the beet or the leaf of spinach or the seeds of bean plants or the flower
+              buds of broccoli or cauliflower.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蔬菜, 植物, 无精打采之人
+
+            examples:
+              - text: The garden contains several vegetable plants.
+
+  - headword: vegetarian
+    topics:
+      - Diet and Health
+    ipa: ".vedʒi'tєәriәn"
+    word_forms:
+      - form: vegetarians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vegetarian.1
+            definition: Containing no meat or fish.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 素食的
+
+            examples:
+              - text: She ordered a vegetarian meal.
+
+      - part_of_speech: noun
+        senses:
+          - id: vegetarian.2
+            definition: Eater of fruits and grains and nuts; someone who eats no meat or fish or (often)
+              any animal products.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 素食者, 食草动物
+
+            examples:
+              - text: A vegetarian joined us for dinner.
+
+  - headword: vegetation
+    topics:
+      - Plant Studies
+    ipa: ".vedʒi'teiʃәn"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vegetation.1
+            definition: All the plant life in a particular region or period.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 植物
+
+            examples:
+              - text: Vegetation covers the hillside.
+
+          - id: vegetation.2
+            definition: The process of growth in plants.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 植物
+
+            examples:
+              - text: Warmth encourages vegetation in spring.
+
+          - id: vegetation.3
+            definition: An abnormal growth or excrescence (especially a warty excrescence on the valves
+              of the heart).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 植物
+
+            examples:
+              - text: The scan revealed a vegetation on the valve.
+
+          - id: vegetation.4
+            definition: Inactivity that is passive and monotonous, comparable to the inactivity of plant
+              life.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 植物
+
+            examples:
+              - text: He wanted activity rather than endless vegetation on the sofa.
+
+  - headword: vehicle
+    topics:
+      - Transport and Travel
+    ipa: "'vi:ikl"
+    word_forms:
+      - form: vehicles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vehicle.1
+            definition: A conveyance that transports people or objects.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 交通工具, 车辆, 传播媒介
+
+            examples:
+              - text: The vehicle stopped.
+
+          - id: vehicle.2
+            definition: A medium for the expression or achievement of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 交通工具, 车辆, 传播媒介
+
+            examples:
+              - text: The newsletter became a vehicle for local ideas.
+
+          - id: vehicle.3
+            definition: Any substance that facilitates the use of a drug or pigment or other material
+              that is mixed with it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 交通工具, 车辆, 传播媒介
+
+            examples:
+              - text: The liquid acts as a vehicle for the pigment.
+
+  - headword: veil
+    topics:
+      - Fashion Trends
+    ipa: "veil"
+    word_forms:
+      - form: veils
+        kind: plural
+        part_of_speech: noun
+
+      - form: veiled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: veiled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: veiling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: veils
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: veil.1
+            definition: A membranous covering attached to the immature fruiting body of certain mushrooms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 面纱, 面罩, 借口, 幕, 帐, 遮蔽物
+
+            examples:
+              - text: She lifted her veil.
+
+      - part_of_speech: verb
+        senses:
+          - id: veil.2
+            definition: To obscure, or conceal with or as if with a veil.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 戴面纱, 隐藏, 遮蔽, 掩饰；蒙上面纱
+
+            examples:
+              - text: Fog can veil the distant hills.
+
+  - headword: velocity
+    topics:
+      - Transport and Travel
+    ipa: "vi'lɒsәti"
+    word_forms:
+      - form: velocities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: velocity.1
+            definition: Distance travelled per unit time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 速度, 迅速
+
+            examples:
+              - text: Measure the particle's velocity.
+
+  - headword: velvet
+    topics:
+      - Fashion Trends
+    ipa: "'velvit"
+    word_forms:
+      - form: velvets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: velvet.1
+            definition: A silky densely piled fabric with a plain back.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天鹅绒
+
+            examples:
+              - text: The curtains are velvet.
+
+      - part_of_speech: adjective
+        senses:
+          - id: velvet.2
+            definition: Smooth and soft to sight or hearing or touch or taste.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天鹅绒的
+
+            examples:
+              - text: Her velvet voice filled the room.
+
+          - id: velvet.3
+            definition: Resembling velvet in having a smooth soft surface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天鹅绒的
+
+            examples:
+              - text: The leaf has a velvet surface.
+
+  - headword: vent
+    topics:
+      - Space Exploration
+    ipa: "vent"
+    word_forms:
+      - form: vents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vent.1
+            definition: A hole for the escape of gas or air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 排气口, 出口, 通风孔, 发泄
+
+            examples:
+              - text: Keep the air vent clear.
+
+          - id: vent.2
+            definition: External opening of urinary or genital system of a lower vertebrate.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 排气口, 出口, 通风孔, 发泄
+
+            examples:
+              - text: The examination found swelling near the bird's vent.
+
+          - id: vent.3
+            definition: A fissure in the earth's crust (or in the surface of some other planet) through
+              which molten lava and gases erupt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 排气口, 出口, 通风孔, 发泄
+
+            examples:
+              - text: Gas escaped through a volcanic vent.
+
+          - id: vent.4
+            definition: A slit in a garment (as in the back seam of a jacket).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 排气口, 出口, 通风孔, 发泄
+
+            examples:
+              - text: The jacket has a rear vent.
+
+  - headword: ventilation
+    topics:
+      - Scientific and Technological Inventions
+    ipa: ".venti'leiʃәn"
+    word_forms:
+      - form: ventilations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ventilation.1
+            definition: The act of supplying fresh air and getting rid of foul air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 通风, 空气流通, 公开讨论
+
+            examples:
+              - text: The room needs ventilation.
+
+          - id: ventilation.2
+            definition: A mechanical system in a building that provides fresh air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 通风, 空气流通, 公开讨论
+
+            examples:
+              - text: The ventilation needs servicing.
+
+  - headword: venue
+    topics:
+      - Buildings and Places
+    ipa: "'venju:"
+    word_forms:
+      - form: venues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: venue.1
+            definition: The scene of any event or action (especially the place of a meeting).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪地点, 审判地, 发生地点
+
+            examples:
+              - text: The venue changed.
+
+          - id: venue.2
+            definition: 'In law: the jurisdiction where a trial will be held.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犯罪地点, 审判地, 发生地点
+
+            examples:
+              - text: The court considered a change of venue.
+
+  - headword: verb
+    topics:
+      - Language Evolution
+    ipa: "vә:b"
+    word_forms:
+      - form: verbs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: verb.1
+            definition: The word class that serves as the predicate of a sentence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 动词
+
+            examples:
+              - text: Run is a verb.
+
+          - id: verb.2
+            definition: A content word that denotes an action, occurrence, or state of existence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 动词
+
+            examples:
+              - text: The verb describes a continuing action.
+
+  - headword: verbal
+    topics:
+      - Language Evolution
+    ipa: "'vә:bl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: verbal.1
+            definition: Communicated in the form of words.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用言辞的, 言语的, 口头的, 逐字的, 动词的
+
+            examples:
+              - text: We received verbal instructions.
+
+          - id: verbal.2
+            definition: Of or relating to or formed from words in general.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用言辞的, 言语的, 口头的, 逐字的, 动词的
+
+            examples:
+              - text: The test measures verbal reasoning.
+
+          - id: verbal.3
+            definition: Of or relating to or formed from a verb.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用言辞的, 言语的, 口头的, 逐字的, 动词的
+
+            examples:
+              - text: The lesson explains verbal nouns.
+
+          - id: verbal.4
+            definition: Relating to or having facility in the use of words.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用言辞的, 言语的, 口头的, 逐字的, 动词的
+
+            examples:
+              - text: She is unusually verbal for her age.
+
+  - headword: verify
+    topics:
+      - Behaviour and Actions
+    ipa: "'verifai"
+    word_forms:
+      - form: verified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: verifying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: verified
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: verifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: verify.1
+            definition: Confirm the truth of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证明, 查证, 证实, 检验, 校验
+
+            examples:
+              - text: Please verify your details.
+
+          - id: verify.2
+            definition: Attach or append a legal verification to (a pleading or petition).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证明, 查证, 证实, 检验, 校验
+
+            examples:
+              - text: Please verify the affidavit before filing it.
+
+  - headword: versatile
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'vә:sәtail"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: versatile.1
+            definition: Having great diversity or variety.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 多才多艺的, 万用的, 万向的
+
+            examples:
+              - text: The tool is versatile.
+
+          - id: versatile.2
+            definition: Changeable or inconstant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 多才多艺的, 万用的, 万向的
+
+            examples:
+              - text: The novel depicts a versatile and unpredictable character.
+
+          - id: versatile.3
+            definition: Competent in many areas and able to turn with ease from one thing to another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 多才多艺的, 万用的, 万向的
+
+            examples:
+              - text: She is a versatile engineer.
+
+          - id: versatile.4
+            definition: Able to move freely in all directions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 多才多艺的, 万用的, 万向的
+
+            examples:
+              - text: The joint is versatile enough to move freely.
+
+  - headword: version
+    topics:
+      - Language Evolution
+    ipa: "'vә:ʒәn"
+    word_forms:
+      - form: versions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: version.1
+            definition: An interpretation of a matter from a particular viewpoint.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一种描述, 版本, 译文
+
+            examples:
+              - text: Install the latest version.
+
+          - id: version.2
+            definition: Something a little different from others of the same type.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一种描述, 版本, 译文
+
+            examples:
+              - text: This version includes a larger display.
+
+          - id: version.3
+            definition: Manual turning of a fetus in the uterus (usually to aid delivery).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一种描述, 版本, 译文
+
+            examples:
+              - text: The clinician explained the proposed version of the baby.
+
+  - headword: vertebrate
+    topics:
+      - Animal Protection
+    ipa: "'vә:tibreit"
+    word_forms:
+      - form: vertebrates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vertebrate.1
+            definition: Animals having a bony or cartilaginous skeleton with a segmented spinal column
+              and a large brain enclosed in a skull or cranium.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脊椎动物
+
+            examples:
+              - text: A fish is a vertebrate.
+
+      - part_of_speech: adjective
+        senses:
+          - id: vertebrate.2
+            definition: Having a backbone or spinal column.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有椎骨的, 有脊椎的
+
+            examples:
+              - text: The fossil belongs to a vertebrate animal.
+
+  - headword: vertical
+    topics:
+      - Physical Geography
+    ipa: "'vә:tikl"
+    word_forms:
+      - form: verticals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vertical.2
+            definition: At right angles to the plane of the horizon or a base line.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垂直的, 直立的
+
+            examples:
+              - text: Draw a vertical line.
+
+          - id: vertical.3
+            definition: Relating to or involving all stages of a business from production to distribution.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垂直的, 直立的
+
+            examples:
+              - text: The company adopted vertical integration.
+
+          - id: vertical.4
+            definition: Of or relating to different levels in a hierarchy (as levels of social class or
+              income group).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垂直的, 直立的
+
+            examples:
+              - text: The diagram shows vertical reporting relationships.
+
+      - part_of_speech: noun
+        senses:
+          - id: vertical.1
+            definition: Something that is oriented vertically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垂直的, 直立的
+
+            examples:
+              - text: Check the vertical before fixing the panel.
+
+  - headword: vessel
+    topics:
+      - Transport and Travel
+    ipa: "'vesl"
+    word_forms:
+      - form: vessels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vessel.1
+            definition: A tube in which a body fluid circulates.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 船, 容器, 脉管
+
+            examples:
+              - text: The vessel entered port.
+
+          - id: vessel.2
+            definition: A craft designed for water transportation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 船, 容器, 脉管
+
+            examples:
+              - text: The vessel returned to harbour.
+
+          - id: vessel.3
+            definition: An object used as a container (especially for liquids).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 船, 容器, 脉管
+
+            examples:
+              - text: The ceramic vessel held water.
+
+  - headword: vest
+    topics:
+      - Fashion Trends
+    ipa: "vest"
+    word_forms:
+      - form: vested
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vests
+        kind: plural
+        part_of_speech: noun
+
+      - form: vesting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vested
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vests
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vest.1
+            definition: A man's sleeveless garment worn underneath a coat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 背心, 汗背心
+
+            examples:
+              - text: He wore a safety vest.
+
+      - part_of_speech: verb
+        senses:
+          - id: vest.2
+            definition: Place (authority, property, or rights) in the control of a person or group of
+              persons.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使穿衣服, 授予；穿衣服, 归属
+
+            examples:
+              - text: The trust will vest control in the board.
+
+          - id: vest.3
+            definition: Become legally vested.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使穿衣服, 授予；穿衣服, 归属
+
+            examples:
+              - text: The rights vest when the agreement takes effect.
+
+          - id: vest.4
+            definition: Clothe oneself in ecclesiastical garments.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使穿衣服, 授予；穿衣服, 归属
+
+            examples:
+              - text: The priest will vest before the service.
+
+  - headword: veteran
+    topics:
+      - War and Conflict
+    ipa: "'vetәrәn"
+    word_forms:
+      - form: veterans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: veteran.1
+            definition: A serviceman who has seen considerable active service.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 老手, 退伍军人, 老兵, 老树
+
+            examples:
+              - text: The veteran shared his memories.
+
+          - id: veteran.2
+            definition: A person who has served in the armed forces.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 老手, 退伍军人, 老兵, 老树
+
+            examples:
+              - text: The veteran returned to civilian life.
+
+          - id: veteran.3
+            definition: An experienced person who has been through many battles; someone who has given
+              long service.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 老手, 退伍军人, 老兵, 老树
+
+            examples:
+              - text: She is a veteran of difficult negotiations.
+
+  - headword: veterinary
+    topics:
+      - Social Roles
+    ipa: "'vetәrinәri"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: veterinary.1
+            definition: Of or relating to veterinarians or veterinary medicine.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兽医的
+
+            examples:
+              - text: She studies veterinary medicine.
+
+  - headword: vex
+    topics:
+      - Physical and Mental Health
+    ipa: "veks"
+    word_forms:
+      - form: vexed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vexing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vexed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vexes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: vex.1
+            definition: Subject to prolonged examination, discussion, or deliberation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使烦恼, 使苦恼；烦恼
+
+            examples:
+              - text: These delays vex commuters.
+
+  - headword: viaduct
+    topics:
+      - Buildings and Places
+    ipa: "'vaiәdʌkt"
+    word_forms:
+      - form: viaducts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: viaduct.1
+            definition: Bridge consisting of a series of arches supported by piers used to carry a road
+              (or railroad) over a valley.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 高架桥
+
+            examples:
+              - text: The viaduct crosses the valley.
+
+  - headword: vibrate
+    topics:
+      - Behaviour and Actions
+    ipa: "'vaibreit"
+    word_forms:
+      - form: vibrating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vibrated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vibrates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vibrated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: vibrate.1
+            definition: Shake, quiver, or throb; move back and forth rapidly, usually in an uncontrolled
+              manner.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 振动, 颤动, 激动, 摇摆, 踌躇；使颤动, 使振动, 使摆动
+
+            examples:
+              - text: The motor may vibrate.
+
+  - headword: vice
+    topics:
+      - Laws and Regulations
+    ipa: "vais"
+    word_forms:
+      - form: vices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vice.1
+            definition: A specific form of evildoing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 恶习, 恶行, 罪恶, 堕落, 缺陷, 恶癖, 老虎钳
+
+            examples:
+              - text: Greed is a vice.
+
+  - headword: vicinity
+    topics:
+      - Buildings and Places
+    ipa: "vi'siniti"
+    word_forms:
+      - form: vicinities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vicinity.1
+            definition: A surrounding or nearby region.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 附近, 邻近, 附近地区, 近处
+
+            examples:
+              - text: Stay in the vicinity.
+
+  - headword: vicious
+    topics:
+      - Physical and Mental Health
+    ipa: "'viʃәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vicious.1
+            definition: (of persons or their actions) able or disposed to inflict pain or suffering.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邪恶的, 堕落的, 品性不端的, 恶毒的, 恶性的, 有错误的
+
+            examples:
+              - text: The dog became vicious.
+
+          - id: vicious.2
+            definition: Having the nature of vice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邪恶的, 堕落的, 品性不端的, 恶毒的, 恶性的, 有错误的
+
+            examples:
+              - text: The novel portrays a vicious and corrupt society.
+
+          - id: vicious.3
+            definition: Bringing or deserving severe rebuke or censure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邪恶的, 堕落的, 品性不端的, 恶毒的, 恶性的, 有错误的
+
+            examples:
+              - text: The report condemned the vicious treatment of prisoners.
+
+          - id: vicious.4
+            definition: Marked by deep ill will; deliberately harmful.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邪恶的, 堕落的, 品性不端的, 恶毒的, 恶性的, 有错误的
+
+            examples:
+              - text: A vicious rumour damaged her reputation.
+
+  - headword: victim
+    topics:
+      - Animal Protection
+    ipa: "'viktim"
+    word_forms:
+      - form: victims
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: victim.1
+            definition: An unfortunate person who suffers from some adverse circumstance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 受害人, 牺牲者, 牺牲品
+
+            examples:
+              - text: The victim received assistance.
+
+          - id: victim.2
+            definition: A person who is tricked or swindled.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 受害人, 牺牲者, 牺牲品
+
+            examples:
+              - text: The victim lost money to the scam.
+
+  - headword: victory
+    topics:
+      - War and Conflict
+    ipa: "'viktәri"
+    word_forms:
+      - form: victories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: victory.1
+            definition: A successful ending of a struggle or contest.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 胜利, 战胜, 克服
+
+            examples:
+              - text: The victory delighted supporters.
+
+  - headword: view
+    topics:
+      - Physical and Mental Health
+    ipa: "vju:"
+    word_forms:
+      - form: views
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: view.1
+            definition: The visual percept of a region.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象
+
+            examples:
+              - text: The view was spectacular.
+
+          - id: view.2
+            definition: The act of looking or seeing or observing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象
+
+            examples:
+              - text: The barrier obstructed our view.
+
+          - id: view.3
+            definition: The range of the eye.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象
+
+            examples:
+              - text: The bird disappeared from view.
+
+          - id: view.4
+            definition: Purpose; the phrase `with a view to' means `with the intention of' or `for the
+              purpose of'.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象
+
+            examples:
+              - text: We met with a view to resolving the dispute.
+
+  - headword: viewpoint
+    topics:
+      - Countries and Government
+    ipa: "'vju:pɒint"
+    word_forms:
+      - form: viewpoints
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: viewpoint.1
+            definition: A mental position from which things are viewed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 观点
+
+            examples:
+              - text: We respect your viewpoint.
+
+          - id: viewpoint.2
+            definition: A place from which something can be viewed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 观点
+
+            examples:
+              - text: The viewpoint overlooks the valley.
+
+  - headword: vigorous
+    topics:
+      - Entertainment and Sports
+    ipa: "'vigәrәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vigorous.1
+            definition: Characterized by forceful and energetic action or activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 精力充沛的, 元气旺盛的, 茁壮的, 有力的
+
+            examples:
+              - text: The debate was vigorous.
+
+          - id: vigorous.2
+            definition: Strong and active physically or mentally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 精力充沛的, 元气旺盛的, 茁壮的, 有力的
+
+            examples:
+              - text: She remains vigorous and independent.
+
+  - headword: villa
+    topics:
+      - Buildings and Places
+    ipa: "'vilә"
+    word_forms:
+      - form: villas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: villa.1
+            definition: Mexican revolutionary leader (1877-1923).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 别墅
+
+            examples:
+              - text: They rented a villa.
+
+          - id: villa.2
+            definition: Detached or semidetached suburban house.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 别墅
+
+            examples:
+              - text: The suburban villa needs repairs.
+
+          - id: villa.3
+            definition: Country house in ancient Rome consisting of residential quarters and farm buildings
+              around a courtyard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 别墅
+
+            examples:
+              - text: Archaeologists excavated the Roman villa.
+
+          - id: villa.4
+            definition: Pretentious and luxurious country residence with extensive grounds.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 别墅
+
+            examples:
+              - text: The estate's villa has extensive gardens.
+
+  - headword: vine
+    topics:
+      - Plant Studies
+    ipa: "vain"
+    word_forms:
+      - form: vines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vine.1
+            definition: A plant with a weak stem that derives support from climbing, twining, or creeping
+              along a surface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 藤本植物, 葡萄, 藤, 蔓
+
+            examples:
+              - text: The vine climbed upwards.
+
+  - headword: vinegar
+    topics:
+      - Diet and Health
+    ipa: "'vinigә"
+    word_forms:
+      - form: vinegars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vinegar.1
+            definition: Sour-tasting liquid produced usually by oxidation of the alcohol in wine or cider
+              and used as a condiment or food preservative.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 醋, 尖酸刻薄
+
+            examples:
+              - text: Add vinegar gradually.
+
+          - id: vinegar.2
+            definition: Dilute acetic acid.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 醋, 尖酸刻薄
+
+            examples:
+              - text: The laboratory measured the vinegar's acidity.
+
+  - headword: violate
+    topics:
+      - War and Conflict
+    ipa: "'vaiәleit"
+    word_forms:
+      - form: violated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: violating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: violated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: violates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: violate.1
+            definition: Fail to agree with; be in violation of; as of rules or patterns.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 违犯, 亵渎, 违反, 侵犯, 妨碍
+
+            examples:
+              - text: Do not violate the rules.
+
+          - id: violate.2
+            definition: Destroy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 违犯, 亵渎, 违反, 侵犯, 妨碍
+
+            examples:
+              - text: The decision could violate the agreement's underlying protections.
+
+  - headword: violence
+    topics:
+      - War and Conflict
+    ipa: "'vaiәlәns"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: violence.1
+            definition: An act of aggression (as one against a person who resists).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 猛烈, 暴力, 暴虐, 暴行
+
+            examples:
+              - text: The violence ended.
+
+          - id: violence.2
+            definition: A turbulent state resulting in injuries and destruction etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 猛烈, 暴力, 暴虐, 暴行
+
+            examples:
+              - text: The violence left the town badly damaged.
+
+  - headword: violet
+    topics:
+      - Plant Studies
+    ipa: "'vaiәlit"
+    word_forms:
+      - form: violets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: violet.1
+            definition: Any of numerous low-growing violas with small flowers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 堇菜, 紫罗兰
+
+            examples:
+              - text: The flowers are violet.
+
+          - id: violet.2
+            definition: A variable color that lies beyond blue in the spectrum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 堇菜, 紫罗兰
+
+            examples:
+              - text: Add a touch of violet to the design.
+
+  - headword: violin
+    topics:
+      - Entertainment and Sports
+    ipa: ".vaiә'lin"
+    word_forms:
+      - form: violins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: violin.1
+            definition: Bowed stringed instrument that is the highest member of the violin family; this
+              instrument has four strings and a hollow body and an unfretted fingerboard and is played
+              with a bow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小提琴
+
+            examples:
+              - text: She plays the violin.
+
+  - headword: virtue
+    topics:
+      - Physical and Mental Health
+    ipa: "'vә:tju:"
+    word_forms:
+      - form: virtues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: virtue.1
+            definition: The quality of doing what is right and avoiding what is wrong.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 德行, 美德, 优点, 功效, 效力
+
+            examples:
+              - text: Patience is a virtue.
+
+          - id: virtue.2
+            definition: Morality with respect to sexual relations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 德行, 美德, 优点, 功效, 效力
+
+            examples:
+              - text: The novel questions restrictive ideas of feminine virtue.
+
+          - id: virtue.3
+            definition: A particular moral excellence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 德行, 美德, 优点, 功效, 效力
+
+            examples:
+              - text: Patience is her greatest virtue.
+
+  - headword: virus
+    topics:
+      - Animal Protection
+    ipa: "'vaiәrәs"
+    word_forms:
+      - form: viruses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: virus.1
+            definition: (virology) ultramicroscopic infectious agent that replicates itself only within
+              cells of living hosts; many are pathogenic; a piece of nucleic acid (DNA or RNA) wrapped
+              in a thin coat of protein.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 病毒, 滤过性病毒, 毒害
+
+            examples:
+              - text: The virus spread rapidly.
+
+          - id: virus.2
+            definition: A harmful or corrupting agency.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 病毒, 滤过性病毒, 毒害
+
+            examples:
+              - text: The essay describes corruption as a virus within institutions.
+
+          - id: virus.3
+            definition: A software program capable of reproducing itself and usually capable of causing
+              great harm to files or other programs on the same computer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 病毒, 滤过性病毒, 毒害
+
+            examples:
+              - text: The virus encrypted the files.
+
+  - headword: visa
+    topics:
+      - Transport and Travel
+    ipa: "'vi:zә"
+    word_forms:
+      - form: visas
+        kind: plural
+        part_of_speech: noun
+
+      - form: visaing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: visaed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: visas
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: visaed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: visa.1
+            definition: An endorsement made in a passport that allows the bearer to enter the country
+              issuing it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 签证
+
+            examples:
+              - text: My visa expires soon.
+
+      - part_of_speech: verb
+        senses:
+          - id: visa.2
+            definition: Provide (a passport) with a visa.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 签发
+
+            examples:
+              - text: Officials will visa the travel document.
+
+          - id: visa.3
+            definition: Approve officially.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 签发
+
+            examples:
+              - text: The old regulations required an official to visa the permit.
+
+  - headword: visible
+    topics:
+      - Physical and Mental Health
+    ipa: "'vizәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: visible.1
+            definition: Capable of being seen; or open to easy view.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看得见的, 明显的, 显然的
+
+            examples:
+              - text: The damage was visible.
+
+          - id: visible.2
+            definition: Obvious to the eye.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看得见的, 明显的, 显然的
+
+            examples:
+              - text: The crack is clearly visible.
+
+          - id: visible.3
+            definition: Present and easily available.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看得见的, 明显的, 显然的
+
+            examples:
+              - text: Management should remain visible to staff.
+
+  - headword: vision
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'viʒәn"
+    word_forms:
+      - form: visions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vision.1
+            definition: A vivid mental image.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视觉, 眼光, 视力, 幻想
+
+            examples:
+              - text: His vision improved.
+
+          - id: vision.2
+            definition: The perceptual experience of seeing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视觉, 眼光, 视力, 幻想
+
+            examples:
+              - text: The pattern appeared briefly in her vision.
+
+          - id: vision.3
+            definition: A religious or mystical experience of a supernatural appearance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视觉, 眼光, 视力, 幻想
+
+            examples:
+              - text: She described a vision during prayer.
+
+  - headword: visual
+    topics:
+      - Physical and Mental Health
+    ipa: "'viʒuәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: visual.1
+            definition: Relating to or using sight.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视觉的
+
+            examples:
+              - text: The presentation uses visual aids.
+
+          - id: visual.2
+            definition: Visible; give me the ocular proof"- Shakespeare.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 视觉的
+
+            examples:
+              - text: We need visual evidence of the change.
+
+  - headword: vitamin
+    topics:
+      - Animal Protection
+    ipa: "'vaitәmin"
+    word_forms:
+      - form: vitamins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vitamin.1
+            definition: Any of a group of organic substances essential in small quantities to normal metabolism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 维生素
+
+            examples:
+              - text: This fruit contains vitamin C.
+
+  - headword: vocabulary
+    topics:
+      - Language Evolution
+    ipa: "vә'kæbjulәri"
+    word_forms:
+      - form: vocabularies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vocabulary.1
+            definition: A listing of the words used in some enterprise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 词汇(量), 词汇表
+
+            examples:
+              - text: Reading expands vocabulary.
+
+          - id: vocabulary.2
+            definition: A language user's knowledge of words.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 词汇(量), 词汇表
+
+            examples:
+              - text: His vocabulary expanded through reading.
+
+          - id: vocabulary.3
+            definition: The system of techniques or symbols serving as a means of expression (as in arts
+              or crafts).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 词汇(量), 词汇表
+
+            examples:
+              - text: The artist developed a distinctive visual vocabulary.
+
+  - headword: vocation
+    topics:
+      - Society and Economy
+    ipa: "vәu'keiʃәn"
+    word_forms:
+      - form: vocations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vocation.1
+            definition: The particular occupation for which you are trained.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 职业, 天命, 天职, 才能, 行业
+
+            examples:
+              - text: Teaching became her vocation.
+
+          - id: vocation.2
+            definition: A body of people doing the same kind of work.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 职业, 天命, 天职, 才能, 行业
+
+            examples:
+              - text: The teaching vocation includes people from many backgrounds.
+
+  - headword: vogue
+    topics:
+      - Fashion Trends
+    ipa: "vәug"
+    word_forms:
+      - form: vogues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vogue.1
+            definition: The popular taste at a given time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 时尚, 时髦, 流行
+
+            examples:
+              - text: The style returned to vogue.
+
+          - id: vogue.2
+            definition: A current state of general acceptance and use.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 时尚, 时髦, 流行
+
+            examples:
+              - text: The style remains in vogue.
+
+  - headword: void
+    topics:
+      - Buildings and Places
+    ipa: "vɒid"
+    word_forms:
+      - form: voids
+        kind: plural
+        part_of_speech: noun
+
+      - form: voided
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: voided
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: voiding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: voids
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: voider
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: void.3
+            definition: Containing nothing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 空的, 无效的, 无人的, 没有的, 无用的
+
+            examples:
+              - text: The agreement is void.
+
+      - part_of_speech: noun
+        senses:
+          - id: void.1
+            definition: An empty area or space.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 空虚, 空间, 空白, 空隙, 空虚感
+
+            examples:
+              - text: An empty void lay beyond the doorway.
+
+      - part_of_speech: verb
+        senses:
+          - id: void.2
+            definition: Clear (a room, house, place) of occupants or empty or clear (a place or receptacle)
+              of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 空虚, 空间, 空白, 空隙, 空虚感；空的, 无效的, 无人的, 没有的, 无用的
+
+            examples:
+              - text: The procedure will void the chamber of liquid.
+
+  - headword: volatile
+    topics:
+      - Physical and Mental Health
+    ipa: "'vɒlәtail"
+    word_forms:
+      - form: volatiles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: volatile.2
+            definition: Evaporating readily at normal temperatures and pressures.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挥发性的, 可变的, 不稳定的, 飞行的, 轻快的, 爆炸性的
+
+            examples:
+              - text: The chemical is volatile.
+
+          - id: volatile.3
+            definition: Tending to vary often or widely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挥发性的, 可变的, 不稳定的, 飞行的, 轻快的, 爆炸性的
+
+            examples:
+              - text: Exchange rates remain volatile.
+
+      - part_of_speech: noun
+        senses:
+          - id: volatile.1
+            definition: A volatile substance; a substance that changes readily from solid or liquid to
+              a vapor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有翅动物, 挥发物
+
+            examples:
+              - text: The sample contains a volatile that evaporates quickly.
+
+  - headword: volcano
+    topics:
+      - Physical Geography
+    ipa: "vɒl'keinәu"
+    word_forms:
+      - form: volcanos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: volcano.1
+            definition: A mountain formed by volcanic material.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 火山
+
+            examples:
+              - text: The volcano erupted.
+
+  - headword: volleyball
+    topics:
+      - Entertainment and Sports
+    ipa: "'vɒlibɒ:l"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: volleyball.2
+            definition: An inflated ball used in playing volleyball.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 排球
+
+            examples:
+              - text: We play volleyball.
+
+          - id: volleyball.1
+            definition: A game in which two teams hit an inflated ball over a high net using their hands.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 排球
+
+            examples:
+              - text: Volleyball requires coordination and teamwork.
+
+  - headword: volt
+    topics:
+      - School Education
+    ipa: "vәult"
+    word_forms:
+      - form: volts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: volt.1
+            definition: A unit of potential equal to the potential difference between two points on a
+              conductor carrying a current of 1 ampere when the power dissipated between the two points
+              is 1 watt; equivalent to the potential difference across a resistance of 1 ohm when 1 ampere
+              of current flows through it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伏特
+
+            examples:
+              - text: The device requires one volt.
+
+  - headword: volume
+    topics:
+      - School Education
+    ipa: "'vɒljum"
+    word_forms:
+      - form: volumes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: volume.1
+            definition: The amount of 3-dimensional space occupied by an object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 册, 卷, 体积, 容量, 大量, 许多, 份量, 音量
+
+            examples:
+              - text: Please lower the volume.
+
+          - id: volume.2
+            definition: A publication that is one of a set of several similar publications.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 册, 卷, 体积, 容量, 大量, 许多, 份量, 音量
+
+            examples:
+              - text: She borrowed the second volume.
+
+          - id: volume.3
+            definition: A relative amount.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 册, 卷, 体积, 容量, 大量, 许多, 份量, 音量
+
+            examples:
+              - text: The volume of enquiries increased.
+
+          - id: volume.4
+            definition: The magnitude of sound (usually in a specified direction).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 册, 卷, 体积, 容量, 大量, 许多, 份量, 音量
+
+            examples:
+              - text: Keep the volume low.
+
+  - headword: volunteer
+    topics:
+      - Entertainment and Sports
+    ipa: ".vɒlәn'tiә"
+    word_forms:
+      - form: volunteers
+        kind: plural
+        part_of_speech: noun
+
+      - form: volunteered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: volunteered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: volunteering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: volunteers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: volunteer.1
+            definition: (military) a person who freely enlists for service.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 志愿者
+
+            examples:
+              - text: Each volunteer received training.
+
+          - id: volunteer.2
+            definition: A person who performs voluntary work.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 志愿者
+
+            examples:
+              - text: A volunteer helped at reception.
+
+      - part_of_speech: verb
+        senses:
+          - id: volunteer.3
+            definition: Tell voluntarily.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自愿
+
+            examples:
+              - text: Please volunteer any information that may help.
+
+          - id: volunteer.4
+            definition: Agree freely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自愿
+
+            examples:
+              - text: Several colleagues volunteer to stay late.
+
+  - headword: vote
+    topics:
+      - Countries and Government
+    ipa: "vәut"
+    word_forms:
+      - form: votes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vote.1
+            definition: A choice that is made by counting the number of people in favor of each alternative.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投票, 选举, 选票, 表决, 选举权, 得票数
+
+            examples:
+              - text: Please cast your vote.
+
+          - id: vote.2
+            definition: The opinion of a group as determined by voting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投票, 选举, 选票, 表决, 选举权, 得票数
+
+            examples:
+              - text: The vote favoured the proposal.
+
+          - id: vote.3
+            definition: A body of voters who have the same interests.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投票, 选举, 选票, 表决, 选举权, 得票数
+
+            examples:
+              - text: The rural vote influenced the result.
+
+          - id: vote.4
+            definition: The total number of voters who participated.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投票, 选举, 选票, 表决, 选举权, 得票数
+
+            examples:
+              - text: The final vote exceeded expectations.
+
+  - headword: voucher
+    topics:
+      - Society and Economy
+    ipa: "'vautʃә"
+    word_forms:
+      - form: vouchers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: voucher.1
+            definition: Someone who vouches for another or for the correctness of a statement.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证人, 保证人, 证明者, 凭证, 凭单
+
+            examples:
+              - text: Redeem your voucher.
+
+          - id: voucher.2
+            definition: A document that serves as evidence of some expenditure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证人, 保证人, 证明者, 凭证, 凭单
+
+            examples:
+              - text: Keep the voucher as evidence of payment.
+
+  - headword: vow
+    topics:
+      - Behaviour and Actions
+    ipa: "vau"
+    word_forms:
+      - form: vowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vows
+        kind: plural
+        part_of_speech: noun
+
+      - form: vowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vows
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vow.1
+            definition: A solemn pledge (to oneself or to another or to a deity) to do something or to
+              behave in a certain manner.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 誓约, 誓言, 许愿
+
+            examples:
+              - text: They exchanged a vow.
+
+      - part_of_speech: verb
+        senses:
+          - id: vow.2
+            definition: Make a vow; promise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 起誓, 发誓, 郑重宣言；立誓, 起誓要, 郑重地宣布
+
+            examples:
+              - text: They vow to protect the wetland.
+
+          - id: vow.3
+            definition: Dedicate to a deity by a vow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 起誓, 发誓, 郑重宣言；立誓, 起誓要, 郑重地宣布
+
+            examples:
+              - text: The family decided to vow the chapel to their patron saint.
+
+  - headword: vowel
+    topics:
+      - Language Evolution
+    ipa: "'vauәl"
+    word_forms:
+      - form: vowels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: vowel.1
+            definition: A speech sound made with the vocal tract open.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 元音
+
+            examples:
+              - text: A is a vowel.
+
+          - id: vowel.2
+            definition: A letter of the alphabet standing for a spoken vowel.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 元音
+
+            examples:
+              - text: The letter a represents a vowel here.
+
+  - headword: voyage
+    topics:
+      - Transport and Travel
+    ipa: "'vɒiidʒ"
+    word_forms:
+      - form: voyages
+        kind: plural
+        part_of_speech: noun
+
+      - form: voyaging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: voyaged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: voyages
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: voyaged
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: voyage.1
+            definition: A journey to some distant place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 航行, 航海, 航程, 旅行, 航空
+
+            examples:
+              - text: The voyage lasted weeks.
+
+      - part_of_speech: verb
+        senses:
+          - id: voyage.2
+            definition: Travel on water propelled by wind or by other means.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 航海, 航行；航行越过, 飞过
+
+            examples:
+              - text: They voyage along the coast each summer.
+
+  - headword: vulgar
+    topics:
+      - Physical and Mental Health
+    ipa: "'vʌlgә"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vulgar.1
+            definition: Lacking refinement or cultivation or taste.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 粗俗的, 庸俗的, 普通的, 通俗的, 方言的
+
+            examples:
+              - text: The joke was vulgar.
+
+          - id: vulgar.2
+            definition: Of or associated with the great masses of people.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 粗俗的, 庸俗的, 普通的, 通俗的, 方言的
+
+            examples:
+              - text: The historian examines the old distinction between courtly and vulgar tastes.
+
+          - id: vulgar.3
+            definition: Being or characteristic of or appropriate to everyday language.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 粗俗的, 庸俗的, 普通的, 通俗的, 方言的
+
+            examples:
+              - text: The poet deliberately chose vulgar rather than formal language.
+
+          - id: vulgar.4
+            definition: Conspicuously and tastelessly indecent.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 粗俗的, 庸俗的, 普通的, 通俗的, 方言的
+
+            examples:
+              - text: The display was criticised as vulgar.
+
+  - headword: vulnerable
+    topics:
+      - Animal Protection
+    ipa: "'vʌlnәrәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: vulnerable.1
+            definition: Susceptible to attack.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的
+
+            examples:
+              - text: Seedlings are vulnerable to frost.
+
+          - id: vulnerable.2
+            definition: Susceptible to criticism or persuasion or temptation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的
+
+            examples:
+              - text: The proposal is vulnerable to criticism.
+
+          - id: vulnerable.3
+            definition: Capable of being wounded or hurt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的
+
+            examples:
+              - text: The exposed seedlings are vulnerable.

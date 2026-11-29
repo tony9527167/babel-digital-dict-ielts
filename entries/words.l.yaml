@@ -1,0 +1,5315 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: lab
+    topics:
+      - School Education
+    ipa: "læb"
+    word_forms:
+      - form: labs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lab.1
+            definition: A workplace for the conduct of scientific research.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 实验室, 研究室
+
+            examples:
+              - text: The lab opens early.
+
+  - headword: label
+    topics:
+      - Objects and Materials
+    ipa: "'leibl"
+    word_forms:
+      - form: labels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: label.1
+            definition: A brief description given for purposes of identification.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标签, 称号, 商标, 标志
+
+            examples:
+              - text: Please read the label.
+
+          - id: label.2
+            definition: Trade name of a company that produces musical recordings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标签, 称号, 商标, 标志
+
+            examples:
+              - text: The label signed new artists.
+
+          - id: label.3
+            definition: A radioactive isotope that is used in a compound in order to trace the mechanism
+              of a chemical reaction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标签, 称号, 商标, 标志
+
+            examples:
+              - text: The isotope serves as a label.
+
+          - id: label.4
+            definition: An identifying or descriptive marker that is attached to an object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标签, 称号, 商标, 标志
+
+            examples:
+              - text: Attach a label securely.
+
+  - headword: labor
+    ref: labour
+
+  - headword: laboratory
+    topics:
+      - School Education
+    ipa: "'læbrәtәri"
+    word_forms:
+      - form: laboratories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: laboratory.1
+            definition: A workplace for the conduct of scientific research.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 实验室, 研究室, 化工厂
+
+            examples:
+              - text: The laboratory tested water.
+
+          - id: laboratory.2
+            definition: A region resembling a laboratory inasmuch as it offers opportunities for observation
+              and practice and experimentation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 实验室, 研究室, 化工厂
+
+            examples:
+              - text: The town became a laboratory for transport policy.
+
+  - headword: labour
+    topics:
+      - Society and Economy
+    ipa: "'leibә"
+    word_forms:
+      - form: labours
+        kind: plural
+        part_of_speech: noun
+
+      - form: labouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: laboured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laboured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: labours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: labors
+        kind: plural
+        part_of_speech: noun
+
+      - form: laboring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: labored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: labors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: labored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: labour.1
+            definition: A social class comprising those who do manual labor or work for wages.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 工作, 劳工, 分娩
+
+            examples:
+              - text: The job requires manual labour.
+
+          - id: labour.2
+            definition: Concluding state of pregnancy; from the onset of contractions to the birth of
+              a child.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 工作, 劳工, 分娩
+
+            examples:
+              - text: She went into labour overnight.
+
+          - id: labour.3
+            definition: A political party formed in Great Britain in 1900; characterized by the promotion
+              of labor's interests and formerly the socialization of key industries.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 工作, 劳工, 分娩
+
+            examples:
+              - text: The seminar examines Labour's history.
+
+          - id: labour.4
+            definition: Productive work (especially physical work done for wages).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 工作, 劳工, 分娩
+
+            examples:
+              - text: The task requires manual labour.
+
+      - part_of_speech: verb
+        senses:
+          - id: labour.5
+            definition: Work hard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 苦干；详细分析, 使厌烦
+
+            examples:
+              - text: We labour through the repairs.
+
+          - id: labour.6
+            definition: Strive and make an effort to reach a goal.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 苦干；详细分析, 使厌烦
+
+            examples:
+              - text: They labour towards a shared goal.
+
+          - id: labour.7
+            definition: Undergo the efforts of childbirth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动, 努力, 苦干；详细分析, 使厌烦
+
+            examples:
+              - text: She continued to labour under careful supervision.
+
+  - headword: lace
+    topics:
+      - Fashion Trends
+    ipa: "leis"
+    word_forms:
+      - form: laces
+        kind: plural
+        part_of_speech: noun
+
+      - form: laced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: laced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lacing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: laces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lace.1
+            definition: A cord that is drawn through eyelets or around hooks in order to draw together
+              two edges (as of a shoe or garment).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 饰带, 花边, 缎带, 鞋带
+
+            examples:
+              - text: Lace trimmed her collar.
+
+          - id: lace.2
+            definition: A delicate decorative fabric woven in an open web of symmetrical patterns.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 饰带, 花边, 缎带, 鞋带
+
+            examples:
+              - text: The collar uses fine lace.
+
+      - part_of_speech: verb
+        senses:
+          - id: lace.3
+            definition: Do lacework.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结带子, 饰以花边；系带子
+
+            examples:
+              - text: She learned to lace from her grandmother.
+
+          - id: lace.4
+            definition: Draw through eyes or holes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结带子, 饰以花边；系带子
+
+            examples:
+              - text: Please lace the cord through.
+
+  - headword: lack
+    topics:
+      - Society and Economy
+    ipa: "læk"
+    word_forms:
+      - form: lacking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lacked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lacks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lacked
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lack.1
+            definition: To not have enough of something that is needed.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 缺乏
+
+            examples:
+              - text: We lack sufficient evidence.
+
+      - part_of_speech: noun
+        senses:
+          - id: lack.2
+            definition: The state of needing something that is absent or unavailable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 缺乏, 无, 不足
+
+            examples:
+              - text: A lack of funding delayed us.
+
+  - headword: ladder
+    topics:
+      - Objects and Materials
+    ipa: "'lædә"
+    word_forms:
+      - form: ladders
+        kind: plural
+        part_of_speech: noun
+
+      - form: laddered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: laddered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laddering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ladders
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ladder.1
+            definition: Steps consisting of two parallel members connected by rungs; for climbing up or
+              down.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 梯, 梯状物, 发迹的途径
+
+            examples:
+              - text: Hold the ladder steady.
+
+          - id: ladder.2
+            definition: Ascending stages by which somebody or something can progress.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 梯, 梯状物, 发迹的途径
+
+            examples:
+              - text: Training opened a career ladder.
+
+      - part_of_speech: verb
+        senses:
+          - id: ladder.3
+            definition: Come unraveled or undone as if by snagging.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 袜子抽丝, 成名
+
+            examples:
+              - text: The stocking may ladder.
+
+  - headword: lag
+    topics:
+      - Entertainment and Sports
+    ipa: "læg"
+    word_forms:
+      - form: lagging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lags
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lagged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lagged
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lag.1
+            definition: Hang (back) or fall (behind) in movement, progress, development, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 落后, 蹒跚, 缓缓而行, 滞后；落后于, 押往监狱, 加上外套
+
+            examples:
+              - text: Sales lag behind expectations.
+
+          - id: lag.2
+            definition: Throw or pitch at a mark, as with coins.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 落后, 蹒跚, 缓缓而行, 滞后；落后于, 押往监狱, 加上外套
+
+            examples:
+              - text: Players lag their coins towards the mark.
+
+          - id: lag.3
+            definition: Cover with lagging to prevent heat loss.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 落后, 蹒跚, 缓缓而行, 滞后；落后于, 押往监狱, 加上外套
+
+            examples:
+              - text: Please lag the pipes.
+
+  - headword: lamb
+    topics:
+      - Animal Protection
+    ipa: "læm"
+    word_forms:
+      - form: lambs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lamb.1
+            definition: Young sheep.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小羊, 羔羊
+
+            examples:
+              - text: The lamb followed its mother.
+
+          - id: lamb.2
+            definition: English essayist (1775-1834).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小羊, 羔羊
+
+            examples:
+              - text: Lamb wrote familiar essays.
+
+          - id: lamb.3
+            definition: A person easily deceived or cheated (especially in financial matters).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小羊, 羔羊
+
+            examples:
+              - text: The fraudster saw investors as lambs.
+
+          - id: lamb.4
+            definition: A sweet innocent mild-mannered person (especially a child).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小羊, 羔羊
+
+            examples:
+              - text: The child is a gentle lamb.
+
+  - headword: lame
+    topics:
+      - Physical and Mental Health
+    ipa: "leim"
+    word_forms:
+      - form: lamest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: lamer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: lame.1
+            definition: Unable to walk normally because of injury or disability.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跛的；瘸的
+
+            examples:
+              - text: The horse became lame.
+
+      - part_of_speech: noun
+        senses:
+          - id: lame.2
+            definition: A fabric interwoven with threads of metal.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跛足的, 僵痛的, 不完全的, 金属薄板, 不知内情的人；变跛；使成残废, 使无用
+
+            examples:
+              - text: She wore gold lame.
+
+  - headword: lament
+    topics:
+      - Physical and Mental Health
+    ipa: "lә'ment"
+    word_forms:
+      - form: lamented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laments
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lamenting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lamented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: laments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lament.2
+            definition: Express grief verbally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 哀悼；悔恨, 悲叹
+
+            examples:
+              - text: Residents lament the closure.
+
+      - part_of_speech: noun
+        senses:
+          - id: lament.1
+            definition: A cry of sorrow and grief.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 悲叹, 悔恨, 恸哭, 挽歌, 悼词
+
+            examples:
+              - text: A lament rose from the crowd.
+
+  - headword: landfill
+    topics:
+      - Objects and Materials
+    ipa: "'lændfil"
+    word_forms:
+      - form: landfills
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: landfill.1
+            definition: A low area that has been filled in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾堆；垃圾填埋地
+
+            examples:
+              - text: The landfill reached capacity.
+
+  - headword: landing
+    topics:
+      - War and Conflict
+    ipa: "'lændiŋ"
+    word_forms:
+      - form: landings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: landing.1
+            definition: An intermediate platform in a staircase.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 登陆, 码头, 降落
+
+            examples:
+              - text: The landing was smooth.
+
+          - id: landing.2
+            definition: Structure providing a place where boats can land people or goods.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 登陆, 码头, 降落
+
+            examples:
+              - text: The boat approached the landing.
+
+          - id: landing.3
+            definition: The act of coming down to the earth (or other surface).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 登陆, 码头, 降落
+
+            examples:
+              - text: The landing caused little damage.
+
+          - id: landing.4
+            definition: The act of coming to land after a voyage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 登陆, 码头, 降落
+
+            examples:
+              - text: Their landing ended the voyage.
+
+  - headword: landlady
+    topics:
+      - Social Roles
+    ipa: "'lændleidi"
+    word_forms:
+      - form: landladies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: landlady.1
+            definition: A landlord who is a woman.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 女房东, 女地主
+
+            examples:
+              - text: Our landlady collects rent monthly.
+
+  - headword: landlord
+    topics:
+      - Social Roles
+    ipa: "'lændlɒ:d"
+    word_forms:
+      - form: landlords
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: landlord.1
+            definition: A landowner who leases to others.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 房东, 地主
+
+            examples:
+              - text: The landlord repaired the roof.
+
+  - headword: landmark
+    topics:
+      - Buildings and Places
+    ipa: "'lændmɑ:k"
+    word_forms:
+      - form: landmarks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: landmark.1
+            definition: The position of a prominent or well-known object in a particular landscape.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 陆标, 划时代的事, 地界标
+
+            examples:
+              - text: The tower is a landmark.
+
+          - id: landmark.2
+            definition: An event marking a unique or important historical change of course or one on which
+              important developments depend.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 陆标, 划时代的事, 地界标
+
+            examples:
+              - text: The judgment became a landmark.
+
+          - id: landmark.3
+            definition: A mark showing the boundary of a piece of land.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 陆标, 划时代的事, 地界标
+
+            examples:
+              - text: The surveyor checked the landmark.
+
+          - id: landmark.4
+            definition: An anatomical structure used as a point of origin in locating other anatomical
+              structures (as in surgery) or as point from which measurements can be taken.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 陆标, 划时代的事, 地界标
+
+            examples:
+              - text: The surgeon identified an anatomical landmark.
+
+  - headword: landscape
+    topics:
+      - Physical Geography
+    ipa: "'lændskeip"
+    word_forms:
+      - form: landscapes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: landscape.1
+            definition: An expanse of scenery that can be seen in a single view.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风景, 山水, 风景画
+
+            examples:
+              - text: The landscape changed dramatically.
+
+          - id: landscape.2
+            definition: Painting depicting an expanse of natural scenery.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风景, 山水, 风景画
+
+            examples:
+              - text: The gallery displayed a landscape.
+
+          - id: landscape.3
+            definition: A genre of art dealing with the depiction of natural scenery.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风景, 山水, 风景画
+
+            examples:
+              - text: She specialises in landscape.
+
+          - id: landscape.4
+            definition: An extensive mental viewpoint.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 风景, 山水, 风景画
+
+            examples:
+              - text: The discovery changed the intellectual landscape.
+
+  - headword: lane
+    topics:
+      - Transport and Travel
+    ipa: "lein"
+    word_forms:
+      - form: lanes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lane.1
+            definition: A narrow way or road.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小路, 巷, 弄, 单行道
+
+            examples:
+              - text: Stay in your lane.
+
+          - id: lane.2
+            definition: A well-defined track or path; for e.g. swimmers or lines of traffic.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小路, 巷, 弄, 单行道
+
+            examples:
+              - text: Remain in your swimming lane.
+
+  - headword: language
+    topics:
+      - Language Evolution
+    ipa: "'læŋgwidʒ"
+    word_forms:
+      - form: languages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: language.1
+            definition: A systematic means of communicating by the use of sounds or conventional symbols.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 语言, 文字, 措辞
+
+            examples:
+              - text: Language connects people.
+
+          - id: language.2
+            definition: The mental faculty or power of vocal communication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 语言, 文字, 措辞
+
+            examples:
+              - text: Language develops through interaction.
+
+  - headword: lantern
+    topics:
+      - Objects and Materials
+    ipa: "'læntәn"
+    word_forms:
+      - form: lanterns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lantern.1
+            definition: Light in a transparent protective case.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 灯笼, 提灯, 航标灯
+
+            examples:
+              - text: The lantern provided light.
+
+  - headword: lap
+    topics:
+      - Physical and Mental Health
+    ipa: "læp"
+    word_forms:
+      - form: laps
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lap.1
+            definition: The upper side of the thighs of a seated person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 膝盖, 舔, 一圈, 下摆, 衣兜, 山坳
+
+            examples:
+              - text: The cat sat on her lap.
+
+          - id: lap.2
+            definition: An area of control or responsibility.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 膝盖, 舔, 一圈, 下摆, 衣兜, 山坳
+
+            examples:
+              - text: The problem fell into her lap.
+
+          - id: lap.3
+            definition: The part of a piece of clothing that covers the thighs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 膝盖, 舔, 一圈, 下摆, 衣兜, 山坳
+
+            examples:
+              - text: Crumbs covered his lap.
+
+          - id: lap.4
+            definition: A flap that lies over another part.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 膝盖, 舔, 一圈, 下摆, 衣兜, 山坳
+
+            examples:
+              - text: The lap conceals the seam.
+
+  - headword: laptop
+    topics:
+      - Scientific and Technological Inventions
+    word_forms:
+      - form: laptops
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: laptop.1
+            definition: A portable computer small enough to use in your lap.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: '[计] 膝上型的'
+
+            examples:
+              - text: My laptop needs charging.
+
+  - headword: Latin
+    topics:
+      - Countries and Government
+    ipa: "'lætin"
+    word_forms:
+      - form: latins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: Latin.1
+            definition: Any dialect of the language of ancient Rome.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拉丁人, 拉丁语
+
+            examples:
+              - text: She studies Latin.
+
+          - id: Latin.2
+            definition: An inhabitant of ancient Latium.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拉丁人, 拉丁语
+
+            examples:
+              - text: The inscription records a Latin's name.
+
+          - id: Latin.3
+            definition: A person who is a member of those peoples whose languages derived from Latin.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 拉丁人, 拉丁语
+
+            examples:
+              - text: The article discusses a Latin community.
+
+  - headword: latitude
+    topics:
+      - Physical Geography
+    ipa: "'lætitju:d"
+    word_forms:
+      - form: latitudes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: latitude.1
+            definition: The angular distance between an imaginary line around a heavenly body parallel
+              to its equator and the equator itself.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 纬度, 范围
+
+            examples:
+              - text: The map shows latitude.
+
+          - id: latitude.2
+            definition: Freedom from normal restraints in conduct.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 纬度, 范围
+
+            examples:
+              - text: The role allows considerable latitude.
+
+          - id: latitude.3
+            definition: An imaginary line around the Earth parallel to the equator.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 纬度, 范围
+
+            examples:
+              - text: The chart marks each latitude.
+
+          - id: latitude.4
+            definition: Scope for freedom of e.g. action or thought; freedom from restriction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 纬度, 范围
+
+            examples:
+              - text: Teachers need latitude in planning.
+
+  - headword: laughter
+    topics:
+      - Physical and Mental Health
+    ipa: "'lɑ:ftә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: laughter.1
+            definition: The activity of laughing; the manifestation of joy or mirth or scorn.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 笑, 笑声
+
+            examples:
+              - text: Laughter filled the room.
+
+  - headword: launch
+    topics:
+      - Behaviour and Actions
+    ipa: "lɒ:ntʃ"
+    word_forms:
+      - form: launched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: launched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: launching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: launches
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: launches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: launch.1
+            definition: A motorboat with an open deck or a half deck.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 下水, 汽艇, 发射
+
+            examples:
+              - text: The launch was successful.
+
+      - part_of_speech: verb
+        senses:
+          - id: launch.2
+            definition: Propel with force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使下水, 发射, 发动；起飞, 下水, 投入, 开始
+
+            examples:
+              - text: The device will launch the ball.
+
+          - id: launch.3
+            definition: Launch for the first time; launch on a maiden voyage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使下水, 发射, 发动；起飞, 下水, 投入, 开始
+
+            examples:
+              - text: They launch the vessel tomorrow.
+
+          - id: launch.4
+            definition: Get going; give impetus to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使下水, 发射, 发动；起飞, 下水, 投入, 开始
+
+            examples:
+              - text: The grant will launch the project.
+
+  - headword: laundry
+    topics:
+      - Fashion Trends
+    ipa: "'lɒ:ndri"
+    word_forms:
+      - form: laundries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: laundry.1
+            definition: Garments or white goods that can be cleaned by laundering.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗衣店, 洗好的衣服, 洗涤
+
+            examples:
+              - text: The laundry needs drying.
+
+          - id: laundry.2
+            definition: Workplace where clothes are washed and ironed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗衣店, 洗好的衣服, 洗涤
+
+            examples:
+              - text: The laundry opens early.
+
+  - headword: lavatory
+    topics:
+      - Buildings and Places
+    ipa: "'lævәtәri"
+    word_forms:
+      - form: lavatories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lavatory.1
+            definition: A room or building equipped with one or more toilets.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗脸盆, 厕所
+
+            examples:
+              - text: The lavatory is downstairs.
+
+          - id: lavatory.2
+            definition: A bathroom sink that is permanently installed and connected to a water supply
+              and drainpipe; where you can wash your hands and face.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗脸盆, 厕所
+
+            examples:
+              - text: The lavatory basin needs cleaning.
+
+          - id: lavatory.3
+            definition: A toilet that is cleaned of waste by the flow of water through it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗脸盆, 厕所
+
+            examples:
+              - text: The lavatory flushes automatically.
+
+  - headword: law
+    topics:
+      - Laws and Regulations
+    ipa: "lɒ:"
+    word_forms:
+      - form: laws
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: law.1
+            definition: The collection of rules imposed by authority.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律, 法则, 定律, 法律的制约, 法学, 司法界, 诉讼
+
+            examples:
+              - text: Everyone must obey the law.
+
+          - id: law.2
+            definition: Legal document setting forth rules governing a particular kind of activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律, 法则, 定律, 法律的制约, 法学, 司法界, 诉讼
+
+            examples:
+              - text: The law sets clear limits.
+
+          - id: law.3
+            definition: A rule or body of rules of conduct inherent in human nature and essential to or
+              binding upon human society.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律, 法则, 定律, 法律的制约, 法学, 司法界, 诉讼
+
+            examples:
+              - text: The essay explores natural law.
+
+          - id: law.4
+            definition: A generalization that describes recurring facts or events in nature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律, 法则, 定律, 法律的制约, 法学, 司法界, 诉讼
+
+            examples:
+              - text: The law explains the observed motion.
+
+  - headword: lawn
+    topics:
+      - Plant Studies
+    ipa: "lɒ:n"
+    word_forms:
+      - form: lawns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lawn.1
+            definition: A field of cultivated and mowed grass.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 草地, 草坪, 上等细麻布
+
+            examples:
+              - text: Please mow the lawn.
+
+  - headword: lay
+    topics:
+      - Animal Protection
+    ipa: "lei"
+    word_forms:
+      - form: laid
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: laid
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lays
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lay.1
+            definition: Put in a horizontal position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放置, 产, 铺设, 布置, 提出, 平息；下蛋, 打赌
+
+            examples:
+              - text: Please lay the table.
+
+          - id: lay.2
+            definition: Prepare or position for action or operation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放置, 产, 铺设, 布置, 提出, 平息；下蛋, 打赌
+
+            examples:
+              - text: Please lay the equipment ready.
+
+          - id: lay.3
+            definition: Lay eggs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放置, 产, 铺设, 布置, 提出, 平息；下蛋, 打赌
+
+            examples:
+              - text: Hens lay eggs.
+
+          - id: lay.4
+            definition: Impose as a duty, burden, or punishment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放置, 产, 铺设, 布置, 提出, 平息；下蛋, 打赌
+
+            examples:
+              - text: They lay responsibility on managers.
+
+  - headword: lay-off
+    topics:
+      - Society and Economy
+    word_forms:
+      - form: lay-offs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lay-off.1
+            definition: The ending or temporary suspension of employment by an employer.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 裁员；暂时解雇
+
+            examples:
+              - text: The lay-off affected twenty workers.
+
+  - headword: layer
+    topics:
+      - Buildings and Places
+    ipa: "'leiә"
+    word_forms:
+      - form: layers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: layer.1
+            definition: Single thickness of usually some homogeneous substance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 层, 产卵鸡, 放置者
+
+            examples:
+              - text: A layer of ice formed.
+
+          - id: layer.2
+            definition: A relatively thin sheetlike expanse or region lying over or under another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 层, 产卵鸡, 放置者
+
+            examples:
+              - text: The layer beneath contains clay.
+
+          - id: layer.3
+            definition: A hen that lays eggs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 层, 产卵鸡, 放置者
+
+            examples:
+              - text: The hen is a reliable layer.
+
+          - id: layer.4
+            definition: Thin structure composed of a single thickness of cells.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 层, 产卵鸡, 放置者
+
+            examples:
+              - text: The tissue has one layer.
+
+  - headword: layout
+    topics:
+      - Buildings and Places
+    ipa: "'leiaut"
+    word_forms:
+      - form: layouts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: layout.1
+            definition: A plan or design of something that is laid out.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 布局, 陈列, 规划图, 页面布局, 版面编排
+
+            examples:
+              - text: The layout confused visitors.
+
+          - id: layout.2
+            definition: The act of laying out (as by making plans for something).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 布局, 陈列, 规划图, 页面布局, 版面编排
+
+            examples:
+              - text: The layout of the display took hours.
+
+  - headword: lead
+    topics:
+      - Objects and Materials
+    ipa: "li:d. led"
+    word_forms:
+      - form: leads
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lead.2
+            definition: A soft heavy toxic malleable metallic element; bluish white when freshly cut but
+              tarnishes readily to dull grey.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+
+            examples:
+              - text: The pipes contain lead.
+
+          - id: lead.1
+            definition: An advantage held by a competitor in a race.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+
+            examples:
+              - text: She maintained the lead.
+
+          - id: lead.3
+            definition: Evidence pointing to a possible solution.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+
+            examples:
+              - text: Investigators followed another lead.
+
+          - id: lead.4
+            definition: A position of leadership (especially in the phrase `take the lead').
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线
+
+            examples:
+              - text: He took the lead.
+
+  - headword: leaflet
+    topics:
+      - Entertainment and Sports
+    ipa: "'li:flit"
+    word_forms:
+      - form: leaflets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: leaflet.1
+            definition: Part of a compound leaf.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小叶, 传单
+
+            examples:
+              - text: Please read this leaflet.
+
+  - headword: league
+    topics:
+      - Countries and Government
+    ipa: "li:g"
+    word_forms:
+      - form: leagues
+        kind: plural
+        part_of_speech: noun
+
+      - form: leaguing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leagued
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leagues
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leagued
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: league.1
+            definition: An association of sports teams that organizes matches for its members.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同盟, 联盟, 盟约
+
+            examples:
+              - text: Our team joined the league.
+
+          - id: league.2
+            definition: An association of states or organizations or individuals for common action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同盟, 联盟, 盟约
+
+            examples:
+              - text: The groups formed a league.
+
+          - id: league.3
+            definition: An obsolete unit of distance of variable length (usually 3 miles).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同盟, 联盟, 盟约
+
+            examples:
+              - text: The old map measures distance in leagues.
+
+      - part_of_speech: verb
+        senses:
+          - id: league.4
+            definition: Unite to form a league.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 组联盟, (使)加盟
+
+            examples:
+              - text: The communities league together for protection.
+
+  - headword: leak
+    topics:
+      - Behaviour and Actions
+    ipa: "li:k"
+    word_forms:
+      - form: leaks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: leak.1
+            definition: An accidental hole that allows something (fluid or light etc.) to enter or escape.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漏洞, 漏处, 漏出, 泄漏
+
+            examples:
+              - text: The leak damaged walls.
+
+          - id: leak.2
+            definition: Soft watery rot in fruits and vegetables caused by fungi.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漏洞, 漏处, 漏出, 泄漏
+
+            examples:
+              - text: The fruit showed signs of leak.
+
+          - id: leak.3
+            definition: A euphemism for urination.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漏洞, 漏处, 漏出, 泄漏
+
+            examples:
+              - text: He stopped for a leak.
+
+          - id: leak.4
+            definition: Unauthorized (especially deliberate) disclosure of confidential information.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漏洞, 漏处, 漏出, 泄漏
+
+            examples:
+              - text: The leak revealed confidential plans.
+
+  - headword: lean
+    topics:
+      - Behaviour and Actions
+    ipa: "li:n"
+    word_forms:
+      - form: leaned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leaning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leans
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leaner
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: leaned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lean.1
+            definition: To incline or bend from a vertical position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 倚靠, 倾斜, 依赖；使倾斜
+
+            examples:
+              - text: Please lean against the wall.
+
+          - id: lean.2
+            definition: Cause to lean or incline.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 倚靠, 倾斜, 依赖；使倾斜
+
+            examples:
+              - text: Please lean the ladder carefully.
+
+          - id: lean.3
+            definition: Rely on for support.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 倚靠, 倾斜, 依赖；使倾斜
+
+            examples:
+              - text: She can lean on friends.
+
+      - part_of_speech: adjective
+        senses:
+          - id: lean.4
+            definition: Lacking in mineral content or combustible material.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 瘦的, 贫乏的, 歉收的
+
+            examples:
+              - text: The ore is lean.
+
+  - headword: leap
+    topics:
+      - Entertainment and Sports
+    ipa: "li:p"
+    word_forms:
+      - form: leapt
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leaping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leaps
+        kind: plural
+        part_of_speech: noun
+
+      - form: leaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leapt
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: leap.1
+            definition: A light, self-propelled movement upwards or forwards.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 剧增, 急变, 被越过之物
+
+            examples:
+              - text: The horse made a leap.
+
+          - id: leap.2
+            definition: An abrupt transition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 剧增, 急变, 被越过之物
+
+            examples:
+              - text: The change required an imaginative leap.
+
+          - id: leap.3
+            definition: The distance leaped (or to be leaped).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 剧增, 急变, 被越过之物
+
+            examples:
+              - text: Measure the leap precisely.
+
+      - part_of_speech: verb
+        senses:
+          - id: leap.4
+            definition: Pass abruptly from one state or topic to another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 突然经过；跃过, 使跃过
+
+            examples:
+              - text: Do not leap between unrelated topics.
+
+  - headword: learn
+    topics:
+      - School Education
+    ipa: "lә:n"
+    word_forms:
+      - form: learned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: learning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: learned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: learns
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: learn.1
+            definition: Gain knowledge or skills.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 学习；认识到；得知
+
+            examples:
+              - text: We learn through practice.
+
+          - id: learn.2
+            definition: Get to know or become aware of, usually accidentally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 学习；认识到；得知
+
+            examples:
+              - text: We learn of the decision tomorrow.
+
+          - id: learn.3
+            definition: Be a student of a certain subject.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 学习；认识到；得知
+
+            examples:
+              - text: She will learn chemistry.
+
+  - headword: lease
+    topics:
+      - Society and Economy
+    ipa: "li:s"
+    word_forms:
+      - form: leases
+        kind: plural
+        part_of_speech: noun
+
+      - form: leased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: leasing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leased
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leases
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lease.1
+            definition: Property that is leased or rented out or let.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 租约, 租期, 租
+
+            examples:
+              - text: The lease expires soon.
+
+          - id: lease.2
+            definition: A contract granting use or occupation of property during a specified time for
+              a specified payment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 租约, 租期, 租
+
+            examples:
+              - text: Read the lease carefully.
+
+          - id: lease.3
+            definition: The period of time during which a contract conveying property to a person is in
+              effect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 租约, 租期, 租
+
+            examples:
+              - text: The lease lasts two years.
+
+      - part_of_speech: verb
+        senses:
+          - id: lease.4
+            definition: Grant use or occupation of under a term of contract.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 出租, 租出, 租得
+
+            examples:
+              - text: They lease the premises locally.
+
+  - headword: leather
+    topics:
+      - Objects and Materials
+    ipa: "'leðә"
+    word_forms:
+      - form: leathers
+        kind: plural
+        part_of_speech: noun
+
+      - form: leathering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leathered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leathers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leathered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: leather.1
+            definition: An animal skin made smooth and flexible by removing the hair and then tanning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 皮革, 皮制品, 马镫的皮带
+
+            examples:
+              - text: The bag is leather.
+
+      - part_of_speech: verb
+        senses:
+          - id: leather.2
+            definition: Whip with a leather strap.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 覆以皮革, 鞭苔, 抽打
+
+            examples:
+              - text: The memoir condemns the guard's attempt to leather the prisoner.
+
+  - headword: lecturer
+    topics:
+      - School Education
+    ipa: "'lektʃәrә"
+    word_forms:
+      - form: lecturers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lecturer.1
+            definition: Someone who lectures professionally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 演讲者, 讲师
+
+            examples:
+              - text: The lecturer answered questions.
+
+  - headword: legacy
+    topics:
+      - Society and Economy
+    ipa: "'legәsi"
+    word_forms:
+      - form: legacies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: legacy.1
+            definition: (law) a gift of personal property by will.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 祖先传下来之物, 遗赠物
+
+            examples:
+              - text: Her legacy inspired generations.
+
+  - headword: legal
+    topics:
+      - Laws and Regulations
+    ipa: "'li:gәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: legal.1
+            definition: Established by or founded upon law or official or accepted rules.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律的, 法定的, 合法的
+
+            examples:
+              - text: We sought legal advice.
+
+          - id: legal.2
+            definition: Of or relating to jurisprudence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律的, 法定的, 合法的
+
+            examples:
+              - text: She studies legal theory.
+
+          - id: legal.3
+            definition: Having legal efficacy or force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律的, 法定的, 合法的
+
+            examples:
+              - text: The agreement has legal force.
+
+          - id: legal.4
+            definition: Relating to or characteristic of the profession of law.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法律的, 法定的, 合法的
+
+            examples:
+              - text: He entered legal practice.
+
+  - headword: legislate
+    topics:
+      - Laws and Regulations
+    ipa: "'ledʒisleit"
+    word_forms:
+      - form: legislating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: legislated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: legislated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: legislates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: legislate.1
+            definition: Make laws, bills, etc. or bring into effect by legislation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 制定法律；用立法规定
+
+            examples:
+              - text: Parliament can legislate on this.
+
+  - headword: lemon
+    topics:
+      - Diet and Health
+    ipa: "'lemәn"
+    word_forms:
+      - form: lemons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lemon.1
+            definition: Yellow oval fruit with juicy acidic flesh.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柠檬, 柠檬树, 柠檬色
+
+            examples:
+              - text: Slice the lemon.
+
+          - id: lemon.2
+            definition: A small evergreen tree that originated in Asia but is widely cultivated for its
+              fruit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柠檬, 柠檬树, 柠檬色
+
+            examples:
+              - text: The lemon grows in a pot.
+
+          - id: lemon.3
+            definition: A distinctive tart flavor characteristic of lemons.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柠檬, 柠檬树, 柠檬色
+
+            examples:
+              - text: The sauce has a lemon flavour.
+
+          - id: lemon.4
+            definition: An artifact (especially an automobile) that is defective or unsatisfactory.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柠檬, 柠檬树, 柠檬色
+
+            examples:
+              - text: The car proved a lemon.
+
+  - headword: length
+    topics:
+      - School Education
+    ipa: "leŋθ"
+    word_forms:
+      - form: lengths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: length.1
+            definition: The linear extent in space from one end to the other; the longest dimension of
+              something that is fixed in place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 长度, 长, 期间, 一段
+
+            examples:
+              - text: Measure the length.
+
+          - id: length.2
+            definition: The property of being the extent of something from beginning to end.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 长度, 长, 期间, 一段
+
+            examples:
+              - text: Its length makes transport difficult.
+
+          - id: length.3
+            definition: A section of something that is long and narrow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 长度, 长, 期间, 一段
+
+            examples:
+              - text: Cut a length of rope.
+
+  - headword: lens
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "lenz"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lens.1
+            definition: A transparent optical device used to converge or diverge transmitted light and
+              to form images.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 透镜, 镜头, 镜片, 晶状体
+
+            examples:
+              - text: Clean the camera lens.
+
+          - id: lens.2
+            definition: 'Genus of small erect or climbing herbs with pinnate leaves and small inconspicuous
+              white flowers and small flattened pods: lentils.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 透镜, 镜头, 镜片, 晶状体
+
+            examples:
+              - text: Lens includes cultivated lentils.
+
+          - id: lens.3
+            definition: (metaphor) a channel through which something can be seen or understood.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 透镜, 镜头, 镜片, 晶状体
+
+            examples:
+              - text: History provides another lens.
+
+          - id: lens.4
+            definition: Biconvex transparent body situated behind the iris in the eye; its role (along
+              with the cornea) is to focuses light on the retina.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 透镜, 镜头, 镜片, 晶状体
+
+            examples:
+              - text: The lens focuses light.
+
+  - headword: lesson
+    topics:
+      - School Education
+    ipa: "'lesn"
+    word_forms:
+      - form: lessons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lesson.1
+            definition: A unit of instruction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 课, 课业, 教训
+
+            examples:
+              - text: The lesson starts soon.
+
+          - id: lesson.2
+            definition: A task assigned for individual study.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 课, 课业, 教训
+
+            examples:
+              - text: Complete the lesson independently.
+
+  - headword: lethal
+    topics:
+      - Physical and Mental Health
+    ipa: "'li:θәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: lethal.1
+            definition: Of an instrument of certain death.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 致命的
+
+            examples:
+              - text: The poison is lethal.
+
+  - headword: lever
+    topics:
+      - Buildings and Places
+    ipa: "'levә"
+    word_forms:
+      - form: levers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lever.1
+            definition: A rigid bar pivoted about a fulcrum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杠杆, 似杠杆之工具
+
+            examples:
+              - text: Pull the lever gently.
+
+          - id: lever.2
+            definition: A simple machine that gives a mechanical advantage when given a fulcrum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杠杆, 似杠杆之工具
+
+            examples:
+              - text: The beam acts as a lever.
+
+          - id: lever.3
+            definition: A flat metal tumbler in a lever lock.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杠杆, 似杠杆之工具
+
+            examples:
+              - text: The lock's lever was damaged.
+
+  - headword: levy
+    topics:
+      - Society and Economy
+    ipa: "'levi"
+    word_forms:
+      - form: levied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: levies
+        kind: plural
+        part_of_speech: noun
+
+      - form: levying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: levied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: levies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: levy.1
+            definition: A charge imposed and collected.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 税款, 所征的人数, 征收
+
+            examples:
+              - text: The levy funds road repairs.
+
+          - id: levy.2
+            definition: The act of drafting into military service.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 税款, 所征的人数, 征收
+
+            examples:
+              - text: The archive records a military levy.
+
+      - part_of_speech: verb
+        senses:
+          - id: levy.3
+            definition: Impose and collect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 征税, 课税；征收, 强求, 召集
+
+            examples:
+              - text: The authority may levy a fee.
+
+  - headword: liable
+    topics:
+      - Physical and Mental Health
+    ipa: "'laiәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: liable.1
+            definition: Subject to legal action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有义务的, 应负责的, 有...倾向的
+
+            examples:
+              - text: The company is liable for damages.
+
+          - id: liable.2
+            definition: (often followed by `to') likely to be affected with.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有义务的, 应负责的, 有...倾向的
+
+            examples:
+              - text: The material is liable to crack.
+
+          - id: liable.3
+            definition: Held legally responsible.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有义务的, 应负责的, 有...倾向的
+
+            examples:
+              - text: The company remains liable.
+
+  - headword: liar
+    topics:
+      - Laws and Regulations
+    ipa: "'laiә"
+    word_forms:
+      - form: liars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: liar.1
+            definition: A person who has lied or who lies repeatedly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 说谎者
+
+            examples:
+              - text: Nobody trusted the liar.
+
+  - headword: liberal
+    topics:
+      - Physical and Mental Health
+    ipa: "'libәrәl"
+    word_forms:
+      - form: liberals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: liberal.3
+            definition: Having political or social views favoring reform and progress.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 慷慨的, 不拘泥的, 宽大的, 自由主义的
+
+            examples:
+              - text: They favour liberal policies.
+
+          - id: liberal.4
+            definition: Tolerant of change; not bound by authoritarianism, orthodoxy, or tradition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 慷慨的, 不拘泥的, 宽大的, 自由主义的
+
+            examples:
+              - text: Their outlook is liberal.
+
+      - part_of_speech: noun
+        senses:
+          - id: liberal.1
+            definition: A person who favors a political philosophy of progress and reform and the protection
+              of civil liberties.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自由主义者
+
+            examples:
+              - text: She considers herself a liberal.
+
+          - id: liberal.2
+            definition: A person who favors an economic theory of laissez-faire and self-regulating markets.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自由主义者
+
+            examples:
+              - text: The essay contrasts the economic liberal with the protectionist.
+
+  - headword: liberty
+    topics:
+      - Countries and Government
+    ipa: "'libәli"
+    word_forms:
+      - form: liberties
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: liberty.1
+            definition: Freedom of choice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自由, 特权, 许可, 冒失
+
+            examples:
+              - text: Prisoners demanded liberty.
+
+          - id: liberty.2
+            definition: Personal freedom from servitude or confinement or oppression.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自由, 特权, 许可, 冒失
+
+            examples:
+              - text: Liberty mattered greatly to them.
+
+  - headword: library
+    topics:
+      - School Education
+    ipa: "'laibrәri"
+    word_forms:
+      - form: libraries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: library.1
+            definition: A room where books are kept.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 图书馆, 藏书, 库
+
+            examples:
+              - text: The library lends books.
+
+          - id: library.2
+            definition: A collection of literary documents or records kept for reference or borrowing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 图书馆, 藏书, 库
+
+            examples:
+              - text: The library contains rare manuscripts.
+
+          - id: library.3
+            definition: A depository built to contain books and other materials for reading and study.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 图书馆, 藏书, 库
+
+            examples:
+              - text: The library reopened today.
+
+          - id: library.4
+            definition: (computing) a collection of standard programs and subroutines that are stored
+              and available for immediate use.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 图书馆, 藏书, 库
+
+            examples:
+              - text: Import the graphics library.
+
+  - headword: licence
+    topics:
+      - School Education
+    ipa: "'laisns"
+    word_forms:
+      - form: licences
+        kind: plural
+        part_of_speech: noun
+
+      - form: licenses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: licence.1
+            definition: Excessive freedom; lack of due restraint.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 执照, 许可证, 特许
+
+            examples:
+              - text: Renew your driving licence.
+
+          - id: licence.2
+            definition: Freedom to deviate deliberately from normally applicable rules or practices (especially
+              in behavior or speech).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 执照, 许可证, 特许
+
+            examples:
+              - text: The poet takes artistic licence.
+
+          - id: licence.3
+            definition: A legal document giving official permission to do something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 执照, 许可证, 特许
+
+            examples:
+              - text: Keep your driving licence current.
+
+          - id: licence.4
+            definition: The act of giving a formal (usually written) authorization.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 执照, 许可证, 特许
+
+            examples:
+              - text: The licence was formally granted.
+
+  - headword: license
+    topics:
+      - School Education
+    ipa: "'laisns"
+    word_forms:
+      - form: licensed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: licensed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: licensing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: licenses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: license.5
+            definition: Authorize officially.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 许可, 特许, 认可
+
+            examples:
+              - text: The regulator will license the service.
+
+  - headword: lick
+    topics:
+      - Diet and Health
+    ipa: "lik"
+    word_forms:
+      - form: licked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: licking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: licks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: licked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: licks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lick.2
+            definition: Pass the tongue over.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 舔, 卷过, 鞭打；轻轻拍打
+
+            examples:
+              - text: Dogs lick their paws.
+
+      - part_of_speech: noun
+        senses:
+          - id: lick.1
+            definition: Touching with the tongue.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 舔, 少许, 打
+
+            examples:
+              - text: The dog gave a lick.
+
+  - headword: lid
+    topics:
+      - Diet and Health
+    ipa: "lid"
+    word_forms:
+      - form: lids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lid.1
+            definition: A movable top or cover (hinged or separate) for closing the opening at the top
+              of a box, chest, jar, pan, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 盖子, 限制, 眼睑
+
+            examples:
+              - text: Close the lid.
+
+  - headword: lifestyle
+    topics:
+      - Physical and Mental Health
+    ipa: "'laifstail"
+    word_forms:
+      - form: lifestyles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lifestyle.1
+            definition: A manner of living that reflects the person's values and attitudes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生活方式
+
+            examples:
+              - text: Exercise supports a healthy lifestyle.
+
+  - headword: lift
+    topics:
+      - Objects and Materials
+    ipa: "lift"
+    word_forms:
+      - form: lifts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lift.1
+            definition: The act of giving temporary assistance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举起, 帮助, 昂扬, 电梯
+
+            examples:
+              - text: The lift stopped upstairs.
+
+          - id: lift.2
+            definition: A wave that lifts the surface of the water or ground.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举起, 帮助, 昂扬, 电梯
+
+            examples:
+              - text: A lift passed beneath the boat.
+
+          - id: lift.3
+            definition: A device worn in a shoe or boot to make the wearer look taller or to correct a
+              shortened leg.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举起, 帮助, 昂扬, 电梯
+
+            examples:
+              - text: The shoe contains a corrective lift.
+
+          - id: lift.4
+            definition: One of the layers forming the heel of a shoe or boot.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举起, 帮助, 昂扬, 电梯
+
+            examples:
+              - text: The cobbler replaced a heel lift.
+
+  - headword: lightning
+    topics:
+      - Physical Geography
+    ipa: "'laitniŋ"
+    word_forms:
+      - form: lightnings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lightning.1
+            definition: Abrupt electric discharge from cloud to cloud or from cloud to earth accompanied
+              by the emission of light.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闪电
+
+            examples:
+              - text: Lightning struck the tree.
+
+          - id: lightning.2
+            definition: The flash of light that accompanies an electric discharge in the atmosphere (or
+              something resembling such a flash); can scintillate for a second or more.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闪电
+
+            examples:
+              - text: A flash of lightning appeared.
+
+  - headword: limb
+    topics:
+      - Physical and Mental Health
+    ipa: "lim"
+    word_forms:
+      - form: limbs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: limb.1
+            definition: 'One of the jointed appendages of an animal used for locomotion or grasping: arm;
+              leg; wing; flipper.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四肢, 枝干, 翼, 边缘
+
+            examples:
+              - text: The injured limb healed.
+
+          - id: limb.2
+            definition: Any of the main branches arising from the trunk or a bough of a tree.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四肢, 枝干, 翼, 边缘
+
+            examples:
+              - text: A limb broke in the wind.
+
+          - id: limb.3
+            definition: (astronomy) the circumferential edge of the apparent disc of the sun or the moon
+              or a planet.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四肢, 枝干, 翼, 边缘
+
+            examples:
+              - text: Observe the moon's bright limb.
+
+          - id: limb.4
+            definition: Either of the two halves of a bow from handle to tip.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四肢, 枝干, 翼, 边缘
+
+            examples:
+              - text: The bow's lower limb cracked.
+
+  - headword: lime
+    topics:
+      - Objects and Materials
+    ipa: "laim"
+    word_forms:
+      - form: limes
+        kind: plural
+        part_of_speech: noun
+
+      - form: liming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: limed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: limed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: limes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lime.1
+            definition: Any of various related trees bearing limes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 石灰, 粘鸟胶, 酸橙
+
+            examples:
+              - text: Add lime to the drink.
+
+          - id: lime.2
+            definition: The green acidic fruit of any of various lime trees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 石灰, 粘鸟胶, 酸橙
+
+            examples:
+              - text: Slice the lime thinly.
+
+      - part_of_speech: verb
+        senses:
+          - id: lime.3
+            definition: Cover with lime so as to induce growth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 以石灰处理, 粘鸟胶于, 撒石灰
+
+            examples:
+              - text: Farmers lime the acidic soil.
+
+  - headword: limit
+    topics:
+      - War and Conflict
+    ipa: "'limit"
+    word_forms:
+      - form: limits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: limit.1
+            definition: The greatest possible degree of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 界限, 边界, 限度, 极限, 限制
+
+            examples:
+              - text: Observe the speed limit.
+
+          - id: limit.2
+            definition: As far as something can go.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 界限, 边界, 限度, 极限, 限制
+
+            examples:
+              - text: That reaches the practical limit.
+
+          - id: limit.3
+            definition: The boundary of a specific area.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 界限, 边界, 限度, 极限, 限制
+
+            examples:
+              - text: Stay within the town limit.
+
+          - id: limit.4
+            definition: The mathematical value toward which a function goes as the independent variable
+              approaches infinity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 界限, 边界, 限度, 极限, 限制
+
+            examples:
+              - text: Calculate the function's limit.
+
+  - headword: linen
+    topics:
+      - Objects and Materials
+    ipa: "'linin"
+    word_forms:
+      - form: linens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: linen.1
+            definition: A fabric woven with fibers from the flax plant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亚麻布, 亚麻线, 亚麻制品
+
+            examples:
+              - text: The sheets are linen.
+
+          - id: linen.2
+            definition: A high-quality paper made of linen fibers or with a linen finish.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亚麻布, 亚麻线, 亚麻制品
+
+            examples:
+              - text: The invitation uses linen paper.
+
+          - id: linen.3
+            definition: White goods or clothing made with linen cloth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亚麻布, 亚麻线, 亚麻制品
+
+            examples:
+              - text: Fresh linen filled the cupboard.
+
+  - headword: liner
+    topics:
+      - Transport and Travel
+    ipa: "'lainә"
+    word_forms:
+      - form: liners
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: liner.1
+            definition: (baseball) a hit that flies straight out from the batter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 班机, 划线者, 定期船, 衬里
+
+            examples:
+              - text: The ocean liner docked.
+
+          - id: liner.2
+            definition: A piece of cloth that is used as the inside surface of a garment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 班机, 划线者, 定期船, 衬里
+
+            examples:
+              - text: The coat's liner is removable.
+
+          - id: liner.3
+            definition: A large commercial ship (especially one that carries passengers on a regular schedule).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 班机, 划线者, 定期船, 衬里
+
+            examples:
+              - text: The liner departed on schedule.
+
+  - headword: linger
+    topics:
+      - Entertainment and Sports
+    ipa: "'liŋgә"
+    word_forms:
+      - form: lingered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lingers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lingered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lingering
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: linger.1
+            definition: Remain present although waning or gradually dying.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 逗留, 消磨, 徘徊；消磨
+
+            examples:
+              - text: Please do not linger.
+
+          - id: linger.2
+            definition: Take one's time; proceed slowly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 逗留, 消磨, 徘徊；消磨
+
+            examples:
+              - text: Please do not linger over breakfast.
+
+  - headword: linguistics
+    topics:
+      - Language Evolution
+    ipa: "liŋ'gwistiks"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: linguistics.1
+            definition: The scientific study of language.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 语言学
+
+            examples:
+              - text: She studies linguistics.
+
+          - id: linguistics.2
+            definition: The humanistic study of language and literature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 语言学
+
+            examples:
+              - text: The department teaches linguistics and literature.
+
+  - headword: lip
+    topics:
+      - Physical and Mental Health
+    ipa: "lip"
+    word_forms:
+      - form: lips
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lip.1
+            definition: Either of two fleshy folds of tissue that surround the mouth and play a role in
+              speaking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 唇, 口缘, 唇状构造
+
+            examples:
+              - text: He cut his lip.
+
+          - id: lip.2
+            definition: (botany) either of the two parts of a bilabiate corolla or calyx.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 唇, 口缘, 唇状构造
+
+            examples:
+              - text: The flower has a lower lip.
+
+          - id: lip.3
+            definition: Either the outer margin or the inner margin of the aperture of a gastropod's shell.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 唇, 口缘, 唇状构造
+
+            examples:
+              - text: The shell's lip is damaged.
+
+  - headword: liquid
+    topics:
+      - Space Exploration
+    ipa: "'likwid"
+    word_forms:
+      - form: liquids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: liquid.1
+            definition: A substance that is liquid at room temperature and pressure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 液体, 流体, 流音
+
+            examples:
+              - text: The liquid froze.
+
+          - id: liquid.2
+            definition: The state in which a substance exhibits a characteristic readiness to flow with
+              little or no tendency to disperse and relatively high incompressibility.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 液体, 流体, 流音
+
+            examples:
+              - text: The substance is now liquid.
+
+          - id: liquid.3
+            definition: Fluid matter having no fixed shape but a fixed volume.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 液体, 流体, 流音
+
+            examples:
+              - text: The container holds liquid.
+
+          - id: liquid.4
+            definition: A frictionless continuant that is not a nasal consonant (especially `l' and `r').
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 液体, 流体, 流音
+
+            examples:
+              - text: The consonant l is a liquid.
+
+  - headword: liquor
+    topics:
+      - Diet and Health
+    ipa: "'likә"
+    word_forms:
+      - form: liquors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: liquor.1
+            definition: An alcoholic beverage that is distilled rather than fermented.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 酒, 液体, 汁, 溶液
+
+            examples:
+              - text: The shop sells liquor.
+
+          - id: liquor.2
+            definition: A liquid substance that is a solution (or emulsion or suspension) used or obtained
+              in an industrial process.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 酒, 液体, 汁, 溶液
+
+            examples:
+              - text: The process produces a concentrated liquor.
+
+          - id: liquor.3
+            definition: The liquid in which vegetables or meat have be cooked.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 酒, 液体, 汁, 溶液
+
+            examples:
+              - text: Save the cooking liquor.
+
+  - headword: list
+    topics:
+      - School Education
+    ipa: "list"
+    word_forms:
+      - form: lists
+        kind: plural
+        part_of_speech: noun
+
+      - form: listed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: listed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lists
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: listing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: list.1
+            definition: A database containing an ordered array of items (names or topics).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 目录, 名单, 明细表, 布条, 条纹, 列表, 序列, 数据清单
+
+            examples:
+              - text: Please check the list.
+
+      - part_of_speech: verb
+        senses:
+          - id: list.2
+            definition: Give or make a list of; name individually; give the names of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 列出, 列于表上, 记入名单内, 装布条；列于表上
+
+            examples:
+              - text: Please list the materials.
+
+          - id: list.3
+            definition: Include in a list.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 列出, 列于表上, 记入名单内, 装布条；列于表上
+
+            examples:
+              - text: We list every contributor.
+
+          - id: list.4
+            definition: Cause to lean to the side.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 列出, 列于表上, 记入名单内, 装布条；列于表上
+
+            examples:
+              - text: Uneven cargo can list the vessel.
+
+  - headword: literate
+    topics:
+      - School Education
+    ipa: "'litәrit"
+    word_forms:
+      - form: literates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: literate.2
+            definition: Able to read and write.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有读写能力的, 精通文学的, 受过教育的
+
+            examples:
+              - text: Most adults are literate.
+
+          - id: literate.3
+            definition: Versed in literature; dealing with literature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有读写能力的, 精通文学的, 受过教育的
+
+            examples:
+              - text: She is a literate critic.
+
+          - id: literate.4
+            definition: Knowledgeable and educated in one or several fields.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有读写能力的, 精通文学的, 受过教育的
+
+            examples:
+              - text: The course produces scientifically literate graduates.
+
+      - part_of_speech: noun
+        senses:
+          - id: literate.1
+            definition: A person who can read and write.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 学者
+
+            examples:
+              - text: The survey distinguishes a literate from a non-reader.
+
+  - headword: literature
+    topics:
+      - School Education
+    ipa: "'litәrәtʃә"
+    word_forms:
+      - form: literatures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: literature.1
+            definition: Creative writing of recognized artistic value.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 文学, 文艺, 著作
+
+            examples:
+              - text: She teaches literature.
+
+          - id: literature.2
+            definition: The humanistic study of a body of literature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 文学, 文艺, 著作
+
+            examples:
+              - text: She studies literature.
+
+          - id: literature.3
+            definition: Published writings in a particular style on a particular subject.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 文学, 文艺, 著作
+
+            examples:
+              - text: The literature on this subject is extensive.
+
+          - id: literature.4
+            definition: The profession or art of a writer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 文学, 文艺, 著作
+
+            examples:
+              - text: He chose literature as his profession.
+
+  - headword: lithosphere
+    topics:
+      - Physical Geography
+    ipa: "'liθәu.sfiә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lithosphere.1
+            definition: The solid part of the earth consisting of the crust and outer mantle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 岩石圈, 陆界
+
+            examples:
+              - text: Earth's lithosphere includes its crust.
+
+  - headword: litter
+    topics:
+      - Objects and Materials
+    ipa: "'litә"
+    word_forms:
+      - form: littered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: litters
+        kind: plural
+        part_of_speech: noun
+
+      - form: littered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: littering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: litters
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: litter.1
+            definition: The offspring at one birth of a multiparous mammal.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾, 杂乱, 轿, 担架
+
+            examples:
+              - text: Do not drop litter.
+
+          - id: litter.2
+            definition: Rubbish carelessly dropped or left about (especially in public places).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾, 杂乱, 轿, 担架
+
+            examples:
+              - text: Please collect the litter.
+
+          - id: litter.3
+            definition: Conveyance consisting of a chair or bed carried on two poles by bearers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾, 杂乱, 轿, 担架
+
+            examples:
+              - text: The museum displays a ceremonial litter.
+
+      - part_of_speech: verb
+        senses:
+          - id: litter.4
+            definition: Strew.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 乱丢, 铺草, 弄乱；产仔, 乱丢垃圾
+
+            examples:
+              - text: Do not litter the path.
+
+  - headword: lively
+    topics:
+      - Physical and Mental Health
+    ipa: "'laivli"
+    word_forms:
+      - form: livelier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: liveliest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: lively.1
+            definition: Full of life and energy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 活泼的, 鲜明的, 生动的
+
+            examples:
+              - text: The discussion became lively.
+
+          - id: lively.2
+            definition: Full of zest or vigor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 活泼的, 鲜明的, 生动的
+
+            examples:
+              - text: She remained lively and enthusiastic.
+
+          - id: lively.3
+            definition: Filled with events or activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 活泼的, 鲜明的, 生动的
+
+            examples:
+              - text: We enjoyed a lively week.
+
+  - headword: liver
+    topics:
+      - Physical and Mental Health
+    ipa: "'livә"
+    word_forms:
+      - form: livers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: liver.1
+            definition: Large and complicated reddish-brown glandular organ located in the upper right
+              portion of the abdominal cavity; secretes bile and functions in metabolism of protein and
+              carbohydrate and fat; synthesizes substances involved in the clotting of the blood; synthesizes
+              vitamin A; detoxifies poisonous substances and breaks down worn-out erythrocytes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肝脏, 生活者, 居民
+
+            examples:
+              - text: The liver processes nutrients.
+
+          - id: liver.2
+            definition: Liver of an animal used as meat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肝脏, 生活者, 居民
+
+            examples:
+              - text: The restaurant serves liver.
+
+          - id: liver.3
+            definition: A person who has a special life style.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肝脏, 生活者, 居民
+
+            examples:
+              - text: The biography portrays a lavish liver.
+
+          - id: liver.4
+            definition: Someone who lives in a place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肝脏, 生活者, 居民
+
+            examples:
+              - text: The old register calls each resident a liver of the parish.
+
+  - headword: livestock
+    topics:
+      - Diet and Health
+    ipa: "'laivstɒk"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: livestock.1
+            definition: Any animals kept for use or profit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 家畜
+
+            examples:
+              - text: Farmers sheltered their livestock.
+
+  - headword: living room
+    topics:
+      - Buildings and Places
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: living room.1
+            definition: A room in a home used for relaxing and receiving visitors.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 客厅；起居室
+
+            examples:
+              - text: We sat in the living room.
+
+  - headword: load
+    topics:
+      - Transport and Travel
+    ipa: "lәud"
+    word_forms:
+      - form: loads
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: load.1
+            definition: Weight to be borne or conveyed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 负荷, 担子, 重担, 装载量, 负载, 工作量, 加载
+
+            examples:
+              - text: The truck carried a heavy load.
+
+          - id: load.2
+            definition: A quantity that can be processed or transported at one time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 负荷, 担子, 重担, 装载量, 负载, 工作量, 加载
+
+            examples:
+              - text: The machine processes one load.
+
+          - id: load.3
+            definition: An amount of alcohol sufficient to intoxicate.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 负荷, 担子, 重担, 装载量, 负载, 工作量, 加载
+
+            examples:
+              - text: The novel describes him returning with a load of alcohol.
+
+          - id: load.4
+            definition: The power output of a generator or power plant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 负荷, 担子, 重担, 装载量, 负载, 工作量, 加载
+
+            examples:
+              - text: The generator's load increased.
+
+  - headword: loaf
+    topics:
+      - Diet and Health
+    ipa: "lәuf"
+    word_forms:
+      - form: loaves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: loaf.1
+            definition: A quantity of food (other than bread) formed in a particular shape.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一条面包, 块, 游荡
+
+            examples:
+              - text: She bought a loaf.
+
+  - headword: lobby
+    topics:
+      - Buildings and Places
+    ipa: "'lɒbi"
+    word_forms:
+      - form: lobbies
+        kind: plural
+        part_of_speech: noun
+
+      - form: lobbying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lobbied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lobbied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lobbies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lobby.1
+            definition: The people who support some common cause or business or principle or sectional
+              interest.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大厅, 休息室, 游说议员者
+
+            examples:
+              - text: We met in the lobby.
+
+          - id: lobby.2
+            definition: A group of people who try actively to influence legislation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大厅, 休息室, 游说议员者
+
+            examples:
+              - text: The housing lobby sought reform.
+
+      - part_of_speech: verb
+        senses:
+          - id: lobby.3
+            definition: Detain in conversation by or as if by holding on to the outer garments of; as
+              for political or economic favors.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 游说议员, 游说；游说
+
+            examples:
+              - text: They lobby officials for support.
+
+  - headword: local
+    topics:
+      - Culture and History
+    ipa: "'lәukәl"
+    word_forms:
+      - form: locals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: local.2
+            definition: Relating to or applicable to or concerned with the administration of a city or
+              town or district rather than a larger area.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地方性的, 当地的, 局部的, 乡土的, 本地的
+
+            examples:
+              - text: We support local businesses.
+
+          - id: local.3
+            definition: Of or belonging to or characteristic of a particular locality or neighborhood.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地方性的, 当地的, 局部的, 乡土的, 本地的
+
+            examples:
+              - text: The exhibition celebrates local traditions.
+
+          - id: local.4
+            definition: Affecting only a restricted part or area of the body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地方性的, 当地的, 局部的, 乡土的, 本地的
+
+            examples:
+              - text: The treatment has a local effect.
+
+      - part_of_speech: noun
+        senses:
+          - id: local.1
+            definition: Public transport consisting of a bus or train that stops at all stations or stops.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 当地居民, 本地新闻, 局部
+
+            examples:
+              - text: We caught the local.
+
+  - headword: locate
+    topics:
+      - Buildings and Places
+    ipa: "'lәukeit"
+    word_forms:
+      - form: located
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: located
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: locating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: locates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: locate.1
+            definition: Discover the location of; determine the place of; find by searching or examining.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 找出, 设于, 位于；定居
+
+            examples:
+              - text: Please locate the fault.
+
+          - id: locate.2
+            definition: Assign a location to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 找出, 设于, 位于；定居
+
+            examples:
+              - text: They locate the office near transport.
+
+  - headword: locomotive
+    topics:
+      - Transport and Travel
+    ipa: ".lәukә'mәutiv"
+    word_forms:
+      - form: locomotives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: locomotive.1
+            definition: A wheeled vehicle consisting of a self-propelled engine that is used to draw trains
+              along railway tracks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 火车头, 机车
+
+            examples:
+              - text: The locomotive pulled freight.
+
+      - part_of_speech: adjective
+        senses:
+          - id: locomotive.2
+            definition: Of or relating to locomotion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 运转的, 火车头的, 移动的
+
+            examples:
+              - text: The injury affected locomotive function.
+
+  - headword: lodge
+    topics:
+      - Buildings and Places
+    ipa: "lɒdʒ"
+    word_forms:
+      - form: lodges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lodge.1
+            definition: English physicist who studied electromagnetic radiation and was a pioneer of radiotelegraphy
+              (1851-1940).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小屋, 门房, 支部, 旅舍, 分会
+
+            examples:
+              - text: The exhibition examines Lodge's radio experiments.
+
+          - id: lodge.2
+            definition: Small house at the entrance to the grounds of a country mansion; usually occupied
+              by a gatekeeper or gardener.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小屋, 门房, 支部, 旅舍, 分会
+
+            examples:
+              - text: The gatekeeper's lodge was restored.
+
+          - id: lodge.3
+            definition: A small (rustic) house used as a temporary shelter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小屋, 门房, 支部, 旅舍, 分会
+
+            examples:
+              - text: They rented a mountain lodge.
+
+          - id: lodge.4
+            definition: Any of various Native American dwellings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小屋, 门房, 支部, 旅舍, 分会
+
+            examples:
+              - text: The exhibit includes a traditional lodge.
+
+  - headword: log
+    topics:
+      - Plant Studies
+    ipa: "lɒg"
+    word_forms:
+      - form: logs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: log.4
+            definition: Measuring instrument that consists of a float that trails from a ship by a knotted
+              line in order to measure the ship's speed through the water.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 记录, 圆木, 日志, 计程仪
+
+            examples:
+              - text: A log floated downstream.
+
+          - id: log.1
+            definition: A segment of the trunk of a tree when stripped of branches.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 记录, 圆木, 日志, 计程仪
+
+            examples:
+              - text: The log has dried.
+
+          - id: log.2
+            definition: A written record of messages sent or received.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 记录, 圆木, 日志, 计程仪
+
+            examples:
+              - text: Keep a message log.
+
+          - id: log.3
+            definition: A written record of events on a voyage (of a ship or plane).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 记录, 圆木, 日志, 计程仪
+
+            examples:
+              - text: The captain checked the log.
+
+  - headword: logic
+    topics:
+      - School Education
+    ipa: "'lɒdʒik"
+    word_forms:
+      - form: logics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: logic.1
+            definition: The branch of philosophy that analyzes inference.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 逻辑, 逻辑学, 推理的方法, 推理, 逻辑性
+
+            examples:
+              - text: His logic was sound.
+
+          - id: logic.2
+            definition: Reasoned and reasonable judgment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 逻辑, 逻辑学, 推理的方法, 推理, 逻辑性
+
+            examples:
+              - text: Her logic was persuasive.
+
+          - id: logic.3
+            definition: The principles that guide reasoning within a given field or situation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 逻辑, 逻辑学, 推理的方法, 推理, 逻辑性
+
+            examples:
+              - text: The argument follows legal logic.
+
+          - id: logic.4
+            definition: The system of operations performed by a computer that underlies the machine's
+              representation of logical operations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 逻辑, 逻辑学, 推理的方法, 推理, 逻辑性
+
+            examples:
+              - text: The circuit implements basic logic.
+
+  - headword: logistics
+    topics:
+      - School Education
+    ipa: "lәu'dʒistiks"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: logistics.1
+            definition: Handling an operation that involves providing labor and materials be supplied
+              as needed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 后勤学, 后勤
+
+            examples:
+              - text: The operation requires careful logistics.
+
+  - headword: logo
+    topics:
+      - Plant Studies
+    ipa: "'lәugәu"
+    word_forms:
+      - form: logos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: logo.1
+            definition: A company emblem or device.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 连合活字, 商标, 徽标
+
+            examples:
+              - text: The logo identifies our company.
+
+  - headword: logogram
+    topics:
+      - Language Evolution
+    ipa: "'lɒgәgræm"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: logogram.1
+            definition: A single written symbol that represents an entire word or phrase without indicating
+              its pronunciation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标记, 简写, 速记用略字
+
+            examples:
+              - text: The logogram represents a word.
+
+  - headword: longitude
+    topics:
+      - Physical Geography
+    ipa: "'lɒndʒitju:d"
+    word_forms:
+      - form: longitudes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: longitude.1
+            definition: The angular distance between a point on any meridian and the prime meridian at
+              Greenwich.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 经度, 经线
+
+            examples:
+              - text: The map shows longitude.
+
+  - headword: loom
+    topics:
+      - Behaviour and Actions
+    ipa: "lu:m"
+    word_forms:
+      - form: loomed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: looms
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: looming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: looms
+        kind: plural
+        part_of_speech: noun
+
+      - form: loomed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: loom.1
+            definition: A textile machine for weaving yarn into a textile.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 织布机, 若隐若现的景象
+
+            examples:
+              - text: The loom produces fabric.
+
+      - part_of_speech: verb
+        senses:
+          - id: loom.2
+            definition: Come into view indistinctly, often threateningly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 朦胧地出现, 隐约可见, 可怕地出现
+
+            examples:
+              - text: Dark shapes loom ahead.
+
+          - id: loom.3
+            definition: Appear very large or occupy a commanding position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 朦胧地出现, 隐约可见, 可怕地出现
+
+            examples:
+              - text: The tower seems to loom over us.
+
+          - id: loom.4
+            definition: Weave on a loom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 朦胧地出现, 隐约可见, 可怕地出现
+
+            examples:
+              - text: The craftsperson learned to loom fine cloth.
+
+  - headword: loosen
+    topics:
+      - Behaviour and Actions
+    ipa: "lu:sn"
+    word_forms:
+      - form: loosened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: loosened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: loosening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: loosens
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: loosen.1
+            definition: Make loose or looser.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放松, 松开, 解除；变松, 松弛
+
+            examples:
+              - text: Please loosen the knot.
+
+          - id: loosen.2
+            definition: Make less dense.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放松, 松开, 解除；变松, 松弛
+
+            examples:
+              - text: Please loosen the compacted soil.
+
+          - id: loosen.3
+            definition: Become loose or looser or less tight.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放松, 松开, 解除；变松, 松弛
+
+            examples:
+              - text: The straps may loosen.
+
+  - headword: lord
+    topics:
+      - Culture and History
+    ipa: "lɒ:d"
+    word_forms:
+      - form: lording
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lorded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lords
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lorded
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lord.1
+            definition: A titled peer of the realm.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 统治者, 阁下, 上帝
+
+            examples:
+              - text: The lord owned extensive land.
+
+      - part_of_speech: verb
+        senses:
+          - id: lord.2
+            definition: Make a lord of someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 称王, 作威作福；使成贵族
+
+            examples:
+              - text: The historical account describes how the monarch would lord a favourite.
+
+  - headword: lorry
+    topics:
+      - Transport and Travel
+    ipa: "'lɒri"
+    word_forms:
+      - form: lorries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lorry.1
+            definition: A large low horse-drawn wagon without sides.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 卡车, 货车
+
+            examples:
+              - text: The lorry carried timber.
+
+          - id: lorry.2
+            definition: A large truck designed to carry heavy loads; usually without sides.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 卡车, 货车
+
+            examples:
+              - text: The lorry carried steel beams.
+
+  - headword: loss
+    topics:
+      - Society and Economy
+    ipa: "lɒs"
+    word_forms:
+      - form: losses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: loss.1
+            definition: Something that is lost.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 损失, 遗失, 失败, 输, 错过, 伤亡
+
+            examples:
+              - text: The loss surprised investors.
+
+          - id: loss.2
+            definition: Gradual decline in amount or activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 损失, 遗失, 失败, 输, 错过, 伤亡
+
+            examples:
+              - text: The loss of activity continued.
+
+          - id: loss.3
+            definition: The act of losing someone or something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 损失, 遗失, 失败, 输, 错过, 伤亡
+
+            examples:
+              - text: The loss of the documents was serious.
+
+          - id: loss.4
+            definition: The disadvantage that results from losing something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 损失, 遗失, 失败, 输, 错过, 伤亡
+
+            examples:
+              - text: They suffered a financial loss.
+
+  - headword: lotion
+    topics:
+      - Objects and Materials
+    ipa: "'lәuʃәn"
+    word_forms:
+      - form: lotions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lotion.1
+            definition: Any of various cosmetic preparations that are applied to the skin.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗液
+
+            examples:
+              - text: Apply the lotion gently.
+
+          - id: lotion.2
+            definition: Liquid preparation having a soothing or antiseptic or medicinal action when applied
+              to the skin.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洗液
+
+            examples:
+              - text: Apply the lotion carefully.
+
+  - headword: loudspeaker
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'laud'spi:kә"
+    word_forms:
+      - form: loudspeakers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: loudspeaker.1
+            definition: Electro-acoustic transducer that converts electrical signals into sounds loud
+              enough to be heard at a distance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 扩音器, 喇叭
+
+            examples:
+              - text: The loudspeaker broadcast instructions.
+
+  - headword: lovely
+    topics:
+      - Physical and Mental Health
+    ipa: "'lʌvli"
+    word_forms:
+      - form: loveliest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: lovelier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: lovely.1
+            definition: Appealing to the emotions as well as the eye.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可爱的, 有趣的
+
+            examples:
+              - text: The garden looks lovely.
+
+  - headword: lover
+    topics:
+      - Social Roles
+    ipa: "'lʌvә"
+    word_forms:
+      - form: lovers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lover.1
+            definition: A person who loves someone or is loved by someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 爱人, 爱好者
+
+            examples:
+              - text: Her lover wrote daily.
+
+          - id: lover.2
+            definition: A significant other to whom you are not related by marriage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 爱人, 爱好者
+
+            examples:
+              - text: Her lover lives nearby.
+
+  - headword: lubricate
+    topics:
+      - Objects and Materials
+    ipa: "'lu:brikeit"
+    word_forms:
+      - form: lubricated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lubricating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lubricates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lubricated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lubricate.1
+            definition: Have lubricating properties.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使润滑, 涂油；润滑
+
+            examples:
+              - text: Please lubricate the hinges.
+
+          - id: lubricate.2
+            definition: Apply a lubricant to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使润滑, 涂油；润滑
+
+            examples:
+              - text: Please lubricate each bearing.
+
+          - id: lubricate.3
+            definition: Make slippery or smooth through the application of a lubricant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使润滑, 涂油；润滑
+
+            examples:
+              - text: Oil will lubricate the surface.
+
+  - headword: luggage
+    topics:
+      - Transport and Travel
+    ipa: "'lʌgidʒ"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: luggage.1
+            definition: Cases used to carry belongings when traveling.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 行李, 皮箱
+
+            examples:
+              - text: Our luggage arrived safely.
+
+  - headword: lull
+    topics:
+      - Transport and Travel
+    ipa: "lʌl"
+    word_forms:
+      - form: lulled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lulling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lulled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lulls
+        kind: plural
+        part_of_speech: noun
+
+      - form: lulls
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lull.1
+            definition: A period of calm weather.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暂停, 间歇, 稍息, 使人安静的东西
+
+            examples:
+              - text: A lull followed the storm.
+
+      - part_of_speech: verb
+        senses:
+          - id: lull.2
+            definition: Calm by deception.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使平静, 哄骗, 使安静；变平静
+
+            examples:
+              - text: False assurances can lull investors.
+
+          - id: lull.3
+            definition: Become quiet or less intensive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使平静, 哄骗, 使安静；变平静
+
+            examples:
+              - text: The wind began to lull.
+
+  - headword: lumber
+    topics:
+      - Objects and Materials
+    ipa: "'lʌmbә"
+    word_forms:
+      - form: lumbered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lumbered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lumbering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lumbers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lumbers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lumber.1
+            definition: The wood of trees cut and prepared for use as building material.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 木材, 破旧家俱, 废物, 隆隆声
+
+            examples:
+              - text: The mill processes lumber.
+
+      - part_of_speech: verb
+        senses:
+          - id: lumber.2
+            definition: Move heavily or clumsily.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 砍伐木材, 乱堆；笨拙地移动, 喧闹地向前走, 隆隆地移动
+
+            examples:
+              - text: The loaded cart will lumber uphill.
+
+  - headword: lump
+    topics:
+      - Physical and Mental Health
+    ipa: "lʌmp"
+    word_forms:
+      - form: lumps
+        kind: plural
+        part_of_speech: noun
+
+      - form: lumped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lumped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lumping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lumps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lump.1
+            definition: A solid mass or swelling with no regular shape.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 块；肿块
+
+            examples:
+              - text: A lump formed beneath the skin.
+
+      - part_of_speech: verb
+        senses:
+          - id: lump.2
+            definition: Put together indiscriminately.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使成块状, 混在一起；结块
+
+            examples:
+              - text: Do not lump distinct cases together.
+
+  - headword: lunar
+    topics:
+      - Physical Geography
+    ipa: "'lu:nә"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: lunar.1
+            definition: Of or relating to or associated with the moon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 阴历的, 月的, 微亮的(指光)
+
+            examples:
+              - text: We observed a lunar eclipse.
+
+  - headword: lung
+    topics:
+      - Physical and Mental Health
+    ipa: "lʌŋ"
+    word_forms:
+      - form: lungs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lung.1
+            definition: Either of two saclike respiratory organs in the chest of vertebrates; serves to
+              remove carbon dioxide and provide oxygen to the blood.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肺, 肺脏, 空地
+
+            examples:
+              - text: The scan showed healthy lung tissue.
+
+  - headword: luxury
+    topics:
+      - Fashion Trends
+    ipa: "'lʌkʃәri"
+    word_forms:
+      - form: luxuries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: luxury.1
+            definition: Something that is an indulgence rather than a necessity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奢侈, 豪华
+
+            examples:
+              - text: The hotel offers luxury accommodation.
+
+          - id: luxury.2
+            definition: Wealth as evidenced by sumptuous living.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 奢侈, 豪华
+
+            examples:
+              - text: Their lifestyle displayed considerable luxury.
+
+  - headword: lyric
+    topics:
+      - Entertainment and Sports
+    ipa: "'lirik"
+    word_forms:
+      - form: lyrics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: lyric.1
+            definition: The text of a popular song or musical-comedy number.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抒情诗, 歌词
+
+            examples:
+              - text: The lyric expresses longing.
+
+          - id: lyric.2
+            definition: A short poem of songlike quality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抒情诗, 歌词
+
+            examples:
+              - text: The anthology includes a short lyric.
+
+      - part_of_speech: verb
+        senses:
+          - id: lyric.3
+            definition: Write lyrics for (a song).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抒情诗, 歌词；抒情的
+
+            examples:
+              - text: The composer asked her to lyric the new melody.
+
+      - part_of_speech: adjective
+        senses:
+          - id: lyric.4
+            definition: Expressing deep emotion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抒情的
+
+            examples:
+              - text: The passage has a lyric intensity.

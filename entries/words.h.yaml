@@ -1,0 +1,5554 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: habit
+    topics:
+      - Physical and Mental Health
+    ipa: "'hæbit"
+    word_forms:
+      - form: habits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: habit.1
+            definition: An established custom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 习惯, 嗜好, 习性
+
+            examples:
+              - text: Reading became a habit.
+
+          - id: habit.2
+            definition: (psychology) an automatic pattern of behavior in reaction to a specific situation;
+              may be inherited or acquired through frequent repetition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 习惯, 嗜好, 习性
+
+            examples:
+              - text: Checking her phone became a habit.
+
+          - id: habit.3
+            definition: A distinctive attire worn by a member of a religious order.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 习惯, 嗜好, 习性
+
+            examples:
+              - text: The nun wore a plain habit.
+
+          - id: habit.4
+            definition: The general form or mode of growth (especially of a plant or crystal).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 习惯, 嗜好, 习性
+
+            examples:
+              - text: The shrub has a spreading habit.
+
+  - headword: habitat
+    topics:
+      - Animal Protection
+    ipa: "'hæbitæt"
+    word_forms:
+      - form: habitats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: habitat.1
+            definition: The type of environment in which an organism or group normally lives or occurs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 栖息地, 居留地, 自生地, 聚集处
+
+            examples:
+              - text: Pollution threatens their habitat.
+
+  - headword: hail
+    topics:
+      - Physical Geography
+    ipa: "heil"
+    word_forms:
+      - form: hailed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hailed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hailing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hails
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hails
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hail.1
+            definition: Precipitation of ice pellets when there are strong rising air currents.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰雹, 致敬, 欢呼, 招呼
+
+            examples:
+              - text: Hail damaged the crops.
+
+          - id: hail.2
+            definition: Many objects thrown forcefully through the air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰雹, 致敬, 欢呼, 招呼
+
+            examples:
+              - text: A hail of stones followed.
+
+          - id: hail.3
+            definition: Enthusiastic greeting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰雹, 致敬, 欢呼, 招呼
+
+            examples:
+              - text: We heard a cheerful hail.
+
+      - part_of_speech: verb
+        senses:
+          - id: hail.4
+            definition: Be a native of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 向...欢呼, 致敬, 招呼, 使象下雹样落下；招呼, 下雹
+
+            examples:
+              - text: They hail from Bristol.
+
+  - headword: haircut
+    topics:
+      - Social Roles
+    ipa: "'hєәkʌt"
+    word_forms:
+      - form: haircuts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: haircut.1
+            definition: The style in which hair has been cut.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理发, (男子的)发式
+
+            examples:
+              - text: I need a haircut.
+
+          - id: haircut.2
+            definition: The act of cutting the hair.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理发, (男子的)发式
+
+            examples:
+              - text: The haircut took twenty minutes.
+
+  - headword: hairdressing
+    topics:
+      - Fashion Trends
+    ipa: "'hєәdresiŋ"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hairdressing.1
+            definition: A toiletry for the hair.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 理发, 美发
+
+            examples:
+              - text: She studies hairdressing.
+
+  - headword: hallowed
+    topics:
+      - Culture and History
+    ipa: "'hælәuid"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hallowed.1
+            definition: Worthy of religious veneration.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 神圣化的, 神圣的
+
+            examples:
+              - text: They entered the hallowed chamber.
+
+  - headword: halt
+    topics:
+      - War and Conflict
+    ipa: "hɒ:lt"
+    word_forms:
+      - form: halted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: halted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: halts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: halting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: halts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: halt.1
+            definition: A stop in movement or activity.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 停止；停顿
+
+            examples:
+              - text: The train came to a halt.
+
+      - part_of_speech: verb
+        senses:
+          - id: halt.2
+            definition: Cause to stop.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使停止, 使立定；立定, 停止, 蹒跚, 踌躇, 有缺点
+
+            examples:
+              - text: The signal will halt traffic.
+
+  - headword: hamburger
+    topics:
+      - Diet and Health
+    ipa: "'hæmbә:gә"
+    word_forms:
+      - form: hamburgers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hamburger.1
+            definition: A sandwich consisting of a fried cake of minced beef served on a bun, often with
+              other ingredients.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汉堡(德国港口), 肉饼, 汉堡包, 纯精牛肉, 汉堡牛排
+
+            examples:
+              - text: He ordered a hamburger.
+
+  - headword: hammer
+    topics:
+      - War and Conflict
+    ipa: "'hæmә"
+    word_forms:
+      - form: hammers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hammer.1
+            definition: The part of a gunlock that strikes the percussion cap when the trigger is pulled.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 锤, 铁锤, 钉锤
+
+            examples:
+              - text: Use a hammer carefully.
+
+          - id: hammer.2
+            definition: A hand tool with a heavy rigid head and a handle; used to deliver an impulsive
+              force by striking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 锤, 铁锤, 钉锤
+
+            examples:
+              - text: The hammer has a wooden handle.
+
+          - id: hammer.3
+            definition: A heavy metal sphere attached to a flexible wire; used in the hammer throw.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 锤, 铁锤, 钉锤
+
+            examples:
+              - text: She threw the hammer.
+
+          - id: hammer.4
+            definition: A striker that is covered in felt and that causes the piano strings to vibrate.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 锤, 铁锤, 钉锤
+
+            examples:
+              - text: The piano's hammer needs adjusting.
+
+  - headword: handkerchief
+    topics:
+      - Fashion Trends
+    ipa: "'hæŋkәtʃif"
+    word_forms:
+      - form: handkerchiefs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: handkerchief.1
+            definition: A square piece of cloth used for wiping the eyes or nose or as a costume accessory.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 手帕, 头巾, 围巾
+
+            examples:
+              - text: She offered a clean handkerchief.
+
+  - headword: handle
+    topics:
+      - Objects and Materials
+    ipa: "hændl"
+    word_forms:
+      - form: handled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: handling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: handled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: handles
+        kind: plural
+        part_of_speech: noun
+
+      - form: handles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: handle.1
+            definition: The appendage to an object that is designed to be held in order to use or move
+              it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 柄, 把手, 把柄, 柄状物, 手感；句柄
+
+            examples:
+              - text: The handle broke.
+
+      - part_of_speech: verb
+        senses:
+          - id: handle.2
+            definition: Touch, lift, or hold with the hands.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 触摸, 运用, 买卖, 处理, 操作；搬运, 易于操纵
+
+            examples:
+              - text: Please handle the sample gently.
+
+          - id: handle.3
+            definition: Show and train.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 触摸, 运用, 买卖, 处理, 操作；搬运, 易于操纵
+
+            examples:
+              - text: She will handle the dog at the show.
+
+  - headword: handout
+    topics:
+      - Entertainment and Sports
+    ipa: "'hændaut"
+    word_forms:
+      - form: handouts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: handout.1
+            definition: An announcement distributed to members of the press in order to supplement or
+              replace an oral presentation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 施舍物, 救济品, 分发的印刷品资料, 广告物品
+
+            examples:
+              - text: Please read the handout.
+
+          - id: handout.2
+            definition: Giving money or food or clothing to a needy person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 施舍物, 救济品, 分发的印刷品资料, 广告物品
+
+            examples:
+              - text: The shelter provided a handout.
+
+  - headword: handrail
+    topics:
+      - Buildings and Places
+    ipa: "'hændreil"
+    word_forms:
+      - form: handrails
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: handrail.1
+            definition: A railing at the side of a staircase or balcony to prevent people from falling.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 栏杆, 扶手
+
+            examples:
+              - text: Hold the handrail.
+
+  - headword: handsome
+    topics:
+      - Fashion Trends
+    ipa: "'hænsәm"
+    word_forms:
+      - form: handsomest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: handsomer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: handsome.1
+            definition: Pleasing in appearance especially by reason of conformity to ideals of form and
+              proportion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 英俊的, 大方的, 慷慨的, 相当可观的, 美观的, 灵敏的
+
+            examples:
+              - text: The actor looked handsome.
+
+          - id: handsome.2
+            definition: Given or giving freely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 英俊的, 大方的, 慷慨的, 相当可观的, 美观的, 灵敏的
+
+            examples:
+              - text: He made a handsome donation.
+
+  - headword: handwriting
+    topics:
+      - Language Evolution
+    ipa: "'hændraitiŋ"
+    word_forms:
+      - form: handwritings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: handwriting.1
+            definition: Something written by hand.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 笔迹
+
+            examples:
+              - text: Your handwriting is clear.
+
+          - id: handwriting.2
+            definition: The activity of writing by hand.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 笔迹
+
+            examples:
+              - text: Handwriting helps her remember.
+
+  - headword: hang
+    topics:
+      - War and Conflict
+    ipa: "hæŋ"
+    word_forms:
+      - form: hanging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hung
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hung
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hangs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hang.3
+            definition: Be suspended or hanging.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 悬挂, 附着, 装饰, 垂下, 踌躇, 绞死, 使悬而未决；悬着, 垂下, 被绞死, 悬而不决
+
+            examples:
+              - text: Please hang your coat.
+
+          - id: hang.4
+            definition: Cause to be hanging or suspended.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 悬挂, 附着, 装饰, 垂下, 踌躇, 绞死, 使悬而未决；悬着, 垂下, 被绞死, 悬而不决
+
+            examples:
+              - text: Hang the picture securely.
+
+      - part_of_speech: noun
+        senses:
+          - id: hang.1
+            definition: The way a garment hangs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 悬挂, 诀窍, 意义
+
+            examples:
+              - text: The coat has a pleasing hang.
+
+          - id: hang.2
+            definition: A gymnastic exercise performed on the rings or horizontal bar or parallel bars
+              when the gymnast's weight is supported by the arms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 悬挂, 诀窍, 意义
+
+            examples:
+              - text: He maintained a steady hang.
+
+  - headword: happen
+    topics:
+      - War and Conflict
+    ipa: "'hæpәn"
+    word_forms:
+      - form: happened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: happens
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: happened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: happening
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: happen.1
+            definition: Come to pass.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发生, 发生, 恰巧
+
+            examples:
+              - text: Accidents can happen.
+
+          - id: happen.2
+            definition: Happen, occur, or be the case in the course of events or by chance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发生, 发生, 恰巧
+
+            examples:
+              - text: These things sometimes happen.
+
+          - id: happen.3
+            definition: Chance to be or do something, without intention or causation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发生, 发生, 恰巧
+
+            examples:
+              - text: I happen to know her.
+
+          - id: happen.4
+            definition: Come into being; become reality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发生, 发生, 恰巧
+
+            examples:
+              - text: The planned meeting may never happen.
+
+  - headword: happiness
+    topics:
+      - Physical and Mental Health
+    ipa: "'hæpinis"
+    word_forms:
+      - form: happinesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: happiness.1
+            definition: State of well-being characterized by emotions ranging from contentment to intense
+              joy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 快乐, 幸运, 适当
+
+            examples:
+              - text: Her happiness was obvious.
+
+          - id: happiness.2
+            definition: Emotions experienced when in a state of well-being.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 快乐, 幸运, 适当
+
+            examples:
+              - text: Their happiness was evident.
+
+  - headword: harass
+    topics:
+      - Physical and Mental Health
+    ipa: "'hærәs"
+    word_forms:
+      - form: harassed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harassing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harassed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harasses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: harass.1
+            definition: Annoy continually or chronically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使困扰, 使烦恼, 折磨
+
+            examples:
+              - text: Do not harass the staff.
+
+          - id: harass.2
+            definition: Exhaust by attacking repeatedly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使困扰, 使烦恼, 折磨
+
+            examples:
+              - text: Repeated attacks harass the supply line.
+
+  - headword: harbor
+    ref: harbour
+
+  - headword: harbour
+    topics:
+      - Transport and Travel
+    ipa: "'hɑ:bә"
+    word_forms:
+      - form: harbouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harbours
+        kind: plural
+        part_of_speech: noun
+
+      - form: harboured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harbours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: harboured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harboring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harbored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harbors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: harbored
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harbors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: harbour.1
+            definition: A sheltered port where ships can take on or discharge cargo.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 港, 避难所
+
+            examples:
+              - text: Boats entered the harbour.
+
+          - id: harbour.2
+            definition: A place of refuge and comfort and security.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 港, 避难所
+
+            examples:
+              - text: Boats entered the harbour.
+
+      - part_of_speech: verb
+        senses:
+          - id: harbour.3
+            definition: Secretly shelter (as of fugitives or criminals).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庇护, 藏匿, (使)入港停泊
+
+            examples:
+              - text: They allegedly harbour a fugitive.
+
+          - id: harbour.4
+            definition: Keep in one's possession; of animals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庇护, 藏匿, (使)入港停泊
+
+            examples:
+              - text: The farm harbours several rescued animals.
+
+          - id: harbour.5
+            definition: Hold back a thought or feeling about.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庇护, 藏匿, (使)入港停泊
+
+            examples:
+              - text: He began to harbour doubts.
+
+          - id: harbour.6
+            definition: Maintain (a theory, thoughts, or feelings).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 庇护, 藏匿, (使)入港停泊
+
+            examples:
+              - text: We harbour no resentment.
+
+  - headword: hare
+    topics:
+      - Animal Protection
+    ipa: "hєә"
+    word_forms:
+      - form: hares
+        kind: plural
+        part_of_speech: noun
+
+      - form: haring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hares
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hared
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hare.1
+            definition: Swift timid long-eared mammal larger than a rabbit having a divided upper lip
+              and long hind legs; young born furred and with open eyes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 野兔
+
+            examples:
+              - text: A hare crossed the field.
+
+      - part_of_speech: verb
+        senses:
+          - id: hare.2
+            definition: Run quickly, like a hare.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 飞跑
+
+            examples:
+              - text: The children hare across the field.
+
+  - headword: harmful
+    topics:
+      - War and Conflict
+    ipa: "'hɑ:mful"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: harmful.1
+            definition: Causing or capable of causing harm.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有害的, 伤害的
+
+            examples:
+              - text: These chemicals are harmful.
+
+  - headword: harmonica
+    topics:
+      - Entertainment and Sports
+    ipa: "hɑ:'mɒnikә"
+    word_forms:
+      - form: harmonicas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: harmonica.1
+            definition: A small rectangular free-reed instrument having a row of free reeds set back in
+              air holes and played by blowing into the desired hole.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口琴, 玻璃钟琴
+
+            examples:
+              - text: He plays the harmonica.
+
+  - headword: harmony
+    topics:
+      - Countries and Government
+    ipa: "'hɑ:mәni"
+    word_forms:
+      - form: harmonies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: harmony.1
+            definition: Compatibility in opinion and action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 协调, 和睦, 调和
+
+            examples:
+              - text: They lived in harmony.
+
+          - id: harmony.2
+            definition: The structure of music with respect to the composition and progression of chords.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 协调, 和睦, 调和
+
+            examples:
+              - text: The song uses rich harmony.
+
+          - id: harmony.3
+            definition: A harmonious state of things in general and of their properties (as of colors
+              and sounds); congruity of parts with one another and with the whole.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 协调, 和睦, 调和
+
+            examples:
+              - text: The colours form a pleasing harmony.
+
+          - id: harmony.4
+            definition: Agreement of opinions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 协调, 和睦, 调和
+
+            examples:
+              - text: There was harmony among the delegates.
+
+  - headword: harness
+    topics:
+      - Animal Protection
+      - Countries and Government
+    ipa: "'hɑ:nis"
+    word_forms:
+      - form: harnessed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harnessing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harnesses
+        kind: plural
+        part_of_speech: noun
+
+      - form: harnesses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: harnessed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: harness.1
+            definition: A support consisting of an arrangement of straps for holding something to the
+              body (especially one supporting a person suspended from a parachute).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马具, 挽具状带子, 甲胄
+
+            examples:
+              - text: Check the safety harness.
+
+          - id: harness.2
+            definition: Stable gear consisting of an arrangement of leather straps fitted to a draft animal
+              so that it can be attached to and pull a cart.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马具, 挽具状带子, 甲胄
+
+            examples:
+              - text: The horse's harness needs checking.
+
+      - part_of_speech: verb
+        senses:
+          - id: harness.3
+            definition: Put a harness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给...上挽具, 驾驭, 披上甲胄, 利用...以产生动力
+
+            examples:
+              - text: Please harness the horse.
+
+          - id: harness.4
+            definition: Exploit the power of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给...上挽具, 驾驭, 披上甲胄, 利用...以产生动力
+
+            examples:
+              - text: We harness wind power.
+
+  - headword: harvest
+    topics:
+      - Plant Studies
+    ipa: "'hɑ:vist"
+    word_forms:
+      - form: harvested
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harvesting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harvests
+        kind: plural
+        part_of_speech: noun
+
+      - form: harvested
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harvests
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: harvest.1
+            definition: The consequence of an effort or activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 收获, 成果, 收获物, 收获期
+
+            examples:
+              - text: Farmers celebrated the harvest.
+
+          - id: harvest.2
+            definition: The gathering of a ripened crop.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 收获, 成果, 收获物, 收获期
+
+            examples:
+              - text: The harvest began early.
+
+          - id: harvest.3
+            definition: The season for gathering crops.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 收获, 成果, 收获物, 收获期
+
+            examples:
+              - text: Workers return during harvest.
+
+      - part_of_speech: verb
+        senses:
+          - id: harvest.4
+            definition: Remove from a culture or a living or dead body, as for the purposes of transplantation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 收割, 收获
+
+            examples:
+              - text: Specialists harvest cells carefully.
+
+  - headword: hasten
+    topics:
+      - Behaviour and Actions
+    ipa: "'heisn"
+    word_forms:
+      - form: hastened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hastened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hastening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hastens
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hasten.1
+            definition: Act or move at high speed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 催促, 加紧；赶快, 急忙
+
+            examples:
+              - text: We must hasten our departure.
+
+          - id: hasten.2
+            definition: Move fast.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 催促, 加紧；赶快, 急忙
+
+            examples:
+              - text: Please hasten towards the exit.
+
+          - id: hasten.3
+            definition: Speed up the progress of; facilitate.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 催促, 加紧；赶快, 急忙
+
+            examples:
+              - text: The new tools hasten production.
+
+          - id: hasten.4
+            definition: Cause to occur rapidly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 催促, 加紧；赶快, 急忙
+
+            examples:
+              - text: Heat may hasten deterioration.
+
+  - headword: hat
+    topics:
+      - Fashion Trends
+    ipa: "hæt"
+    word_forms:
+      - form: hats
+        kind: plural
+        part_of_speech: noun
+
+      - form: hatted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hatting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hats
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hatted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hat.1
+            definition: Headdress that protects the head from bad weather; has shaped crown and usually
+              a brim.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 帽子
+
+            examples:
+              - text: He removed his hat.
+
+          - id: hat.2
+            definition: An informal term for a person's role.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 帽子
+
+            examples:
+              - text: She wears several hats at work.
+
+      - part_of_speech: verb
+        senses:
+          - id: hat.3
+            definition: Put on or wear a hat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给...戴帽子
+
+            examples:
+              - text: The diary describes women who hat before going out.
+
+          - id: hat.4
+            definition: Furnish with a hat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给...戴帽子
+
+            examples:
+              - text: The costume team will hat each performer.
+
+  - headword: hatch
+    topics:
+      - Animal Protection
+    ipa: "hætʃ"
+    word_forms:
+      - form: hatched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hatching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hatches
+        kind: plural
+        part_of_speech: noun
+
+      - form: hatched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hatches
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hatch.4
+            definition: Emerge from the eggs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孵, 孵出, 策划；孵化
+
+            examples:
+              - text: The eggs hatch tomorrow.
+
+      - part_of_speech: noun
+        senses:
+          - id: hatch.1
+            definition: The production of young from an egg.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孵化, 舱口
+
+            examples:
+              - text: The hatch was successful.
+
+          - id: hatch.2
+            definition: Shading consisting of multiple crossing lines.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孵化, 舱口
+
+            examples:
+              - text: Fine hatch gives the drawing depth.
+
+          - id: hatch.3
+            definition: A movable barrier covering a hatchway.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 孵化, 舱口
+
+            examples:
+              - text: Close the hatch securely.
+
+  - headword: hate
+    topics:
+      - Physical and Mental Health
+    ipa: "heit"
+    word_forms:
+      - form: hated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hate.2
+            definition: Dislike intensely; feel antipathy or aversion towards.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 憎恨, 憎恶；仇恨
+
+            examples:
+              - text: I hate unnecessary waste.
+
+      - part_of_speech: noun
+        senses:
+          - id: hate.1
+            definition: The emotion of intense dislike; a feeling of dislike so strong that it demands
+              action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 憎恨, 恨, 厌恶
+
+            examples:
+              - text: Hate divided the neighbours.
+
+  - headword: hatred
+    topics:
+      - Physical and Mental Health
+    ipa: "'heitrid"
+    word_forms:
+      - form: hatreds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hatred.1
+            definition: The emotion of intense dislike; a feeling of dislike so strong that it demands
+              action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 憎恨, 仇恨, 憎恶
+
+            examples:
+              - text: Hatred divided the community.
+
+  - headword: haunt
+    topics:
+      - Transport and Travel
+    ipa: "hɒ:nt"
+    word_forms:
+      - form: haunted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: haunts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: haunts
+        kind: plural
+        part_of_speech: noun
+
+      - form: haunted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: haunting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: haunt.2
+            definition: Follow stealthily or recur constantly and spontaneously to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 常到, 出没于, 萦绕于；出没, 作祟
+
+            examples:
+              - text: Memories haunt her.
+
+          - id: haunt.3
+            definition: Haunt like a ghost; pursue.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 常到, 出没于, 萦绕于；出没, 作祟
+
+            examples:
+              - text: The ghost seems to haunt the house.
+
+      - part_of_speech: noun
+        senses:
+          - id: haunt.1
+            definition: A frequently visited place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 常到的地方, 生息地
+
+            examples:
+              - text: The cafe became her favourite haunt.
+
+  - headword: hawk
+    topics:
+      - Animal Protection
+    ipa: "hɒ:k"
+    word_forms:
+      - form: hawks
+        kind: plural
+        part_of_speech: noun
+
+      - form: hawking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hawked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hawked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hawks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hawk.1
+            definition: Diurnal bird of prey typically having short rounded wings and a long tail.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鹰, 掠夺者, 鹰派成员
+
+            examples:
+              - text: A hawk circled above.
+
+          - id: hawk.2
+            definition: An advocate of an aggressive policy on foreign relations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鹰, 掠夺者, 鹰派成员
+
+            examples:
+              - text: The debate featured a prominent hawk.
+
+      - part_of_speech: verb
+        senses:
+          - id: hawk.3
+            definition: Hunt with hawks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 放鹰行猎, 像鹰一般地袭击, 清嗓, 咳嗽；捕捉, 咳出, 兜售, 叫卖, 散播
+
+            examples:
+              - text: The display explains how people hawk for game.
+
+  - headword: hay
+    topics:
+      - Plant Studies
+    ipa: "hei"
+    word_forms:
+      - form: hays
+        kind: plural
+        part_of_speech: noun
+
+      - form: haying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hayed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hays
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hayed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hay.1
+            definition: Grass mowed and cured for use as fodder.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 干草
+
+            examples:
+              - text: The barn holds hay.
+
+      - part_of_speech: verb
+        senses:
+          - id: hay.2
+            definition: Convert (plant material) into hay.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 制干草, 供给干草；晒干草
+
+            examples:
+              - text: Farmers hay the field in summer.
+
+  - headword: hazard
+    topics:
+      - Transport and Travel
+    ipa: "'hæzәd"
+    word_forms:
+      - form: hazards
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hazard.1
+            definition: A source of danger; a possibility of incurring loss or misfortune.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冒险, 危险, 机会
+
+            examples:
+              - text: Loose cables pose a hazard.
+
+          - id: hazard.2
+            definition: An obstacle on a golf course.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冒险, 危险, 机会
+
+            examples:
+              - text: The bunker is a hazard.
+
+  - headword: headache
+    topics:
+      - Physical and Mental Health
+    ipa: "'hedeik"
+    word_forms:
+      - form: headaches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: headache.1
+            definition: Pain in the head caused by dilation of cerebral arteries or muscle contractions
+              or a reaction to drugs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 头痛, 令人头痛之事
+
+            examples:
+              - text: She developed a headache.
+
+  - headword: heading
+    topics:
+      - School Education
+    ipa: "'hediŋ"
+    word_forms:
+      - form: headings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heading.1
+            definition: A line of text serving to indicate what the passage below it is about.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 标题, 起始字, 方向
+
+            examples:
+              - text: Read the heading first.
+
+  - headword: headmaster
+    topics:
+      - School Education
+    ipa: "'hed'mɑ:stә"
+    word_forms:
+      - form: headmasters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: headmaster.1
+            definition: Presiding officer of a school.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: (中小学)校长, 监工
+
+            examples:
+              - text: The headmaster welcomed parents.
+
+  - headword: headquarters
+    topics:
+      - Countries and Government
+    ipa: "hed'kwɒ:tәz"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: headquarters.1
+            definition: (usually plural) the office that serves as the administrative center of an enterprise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总部, 司令部, 总部人员
+
+            examples:
+              - text: Their headquarters moved overseas.
+
+          - id: headquarters.2
+            definition: The military installation from which a commander performs the functions of command.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总部, 司令部, 总部人员
+
+            examples:
+              - text: The headquarters remained operational.
+
+          - id: headquarters.3
+            definition: (plural) a military unit consisting of a commander and the headquarters staff.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 总部, 司令部, 总部人员
+
+            examples:
+              - text: The headquarters moved with the unit.
+
+  - headword: heal
+    topics:
+      - Physical and Mental Health
+    ipa: "hi:l"
+    word_forms:
+      - form: healed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: healing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: healed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: heals
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: heal.1
+            definition: Get healthy again.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 痊愈；使复原, 使和解, 治愈
+
+            examples:
+              - text: Minor cuts heal quickly.
+
+  - headword: health care
+    topics:
+      - Physical and Mental Health
+    ipa: "helθ kɛə"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: health care.1
+            definition: Services provided to maintain health and treat illness.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 医疗保健
+
+            examples:
+              - text: Everyone needs accessible health care.
+
+  - headword: heap
+    topics:
+      - Plant Studies
+    ipa: "hi:p"
+    word_forms:
+      - form: heaps
+        kind: plural
+        part_of_speech: noun
+
+      - form: heaped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: heaped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: heaping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: heaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heap.1
+            definition: An untidy pile of things.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 堆
+
+            examples:
+              - text: He swept leaves into a heap.
+
+      - part_of_speech: verb
+        senses:
+          - id: heap.2
+            definition: Bestow in large quantities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 堆积, 装满
+
+            examples:
+              - text: They heap praise on volunteers.
+
+          - id: heap.3
+            definition: Fill to overflow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 堆积, 装满
+
+            examples:
+              - text: Please heap the basket with fruit.
+
+  - headword: heart attack
+    topics:
+      - Physical and Mental Health
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heart attack.1
+            definition: Damage to the heart muscle caused by a sudden reduction in its blood supply.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 心脏病发作；心肌梗死
+
+            examples:
+              - text: He survived a heart attack.
+
+  - headword: heating
+    topics:
+      - Physical Geography
+    ipa: "'hi:tiŋ"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heating.1
+            definition: The process of becoming warmer; a rising temperature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加热, 供热, 暖气设备, 供暖系统, 暖气装置
+
+            examples:
+              - text: The heating failed.
+
+  - headword: heaven
+    topics:
+      - Physical Geography
+    ipa: "'hevn"
+    word_forms:
+      - form: heavens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heaven.1
+            definition: The abode of God and the angels.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天堂, 上帝, 天空
+
+            examples:
+              - text: The poem describes heaven.
+
+  - headword: hectic
+    topics:
+      - Physical and Mental Health
+    ipa: "'hektik"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hectic.1
+            definition: Marked by intense agitation or emotion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脸上发红, 发热的, 潮热的, 肺病的
+
+            examples:
+              - text: We had a hectic week.
+
+  - headword: hedge
+    topics:
+      - Animal Protection
+    ipa: "hedʒ"
+    word_forms:
+      - form: hedges
+        kind: plural
+        part_of_speech: noun
+
+      - form: hedging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hedged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hedged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hedges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hedge.1
+            definition: A fence formed by a row of closely planted shrubs or bushes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 树篱, 障碍, 套头交易
+
+            examples:
+              - text: The hedge needs trimming.
+
+          - id: hedge.2
+            definition: Any technique designed to reduce or eliminate financial risk; for example, taking
+              two positions that will offset each other if prices change.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 树篱, 障碍, 套头交易
+
+            examples:
+              - text: The position acts as a hedge.
+
+          - id: hedge.3
+            definition: An intentionally noncommittal or ambiguous statement.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 树篱, 障碍, 套头交易
+
+            examples:
+              - text: Her answer was a careful hedge.
+
+      - part_of_speech: verb
+        senses:
+          - id: hedge.4
+            definition: Avoid or try to avoid fulfilling, answering, or performing (duties, questions,
+              or issues).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用树篱围, 套期保值, 妨碍, 两面下注以防...的损失；筑树篱, 躲闪, 两面下注以防损失
+
+            examples:
+              - text: Do not hedge when asked directly.
+
+  - headword: heel
+    topics:
+      - Physical and Mental Health
+    ipa: "hi:l"
+    word_forms:
+      - form: heels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heel.1
+            definition: The bottom of a shoe or boot; the back part of a shoe or boot that touches the
+              ground and provides elevation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脚后跟, 踵, 后部, 倾侧
+
+            examples:
+              - text: Her heel felt sore.
+
+          - id: heel.2
+            definition: The back part of the human foot.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脚后跟, 踵, 后部, 倾侧
+
+            examples:
+              - text: His heel was bruised.
+
+          - id: heel.3
+            definition: One of the crusty ends of a loaf of bread.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脚后跟, 踵, 后部, 倾侧
+
+            examples:
+              - text: She ate the loaf's heel.
+
+          - id: heel.4
+            definition: The lower end of a ship's mast.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脚后跟, 踵, 后部, 倾侧
+
+            examples:
+              - text: The mast's heel required reinforcement.
+
+  - headword: heir
+    topics:
+      - Social Roles
+    ipa: "єә"
+    word_forms:
+      - form: heirs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heir.1
+            definition: A person who is entitled by law or by the terms of a will to inherit the estate
+              of another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 继承人, 嗣子, 后嗣
+
+            examples:
+              - text: The heir inherited the estate.
+
+  - headword: helicopter
+    topics:
+      - Transport and Travel
+    ipa: "'helikɒptә"
+    word_forms:
+      - form: helicopters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: helicopter.1
+            definition: An aircraft without wings that obtains its lift from the rotation of overhead
+              blades.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直升机
+
+            examples:
+              - text: A helicopter landed nearby.
+
+  - headword: hell
+    topics:
+      - War and Conflict
+    ipa: "hel"
+    word_forms:
+      - form: hells
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hell.1
+            definition: Any place of pain and turmoil;.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地狱, 邪恶势力, 苦境, 阴间, 毁坏, 训斥
+
+            examples:
+              - text: The story depicts hell.
+
+          - id: hell.2
+            definition: A cause of difficulty and suffering.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地狱, 邪恶势力, 苦境, 阴间, 毁坏, 训斥
+
+            examples:
+              - text: The journey was hell.
+
+          - id: hell.3
+            definition: (Christianity) the abode of Satan and the forces of evil; where sinners suffer
+              eternal punishment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地狱, 邪恶势力, 苦境, 阴间, 毁坏, 训斥
+
+            examples:
+              - text: The painting depicts hell.
+
+          - id: hell.4
+            definition: (religion) the world of the dead.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地狱, 邪恶势力, 苦境, 阴间, 毁坏, 训斥
+
+            examples:
+              - text: The poem imagines descent into hell.
+
+  - headword: helmet
+    topics:
+      - War and Conflict
+    ipa: "'helmit"
+    word_forms:
+      - form: helmets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: helmet.1
+            definition: Armor plate that protects the head.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钢盔, 盔, 防护帽
+
+            examples:
+              - text: Please wear a helmet.
+
+          - id: helmet.2
+            definition: A protective headgear made of hard material to resist blows.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钢盔, 盔, 防护帽
+
+            examples:
+              - text: The helmet protected her head.
+
+  - headword: hemisphere
+    topics:
+      - Physical Geography
+    ipa: "'hemisfiә"
+    word_forms:
+      - form: hemispheres
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hemisphere.1
+            definition: Half of the terrestrial globe.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 半球, 地球的半面, 大脑半球
+
+            examples:
+              - text: Australia occupies the southern hemisphere.
+
+          - id: hemisphere.2
+            definition: Half of a sphere.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 半球, 地球的半面, 大脑半球
+
+            examples:
+              - text: The model consists of a hemisphere.
+
+          - id: hemisphere.3
+            definition: Either half of the cerebrum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 半球, 地球的半面, 大脑半球
+
+            examples:
+              - text: The injury affected one hemisphere.
+
+  - headword: herald
+    topics:
+      - Social Roles
+    ipa: "'herәld"
+    word_forms:
+      - form: heralds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: herald.1
+            definition: (formal) a person who announces important news.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使者, 传令官, 先驱
+
+            examples:
+              - text: The herald announced their arrival.
+
+  - headword: herb
+    topics:
+      - Plant Studies
+    ipa: "hә:b"
+    word_forms:
+      - form: herbs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: herb.1
+            definition: A plant lacking a permanent woody stem; many are flowering garden plants or potherbs;
+              some having medicinal properties; some are pests.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 药草, 香草
+
+            examples:
+              - text: This herb adds flavour.
+
+          - id: herb.2
+            definition: Aromatic potherb used in cookery for its savory qualities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 药草, 香草
+
+            examples:
+              - text: Parsley is a useful herb.
+
+  - headword: herbivore
+    topics:
+      - Animal Protection
+    ipa: "'hә:bivɒ:"
+    word_forms:
+      - form: herbivores
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: herbivore.1
+            definition: Any animal that feeds chiefly on grass and other plants.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 草食动物
+
+            examples:
+              - text: A deer is a herbivore.
+
+  - headword: herd
+    topics:
+      - Animal Protection
+    ipa: "hә:d"
+    word_forms:
+      - form: herds
+        kind: plural
+        part_of_speech: noun
+
+      - form: herded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: herding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: herded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: herds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: herd.1
+            definition: A group of cattle or sheep or other domestic mammals all of the same kind that
+              are herded by humans.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兽群, 人群, 牧人
+
+            examples:
+              - text: The herd moved slowly.
+
+          - id: herd.2
+            definition: 'A group of wild mammals of one species that remain together: antelope or elephants
+              or seals or whales or zebra.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兽群, 人群, 牧人
+
+            examples:
+              - text: A herd of elephants approached.
+
+      - part_of_speech: verb
+        senses:
+          - id: herd.3
+            definition: Cause to herd, drive, or crowd together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 群集, 使成群, 放牧；聚在一起
+
+            examples:
+              - text: The farmer will herd the cattle.
+
+          - id: herd.4
+            definition: Move together, like a herd.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 群集, 使成群, 放牧；聚在一起
+
+            examples:
+              - text: Visitors herd towards the exit.
+
+  - headword: heritage
+    topics:
+      - Culture and History
+    ipa: "'heritidʒ"
+    word_forms:
+      - form: heritages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heritage.1
+            definition: Practices that are handed down from the past by tradition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 遗产, 祖先遗留物, 继承物
+
+            examples:
+              - text: We protect our cultural heritage.
+
+  - headword: hero
+    topics:
+      - Social Roles
+    ipa: "'hiәrәu"
+    word_forms:
+      - form: heroes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hero.1
+            definition: A man distinguished by exceptional courage and nobility and strength.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 英雄, 超越常人者, 男主角
+
+            examples:
+              - text: The hero saved everyone.
+
+          - id: hero.2
+            definition: The principal character in a play or movie or novel or poem.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 英雄, 超越常人者, 男主角
+
+            examples:
+              - text: The hero faces a difficult choice.
+
+          - id: hero.3
+            definition: Greek mathematician and inventor who devised a way to determine the area of a
+              triangle and who described various mechanical devices (first century).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 英雄, 超越常人者, 男主角
+
+            examples:
+              - text: The lesson introduces Hero's formula.
+
+          - id: hero.4
+            definition: (classical mythology) a being of great strength and courage celebrated for bold
+              exploits; often the offspring of a mortal and a god.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 英雄, 超越常人者, 男主角
+
+            examples:
+              - text: The myth celebrates a courageous hero.
+
+  - headword: heroine
+    topics:
+      - Social Roles
+    ipa: "'herәuin"
+    word_forms:
+      - form: heroines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: heroine.1
+            definition: The main good female character in a work of fiction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 巾帼英雄, 烈妇, 女主角
+
+            examples:
+              - text: The heroine led the expedition.
+
+          - id: heroine.2
+            definition: A woman possessing heroic qualities or a woman who has performed heroic deeds.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 巾帼英雄, 烈妇, 女主角
+
+            examples:
+              - text: The rescuer became a local heroine.
+
+  - headword: hesitate
+    topics:
+      - Physical and Mental Health
+    ipa: "'heziteit"
+    word_forms:
+      - form: hesitated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hesitating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hesitates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hesitated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hesitate.1
+            definition: Pause or hold back in uncertainty or unwillingness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犹豫, 迟疑, 踌躇, 支吾, 停顿
+
+            examples:
+              - text: Please do not hesitate.
+
+          - id: hesitate.2
+            definition: Interrupt temporarily an activity before continuing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犹豫, 迟疑, 踌躇, 支吾, 停顿
+
+            examples:
+              - text: He seemed to hesitate before continuing.
+
+  - headword: hibernation
+    topics:
+      - Animal Protection
+    ipa: ".haibә'neiʃәn"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hibernation.1
+            definition: The torpid or resting state in which some animals pass the winter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 过冬, 冬眠, 避寒
+
+            examples:
+              - text: The bear entered hibernation.
+
+          - id: hibernation.2
+            definition: Cessation from or slowing of activity during the winter; especially slowing of
+              metabolism in some animals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 过冬, 冬眠, 避寒
+
+            examples:
+              - text: Hibernation reduces metabolic activity.
+
+          - id: hibernation.3
+            definition: The act of retiring into inactivity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 过冬, 冬眠, 避寒
+
+            examples:
+              - text: The theatre emerged from winter hibernation.
+
+  - headword: hierarchy
+    topics:
+      - Countries and Government
+    ipa: "'haiәrɑ:ki"
+    word_forms:
+      - form: hierarchies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hierarchy.1
+            definition: A series of ordered groupings of people or things within a system.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 等级制度, 僧侣统治, 等级体系
+
+            examples:
+              - text: The hierarchy has several levels.
+
+          - id: hierarchy.2
+            definition: The organization of people at different ranks in an administrative body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 等级制度, 僧侣统治, 等级体系
+
+            examples:
+              - text: The hierarchy has clear reporting lines.
+
+  - headword: high-definition
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "hai ˌdefiˈniʃən"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: high-definition.1
+            definition: Providing images with a high level of resolution and detail.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 高清晰度的
+
+            examples:
+              - text: We bought a high-definition television.
+
+  - headword: highway
+    topics:
+      - Transport and Travel
+    ipa: "'haiwei"
+    word_forms:
+      - form: highways
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: highway.1
+            definition: A major road for any form of motor transport.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 公路, 大道, 捷径
+
+            examples:
+              - text: The highway crosses the valley.
+
+  - headword: hijack
+    topics:
+      - Behaviour and Actions
+    ipa: "'haidʒæk"
+    word_forms:
+      - form: hijacked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hijacked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hijacking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hijacks
+        kind: plural
+        part_of_speech: noun
+
+      - form: hijacks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hijack.2
+            definition: Seize control of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抢劫, 劫持, 敲诈
+
+            examples:
+              - text: Criminals attempted to hijack the aircraft.
+
+      - part_of_speech: noun
+        senses:
+          - id: hijack.1
+            definition: Seizure of a vehicle in transit either to rob it or divert it to an alternate
+              destination.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抢劫, 劫持, 敲诈
+
+            examples:
+              - text: The hijack disrupted the journey.
+
+  - headword: hike
+    topics:
+      - Entertainment and Sports
+    ipa: "haik"
+    word_forms:
+      - form: hikes
+        kind: plural
+        part_of_speech: noun
+
+      - form: hiking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hiked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hiked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hikes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hike.1
+            definition: A long walk usually for exercise or pleasure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 徒步旅行, 远足, 涨价, 提高
+
+            examples:
+              - text: We enjoyed a mountain hike.
+
+      - part_of_speech: verb
+        senses:
+          - id: hike.2
+            definition: Increase.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 步行, 徒步旅行, 上升；使高涨, 拉起
+
+            examples:
+              - text: The supplier may hike prices.
+
+          - id: hike.3
+            definition: Walk a long way, as for pleasure or physical exercise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 步行, 徒步旅行, 上升；使高涨, 拉起
+
+            examples:
+              - text: We hike along marked trails.
+
+  - headword: hillside
+    topics:
+      - Physical Geography
+    ipa: "'hilsaid"
+    word_forms:
+      - form: hillsides
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hillside.1
+            definition: The side or slope of a hill.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 山坡, 山腹
+
+            examples:
+              - text: Sheep grazed on the hillside.
+
+  - headword: hint
+    topics:
+      - Countries and Government
+    ipa: "hint"
+    word_forms:
+      - form: hints
+        kind: plural
+        part_of_speech: noun
+
+      - form: hinted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hinted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hinting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hints
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hint.1
+            definition: An indirect suggestion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 提示
+
+            examples:
+              - text: Please give a hint.
+
+          - id: hint.2
+            definition: A slight indication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 提示
+
+            examples:
+              - text: There was a hint of smoke.
+
+      - part_of_speech: verb
+        senses:
+          - id: hint.3
+            definition: Drop a hint; intimate by a hint.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 示意
+
+            examples:
+              - text: Her expression seemed to hint at disagreement.
+
+  - headword: hip-hop
+    topics:
+      - Entertainment and Sports
+    ipa: "'hɪph'ɒp"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hip-hop.1
+            definition: An urban youth culture associated with rap music and the fashions of African-American
+              residents of the inner city.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 嬉蹦舞乐曲; 街舞; 嘻哈
+
+            examples:
+              - text: She enjoys hip-hop music.
+
+          - id: hip-hop.2
+            definition: Genre of African-American music of the 1980s and 1990s in which rhyming lyrics
+              are chanted to a musical accompaniment; several forms of rap have emerged.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 嬉蹦舞乐曲; 街舞; 嘻哈
+
+            examples:
+              - text: The playlist explores early hip-hop.
+
+  - headword: hire
+    topics:
+      - Society and Economy
+    ipa: "haiә"
+    word_forms:
+      - form: hired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hires
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hire.3
+            definition: Engage or hire for work.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 雇请, 出租；受雇
+
+            examples:
+              - text: We hire local guides.
+
+      - part_of_speech: noun
+        senses:
+          - id: hire.1
+            definition: A newly hired employee.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 租金, 租用, 雇用
+
+            examples:
+              - text: The new hire starts Monday.
+
+          - id: hire.2
+            definition: The act of hiring something or someone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 租金, 租用, 雇用
+
+            examples:
+              - text: The hire includes insurance.
+
+  - headword: history
+    topics:
+      - School Education
+    ipa: "'histәri"
+    word_forms:
+      - form: histories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: history.1
+            definition: The aggregate of past events.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录
+
+            examples:
+              - text: She studies history.
+
+          - id: history.2
+            definition: A record or narrative description of past events.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录
+
+            examples:
+              - text: The archive provides a history of the town.
+
+          - id: history.3
+            definition: The discipline that records and interprets past events involving human beings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录
+
+            examples:
+              - text: History requires careful interpretation.
+
+          - id: history.4
+            definition: The continuum of events occurring in succession leading from the past to the present
+              and even into the future.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录
+
+            examples:
+              - text: The event changed history.
+
+  - headword: hit
+    topics:
+      - War and Conflict
+    ipa: "hit"
+    word_forms:
+      - form: hitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hit.1
+            definition: To strike someone or something.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 击中；撞击
+
+            examples:
+              - text: The ball hit the window.
+
+      - part_of_speech: noun
+        senses:
+          - id: hit.2
+            definition: (baseball) a successful stroke in an athletic contest (especially in baseball).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打击, 打, 冲撞, 讽刺
+
+            examples:
+              - text: Her hit reached the outfield.
+
+          - id: hit.3
+            definition: The act of contacting one thing with another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打击, 打, 冲撞, 讽刺
+
+            examples:
+              - text: The hit damaged the panel.
+
+          - id: hit.4
+            definition: A conspicuous success.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打击, 打, 冲撞, 讽刺
+
+            examples:
+              - text: The show was a hit.
+
+          - id: hit.5
+            definition: A dose of a narcotic drug.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打击, 打, 冲撞, 讽刺
+
+            examples:
+              - text: The novel describes the dangers of seeking another hit.
+
+  - headword: hive
+    topics:
+      - Animal Protection
+    ipa: "haiv"
+    word_forms:
+      - form: hives
+        kind: plural
+        part_of_speech: noun
+
+      - form: hived
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hiving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hived
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hives
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hive.1
+            definition: A teeming multitude.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蜂房, 闹区, 蜜蜂群
+
+            examples:
+              - text: Bees entered the hive.
+
+      - part_of_speech: verb
+        senses:
+          - id: hive.2
+            definition: Store, like bees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 进入蜂房, 储藏蜜于蜂房, 如蜂般群居；使进蜂房, 储备
+
+            examples:
+              - text: Bees hive their supplies.
+
+          - id: hive.3
+            definition: Move together in a hive or as if in a hive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 进入蜂房, 储藏蜜于蜂房, 如蜂般群居；使进蜂房, 储备
+
+            examples:
+              - text: The memoir describes workers who hive together in crowded rooms.
+
+          - id: hive.4
+            definition: Gather into a hive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 进入蜂房, 储藏蜜于蜂房, 如蜂般群居；使进蜂房, 储备
+
+            examples:
+              - text: The beekeeper will hive the swarm.
+
+  - headword: hockey
+    topics:
+      - Entertainment and Sports
+    ipa: "'hɒki"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hockey.1
+            definition: A game resembling ice hockey that is played on an open field; two opposing teams
+              use curved sticks try to drive a ball into the opponents' net.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰球, 曲棍球
+
+            examples:
+              - text: We play hockey.
+
+          - id: hockey.2
+            definition: A game played on an ice rink by two opposing teams of six skaters each who try
+              to knock a flat round puck into the opponents' goal with angled sticks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰球, 曲棍球
+
+            examples:
+              - text: The team practises ice hockey.
+
+  - headword: hollow
+    topics:
+      - School Education
+    ipa: "'hɒlәu"
+    word_forms:
+      - form: hollows
+        kind: plural
+        part_of_speech: noun
+
+      - form: hollowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hollowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hollowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hollows
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hollow.4
+            definition: Not solid; having a space or gap or cavity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 空的, 虚伪的, 空腹的, 凹的
+
+            examples:
+              - text: The trunk is hollow.
+
+      - part_of_speech: noun
+        senses:
+          - id: hollow.1
+            definition: A cavity or space in something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洞, 窟窿, 山谷
+
+            examples:
+              - text: Water collected in the hollow.
+
+          - id: hollow.2
+            definition: A small valley between mountains.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 洞, 窟窿, 山谷
+
+            examples:
+              - text: The cottage stands in a hollow.
+
+      - part_of_speech: verb
+        senses:
+          - id: hollow.3
+            definition: Remove the interior of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 形成空洞；挖空
+
+            examples:
+              - text: Workers hollow the log.
+
+  - headword: holy
+    topics:
+      - Culture and History
+    ipa: "'hәuli"
+    word_forms:
+      - form: holiest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: holier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: holy.1
+            definition: Belonging to or derived from or associated with a divine power.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 神圣的, 圣洁的, 至善的
+
+            examples:
+              - text: They visited a holy site.
+
+  - headword: homesick
+    topics:
+      - Culture and History
+    ipa: "'hәumsik"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: homesick.1
+            definition: Longing to return home.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 思家的, 思乡病的
+
+            examples:
+              - text: The child felt homesick.
+
+  - headword: honesty
+    topics:
+      - Physical and Mental Health
+    ipa: "'ɒnisti"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: honesty.1
+            definition: The quality of being honest.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 诚实, 公正, 正直
+
+            examples:
+              - text: We value honesty.
+
+          - id: honesty.2
+            definition: Southeastern European plant cultivated for its fragrant purplish flowers and round
+              flat papery silver-white seedpods that are used for indoor decoration.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 诚实, 公正, 正直
+
+            examples:
+              - text: Honesty flowers beside the path.
+
+  - headword: honey
+    topics:
+      - Diet and Health
+    ipa: "'hʌni"
+    word_forms:
+      - form: honeys
+        kind: plural
+        part_of_speech: noun
+
+      - form: honeying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: honied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: honeys
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: honied
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: honey.1
+            definition: A sweet yellow liquid produced by bees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蜂蜜, 甜蜜, 爱人
+
+            examples:
+              - text: Bees produce honey.
+
+      - part_of_speech: verb
+        senses:
+          - id: honey.2
+            definition: Sweeten with honey.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加蜜使甜, 对...说甜言蜜语；说甜言蜜语, 奉承
+
+            examples:
+              - text: The recipe says to honey the fruit.
+
+      - part_of_speech: adjective
+        senses:
+          - id: honey.3
+            definition: Of something having the color of honey.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蜂蜜似的, 甜蜜的, 甘美的
+
+            examples:
+              - text: The curtains are honey coloured.
+
+  - headword: honeymoon
+    topics:
+      - Social Roles
+    ipa: "'hʌnimu:n"
+    word_forms:
+      - form: honeymoons
+        kind: plural
+        part_of_speech: noun
+
+      - form: honeymooning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: honeymooned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: honeymoons
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: honeymooned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: honeymoon.1
+            definition: A holiday taken by a newly married couple.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蜜月, 蜜月假期
+
+            examples:
+              - text: They enjoyed their honeymoon.
+
+          - id: honeymoon.2
+            definition: The early (usually calm and harmonious) period of a relationship; business or
+              political.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蜜月, 蜜月假期
+
+            examples:
+              - text: The new partnership's honeymoon ended.
+
+      - part_of_speech: verb
+        senses:
+          - id: honeymoon.3
+            definition: Spend a holiday after one's marriage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 渡蜜月
+
+            examples:
+              - text: They honeymoon by the coast.
+
+  - headword: honk
+    topics:
+      - Transport and Travel
+    ipa: "hɒŋk"
+    word_forms:
+      - form: honking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: honked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: honks
+        kind: plural
+        part_of_speech: noun
+
+      - form: honked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: honks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: honk.2
+            definition: Make a loud noise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 雁鸣叫, 按汽车喇叭；揿(喇叭)
+
+            examples:
+              - text: Please do not honk here.
+
+          - id: honk.3
+            definition: Use the horn of a car.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 雁鸣叫, 按汽车喇叭；揿(喇叭)
+
+            examples:
+              - text: Please honk only when necessary.
+
+      - part_of_speech: noun
+        senses:
+          - id: honk.1
+            definition: The cry of a goose (or any sound resembling this).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 雁鸣, 汽车的喇叭声
+
+            examples:
+              - text: A goose gave a loud honk.
+
+  - headword: honor
+    ref: honour
+
+  - headword: honour
+    topics:
+      - War and Conflict
+    ipa: "'ɒnә"
+    word_forms:
+      - form: honours
+        kind: plural
+        part_of_speech: noun
+
+      - form: honoured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: honouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: honoured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: honours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: honors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: honour.1
+            definition: Respect or high regard earned through achievements or integrity.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荣誉；尊敬
+
+            examples:
+              - text: The award recognises her honour.
+
+              - text: The award recognizes her honour.
+
+          - id: honour.2
+            definition: The state of being honored.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章
+
+            examples:
+              - text: She enjoyed the honour of leading.
+
+          - id: honour.3
+            definition: A tangible symbol signifying approval or distinction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章
+
+            examples:
+              - text: The medal is a public honour.
+
+          - id: honour.4
+            definition: The quality of being honorable and having a good name.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章
+
+            examples:
+              - text: He guarded his professional honour.
+
+          - id: honour.5
+            definition: A woman's virtue or chastity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章
+
+            examples:
+              - text: The novel questions the old association of a woman's honour with chastity.
+
+      - part_of_speech: verb
+        senses:
+          - id: honour.6
+            definition: Bestow honor or rewards upon.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 尊敬, 授予荣誉, 承兑, 实践
+
+            examples:
+              - text: We honour outstanding service.
+
+          - id: honour.7
+            definition: Show respect towards.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 尊敬, 授予荣誉, 承兑, 实践
+
+            examples:
+              - text: Please honour their traditions.
+
+          - id: honour.8
+            definition: Accept as pay.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 尊敬, 授予荣誉, 承兑, 实践
+
+            examples:
+              - text: The bank will honour the cheque.
+
+  - headword: hook
+    topics:
+      - Buildings and Places
+    ipa: "huk"
+    word_forms:
+      - form: hooks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hook.1
+            definition: A catch for locking a door.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钩, 钩状, 镰刀, 陷阱
+
+            examples:
+              - text: Hang it on the hook.
+
+          - id: hook.2
+            definition: A sharp curve or crook; a shape resembling a hook.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钩, 钩状, 镰刀, 陷阱
+
+            examples:
+              - text: The path forms a hook.
+
+          - id: hook.3
+            definition: A mechanical device that is curved or bent to suspend or hold or pull something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钩, 钩状, 镰刀, 陷阱
+
+            examples:
+              - text: The lifting hook needs inspection.
+
+          - id: hook.4
+            definition: A curved or bent implement for suspending or pulling something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钩, 钩状, 镰刀, 陷阱
+
+            examples:
+              - text: Use a hook to retrieve it.
+
+  - headword: hop
+    topics:
+      - Entertainment and Sports
+    ipa: "hɒp"
+    word_forms:
+      - form: hops
+        kind: plural
+        part_of_speech: noun
+
+      - form: hopping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hopped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hopped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hops
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hop.4
+            definition: Jump lightly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 单脚跳, 跳跃；跃过, 跳上, 加蛇麻子于, 服麻醉药
+
+            examples:
+              - text: Watch the rabbit hop.
+
+      - part_of_speech: noun
+        senses:
+          - id: hop.1
+            definition: The act of hopping; jumping upward or forward (especially on one foot).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 单脚跳, 跳跃, 舞会, 飞行
+
+            examples:
+              - text: She crossed with one hop.
+
+          - id: hop.2
+            definition: Twining perennials having cordate leaves and flowers arranged in conelike spikes;
+              the dried flowers of this plant are used in brewing to add the characteristic bitter taste
+              to beer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 单脚跳, 跳跃, 舞会, 飞行
+
+            examples:
+              - text: The hop climbs its support.
+
+          - id: hop.3
+            definition: An informal dance where popular music is played.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 单脚跳, 跳跃, 舞会, 飞行
+
+            examples:
+              - text: The school held a charity hop.
+
+  - headword: hopeless
+    topics:
+      - Space Exploration
+    ipa: "'hәuplis"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hopeless.1
+            definition: Without hope because there seems to be no possibility of comfort or success.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无希望的, 绝望的, 不可救药的
+
+            examples:
+              - text: The situation seemed hopeless.
+
+          - id: hopeless.2
+            definition: Of a person unable to do something skillfully.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无希望的, 绝望的, 不可救药的
+
+            examples:
+              - text: I am hopeless at drawing.
+
+          - id: hopeless.3
+            definition: Certain to fail.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无希望的, 绝望的, 不可救药的
+
+            examples:
+              - text: The rescue attempt seemed hopeless.
+
+          - id: hopeless.4
+            definition: (informal to emphasize how bad it is) beyond hope of management or reform.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无希望的, 绝望的, 不可救药的
+
+            examples:
+              - text: The room was a hopeless mess.
+
+  - headword: horizon
+    topics:
+      - Physical Geography
+    ipa: "hә'raizәn"
+    word_forms:
+      - form: horizons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: horizon.1
+            definition: The line at which the sky and Earth appear to meet.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地平线, 眼界, (天)视地平
+
+            examples:
+              - text: A ship crossed the horizon.
+
+          - id: horizon.2
+            definition: The range of interest or activity that can be anticipated.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地平线, 眼界, (天)视地平
+
+            examples:
+              - text: Travel broadened her horizons.
+
+          - id: horizon.3
+            definition: A specific layer or stratum of soil or subsoil in a vertical cross section of
+              land.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地平线, 眼界, (天)视地平
+
+            examples:
+              - text: The soil horizon contains organic matter.
+
+          - id: horizon.4
+            definition: The great circle on the celestial sphere whose plane passes through the sensible
+              horizon and the center of the Earth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 地平线, 眼界, (天)视地平
+
+            examples:
+              - text: The chart marks the celestial horizon.
+
+  - headword: hormone
+    topics:
+      - Physical and Mental Health
+    ipa: "'hɒ:mәun"
+    word_forms:
+      - form: hormones
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hormone.1
+            definition: The secretion of an endocrine gland that is transmitted by the blood to the tissue
+              on which it has a specific effect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荷尔蒙
+
+            examples:
+              - text: The gland releases a hormone.
+
+  - headword: horn
+    topics:
+      - Animal Protection
+    ipa: "hɒ:n"
+    word_forms:
+      - form: horns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: horn.3
+            definition: A noise made by the driver of an automobile to give warning;.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 角, 角质, 喇叭, 号角
+
+            examples:
+              - text: The driver sounded the horn.
+
+          - id: horn.1
+            definition: A noisemaker (as at parties or games) that makes a loud noise when you blow through
+              it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 角, 角质, 喇叭, 号角
+
+            examples:
+              - text: The child blew a party horn.
+
+          - id: horn.2
+            definition: One of the bony outgrowths on the heads of certain ungulates.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 角, 角质, 喇叭, 号角
+
+            examples:
+              - text: The animal's horn was damaged.
+
+          - id: horn.4
+            definition: A high pommel of a Western saddle (usually metal covered with leather).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 角, 角质, 喇叭, 号角
+
+            examples:
+              - text: Hold the saddle horn firmly.
+
+  - headword: horrible
+    topics:
+      - War and Conflict
+    ipa: "'hɒrәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: horrible.1
+            definition: Provoking horror.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可怕的, 遭透的, 极讨厌的
+
+            examples:
+              - text: The smell was horrible.
+
+  - headword: horse
+    topics:
+      - Animal Protection
+    ipa: "hɒ:s"
+    word_forms:
+      - form: horses
+        kind: plural
+        part_of_speech: noun
+
+      - form: horsing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: horsed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: horses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: horsed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: horse.1
+            definition: Solid-hoofed herbivorous quadruped domesticated since prehistoric times.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马, 骑兵, 脚架
+
+            examples:
+              - text: The horse galloped away.
+
+          - id: horse.2
+            definition: A padded gymnastic apparatus on legs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马, 骑兵, 脚架
+
+            examples:
+              - text: The gymnast cleared the horse.
+
+      - part_of_speech: verb
+        senses:
+          - id: horse.3
+            definition: Provide with a horse or horses.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 骑马, 取笑；使骑马, 系马于
+
+            examples:
+              - text: The historical account explains how the army would horse its messengers.
+
+  - headword: horsepower
+    topics:
+      - Transport and Travel
+    ipa: "'hɒ:spauә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: horsepower.1
+            definition: A unit of power equal to 746 watts.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 马力
+
+            examples:
+              - text: The engine produces ample horsepower.
+
+  - headword: horticulture
+    topics:
+      - Plant Studies
+    ipa: ".hɒ:ti'kʌltʃә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: horticulture.1
+            definition: The cultivation of plants.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 园艺
+
+            examples:
+              - text: She studies horticulture.
+
+  - headword: hospitable
+    topics:
+      - Physical and Mental Health
+    ipa: "'hɒspitәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hospitable.1
+            definition: Favorable to life and growth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 好客的, 招待周到的
+
+            examples:
+              - text: Our hosts were hospitable.
+
+          - id: hospitable.2
+            definition: Disposed to treat guests and strangers with cordiality and generosity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 好客的, 招待周到的
+
+            examples:
+              - text: The family was hospitable.
+
+          - id: hospitable.3
+            definition: Having an open mind.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 好客的, 招待周到的
+
+            examples:
+              - text: Her approach was hospitable to new ideas.
+
+  - headword: hospital
+    topics:
+      - Physical and Mental Health
+    ipa: "'hɒspitәl"
+    word_forms:
+      - form: hospitals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hospital.1
+            definition: A health facility where patients receive treatment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 医院
+
+            examples:
+              - text: The hospital treated everyone.
+
+          - id: hospital.2
+            definition: A medical institution where sick or injured people are given medical or surgical
+              care.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 医院
+
+            examples:
+              - text: The hospital provided urgent care.
+
+  - headword: host
+    topics:
+      - Social Roles
+    ipa: "hәust"
+    word_forms:
+      - form: hosts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: host.1
+            definition: A person who invites guests to a social event (such as a party in his or her own
+              home) and who is responsible for them while they are there.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 主人, 旅馆老板, 节目主持人
+
+            examples:
+              - text: Our host welcomed us.
+
+          - id: host.2
+            definition: An animal or plant that nourishes and supports a parasite; it does not benefit
+              and is often harmed by the association.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 主人, 旅馆老板, 节目主持人
+
+            examples:
+              - text: The parasite depends on its host.
+
+          - id: host.3
+            definition: Archaic terms for army.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 主人, 旅馆老板, 节目主持人
+
+            examples:
+              - text: The poem describes a gathering host.
+
+          - id: host.4
+            definition: Any organization that provides resources and facilities for a function or event.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 主人, 旅馆老板, 节目主持人
+
+            examples:
+              - text: The university served as host.
+
+  - headword: hostage
+    topics:
+      - Social Roles
+    ipa: "'hɒstidʒ"
+    word_forms:
+      - form: hostages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hostage.1
+            definition: A prisoner who is held by one party to insure that another party will meet specified
+              terms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人质, 抵押品
+
+            examples:
+              - text: The hostage was released.
+
+  - headword: hostel
+    topics:
+      - Buildings and Places
+    ipa: "'hɒstәl"
+    word_forms:
+      - form: hostels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hostel.1
+            definition: A hotel providing overnight lodging for travelers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 青年招待所, 宿舍, 旅店
+
+            examples:
+              - text: We stayed in a hostel.
+
+          - id: hostel.2
+            definition: Inexpensive supervised lodging (especially for youths on bicycling trips).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 青年招待所, 宿舍, 旅店
+
+            examples:
+              - text: The hostel offers inexpensive beds.
+
+  - headword: hostess
+    topics:
+      - Social Roles
+    ipa: "'hәustis"
+    word_forms:
+      - form: hostesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hostess.1
+            definition: A woman host.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 女主人, 女房东, 女老板
+
+            examples:
+              - text: The hostess greeted guests.
+
+          - id: hostess.2
+            definition: A woman innkeeper.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 女主人, 女房东, 女老板
+
+            examples:
+              - text: The hostess managed the small inn.
+
+  - headword: hostile
+    topics:
+      - Physical and Mental Health
+    ipa: "'hɒstail"
+    word_forms:
+      - form: hostiles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hostile.2
+            definition: Characterized by enmity or ill will.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敌人的, 怀敌意的, 敌对的
+
+            examples:
+              - text: The crowd became hostile.
+
+          - id: hostile.3
+            definition: Not belonging to your own country's forces or those of an ally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敌人的, 怀敌意的, 敌对的
+
+            examples:
+              - text: The radar detected hostile aircraft.
+
+          - id: hostile.4
+            definition: Impossible to bring into friendly accord.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敌人的, 怀敌意的, 敌对的
+
+            examples:
+              - text: Their interests remained hostile.
+
+      - part_of_speech: noun
+        senses:
+          - id: hostile.1
+            definition: Troops belonging to the enemy's military forces.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敌对分子
+
+            examples:
+              - text: The unit watched for hostiles.
+
+  - headword: household
+    topics:
+      - Social Roles
+    ipa: "'haushәuld"
+    word_forms:
+      - form: households
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: household.1
+            definition: A social unit living together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一家人, 家庭, 家族, 王室
+
+            examples:
+              - text: Each household received supplies.
+
+  - headword: housewife
+    topics:
+      - Social Roles
+    ipa: "'hauswaif"
+    word_forms:
+      - form: housewives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: housewife.1
+            definition: A wife who manages a household while her husband earns the family income.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 主妇, 家庭妇女
+
+            examples:
+              - text: The housewife managed household expenses.
+
+  - headword: hover
+    topics:
+      - War and Conflict
+    ipa: "'hʌvә"
+    word_forms:
+      - form: hovering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hovered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hovers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hovered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hover.3
+            definition: Hang in the air; fly or be suspended above.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 盘旋, 翱翔, 徘徊；孵
+
+            examples:
+              - text: Helicopters hover above the site.
+
+          - id: hover.1
+            definition: Be undecided about something; waver between conflicting positions or courses of
+              action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 盘旋, 翱翔, 徘徊；孵
+
+            examples:
+              - text: He seemed to hover between choices.
+
+          - id: hover.2
+            definition: Move to and fro.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 盘旋, 翱翔, 徘徊；孵
+
+            examples:
+              - text: She began to hover near the doorway.
+
+  - headword: hug
+    topics:
+      - Behaviour and Actions
+    ipa: "hʌg"
+    word_forms:
+      - form: hugged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hugging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hugs
+        kind: plural
+        part_of_speech: noun
+
+      - form: hugged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hugs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hug.1
+            definition: A tight or amorous embrace.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紧抱, 拥抱
+
+            examples:
+              - text: She gave me a hug.
+
+      - part_of_speech: verb
+        senses:
+          - id: hug.2
+            definition: Fit closely or tightly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紧抱, 坚持, 使沾沾自喜
+
+            examples:
+              - text: The jacket will hug the body.
+
+  - headword: hull
+    topics:
+      - Diet and Health
+    ipa: "hʌl"
+    word_forms:
+      - form: hulls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hull.1
+            definition: Dry outer covering of a fruit or seed or nut.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 壳, 皮, 船体
+
+            examples:
+              - text: The hull needs repairs.
+
+          - id: hull.2
+            definition: Persistent enlarged calyx at base of e.g. a strawberry or raspberry.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 壳, 皮, 船体
+
+            examples:
+              - text: Remove the strawberry's hull.
+
+          - id: hull.3
+            definition: United States naval officer who commanded the `Constitution' during the War of
+              1812 and won a series of brilliant victories against the British (1773-1843).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 壳, 皮, 船体
+
+            examples:
+              - text: Hull commanded the Constitution.
+
+          - id: hull.4
+            definition: United States diplomat who did the groundwork for creating the United Nations
+              (1871-1955).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 壳, 皮, 船体
+
+            examples:
+              - text: Hull helped prepare the United Nations.
+
+  - headword: human
+    topics:
+      - Physical and Mental Health
+    ipa: "'hju:mәn"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: human.1
+            definition: Characteristic of humanity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人类的, 似人类的, 人性的, 有同情心的
+
+            examples:
+              - text: Human activity changes landscapes.
+
+          - id: human.2
+            definition: Relating to a person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人类的, 似人类的, 人性的, 有同情心的
+
+            examples:
+              - text: Human judgment remains necessary.
+
+          - id: human.3
+            definition: Having human form or attributes as opposed to those of animals or divine beings.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人类的, 似人类的, 人性的, 有同情心的
+
+            examples:
+              - text: The sculpture has a human face.
+
+  - headword: humanitarian
+    topics:
+      - Culture and History
+    ipa: "hju:.mæni'tєәriәn"
+    word_forms:
+      - form: humanitarians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: humanitarian.1
+            definition: Concerned with improving human welfare and relieving suffering.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人道主义的
+
+            examples:
+              - text: The charity provides humanitarian aid.
+
+          - id: humanitarian.3
+            definition: Of or relating to or characteristic of humanitarianism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人道主义的, 博爱的, 凡人论的
+
+            examples:
+              - text: The organisation follows humanitarian principles.
+
+      - part_of_speech: noun
+        senses:
+          - id: humanitarian.2
+            definition: Someone devoted to the promotion of human welfare and to social reforms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人道主义者, 博爱者, 基督凡人论者
+
+            examples:
+              - text: She was a committed humanitarian.
+
+  - headword: humble
+    topics:
+      - Physical and Mental Health
+    ipa: "'hʌmbl"
+    word_forms:
+      - form: humbled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: humbled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: humbles
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: humbling
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: humble.2
+            definition: Low or inferior in station or quality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 低下的, 谦逊的, 粗陋的
+
+            examples:
+              - text: He remained humble.
+
+          - id: humble.3
+            definition: Marked by meekness or modesty; not arrogant or prideful.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 低下的, 谦逊的, 粗陋的
+
+            examples:
+              - text: His manner remained humble.
+
+          - id: humble.4
+            definition: Used of unskilled work (especially domestic work).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 低下的, 谦逊的, 粗陋的
+
+            examples:
+              - text: She began with humble domestic work.
+
+      - part_of_speech: verb
+        senses:
+          - id: humble.1
+            definition: Cause to be unpretentious.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使...卑下, 降低...地位, 贬抑
+
+            examples:
+              - text: The experience will humble anyone.
+
+  - headword: humid
+    topics:
+      - Physical Geography
+    ipa: "'hju:mid"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: humid.1
+            definition: Containing or characterized by a great deal of water vapor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 潮湿的, 湿润的, 多湿气的
+
+            examples:
+              - text: The climate is humid.
+
+  - headword: humiliate
+    topics:
+      - War and Conflict
+    ipa: "hju:'milieit"
+    word_forms:
+      - form: humiliated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: humiliated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: humiliating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: humiliates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: humiliate.1
+            definition: Cause to feel shame; hurt the pride of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使丢脸, 使蒙羞, 屈辱
+
+            examples:
+              - text: Do not humiliate your colleagues.
+
+  - headword: humorous
+    topics:
+      - Physical and Mental Health
+    ipa: "'hju:mәrәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: humorous.1
+            definition: Full of or characterized by humor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 富幽默感的, 滑稽的, 诙谐的
+
+            examples:
+              - text: Her humorous stories entertained us.
+
+  - headword: hunger
+    topics:
+      - Diet and Health
+    ipa: "'hʌŋgә"
+    word_forms:
+      - form: hungers
+        kind: plural
+        part_of_speech: noun
+
+      - form: hungered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hungering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hungered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hungers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hunger.1
+            definition: A physiological need for food; the consequence of food deprivation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 饥饿, 渴望, 饥荒
+
+            examples:
+              - text: Hunger affected the children.
+
+          - id: hunger.2
+            definition: Strong desire for something (not food or drink).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 饥饿, 渴望, 饥荒
+
+            examples:
+              - text: They had a hunger for knowledge.
+
+      - part_of_speech: verb
+        senses:
+          - id: hunger.3
+            definition: Feel the need to eat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使挨饿；挨饿, 渴望
+
+            examples:
+              - text: After the long walk, we hunger.
+
+  - headword: hunt
+    topics:
+      - Entertainment and Sports
+    ipa: "hʌnt"
+    word_forms:
+      - form: hunts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hunt.1
+            definition: Englishman and Pre-Raphaelite painter (1827-1910).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狩猎, 追捕, 搜寻, 猎区
+
+            examples:
+              - text: Owls hunt at night.
+
+          - id: hunt.2
+            definition: United States architect (1827-1895).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狩猎, 追捕, 搜寻, 猎区
+
+            examples:
+              - text: Hunt designed several prominent buildings.
+
+          - id: hunt.3
+            definition: British writer who defended the Romanticism of Keats and Shelley (1784-1859).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狩猎, 追捕, 搜寻, 猎区
+
+            examples:
+              - text: The seminar examines Hunt's criticism.
+
+          - id: hunt.4
+            definition: An association of huntsmen who hunt for sport.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狩猎, 追捕, 搜寻, 猎区
+
+            examples:
+              - text: The hunt gathered outside.
+
+  - headword: hurdle
+    topics:
+      - Objects and Materials
+    ipa: "'hә:dl"
+    word_forms:
+      - form: hurdles
+        kind: plural
+        part_of_speech: noun
+
+      - form: hurdling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hurdled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hurdled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hurdles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hurdle.1
+            definition: A light movable barrier that competitors must leap over in certain races.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 障碍, 跳栏, 临时活动篱笆
+
+            examples:
+              - text: Funding remains our main hurdle.
+
+          - id: hurdle.2
+            definition: An obstacle that you are expected to overcome.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 障碍, 跳栏, 临时活动篱笆
+
+            examples:
+              - text: Trust is the main hurdle.
+
+      - part_of_speech: verb
+        senses:
+          - id: hurdle.3
+            definition: Jump a hurdle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用篱笆围, 越过, 克服
+
+            examples:
+              - text: She can hurdle the low barrier.
+
+  - headword: hurricane
+    topics:
+      - Physical Geography
+    ipa: "'hә:rikәn"
+    word_forms:
+      - form: hurricanes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hurricane.1
+            definition: A severe tropical cyclone usually with heavy rains and winds moving a 73-136 knots
+              (12 on the Beaufort scale).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 飓风, 暴风, 暴风雨
+
+            examples:
+              - text: The hurricane destroyed homes.
+
+  - headword: hurry
+    topics:
+      - Behaviour and Actions
+    ipa: "'hʌri"
+    word_forms:
+      - form: hurried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hurrying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hurried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hurries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hurry.1
+            definition: To move or act quickly.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 赶紧；匆忙
+
+            examples:
+              - text: Please do not hurry.
+
+      - part_of_speech: noun
+        senses:
+          - id: hurry.2
+            definition: A condition of urgency making it necessary to hurry.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 匆忙, 急忙, 急促
+
+            examples:
+              - text: There is no hurry.
+
+  - headword: hurt
+    topics:
+      - Physical and Mental Health
+    ipa: "hә:t"
+    word_forms:
+      - form: hurting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hurts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hurt.1
+            definition: Give trouble or pain to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, (使)伤心, 危害, 刺痛
+
+            examples:
+              - text: My feet hurt.
+
+          - id: hurt.2
+            definition: Cause damage or affect negatively.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, (使)伤心, 危害, 刺痛
+
+            examples:
+              - text: The delay could hurt sales.
+
+          - id: hurt.3
+            definition: Hurt the feelings of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, (使)伤心, 危害, 刺痛
+
+            examples:
+              - text: Careless remarks hurt people.
+
+          - id: hurt.4
+            definition: Feel physical pain.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, (使)伤心, 危害, 刺痛
+
+            examples:
+              - text: My ankle began to hurt.
+
+  - headword: husband
+    topics:
+      - Social Roles
+    ipa: "'hʌzbәnd"
+    word_forms:
+      - form: husbands
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: husband.1
+            definition: A married man; a woman's partner in marriage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 丈夫, 管理人, 节俭的人
+
+            examples:
+              - text: Her husband works nearby.
+
+  - headword: hut
+    topics:
+      - Buildings and Places
+    ipa: "hʌt"
+    word_forms:
+      - form: huts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hut.1
+            definition: Temporary military shelter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小屋, 茅舍, 临时军营
+
+            examples:
+              - text: They sheltered in a hut.
+
+  - headword: hybridisation
+    topics:
+      - Plant Studies
+    ipa: ",haibridai'zeiʃәn; -di'z-"
+    word_forms:
+      - form: hybridisations
+        kind: plural
+        part_of_speech: noun
+
+      - form: hybridizations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hybridisation.1
+            definition: (genetics) the act of mixing different species or varieties of animals or plants
+              and thus to produce hybrids.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: <主英> = hybridization
+
+            examples:
+              - text: Hybridisation produced new varieties.
+
+              - text: Hybridisation produced new varieties.
+
+  - headword: hybridise
+    topics:
+      - Animal Protection
+    ipa: "'haibridaiz"
+    word_forms:
+      - form: hybridised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hybridised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hybridising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hybridises
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hybridized
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hybridized
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hybridizing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hybridizes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hybridise.1
+            definition: Breed animals or plants using parents of different races and varieties.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: <主英> = hybridize
+
+            examples:
+              - text: These plants hybridise naturally.
+
+  - headword: hybridization
+    ref: hybridisation
+
+  - headword: hybridize
+    ref: hybridise
+
+  - headword: hydraulic
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "hai'drɒ:lik"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: hydraulic.1
+            definition: Moved or operated or effected by liquid (water or oil).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 与水有关的, 水力的, 水压的
+
+            examples:
+              - text: The lift uses hydraulic pressure.
+
+          - id: hydraulic.2
+            definition: Of or relating to the study of hydraulics.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 与水有关的, 水力的, 水压的
+
+            examples:
+              - text: The course teaches hydraulic theory.
+
+  - headword: hydrogen
+    topics:
+      - Physical Geography
+    ipa: "'haidrәdʒәn"
+    word_forms:
+      - form: hydrogens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hydrogen.1
+            definition: A nonmetallic univalent element that is normally a colorless and odorless highly
+              flammable diatomic gas; the simplest and lightest and most abundant element in the universe.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 氢
+
+            examples:
+              - text: Hydrogen is highly flammable.
+
+  - headword: hydrosphere
+    topics:
+      - Physical Geography
+    ipa: "'haidrәsfiә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hydrosphere.1
+            definition: The watery layer of the earth's surface; includes water vapor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 水圈, 水界, 水气
+
+            examples:
+              - text: Oceans form much of the hydrosphere.
+
+  - headword: hygiene
+    topics:
+      - Physical and Mental Health
+    ipa: "'haidʒi:n"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hygiene.2
+            definition: The science concerned with the prevention of illness and maintenance of health.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 卫生保健, 卫生学, 保健法
+
+            examples:
+              - text: Good hygiene prevents illness.
+
+          - id: hygiene.1
+            definition: A condition promoting sanitary practices.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 卫生保健, 卫生学, 保健法
+
+            examples:
+              - text: The kitchen maintains good hygiene.
+
+  - headword: hypertension
+    topics:
+      - Physical and Mental Health
+    ipa: ".haipә'tenʃәn"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hypertension.1
+            definition: A common disorder in which blood pressure remains abnormally high (a reading of
+              140/90 mm Hg or greater).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 高血压, 过度紧张
+
+            examples:
+              - text: Hypertension requires medical monitoring.
+
+  - headword: hypothesis
+    topics:
+      - School Education
+    ipa: "hai'pɒθәsis"
+    word_forms:
+      - form: hypotheses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: hypothesis.1
+            definition: A proposal intended to explain certain facts or observations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 假设
+
+            examples:
+              - text: The experiment tested our hypothesis.
+
+          - id: hypothesis.2
+            definition: A tentative insight into the natural world; a concept that is not yet verified
+              but that if true would explain certain facts or phenomena.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 假设
+
+            examples:
+              - text: The hypothesis needs further testing.

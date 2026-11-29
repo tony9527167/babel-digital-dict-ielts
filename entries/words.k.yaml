@@ -1,0 +1,1110 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: kangaroo
+    topics:
+      - Animal Protection
+    ipa: ".kæŋgә'ru:"
+    word_forms:
+      - form: kangaroos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kangaroo.1
+            definition: Any of several herbivorous leaping marsupials of Australia and New Guinea having
+              large powerful hind legs and a long thick tail.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 袋鼠
+
+            examples:
+              - text: The kangaroo hopped away.
+
+  - headword: keen
+    topics:
+      - Physical and Mental Health
+    ipa: "ki:n"
+    word_forms:
+      - form: keener
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: keenest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: keen.2
+            definition: Having a sharp cutting edge or point.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 锋利的, 敏锐的, 强烈的, 敏捷的, 热心的, 渴望的
+
+            examples:
+              - text: She is keen to learn.
+
+      - part_of_speech: noun
+        senses:
+          - id: keen.1
+            definition: A funeral lament sung with loud wailing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挽歌, 痛哭
+
+            examples:
+              - text: The recording preserves a traditional funeral keen.
+
+  - headword: keeper
+    topics:
+      - Animal Protection
+    ipa: "'ki:pә"
+    word_forms:
+      - form: keepers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: keeper.1
+            definition: Someone in charge of other people.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 监护人, 管理人, 看守人
+
+            examples:
+              - text: The keeper fed the animals.
+
+  - headword: kerb
+    topics:
+      - Transport and Travel
+    ipa: "kә:b"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kerb.1
+            definition: An edge between a sidewalk and a roadway consisting of a line of curbstones (usually
+              forming part of a gutter).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抑制, 勒马绳, 边石
+
+            examples:
+              - text: The car stopped beside the kerb.
+
+    word_forms:
+      - form: kerbs
+        kind: plural
+        part_of_speech: noun
+
+      - form: curbs
+        kind: plural
+        part_of_speech: noun
+
+  - headword: ketchup
+    topics:
+      - Diet and Health
+    ipa: "'ketʃәp"
+    word_forms:
+      - form: ketchups
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ketchup.1
+            definition: Thick spicy sauce made from tomatoes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蕃茄酱
+
+            examples:
+              - text: Pass the ketchup.
+
+  - headword: kettle
+    topics:
+      - Diet and Health
+    ipa: "'ketl"
+    word_forms:
+      - form: kettles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kettle.1
+            definition: A metal pot for stewing or boiling; usually has a lid.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 茶壶, 罐
+
+            examples:
+              - text: The kettle began to whistle.
+
+          - id: kettle.2
+            definition: The quantity a kettle will hold.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 茶壶, 罐
+
+            examples:
+              - text: We boiled a kettle of water for tea.
+
+          - id: kettle.3
+            definition: A large hemispherical brass or copper percussion instrument with a drumhead that
+              can be tuned by adjusting the tension on it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 茶壶, 罐
+
+            examples:
+              - text: The percussionist struck the kettle softly.
+
+  - headword: keyboard
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'ki:bɒ:d"
+    word_forms:
+      - form: keyboards
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: keyboard.1
+            definition: Device consisting of a set of keys on a piano or organ or typewriter or typesetting
+              machine or computer or the like.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 键盘
+
+            examples:
+              - text: Clean your keyboard.
+
+          - id: keyboard.2
+            definition: Holder consisting of an arrangement of hooks on which keys or locks can be hung.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 键盘
+
+            examples:
+              - text: Hang the spare key on the keyboard by reception.
+
+  - headword: kick
+    topics:
+      - Entertainment and Sports
+    ipa: "kik"
+    word_forms:
+      - form: kicked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: kicking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: kicked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: kicks
+        kind: plural
+        part_of_speech: noun
+
+      - form: kicks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: kick.4
+            definition: Drive or propel with the foot.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 踢, 反抗, 反冲；踢, 反冲
+
+            examples:
+              - text: Please kick the ball.
+
+      - part_of_speech: noun
+        senses:
+          - id: kick.1
+            definition: The act of delivering a blow with the foot.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 踢, 反冲, 后座力, 凹底
+
+            examples:
+              - text: The kick sent the ball across the field.
+
+          - id: kick.2
+            definition: The sudden stimulation provided by strong drink (or certain drugs).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 踢, 反冲, 后座力, 凹底
+
+            examples:
+              - text: The strong coffee gave her a kick.
+
+          - id: kick.3
+            definition: A rhythmic thrusting movement of the legs as in swimming or calisthenics.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 踢, 反冲, 后座力, 凹底
+
+            examples:
+              - text: A steady kick helped her swim faster.
+
+  - headword: kidnap
+    topics:
+      - Behaviour and Actions
+    ipa: "'kidnæp"
+    word_forms:
+      - form: kidnapped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: kidnapped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: kidnapping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: kidnaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: kidnap.1
+            definition: Take away to an undisclosed location against their will and usually in order to
+              extract a ransom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 绑架, 诱拐, 拐骗
+
+            examples:
+              - text: Criminals threatened to kidnap him.
+
+  - headword: kidney
+    topics:
+      - Physical and Mental Health
+    ipa: "'kidni"
+    word_forms:
+      - form: kidneys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kidney.1
+            definition: Either of two bean-shaped excretory organs that filter wastes (especially urea)
+              from the blood and excrete them and water in urine.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肾, 个性
+
+            examples:
+              - text: The kidney filters blood.
+
+  - headword: kin
+    topics:
+      - Social Roles
+    ipa: "kin"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kin.1
+            definition: A person having kinship with another or others.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亲戚, 同族, 血缘关系, 家族
+
+            examples:
+              - text: Her kin lived nearby.
+
+          - id: kin.2
+            definition: Group of people related by blood or marriage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亲戚, 同族, 血缘关系, 家族
+
+            examples:
+              - text: The entire kin gathered for the celebration.
+
+  - headword: king
+    topics:
+      - Culture and History
+    ipa: "kiŋ"
+    word_forms:
+      - form: kings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: king.1
+            definition: A male sovereign; ruler of a kingdom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国王, 君主
+
+            examples:
+              - text: The king addressed his people.
+
+          - id: king.2
+            definition: A competitor who holds a preeminent position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国王, 君主
+
+            examples:
+              - text: She remains the king of this competition.
+
+          - id: king.3
+            definition: Preeminence in a particular category or group or field.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国王, 君主
+
+            examples:
+              - text: In this market, convenience is king.
+
+          - id: king.4
+            definition: United States woman tennis player (born in 1943).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国王, 君主
+
+            examples:
+              - text: King helped transform professional tennis.
+
+  - headword: kiss
+    topics:
+      - Social Roles
+    ipa: "kis"
+    word_forms:
+      - form: kisses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kiss.1
+            definition: The act of caressing with the lips (or an instance thereof).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吻
+
+            examples:
+              - text: She gave him a kiss.
+
+          - id: kiss.2
+            definition: A cookie made of egg whites and sugar.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吻
+
+            examples:
+              - text: She baked a tray of meringue kisses.
+
+          - id: kiss.3
+            definition: Any of several bite-sized candies.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吻
+
+            examples:
+              - text: The chocolate kiss melted in his hand.
+
+          - id: kiss.4
+            definition: A light glancing touch.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 吻
+
+            examples:
+              - text: We felt the kiss of a light breeze.
+
+  - headword: kit
+    topics:
+      - Objects and Materials
+    ipa: "kit"
+    word_forms:
+      - form: kits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kit.1
+            definition: A case for containing a set of articles.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 装备, 工具箱, 成套工具
+
+            examples:
+              - text: Bring your repair kit.
+
+          - id: kit.2
+            definition: Gear consisting of a set of articles or tools for a specified purpose.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 装备, 工具箱, 成套工具
+
+            examples:
+              - text: The kit includes tools for basic repairs.
+
+          - id: kit.3
+            definition: Young of any of various fur-bearing animals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 装备, 工具箱, 成套工具
+
+            examples:
+              - text: The fox returned to feed its kit.
+
+  - headword: kitchen
+    topics:
+      - Buildings and Places
+    ipa: "'kitʃin"
+    word_forms:
+      - form: kitchens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kitchen.1
+            definition: A room equipped for preparing meals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 厨房, 全套炊具
+
+            examples:
+              - text: The kitchen smells wonderful.
+
+  - headword: kiwi
+    topics:
+      - Diet and Health
+    ipa: "'ki:wi:"
+    word_forms:
+      - form: kiwis
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: kiwi.1
+            definition: Fuzzy brown egg-shaped fruit with slightly tart green flesh.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鹬鸵, 地勤人员, 新西兰人
+
+            examples:
+              - text: She sliced a kiwi.
+
+          - id: kiwi.2
+            definition: Nocturnal flightless bird of New Zealand having a long neck and stout legs; only
+              surviving representative of the order Apterygiformes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鹬鸵, 地勤人员, 新西兰人
+
+            examples:
+              - text: The kiwi searches for food at night.
+
+  - headword: knee
+    topics:
+      - Physical and Mental Health
+    ipa: "ni:"
+    word_forms:
+      - form: knees
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: knee.1
+            definition: Hinge joint in the human leg connecting the tibia and fibula with the femur and
+              protected in front by the patella.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 膝, 膝盖
+
+            examples:
+              - text: His knee felt sore.
+
+          - id: knee.2
+            definition: The part of a trouser leg that provides the cloth covering for the knee.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 膝, 膝盖
+
+            examples:
+              - text: The knee of his trousers was torn.
+
+  - headword: kneel
+    topics:
+      - Behaviour and Actions
+    ipa: "ni:l"
+    word_forms:
+      - form: knelt
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: kneeling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: kneels
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: knelt
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: kneel.2
+            definition: Rest one's weight on one's knees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跪下
+
+            examples:
+              - text: Please kneel on the mat.
+
+      - part_of_speech: noun
+        senses:
+          - id: kneel.1
+            definition: Supporting yourself on your knees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跪下
+
+            examples:
+              - text: She lowered herself into a kneel.
+
+  - headword: knife
+    topics:
+      - Diet and Health
+    ipa: "naif"
+    word_forms:
+      - form: knives
+        kind: plural
+        part_of_speech: noun
+
+      - form: knifed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: knifing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: knifed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: knifes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: knife.1
+            definition: Edge tool used as a cutting instrument; has a pointed blade with a sharp edge
+              and a handle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小刀, 匕首
+
+            examples:
+              - text: The knife is sharp.
+
+          - id: knife.2
+            definition: A weapon with a handle and blade with a sharp point.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小刀, 匕首
+
+            examples:
+              - text: The police recovered a knife from the scene.
+
+      - part_of_speech: verb
+        senses:
+          - id: knife.3
+            definition: Use a knife on.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 切割, 伤害, 切, 戳；劈开, 穿过
+
+            examples:
+              - text: The attacker tried to knife him.
+
+  - headword: knight
+    topics:
+      - Culture and History
+    ipa: "nait"
+    word_forms:
+      - form: knights
+        kind: plural
+        part_of_speech: noun
+
+      - form: knighted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: knighted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: knights
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: knighting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: knight.1
+            definition: Originally a person of noble birth trained to arms and chivalry; today in Great
+              Britain a person honored by the sovereign for personal merit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 骑士, 爵士
+
+            examples:
+              - text: The knight carried a shield.
+
+          - id: knight.2
+            definition: A chessman shaped to resemble the head of a horse; can move two squares horizontally
+              and one vertically (or vice versa).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 骑士, 爵士
+
+            examples:
+              - text: She moved her knight towards the centre.
+
+      - part_of_speech: verb
+        senses:
+          - id: knight.3
+            definition: Raise (someone) to knighthood.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 授以爵位
+
+            examples:
+              - text: The monarch will knight the scientist for public service.
+
+  - headword: knit
+    topics:
+      - Objects and Materials
+    ipa: "nit"
+    word_forms:
+      - form: knitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: knitted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: knits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: knits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: knit.4
+            definition: Make (textiles) by knitting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 结合
+
+            examples:
+              - text: She can knit scarves.
+
+      - part_of_speech: noun
+        senses:
+          - id: knit.1
+            definition: A fabric made by knitting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 结合
+
+            examples:
+              - text: The jumper is made from a fine knit.
+
+          - id: knit.2
+            definition: A basic knitting stitch.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 结合
+
+            examples:
+              - text: Alternate one knit with one purl.
+
+          - id: knit.3
+            definition: Needlework created by interlacing yarn in a series of connected loops using straight
+              eyeless needles or by machine.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 结合
+
+            examples:
+              - text: She displayed her latest knit at the craft fair.
+
+  - headword: knob
+    topics:
+      - Objects and Materials
+    ipa: "nɒb"
+    word_forms:
+      - form: knobs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: knob.1
+            definition: A circular rounded projection or protuberance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 把手, 瘤, 旋钮, 球形突出物
+
+            examples:
+              - text: Turn the knob slowly.
+
+          - id: knob.2
+            definition: A round handle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 把手, 瘤, 旋钮, 球形突出物
+
+            examples:
+              - text: Turn the brass knob to open the door.
+
+          - id: knob.3
+            definition: An ornament in the shape of a ball on the hilt of a sword or dagger.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 把手, 瘤, 旋钮, 球形突出物
+
+            examples:
+              - text: The sword's knob carries a carved design.
+
+  - headword: knock
+    topics:
+      - Entertainment and Sports
+    ipa: "nɒk"
+    word_forms:
+      - form: knocked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: knocked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: knocking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: knocks
+        kind: plural
+        part_of_speech: noun
+
+      - form: knocks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: knock.1
+            definition: To strike a surface to make a noise.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敲；敲击
+
+            examples:
+              - text: Please knock before entering.
+
+      - part_of_speech: noun
+        senses:
+          - id: knock.2
+            definition: The sound of knocking (as on a door or in an engine or bearing).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敲, 敲打, 敲门
+
+            examples:
+              - text: A knock at the door interrupted us.
+
+          - id: knock.3
+            definition: Negative criticism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敲, 敲打, 敲门
+
+            examples:
+              - text: The review gave the proposal a harsh knock.
+
+          - id: knock.4
+            definition: A vigorous blow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敲, 敲打, 敲门
+
+            examples:
+              - text: The falling branch gave him a knock.
+
+          - id: knock.5
+            definition: A bad experience.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 敲, 敲打, 敲门
+
+            examples:
+              - text: Losing the contract was a serious knock.
+
+  - headword: knot
+    topics:
+      - Language Evolution
+    ipa: "nɒt"
+    word_forms:
+      - form: knots
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: knot.1
+            definition: A tight cluster of people or things.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结, 群, 难题
+
+            examples:
+              - text: Tie a secure knot.
+
+          - id: knot.2
+            definition: Any of various fastenings formed by looping and tying a rope (or cord) upon itself
+              or to another rope or to another object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结, 群, 难题
+
+            examples:
+              - text: The sailor secured the rope with a knot.
+
+          - id: knot.3
+            definition: A hard cross-grained round piece of wood in a board where a branch emerged.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结, 群, 难题
+
+            examples:
+              - text: The carpenter cut around the knot in the board.
+
+          - id: knot.4
+            definition: Something twisted and tight and swollen.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 结, 群, 难题
+
+            examples:
+              - text: A knot of tense muscle formed in her shoulder.
+
+  - headword: knowledge
+    topics:
+      - School Education
+    ipa: "'nɒlidʒ"
+    word_forms:
+      - form: knowledges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: knowledge.1
+            definition: The psychological result of perception and learning and reasoning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 知识, 学问, 认识, 知道
+
+            examples:
+              - text: Reading expands your knowledge.

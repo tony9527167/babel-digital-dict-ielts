@@ -1,0 +1,3362 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: wage
+    topics:
+      - Society and Economy
+    ipa: "weidʒ"
+    word_forms:
+      - form: wages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wage.1
+            definition: Something that remunerates.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工资, 报应, 报偿
+
+            examples:
+              - text: The wage increased.
+
+  - headword: wagon
+    topics:
+      - Transport and Travel
+    ipa: "'wægәn"
+    word_forms:
+      - form: wagons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wagon.1
+            definition: Any of various kinds of wheeled vehicles drawn by an animal or a tractor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四轮马车, 货车
+
+            examples:
+              - text: The wagon carried hay.
+
+          - id: wagon.2
+            definition: A child's four-wheeled toy cart sometimes used for coasting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 四轮马车, 货车
+
+            examples:
+              - text: The child pulled a toy wagon.
+
+  - headword: waist
+    topics:
+      - Physical and Mental Health
+    ipa: "weist"
+    word_forms:
+      - form: waists
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: waist.1
+            definition: The narrowing of the body between the ribs and hips.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 腰部, 腰
+
+            examples:
+              - text: Measure your waist.
+
+  - headword: wallet
+    topics:
+      - Fashion Trends
+    ipa: "'wɒlit"
+    word_forms:
+      - form: wallets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wallet.1
+            definition: A pocket-size case for holding papers and paper money.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 皮夹
+
+            examples:
+              - text: He lost his wallet.
+
+  - headword: wander
+    topics:
+      - Entertainment and Sports
+    ipa: "'wɒndә"
+    word_forms:
+      - form: wandering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wandered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wandered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wanders
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: wander.1
+            definition: Go via an indirect route or at no set pace.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 游荡, 漫步, 徘徊, 迷路, 离题, 蜿蜒；在...漫游
+
+            examples:
+              - text: We wander through gardens.
+
+  - headword: wardrobe
+    topics:
+      - Fashion Trends
+    ipa: "'wɒ:drәub"
+    word_forms:
+      - form: wardrobes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wardrobe.1
+            definition: A tall piece of furniture that provides storage space for clothes; has a door
+              and rails or hooks for hanging clothes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 衣橱, 衣室, 全部衣服
+
+            examples:
+              - text: The wardrobe holds clothes.
+
+          - id: wardrobe.2
+            definition: Collection of clothing belonging to one person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 衣橱, 衣室, 全部衣服
+
+            examples:
+              - text: She packed most of her wardrobe.
+
+          - id: wardrobe.3
+            definition: Collection of costumes belonging to a theatrical company.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 衣橱, 衣室, 全部衣服
+
+            examples:
+              - text: The theatre's wardrobe includes period costumes.
+
+  - headword: warm
+    topics:
+      - Physical Geography
+    ipa: "wɒ:m"
+    word_forms:
+      - form: warmer
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: warming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: warmed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: warmed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: warmest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: warms
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: warm.3
+            definition: Having or producing a comfortable and agreeable degree of heat or imparting or
+              maintaining heat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暖和的, 暖的, 温暖的, 热烈的, 兴奋的, 激烈的, 多情的, 色情的
+
+            examples:
+              - text: The room feels warm.
+
+          - id: warm.4
+            definition: Psychologically warm; friendly and responsive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暖和的, 暖的, 温暖的, 热烈的, 兴奋的, 激烈的, 多情的, 色情的
+
+            examples:
+              - text: We received a warm welcome.
+
+      - part_of_speech: verb
+        senses:
+          - id: warm.1
+            definition: Get warm or warmer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使温暖, 弄热, 使兴奋, 使充满仇恨；变暖和, 变温暖, 取暖, 激动, 同情, 爱好
+
+            examples:
+              - text: The room will warm gradually.
+
+          - id: warm.2
+            definition: Make warm or warmer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使温暖, 弄热, 使兴奋, 使充满仇恨；变暖和, 变温暖, 取暖, 激动, 同情, 爱好
+
+            examples:
+              - text: Please warm the soup gently.
+
+  - headword: warn
+    topics:
+      - War and Conflict
+    ipa: "wɒ:n"
+    word_forms:
+      - form: warned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: warned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: warns
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: warning
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: warn.1
+            definition: Notify of danger, potential harm, or risk.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 警告, 提醒, 通知；发出警告
+
+            examples:
+              - text: Please warn other drivers.
+
+          - id: warn.2
+            definition: Admonish or counsel in terms of someone's behavior.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 警告, 提醒, 通知；发出警告
+
+            examples:
+              - text: Teachers warn pupils against careless behaviour.
+
+          - id: warn.3
+            definition: Ask to go away.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 警告, 提醒, 通知；发出警告
+
+            examples:
+              - text: The guard will warn visitors away from the cliff.
+
+          - id: warn.4
+            definition: Notify, usually in advance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 警告, 提醒, 通知；发出警告
+
+            examples:
+              - text: Please warn us before maintenance begins.
+
+  - headword: wasabi
+    topics:
+      - Diet and Health
+    ipa: "wəˈsɑ:bi"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wasabi.1
+            definition: A Japanese plant of the family Cruciferae with a thick green root.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: （吃生鱼片沾用）山葵
+
+            examples:
+              - text: They served wasabi.
+
+          - id: wasabi.2
+            definition: The thick green root of the wasabi plant that the Japanese use in cooking and
+              that tastes like strong horseradish; in powder or paste form it is often eaten with raw
+              fish.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: （吃生鱼片沾用）山葵
+
+            examples:
+              - text: Fresh wasabi has a strong flavour.
+
+  - headword: waste
+    topics:
+      - Objects and Materials
+    ipa: "weist"
+    word_forms:
+      - form: wasting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wasted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wastes
+        kind: plural
+        part_of_speech: noun
+
+      - form: wasted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wastes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: waste.1
+            definition: Any materials unused and rejected as worthless or unwanted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 浪费, 废物, 损耗, 消耗, 荒地, 垃圾, 地面风化物
+
+            examples:
+              - text: We reduce waste.
+
+          - id: waste.2
+            definition: Useless or profitless activity; using or expending or consuming thoughtlessly
+              or carelessly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 浪费, 废物, 损耗, 消耗, 荒地, 垃圾, 地面风化物
+
+            examples:
+              - text: The long detour was a waste of time.
+
+          - id: waste.3
+            definition: (law) reduction in the value of an estate caused by act or neglect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 浪费, 废物, 损耗, 消耗, 荒地, 垃圾, 地面风化物
+
+            examples:
+              - text: The landlord alleged waste to the estate.
+
+      - part_of_speech: verb
+        senses:
+          - id: waste.4
+            definition: Spend thoughtlessly; throw away.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 浪费, 消耗, 使荒芜；浪费, 消耗, 变消瘦
+
+            examples:
+              - text: Do not waste drinking water.
+
+  - headword: waterfall
+    topics:
+      - Physical Geography
+    ipa: "'wɒtәfɒ:l"
+    word_forms:
+      - form: waterfalls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: waterfall.1
+            definition: A steep descent of the water of a river.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 瀑布
+
+            examples:
+              - text: The waterfall attracts visitors.
+
+  - headword: wax
+    topics:
+      - Objects and Materials
+    ipa: "wæks"
+    word_forms:
+      - form: waxing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: waxed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: waxes
+        kind: plural
+        part_of_speech: noun
+
+      - form: waxes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: waxed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wax.1
+            definition: Any of various substances of either mineral origin or plant or animal origin;
+              they are solid at normal temperatures and insoluble in water.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 蜡, 蜡状物, 一阵发怒, 增加, (月亮)渐盈
+
+            examples:
+              - text: The candle contains wax.
+
+      - part_of_speech: verb
+        senses:
+          - id: wax.2
+            definition: Cover with wax.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变大, 增大, 月亮渐满；上蜡于
+
+            examples:
+              - text: Please wax the polished surface.
+
+          - id: wax.3
+            definition: Go up or advance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变大, 增大, 月亮渐满；上蜡于
+
+            examples:
+              - text: His enthusiasm began to wax.
+
+          - id: wax.4
+            definition: Increase in phase.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变大, 增大, 月亮渐满；上蜡于
+
+            examples:
+              - text: The moon will wax over the coming week.
+
+  - headword: way
+    topics:
+      - Transport and Travel
+    ipa: "wei"
+    word_forms:
+      - form: ways
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: way.1
+            definition: The condition of things generally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面
+
+            examples:
+              - text: Show me the way.
+
+          - id: way.2
+            definition: A course of conduct.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面
+
+            examples:
+              - text: That is not the best way to respond.
+
+          - id: way.3
+            definition: Any artifact consisting of a road or path affording passage from one place to
+              another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面
+
+            examples:
+              - text: The narrow way leads to the village.
+
+          - id: way.4
+            definition: A journey or passage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面
+
+            examples:
+              - text: We chatted along the way.
+
+  - headword: weaken
+    topics:
+      - Physical and Mental Health
+    ipa: "'wi:kәn"
+    word_forms:
+      - form: weakened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: weakening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: weakened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: weakens
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: weaken.1
+            definition: Lessen the strength of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 削弱, 减弱, 使虚弱；变弱, 变软弱
+
+            examples:
+              - text: These cracks weaken the structure.
+
+          - id: weaken.2
+            definition: Become weaker.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 削弱, 减弱, 使虚弱；变弱, 变软弱
+
+            examples:
+              - text: The structure may weaken over time.
+
+  - headword: wealth
+    topics:
+      - Society and Economy
+    ipa: "welθ"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wealth.1
+            definition: The state of being rich and affluent; having a plentiful supply of material goods
+              and money.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 财富, 资源, 财产, 丰富, 富裕, 大量
+
+            examples:
+              - text: Trade generated wealth.
+
+          - id: wealth.2
+            definition: The quality of profuse abundance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 财富, 资源, 财产, 丰富, 富裕, 大量
+
+            examples:
+              - text: The archive contains a wealth of information.
+
+          - id: wealth.3
+            definition: An abundance of material possessions and resources.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 财富, 资源, 财产, 丰富, 富裕, 大量
+
+            examples:
+              - text: The family accumulated considerable wealth.
+
+          - id: wealth.4
+            definition: 'Property that has economic utility: a monetary value or an exchange value.'
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 财富, 资源, 财产, 丰富, 富裕, 大量
+
+            examples:
+              - text: The report distinguishes income from wealth.
+
+  - headword: weapon
+    topics:
+      - War and Conflict
+    ipa: "'wepәn"
+    word_forms:
+      - form: weapons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: weapon.1
+            definition: Any instrument or instrumentality used in fighting or hunting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 武器, 兵器
+
+            examples:
+              - text: The weapon was unloaded.
+
+          - id: weapon.2
+            definition: A means of persuading or arguing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 武器, 兵器
+
+            examples:
+              - text: Accurate evidence is our strongest weapon.
+
+  - headword: weary
+    topics:
+      - Physical and Mental Health
+    ipa: "'wiәri"
+    word_forms:
+      - form: wearied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wearying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wearied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wearier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: weariest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: wearies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: weary.3
+            definition: Physically and mentally fatigued.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疲倦的, 萎靡的, 厌倦的, 厌烦的
+
+            examples:
+              - text: The walkers felt weary.
+
+      - part_of_speech: verb
+        senses:
+          - id: weary.1
+            definition: Exhaust or get tired through overuse or great strain or stress.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使疲倦, 使厌烦；疲乏, 生厌, 不耐烦
+
+            examples:
+              - text: The long climb could weary anyone.
+
+          - id: weary.2
+            definition: Lose interest or become bored with something or somebody.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使疲倦, 使厌烦；疲乏, 生厌, 不耐烦
+
+            examples:
+              - text: She began to weary of repeated arguments.
+
+  - headword: weather
+    topics:
+      - Physical Geography
+    ipa: "'weðә"
+    word_forms:
+      - form: weathered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: weathers
+        kind: plural
+        part_of_speech: noun
+
+      - form: weathered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: weathering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: weathers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: weather.1
+            definition: The atmospheric conditions that comprise the state of the atmosphere in terms
+              of temperature and wind and clouds and precipitation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天气, 气象, 处境
+
+            examples:
+              - text: The weather improved.
+
+      - part_of_speech: verb
+        senses:
+          - id: weather.2
+            definition: Face and withstand with courage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使受风吹雨打, 侵蚀, 使风化, 经受住；风化, 受侵蚀, 经受风雨
+
+            examples:
+              - text: The business managed to weather the downturn.
+
+          - id: weather.3
+            definition: Cause to slope.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使受风吹雨打, 侵蚀, 使风化, 经受住；风化, 受侵蚀, 经受风雨
+
+            examples:
+              - text: Builders weather the sill so rain drains away.
+
+          - id: weather.4
+            definition: Sail to the windward of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使受风吹雨打, 侵蚀, 使风化, 经受住；风化, 受侵蚀, 经受风雨
+
+            examples:
+              - text: The crew tried to weather the headland.
+
+  - headword: weave
+    topics:
+      - Objects and Materials
+    ipa: "wi:v"
+    word_forms:
+      - form: woven
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: weaving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wove
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: weaves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: weaves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: weave.2
+            definition: Interlace by or as if by weaving.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 组合, 编排, 使迂回前进；纺织, 迂回行进
+
+            examples:
+              - text: They weave baskets.
+
+          - id: weave.3
+            definition: Create a piece of cloth by interlacing strands of fabric, such as wool or cotton.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 组合, 编排, 使迂回前进；纺织, 迂回行进
+
+            examples:
+              - text: They weave fine cloth by hand.
+
+          - id: weave.4
+            definition: To move or cause to move in a sinuous, spiral, or circular course.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编织, 组合, 编排, 使迂回前进；纺织, 迂回行进
+
+            examples:
+              - text: Cyclists weave through the stationary traffic.
+
+      - part_of_speech: noun
+        senses:
+          - id: weave.1
+            definition: Pattern of weaving or structure of a fabric.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 编法, 织法, 编织式样
+
+            examples:
+              - text: The fabric has a tight weave.
+
+  - headword: wedding
+    topics:
+      - Social Roles
+    ipa: "'wediŋ"
+    word_forms:
+      - form: weddings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wedding.1
+            definition: The social event at which the ceremony of marriage is performed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 婚礼, 结婚, 结婚周年纪念日, 结合
+
+            examples:
+              - text: The wedding starts soon.
+
+          - id: wedding.2
+            definition: A party of people at a wedding.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 婚礼, 结婚, 结婚周年纪念日, 结合
+
+            examples:
+              - text: The wedding gathered outside for photographs.
+
+  - headword: wedge
+    topics:
+      - Language Evolution
+    ipa: "wedʒ"
+    word_forms:
+      - form: wedges
+        kind: plural
+        part_of_speech: noun
+
+      - form: wedged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wedged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wedging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wedges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wedge.1
+            definition: Any shape that is triangular in cross section.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 楔子, 楔形物, 起因, 导致分裂的东西
+
+            examples:
+              - text: Insert a wooden wedge.
+
+          - id: wedge.2
+            definition: (golf) an iron with considerable loft and a broad sole.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 楔子, 楔形物, 起因, 导致分裂的东西
+
+            examples:
+              - text: She selected a wedge for the short shot.
+
+          - id: wedge.3
+            definition: Something solid that is usable as an inclined plane (shaped like a V) that can
+              be pushed between two things to separate them.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 楔子, 楔形物, 起因, 导致分裂的东西
+
+            examples:
+              - text: Place a wedge beneath the door.
+
+      - part_of_speech: verb
+        senses:
+          - id: wedge.4
+            definition: Squeeze like a wedge into a tight space.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 楔住, 挤进, 楔入；楔入, 挤进
+
+            examples:
+              - text: Please wedge the box into the gap.
+
+  - headword: weed
+    topics:
+      - Plant Studies
+    ipa: "wi:d"
+    word_forms:
+      - form: weeds
+        kind: plural
+        part_of_speech: noun
+
+      - form: weeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: weeded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: weeded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: weeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: weed.1
+            definition: Any plant that crowds out cultivated plants.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杂草, 野草
+
+            examples:
+              - text: Remove each weed.
+
+          - id: weed.2
+            definition: A black band worn by a man (on the arm or hat) as a sign of mourning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杂草, 野草
+
+            examples:
+              - text: The portrait shows a mourning weed around his hat.
+
+      - part_of_speech: verb
+        senses:
+          - id: weed.3
+            definition: Clear of weeds.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 除草；除...的草, 剔除
+
+            examples:
+              - text: We weed the garden each weekend.
+
+  - headword: weep
+    topics:
+      - Physical and Mental Health
+    ipa: "wi:p"
+    word_forms:
+      - form: wept
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: weeping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wept
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: weeps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: weep.1
+            definition: Shed tears because of sadness, rage, or pain.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 哭泣, 流泪, 哀悼, 滴落；哭着使..., 悲叹, 滴下
+
+            examples:
+              - text: She began to weep.
+
+  - headword: weird
+    topics:
+      - Physical and Mental Health
+    ipa: "wiәd"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: weird.1
+            definition: Strikingly odd or unusual; some weird effect of shadow"- Bram Stoker.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 怪异的, 超自然的, 不可思议的
+
+            examples:
+              - text: The sound was weird.
+
+  - headword: welcome
+    topics:
+      - Behaviour and Actions
+    ipa: "'welkәm"
+    word_forms:
+      - form: welcomed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: welcomed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: welcomes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: welcoming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: welcomes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: welcome.3
+            definition: Accept gladly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢迎, 接待
+
+            examples:
+              - text: We welcome your suggestions.
+
+          - id: welcome.4
+            definition: Bid welcome to; greet upon arrival.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢迎, 接待
+
+            examples:
+              - text: Please welcome our guests at the entrance.
+
+      - part_of_speech: noun
+        senses:
+          - id: welcome.1
+            definition: The state of being welcome.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢迎, 欢迎词
+
+            examples:
+              - text: Her return received a genuine welcome.
+
+          - id: welcome.2
+            definition: A greeting or reception.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢迎, 欢迎词
+
+            examples:
+              - text: Thank you for the generous welcome.
+
+  - headword: weld
+    topics:
+      - Buildings and Places
+    ipa: "weld"
+    word_forms:
+      - form: welded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: welded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: welding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: welds
+        kind: plural
+        part_of_speech: noun
+
+      - form: welds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: weld.3
+            definition: Join together by heating.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 焊接, 使密接, 使结合, 使成整体；焊牢
+
+            examples:
+              - text: Workers weld steel beams.
+
+          - id: weld.4
+            definition: Unite closely or intimately.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 焊接, 使密接, 使结合, 使成整体；焊牢
+
+            examples:
+              - text: Shared experience can weld a team together.
+
+      - part_of_speech: noun
+        senses:
+          - id: weld.1
+            definition: United States abolitionist (1803-1895).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 焊接处, 焊接
+
+            examples:
+              - text: The exhibition examines Weld's abolitionist work.
+
+          - id: weld.2
+            definition: A metal joint formed by softening with heat and fusing or hammering together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 焊接处, 焊接
+
+            examples:
+              - text: The inspector checked every weld.
+
+  - headword: welfare
+    topics:
+      - Countries and Government
+    ipa: "'welfєә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: welfare.1
+            definition: Governmental provision of economic assistance to persons in need.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 福利, 安宁, 幸福, 福利事业
+
+            examples:
+              - text: The policy improves child welfare.
+
+          - id: welfare.2
+            definition: Something that aids or promotes well-being.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 福利, 安宁, 幸福, 福利事业
+
+            examples:
+              - text: The new scheme supports residents' welfare.
+
+          - id: welfare.3
+            definition: A contented state of being happy and healthy and prosperous.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 福利, 安宁, 幸福, 福利事业
+
+            examples:
+              - text: Her welfare improved after the move.
+
+  - headword: well-being
+    topics:
+      - Countries and Government
+    ipa: "'welbiiŋ"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: well-being.1
+            definition: A contented state of being happy and healthy and prosperous.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安宁的, 康乐的
+
+            examples:
+              - text: Exercise supports well-being.
+
+  - headword: well-known
+    topics:
+      - Entertainment and Sports
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: well-known.1
+            definition: Widely or fully known.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 众所周知的, 有名的
+
+            examples:
+              - text: The author is well-known.
+
+  - headword: whale
+    topics:
+      - Animal Protection
+    ipa: "hweil"
+    word_forms:
+      - form: whales
+        kind: plural
+        part_of_speech: noun
+
+      - form: whaling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: whaled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: whales
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: whaled
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: whale.1
+            definition: Any of the larger cetacean mammals having a streamlined body and breathing through
+              a blowhole on the head.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 鲸
+
+            examples:
+              - text: The whale surfaced.
+
+      - part_of_speech: verb
+        senses:
+          - id: whale.2
+            definition: Hunt for whales.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 捕鲸；使惨败, 猛揍
+
+            examples:
+              - text: The museum examines the history of ships that would whale in these waters.
+
+  - headword: wheat
+    topics:
+      - Diet and Health
+    ipa: "hwi:t"
+    word_forms:
+      - form: wheats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wheat.1
+            definition: Annual or biennial grass having erect flower spikes and light brown grains.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小麦
+
+            examples:
+              - text: Farmers harvest wheat.
+
+          - id: wheat.2
+            definition: Grains of common wheat; sometimes cooked whole or cracked as cereal; usually ground
+              into flour.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小麦
+
+            examples:
+              - text: The mill grinds wheat into flour.
+
+  - headword: wheel
+    topics:
+      - Transport and Travel
+    ipa: "hwi:l"
+    word_forms:
+      - form: wheels
+        kind: plural
+        part_of_speech: noun
+
+      - form: wheeled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wheeling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wheeled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wheels
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wheel.1
+            definition: A simple machine consisting of a circular frame with spokes (or a solid disc)
+              that can rotate on a shaft or axle (as in vehicles or other machines).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轮子, 车轮, 轮, 方向盘, 旋转, 机构, 重要人物
+
+            examples:
+              - text: The wheel turned.
+
+          - id: wheel.2
+            definition: Forces that provide energy and direction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轮子, 车轮, 轮, 方向盘, 旋转, 机构, 重要人物
+
+            examples:
+              - text: Trade keeps the wheels of the economy turning.
+
+          - id: wheel.3
+            definition: A circular helm to control the rudder of a vessel.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轮子, 车轮, 轮, 方向盘, 旋转, 机构, 重要人物
+
+            examples:
+              - text: The captain took the wheel.
+
+      - part_of_speech: verb
+        senses:
+          - id: wheel.4
+            definition: Change directions as if revolving on a pivot.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使旋转, 转动, 使转向；旋转, 转弯, 盘旋
+
+            examples:
+              - text: The birds wheel above the harbour.
+
+  - headword: whirl
+    topics:
+      - Behaviour and Actions
+    ipa: "hwә:l"
+    word_forms:
+      - form: whirled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: whirling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: whirls
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: whirled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: whirls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: whirl.3
+            definition: Cause to spin.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使旋转, 使回旋, 卷走；回旋, 旋转, 急走, 发晕
+
+            examples:
+              - text: Leaves whirl in the wind.
+
+          - id: whirl.4
+            definition: Fly around.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使旋转, 使回旋, 卷走；回旋, 旋转, 急走, 发晕
+
+            examples:
+              - text: Leaves whirl around the courtyard.
+
+      - part_of_speech: noun
+        senses:
+          - id: whirl.1
+            definition: Confused movement.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 回旋, 旋转, 急走, 眩晕
+
+            examples:
+              - text: The first week passed in a whirl.
+
+          - id: whirl.2
+            definition: The shape of something rotating rapidly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 回旋, 旋转, 急走, 眩晕
+
+            examples:
+              - text: The spinner became a colourful whirl.
+
+  - headword: whiskey
+    topics:
+      - Diet and Health
+    ipa: "'hwiski"
+    word_forms:
+      - form: whiskeys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: whiskey.1
+            definition: A liquor made from fermented mash of grain.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 威士忌酒
+
+            examples:
+              - text: He ordered whiskey.
+
+  - headword: whisky
+    topics:
+      - Diet and Health
+    ipa: "'hwiski"
+    word_forms:
+      - form: whiskies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: whisky.1
+            definition: A liquor made from fermented mash of grain.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 威士忌酒, 轻便马车
+
+            examples:
+              - text: He ordered whisky.
+
+  - headword: whisper
+    topics:
+      - Laws and Regulations
+    ipa: "'hwispә"
+    word_forms:
+      - form: whispered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: whispering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: whispers
+        kind: plural
+        part_of_speech: noun
+
+      - form: whispers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: whispered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: whisper.2
+            definition: Speak softly; in a low voice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 耳语, 密谈, 沙沙地响；低声说
+
+            examples:
+              - text: Please whisper quietly.
+
+      - part_of_speech: noun
+        senses:
+          - id: whisper.1
+            definition: Speaking softly without vibration of the vocal cords.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 耳语, 密谈, 谣传, 沙沙声
+
+            examples:
+              - text: She answered in a whisper.
+
+  - headword: whistle
+    topics:
+      - Behaviour and Actions
+    ipa: "'hwisl"
+    word_forms:
+      - form: whistles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: whistle.1
+            definition: The sound made by something moving rapidly or by steam coming out of a small aperture.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口哨, 汽笛, 啸啸声, 口哨声
+
+            examples:
+              - text: The whistle sounded.
+
+          - id: whistle.2
+            definition: The act of signalling (e.g., summoning) by whistling or blowing a whistle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口哨, 汽笛, 啸啸声, 口哨声
+
+            examples:
+              - text: A sharp whistle signalled the start.
+
+          - id: whistle.3
+            definition: A small wind instrument that produces a whistling sound by blowing into it.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口哨, 汽笛, 啸啸声, 口哨声
+
+            examples:
+              - text: The coach carried a whistle.
+
+          - id: whistle.4
+            definition: Acoustic device that forces air or steam against an edge or into a cavity and
+              so produces a loud shrill sound.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 口哨, 汽笛, 啸啸声, 口哨声
+
+            examples:
+              - text: The kettle's whistle woke us.
+
+  - headword: white
+    topics:
+      - Fashion Trends
+    ipa: "hwait"
+    word_forms:
+      - form: whites
+        kind: plural
+        part_of_speech: noun
+
+      - form: whiter
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: white.1
+            definition: Having the colour of fresh snow.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白色的
+
+            examples:
+              - text: The walls are white.
+
+      - part_of_speech: noun
+        senses:
+          - id: white.2
+            definition: A member of the Caucasoid race.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白色, 洁白, 眼白, 白种人, 蛋白
+
+            examples:
+              - text: The survey recorded whether respondents identified as white.
+
+          - id: white.3
+            definition: The quality or state of the achromatic color of greatest lightness (bearing the
+              least resemblance to black).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白色, 洁白, 眼白, 白种人, 蛋白
+
+            examples:
+              - text: The room's white reflects plenty of light.
+
+          - id: white.4
+            definition: United States jurist appointed chief justice of the United States Supreme Court
+              in 1910 by President Taft; noted for his work on antitrust legislation (1845-1921).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白色, 洁白, 眼白, 白种人, 蛋白
+
+            examples:
+              - text: White became chief justice in 1910.
+
+          - id: white.5
+            definition: Australian writer (1912-1990).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白色, 洁白, 眼白, 白种人, 蛋白
+
+            examples:
+              - text: White wrote novels exploring Australian society.
+
+  - headword: wholesale
+    topics:
+      - Society and Economy
+    ipa: "'hәulseil"
+    word_forms:
+      - form: wholesaling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wholesaled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wholesales
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: wholesaled
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: wholesale.3
+            definition: At a wholesale price.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大规模, 照批发方式
+
+            examples:
+              - text: They sell goods wholesale.
+
+          - id: wholesale.4
+            definition: On a large scale without careful discrimination.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 大规模, 照批发方式
+
+            examples:
+              - text: The company rejected wholesale changes without careful review.
+
+      - part_of_speech: noun
+        senses:
+          - id: wholesale.1
+            definition: The selling of goods to merchants; usually in large quantities for resale to consumers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 批发
+
+            examples:
+              - text: The business specialises in wholesale.
+
+      - part_of_speech: verb
+        senses:
+          - id: wholesale.2
+            definition: Sell in large quantities.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 经营批发业, 批发；批发
+
+            examples:
+              - text: The supplier will wholesale the stock.
+
+  - headword: wicked
+    topics:
+      - Physical and Mental Health
+    ipa: "'wikid"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: wicked.1
+            definition: Morally bad in principle or practice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坏的, 邪恶的, 缺德的, 刻毒的, 恶劣的, 淘气的
+
+            examples:
+              - text: The villain was wicked.
+
+  - headword: widow
+    topics:
+      - Social Roles
+    ipa: "'widәu"
+    word_forms:
+      - form: widows
+        kind: plural
+        part_of_speech: noun
+
+      - form: widowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: widowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: widowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: widows
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: widow.1
+            definition: A woman whose husband is dead especially one who has not remarried.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 寡妇, 孀妇
+
+            examples:
+              - text: The widow inherited property.
+
+      - part_of_speech: verb
+        senses:
+          - id: widow.2
+            definition: Cause to be without a spouse.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使成寡妇
+
+            examples:
+              - text: The war would widow many young people.
+
+  - headword: width
+    topics:
+      - School Education
+    ipa: "widθ"
+    word_forms:
+      - form: widths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: width.1
+            definition: The extent of something from side to side.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 宽度, 宽广, 广博
+
+            examples:
+              - text: Measure the width.
+
+  - headword: wilderness
+    topics:
+      - Physical Geography
+    ipa: "'wildәnis"
+    word_forms:
+      - form: wildernesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wilderness.1
+            definition: (politics) a state of disfavor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荒野, 荒地, 大量
+
+            examples:
+              - text: We explored the wilderness.
+
+          - id: wilderness.2
+            definition: A wooded region in northeastern Virginia near Spotsylvania where bloody but inconclusive
+              battles were fought in the American Civil War.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荒野, 荒地, 大量
+
+            examples:
+              - text: The museum explains the battles in the Wilderness.
+
+          - id: wilderness.3
+            definition: A wild and uninhabited area left in its natural condition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荒野, 荒地, 大量
+
+            examples:
+              - text: The park preserves a large wilderness.
+
+          - id: wilderness.4
+            definition: A bewildering profusion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 荒野, 荒地, 大量
+
+            examples:
+              - text: A wilderness of cables covered the floor.
+
+  - headword: wildlife
+    topics:
+      - Animal Protection
+    ipa: "'waildlaif"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wildlife.1
+            definition: All living things (except people) that are undomesticated.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 野生动植物
+
+            examples:
+              - text: Pollution threatens wildlife.
+
+  - headword: wing
+    topics:
+      - Animal Protection
+    ipa: "wiŋ"
+    word_forms:
+      - form: wings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wing.1
+            definition: A movable organ for flying (one of a pair).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 翅膀, 翼, 机翼, 派别
+
+            examples:
+              - text: The bird injured its wing.
+
+          - id: wing.2
+            definition: One of the horizontal airfoils on either side of the fuselage of an airplane.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 翅膀, 翼, 机翼, 派别
+
+            examples:
+              - text: The aircraft's wing needed inspection.
+
+          - id: wing.3
+            definition: A stage area out of sight of the audience.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 翅膀, 翼, 机翼, 派别
+
+            examples:
+              - text: The actor waited in the wing.
+
+          - id: wing.4
+            definition: A unit of military aircraft.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 翅膀, 翼, 机翼, 派别
+
+            examples:
+              - text: The wing operates several squadrons.
+
+  - headword: wipe
+    topics:
+      - Behaviour and Actions
+    ipa: "waip"
+    word_forms:
+      - form: wiped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wiping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wiped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wipes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: wipe.1
+            definition: Rub with a circular motion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 擦, 揩, 消灭, 涂上, 拭去；擦, 打
+
+            examples:
+              - text: Please wipe the table.
+
+  - headword: wireless
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'waiәlis"
+    word_forms:
+      - form: wirelesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: wireless.2
+            definition: Having no wires.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无线的, 无线电的
+
+            examples:
+              - text: The device uses wireless communication.
+
+      - part_of_speech: noun
+        senses:
+          - id: wireless.1
+            definition: Transmission by radio waves.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无线电
+
+            examples:
+              - text: The expedition relied on wireless.
+
+  - headword: wisdom
+    topics:
+      - School Education
+    ipa: "'wizdәm"
+    word_forms:
+      - form: wisdoms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wisdom.2
+            definition: The trait of utilizing knowledge and experience with common sense and insight.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智慧, 明智行为, 学识, 名言, 贤人
+
+            examples:
+              - text: Experience brings wisdom.
+
+          - id: wisdom.1
+            definition: Accumulated knowledge or erudition or enlightenment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智慧, 明智行为, 学识, 名言, 贤人
+
+            examples:
+              - text: The archive preserves generations of practical wisdom.
+
+          - id: wisdom.3
+            definition: Ability to apply knowledge or experience or understanding or common sense and
+              insight.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智慧, 明智行为, 学识, 名言, 贤人
+
+            examples:
+              - text: Her wisdom helped resolve the dispute.
+
+          - id: wisdom.4
+            definition: The quality of being prudent and sensible.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智慧, 明智行为, 学识, 名言, 贤人
+
+            examples:
+              - text: We questioned the wisdom of leaving early.
+
+  - headword: wish
+    topics:
+      - Behaviour and Actions
+    ipa: "wiʃ"
+    word_forms:
+      - form: wished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: wishes
+        kind: plural
+        part_of_speech: noun
+
+      - form: wished
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wish.1
+            definition: A specific feeling of desire.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 希望, 愿望, 祝愿, 命令, 请求
+
+            examples:
+              - text: She expressed a wish.
+
+          - id: wish.2
+            definition: An expression of some desire or inclination.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 希望, 愿望, 祝愿, 命令, 请求
+
+            examples:
+              - text: She sent a wish for their happiness.
+
+          - id: wish.3
+            definition: The particular preference that you have.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 希望, 愿望, 祝愿, 命令, 请求
+
+            examples:
+              - text: We respected his wish to remain anonymous.
+
+      - part_of_speech: verb
+        senses:
+          - id: wish.4
+            definition: Hope for; have a wish.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 愿, 想要, 希望, 祝愿；希望
+
+            examples:
+              - text: I wish you every success.
+
+  - headword: wit
+    topics:
+      - School Education
+    ipa: "wit"
+    word_forms:
+      - form: wits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wit.1
+            definition: A message whose ingenuity or verbal skill or incongruity has the power to evoke
+              laughter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 机智, 智力, 头脑, 理智, 妙语, 机智的人
+
+            examples:
+              - text: His wit amused everyone.
+
+  - headword: withdraw
+    topics:
+      - War and Conflict
+    ipa: "wið'drɒ:"
+    word_forms:
+      - form: withdrawn
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: withdrew
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: withdrawing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: withdraws
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: withdraw.1
+            definition: Pull back or move away or backward.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 撤回, 取回, 撤消, 使撤退, 拉开, 移开；撤退, 离开
+
+            examples:
+              - text: Please withdraw your application.
+
+          - id: withdraw.2
+            definition: Remove (a commodity) from (a supply source).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 撤回, 取回, 撤消, 使撤退, 拉开, 移开；撤退, 离开
+
+            examples:
+              - text: Please withdraw the damaged sample from the container.
+
+  - headword: wither
+    topics:
+      - Plant Studies
+    ipa: "'wiðә"
+    word_forms:
+      - form: withered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: withered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: withering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: withers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: wither.1
+            definition: Wither, as with a loss of moisture.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使凋谢, 使消亡, 使畏缩；枯萎, 衰退
+
+            examples:
+              - text: Flowers wither without water.
+
+          - id: wither.2
+            definition: Lose freshness, vigor, or vitality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使凋谢, 使消亡, 使畏缩；枯萎, 衰退
+
+            examples:
+              - text: Her early enthusiasm began to wither.
+
+  - headword: withstand
+    topics:
+      - War and Conflict
+    ipa: "wið'stænd"
+    word_forms:
+      - form: withstood
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: withstanding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: withstood
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: withstands
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: withstand.1
+            definition: Resist or confront with resistance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抵住, 顶住, 经得起
+
+            examples:
+              - text: The bridge can withstand storms.
+
+          - id: withstand.2
+            definition: Stand up or offer resistance to somebody or something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 抵住, 顶住, 经得起
+
+            examples:
+              - text: We must withstand pressure to rush the review.
+
+  - headword: witness
+    topics:
+      - Laws and Regulations
+    ipa: "'witnis"
+    word_forms:
+      - form: witnesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: witness.1
+            definition: Someone who sees an event and reports what happened.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证人, 目击者, 证据, 证词
+
+            examples:
+              - text: The witness described events.
+
+          - id: witness.2
+            definition: Testimony by word or deed to your religious faith.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证人, 目击者, 证据, 证词
+
+            examples:
+              - text: Her quiet service was a witness to her faith.
+
+          - id: witness.3
+            definition: (law) a person who attests to the genuineness of a document or signature by adding
+              their own signature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证人, 目击者, 证据, 证词
+
+            examples:
+              - text: A witness signed the agreement.
+
+          - id: witness.4
+            definition: (law) a person who testifies under oath in a court of law.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 证人, 目击者, 证据, 证词
+
+            examples:
+              - text: The witness answered questions in court.
+
+  - headword: wolf
+    topics:
+      - Animal Protection
+    ipa: "wulf"
+    word_forms:
+      - form: wolves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wolf.1
+            definition: Any of various predatory carnivorous canine mammals of North America and Eurasia
+              that usually hunt in packs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狼, 残忍贪婪之人, 极度穷困
+
+            examples:
+              - text: A wolf appeared.
+
+          - id: wolf.2
+            definition: Austrian composer (1860-1903).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狼, 残忍贪婪之人, 极度穷困
+
+            examples:
+              - text: Wolf composed many celebrated songs.
+
+          - id: wolf.3
+            definition: German classical scholar who claimed that the Iliad and Odyssey were composed
+              by several authors (1759-1824).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狼, 残忍贪婪之人, 极度穷困
+
+            examples:
+              - text: The scholar discussed Wolf's ideas about Homer.
+
+          - id: wolf.4
+            definition: A man who is aggressive in making amorous advances to women.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狼, 残忍贪婪之人, 极度穷困
+
+            examples:
+              - text: The novel portrays him as a persistent wolf.
+
+  - headword: womb
+    topics:
+      - Physical and Mental Health
+    ipa: "wu:m"
+    word_forms:
+      - form: wombs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: womb.1
+            definition: A hollow muscular organ in the pelvic cavity of females; contains the developing
+              fetus.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 子宫, 发源地
+
+            examples:
+              - text: The baby develops in the womb.
+
+  - headword: wooden
+    topics:
+      - Objects and Materials
+    ipa: "'wudn"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: wooden.1
+            definition: Made or consisting of (entirely or in part) or employing wood.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 木制的, 呆笨的, 木然的
+
+            examples:
+              - text: The chair is wooden.
+
+          - id: wooden.2
+            definition: Lacking ease or grace.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 木制的, 呆笨的, 木然的
+
+            examples:
+              - text: His wooden delivery made the speech difficult to follow.
+
+  - headword: wool
+    topics:
+      - Fashion Trends
+    ipa: "wul"
+    word_forms:
+      - form: wools
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wool.1
+            definition: A fabric made from the hair of sheep.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 羊毛, 毛织物, 毛线, 绒线
+
+            examples:
+              - text: The sweater contains wool.
+
+          - id: wool.2
+            definition: Fiber sheared from animals (such as sheep) and twisted into yarn for weaving.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 羊毛, 毛织物, 毛线, 绒线
+
+            examples:
+              - text: The yarn contains pure wool.
+
+          - id: wool.3
+            definition: Outer coat of especially sheep and yaks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 羊毛, 毛织物, 毛线, 绒线
+
+            examples:
+              - text: The sheep's wool protected it from cold.
+
+  - headword: workaholic
+    topics:
+      - Society and Economy
+    ipa: ".wә:kә'hɒlik"
+    word_forms:
+      - form: workaholics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: workaholic.1
+            definition: Person with a compulsive need to work.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工作迷, 醉心于工作的人
+
+            examples:
+              - text: The workaholic skipped holidays.
+
+  - headword: workforce
+    topics:
+      - Society and Economy
+    word_forms:
+      - form: workforces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: workforce.1
+            definition: The force of workers available.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 劳动力；工人总数, 职工总数
+
+            examples:
+              - text: The workforce expanded.
+
+  - headword: worldwide
+    topics:
+      - Countries and Government
+    ipa: "'wә:ldwaid"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: worldwide.1
+            definition: Throughout the world.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 在全世界
+
+            examples:
+              - text: The product sells worldwide.
+
+      - part_of_speech: adjective
+        senses:
+          - id: worldwide.2
+            definition: Spanning or extending throughout the entire world.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 全世界的
+
+            examples:
+              - text: The project has worldwide support.
+
+  - headword: worm
+    topics:
+      - Animal Protection
+    ipa: "wә:m"
+    word_forms:
+      - form: worms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: worm.1
+            definition: Any of numerous relatively small elongated soft-bodied animals especially of the
+              phyla Annelida and Chaetognatha and Nematoda and Nemertea and Platyhelminthes; also many
+              insect larvae.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 虫, 蠕虫, 小人物, 螺纹, 蜗杆
+
+            examples:
+              - text: A worm crossed the soil.
+
+          - id: worm.2
+            definition: A person who has a nasty or unethical character undeserving of respect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 虫, 蠕虫, 小人物, 螺纹, 蜗杆
+
+            examples:
+              - text: She called the dishonest character a worm.
+
+          - id: worm.3
+            definition: A software program capable of reproducing itself that can spread from one computer
+              to the next over a network.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 虫, 蠕虫, 小人物, 螺纹, 蜗杆
+
+            examples:
+              - text: The worm spread across the network.
+
+          - id: worm.4
+            definition: Screw thread on a gear with the teeth of a worm wheel or rack.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 虫, 蠕虫, 小人物, 螺纹, 蜗杆
+
+            examples:
+              - text: The worm drives the larger gear.
+
+  - headword: worship
+    topics:
+      - Behaviour and Actions
+    ipa: "'wә:ʃip"
+    word_forms:
+      - form: worshipped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: worshipped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: worships
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: worshipping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: worships
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: worship.3
+            definition: Show devotion to (a deity).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 参加礼拜；崇拜, 尊敬
+
+            examples:
+              - text: They worship together.
+
+          - id: worship.4
+            definition: Attend religious services.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 参加礼拜；崇拜, 尊敬
+
+            examples:
+              - text: They worship at the local church.
+
+      - part_of_speech: noun
+        senses:
+          - id: worship.1
+            definition: The activity of worshipping.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 崇拜, 礼拜, 尊敬
+
+            examples:
+              - text: The building provides space for worship.
+
+          - id: worship.2
+            definition: A feeling of profound love and admiration.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 崇拜, 礼拜, 尊敬
+
+            examples:
+              - text: His devotion approached worship.
+
+  - headword: worthy
+    topics:
+      - Society and Economy
+    ipa: "'wә:ði"
+    word_forms:
+      - form: worthies
+        kind: plural
+        part_of_speech: noun
+
+      - form: worthier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: worthiest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: worthy.2
+            definition: Having worth or merit or value; being honorable or admirable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有价值的, 可敬的, 值得的
+
+            examples:
+              - text: The project is worthy of support.
+
+          - id: worthy.3
+            definition: Having qualities or abilities that merit recognition in some way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有价值的, 可敬的, 值得的
+
+            examples:
+              - text: Her achievements are worthy of recognition.
+
+      - part_of_speech: noun
+        senses:
+          - id: worthy.1
+            definition: An important, honorable person (word is often used humorously).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 杰出人物
+
+            examples:
+              - text: The mayor invited several local worthies.
+
+  - headword: wound
+    topics:
+      - Physical and Mental Health
+    ipa: "wu:nd"
+    word_forms:
+      - form: wounds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wound.1
+            definition: An injury to living tissue (especially an injury involving a cut or break in the
+              skin).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创伤, 伤口, 伤疤, 伤害, 痛苦
+
+            examples:
+              - text: The wound healed.
+
+          - id: wound.2
+            definition: A casualty to military personnel resulting from combat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创伤, 伤口, 伤疤, 伤害, 痛苦
+
+            examples:
+              - text: The report records each combat wound.
+
+          - id: wound.3
+            definition: A figurative injury (to your feelings or pride).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创伤, 伤口, 伤疤, 伤害, 痛苦
+
+            examples:
+              - text: The betrayal left an emotional wound.
+
+          - id: wound.4
+            definition: The act of inflicting a wound.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创伤, 伤口, 伤疤, 伤害, 痛苦
+
+            examples:
+              - text: The wound caused by the blade required treatment.
+
+  - headword: wrap
+    topics:
+      - Fashion Trends
+      - Behaviour and Actions
+    ipa: "ræp"
+    word_forms:
+      - form: wrapped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: wrapped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wrapping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wraps
+        kind: plural
+        part_of_speech: noun
+
+      - form: wraps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: wrap.3
+            definition: Arrange or fold as a cover or protection.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 包装, 卷, 缠绕, 包, 裹, 覆盖, 遮蔽, 隐藏, 掩护；缠绕, 穿外衣, 包起来
+
+            examples:
+              - text: Please wrap the gift.
+
+          - id: wrap.4
+            definition: Crash into so as to coil around.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 包装, 卷, 缠绕, 包, 裹, 覆盖, 遮蔽, 隐藏, 掩护；缠绕, 穿外衣, 包起来
+
+            examples:
+              - text: The crash could wrap the car around the post.
+
+      - part_of_speech: noun
+        senses:
+          - id: wrap.1
+            definition: Cloak that is folded or wrapped around a person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外套, 围巾, 包裹物, 限制, 约束, 秘密, 换行
+
+            examples:
+              - text: She pulled a warm wrap over her shoulders.
+
+          - id: wrap.2
+            definition: A sandwich in which the filling is rolled up in a soft tortilla.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 外套, 围巾, 包裹物, 限制, 约束, 秘密, 换行
+
+            examples:
+              - text: He ordered a vegetable wrap.
+
+  - headword: wreath
+    topics:
+      - Countries and Government
+    ipa: "ri:θ"
+    word_forms:
+      - form: wreaths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wreath.1
+            definition: Flower arrangement consisting of a circular band of foliage or flowers for ornamental
+              purposes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 花圈, 花环, 圈状物
+
+            examples:
+              - text: They laid a wreath.
+
+  - headword: wreck
+    topics:
+      - Transport and Travel
+    ipa: "rek"
+    word_forms:
+      - form: wrecks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wreck.1
+            definition: Something or someone that has suffered ruin or dilapidation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 失事, 残骸, 破坏
+
+            examples:
+              - text: Divers explored the wreck.
+
+          - id: wreck.2
+            definition: A ship that has been destroyed at sea.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 失事, 残骸, 破坏
+
+            examples:
+              - text: The wreck lay beneath shallow water.
+
+  - headword: wretched
+    topics:
+      - Physical and Mental Health
+    ipa: "'retʃid"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: wretched.1
+            definition: Of very poor quality or condition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可怜的, 不幸的, 卑鄙的
+
+            examples:
+              - text: The refugees endured wretched conditions.
+
+          - id: wretched.2
+            definition: Characterized by physical misery.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可怜的, 不幸的, 卑鄙的
+
+            examples:
+              - text: The cold shelter left everyone wretched.
+
+          - id: wretched.3
+            definition: Very unhappy; full of misery.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可怜的, 不幸的, 卑鄙的
+
+            examples:
+              - text: She felt wretched after the loss.
+
+          - id: wretched.4
+            definition: Morally reprehensible.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可怜的, 不幸的, 卑鄙的
+
+            examples:
+              - text: The story condemns his wretched behaviour.
+
+          - id: wretched.5
+            definition: Deserving or inciting pity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可怜的, 不幸的, 卑鄙的
+
+            examples:
+              - text: The abandoned animal looked wretched.
+
+  - headword: wrist
+    topics:
+      - Physical and Mental Health
+    ipa: "rist"
+    word_forms:
+      - form: wrists
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: wrist.1
+            definition: A joint between the distal end of the radius and the proximal row of carpal bones.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 手腕, 腕关节
+
+            examples:
+              - text: Her wrist felt sore.
+
+  - headword: wrong
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "rɒŋ"
+    word_forms:
+      - form: wrongs
+        kind: plural
+        part_of_speech: noun
+
+      - form: wronging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: wronged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: wrongs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: wronged
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: wrong.4
+            definition: Contrary to conscience or morality or law.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 错误的, 不正当的, 失常的
+
+            examples:
+              - text: The answer was wrong.
+
+      - part_of_speech: noun
+        senses:
+          - id: wrong.1
+            definition: That which is contrary to the principles of justice or law.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 错误的, 不正当的, 失常的；错误地
+
+            examples:
+              - text: The ruling distinguished right from wrong.
+
+          - id: wrong.2
+            definition: Any harm or injury resulting from a violation of a legal right.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 错误的, 不正当的, 失常的；错误地
+
+            examples:
+              - text: They sought a remedy for the wrong.
+
+      - part_of_speech: verb
+        senses:
+          - id: wrong.3
+            definition: Treat unjustly; do wrong to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 错误的, 不正当的, 失常的；错误地
+
+            examples:
+              - text: We should not wrong someone on suspicion alone.

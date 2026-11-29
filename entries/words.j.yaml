@@ -1,0 +1,1536 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: jacket
+    topics:
+      - Fashion Trends
+    ipa: "'dʒækit"
+    word_forms:
+      - form: jackets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jacket.1
+            definition: A short coat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夹克, 外套, 护套
+
+            examples:
+              - text: Take your jacket.
+
+          - id: jacket.2
+            definition: An outer wrapping or casing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夹克, 外套, 护套
+
+            examples:
+              - text: The pipe's jacket protects it from damage.
+
+          - id: jacket.3
+            definition: The outer skin of a potato.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夹克, 外套, 护套
+
+            examples:
+              - text: We baked the potato in its jacket.
+
+          - id: jacket.4
+            definition: The tough metal shell casing for certain kinds of ammunition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夹克, 外套, 护套
+
+            examples:
+              - text: The bullet's jacket was examined in the laboratory.
+
+  - headword: jade
+    topics:
+      - Fashion Trends
+    ipa: "dʒeid"
+    word_forms:
+      - form: jades
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jade.1
+            definition: A semiprecious gemstone that takes a high polish; is usually green but sometimes
+              whitish; consists of jadeite or nephrite.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 玉, 翡翠, 老马
+
+            examples:
+              - text: The pendant is jade.
+
+      - part_of_speech: adjective
+        senses:
+          - id: jade.2
+            definition: Of something having the color of jade; especially varying from bluish green to
+              yellowish green.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 绿色的, 玉制的
+
+            examples:
+              - text: She chose jade curtains for the bedroom.
+
+  - headword: jail
+    topics:
+      - Laws and Regulations
+    ipa: "dʒeil"
+    word_forms:
+      - form: jails
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jail.1
+            definition: A correctional institution used to detain persons who are in the lawful custody
+              of the government (either accused persons awaiting trial or convicted persons serving a
+              sentence).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 监牢, 监狱, 拘留所
+
+            examples:
+              - text: He was sent to jail.
+
+  - headword: jam
+    topics:
+      - Diet and Health
+    ipa: "dʒæm"
+    word_forms:
+      - form: jammed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: jams
+        kind: plural
+        part_of_speech: noun
+
+      - form: jamming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jammed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jams
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jam.1
+            definition: Preserve of crushed fruit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 果酱, 拥塞之物, 堵塞, 困境
+
+            examples:
+              - text: Spread jam on toast.
+
+      - part_of_speech: verb
+        senses:
+          - id: jam.2
+            definition: Push down forcibly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挤进, 使塞满, 混杂, 压碎, 使堵塞；堵塞, 轧住, 拥挤
+
+            examples:
+              - text: Do not jam the lid down.
+
+          - id: jam.3
+            definition: Crush or bruise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挤进, 使塞满, 混杂, 压碎, 使堵塞；堵塞, 轧住, 拥挤
+
+            examples:
+              - text: He managed to jam his finger in the drawer.
+
+          - id: jam.4
+            definition: Interfere with or prevent the reception of signals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挤进, 使塞满, 混杂, 压碎, 使堵塞；堵塞, 轧住, 拥挤
+
+            examples:
+              - text: The device can jam nearby radio signals.
+
+  - headword: jar
+    topics:
+      - Objects and Materials
+    ipa: "dʒɑ:"
+    word_forms:
+      - form: jars
+        kind: plural
+        part_of_speech: noun
+
+      - form: jarred
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jarring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jarred
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: jars
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jar.1
+            definition: A vessel (usually cylindrical) with a wide mouth and without handles.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 广口瓶, 震动, 刺耳声
+
+            examples:
+              - text: Seal the jar tightly.
+
+          - id: jar.2
+            definition: The quantity contained in a jar.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 广口瓶, 震动, 刺耳声
+
+            examples:
+              - text: We used a whole jar of sauce.
+
+      - part_of_speech: verb
+        senses:
+          - id: jar.3
+            definition: Shock physically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 震惊, 冲突, 发刺耳声, 不一致；震动, 刺激
+
+            examples:
+              - text: The sudden stop will jar the passengers.
+
+          - id: jar.4
+            definition: Affect in a disagreeable way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 震惊, 冲突, 发刺耳声, 不一致；震动, 刺激
+
+            examples:
+              - text: That harsh colour seems to jar with the room.
+
+  - headword: jaw
+    topics:
+      - Physical and Mental Health
+    ipa: "dʒɒ:"
+    word_forms:
+      - form: jaws
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jaw.1
+            definition: The part of the skull of a vertebrate that frames the mouth and holds the teeth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 颚, 颌
+
+            examples:
+              - text: Her jaw felt sore.
+
+          - id: jaw.2
+            definition: The bones of the skull that frame the mouth and serve to open it; the bones that
+              hold the teeth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 颚, 颌
+
+            examples:
+              - text: The scan showed a fracture in the lower jaw.
+
+          - id: jaw.3
+            definition: Holding device consisting of one or both of the opposing parts of a tool that
+              close to hold an object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 颚, 颌
+
+            examples:
+              - text: Close the vice's jaw around the workpiece.
+
+  - headword: jazz
+    topics:
+      - Entertainment and Sports
+    ipa: "dʒæz"
+    word_forms:
+      - form: jazzing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jazzed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jazzes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: jazzed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jazz.1
+            definition: A genre of popular music that originated in New Orleans around 1900 and developed
+              through increasingly complex styles.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 爵士乐, 喧闹
+
+            examples:
+              - text: We enjoy jazz.
+
+          - id: jazz.2
+            definition: A style of dance music popular in the 1920s; similar to New Orleans jazz but played
+              by large bands.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 爵士乐, 喧闹
+
+            examples:
+              - text: The archive contains recordings of early jazz orchestras.
+
+      - part_of_speech: verb
+        senses:
+          - id: jazz.3
+            definition: Play something in the style of jazz.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 演奏爵士乐, 跳爵士舞, 游荡；奏爵士乐, 使活泼
+
+            examples:
+              - text: The band will jazz the melody up.
+
+  - headword: jealous
+    topics:
+      - Physical and Mental Health
+    ipa: "'dʒelәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: jealous.1
+            definition: Suspicious or unduly suspicious or fearful of being displaced by a rival.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 嫉妒的, 羡慕的, 留心的, 戒备的
+
+            examples:
+              - text: He felt jealous.
+
+  - headword: jeans
+    topics:
+      - Fashion Trends
+    ipa: "dʒi:nz"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jeans.1
+            definition: (usually plural) close-fitting trousers of heavy denim for manual work or casual
+              wear.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工装裤, 牛仔裤
+
+            examples:
+              - text: She wore blue jeans.
+
+          - id: jeans.2
+            definition: A coarse durable twill-weave cotton fabric.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工装裤, 牛仔裤
+
+            examples:
+              - text: The tailor chose heavy jeans for the work trousers.
+
+  - headword: jeopardise
+    topics:
+      - Physical Geography
+    word_forms:
+      - form: jeopardised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: jeopardising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jeopardises
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: jeopardised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jeopardized
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: jeopardizing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jeopardized
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jeopardizes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: jeopardise.1
+            definition: Pose a threat to; present a danger to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使受危险, 危及, 危害
+
+            examples:
+              - text: Mistakes may jeopardise safety.
+
+          - id: jeopardise.2
+            definition: Put at risk.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 危害, 使受危困, 使陷危地
+
+            examples:
+              - text: Missing the deadline could jeopardise the contract.
+
+  - headword: jeopardize
+    ref: jeopardise
+
+  - headword: jet
+    topics:
+      - Transport and Travel
+    ipa: "dʒet"
+    word_forms:
+      - form: jets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jet.1
+            definition: An airplane powered by one or more jet engines.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 喷射流, 喷嘴, 煤玉
+
+            examples:
+              - text: The jet landed safely.
+
+          - id: jet.2
+            definition: The occurrence of a sudden discharge (as of liquid).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 喷射流, 喷嘴, 煤玉
+
+            examples:
+              - text: A jet of water escaped from the pipe.
+
+          - id: jet.3
+            definition: A hard black form of lignite that takes a brilliant polish and is used in jewelry
+              or ornamentation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 喷射流, 喷嘴, 煤玉
+
+            examples:
+              - text: The necklace is made of polished jet.
+
+          - id: jet.4
+            definition: Atmospheric discharges (lasting 10 msec) bursting from the tops of giant storm
+              clouds in blue cones that widen as they flash upward.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 喷射流, 喷嘴, 煤玉
+
+            examples:
+              - text: The researchers photographed a blue jet above the storm.
+
+  - headword: jewel
+    topics:
+      - Fashion Trends
+    ipa: "'dʒu:әl"
+    word_forms:
+      - form: jewels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jewel.1
+            definition: A precious or semiprecious stone incorporated into a piece of jewelry.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 珠宝, 贵重物, 镶珠宝的饰物
+
+            examples:
+              - text: The jewel sparkled.
+
+          - id: jewel.2
+            definition: A person who is as brilliant and precious as a piece of jewelry.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 珠宝, 贵重物, 镶珠宝的饰物
+
+            examples:
+              - text: Her grandmother is a real jewel.
+
+  - headword: jewellery
+    topics:
+      - Fashion Trends
+    ipa: "'dʒu:әlri"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jewellery.1
+            definition: An adornment (as a bracelet or ring or necklace) made of precious metals and set
+              with gems (or imitation gems).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 宝石, 贵重饰物, 珠宝, 宝石饰物, 受珍视的人/物, 宝贝, 有价值的人/物
+
+            examples:
+              - text: She makes silver jewellery.
+
+  - headword: jewelry
+    ref: jewellery
+
+  - headword: Jewish
+    topics:
+      - Countries and Government
+    ipa: "'dʒu:iʃ"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: Jewish.1
+            definition: Of or relating to Jews or their culture or religion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 犹太人的, 犹太族的
+
+            examples:
+              - text: They studied Jewish traditions.
+
+  - headword: job
+    topics:
+      - Society and Economy
+    ipa: "dʒɒb"
+    word_forms:
+      - form: jobs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: job.1
+            definition: A specific piece of work required to be done as a duty or for a specific fee.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工作, 零活, 职业, 事情
+
+            examples:
+              - text: She found a job.
+
+          - id: job.2
+            definition: A workplace; as in the expression "on the job";.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工作, 零活, 职业, 事情
+
+            examples:
+              - text: He received safety training on the job.
+
+          - id: job.3
+            definition: An object worked on; a result produced by working.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工作, 零活, 职业, 事情
+
+            examples:
+              - text: The workshop has three unfinished jobs on the bench.
+
+          - id: job.4
+            definition: The responsibility to do something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工作, 零活, 职业, 事情
+
+            examples:
+              - text: Keeping the records is my job.
+
+  - headword: jog
+    topics:
+      - Entertainment and Sports
+    ipa: "dʒɒg"
+    word_forms:
+      - form: jogged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jogging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jogs
+        kind: plural
+        part_of_speech: noun
+
+      - form: jogged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: jogs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: jog.3
+            definition: Run for exercise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轻推, (使)蹒跚行进, (使)慢跑
+
+            examples:
+              - text: We jog every morning.
+
+          - id: jog.4
+            definition: Give a slight push to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轻推, (使)蹒跚行进, (使)慢跑
+
+            examples:
+              - text: Please jog my elbow if I fall asleep.
+
+      - part_of_speech: noun
+        senses:
+          - id: jog.1
+            definition: A sharp change in direction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轻推, 轻撞, 慢跑
+
+            examples:
+              - text: A jog in the path leads around the wall.
+
+          - id: jog.2
+            definition: A slow pace of running.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 轻推, 轻撞, 慢跑
+
+            examples:
+              - text: We returned at a gentle jog.
+
+  - headword: joint
+    topics:
+      - Physical and Mental Health
+    ipa: "dʒɒint"
+    word_forms:
+      - form: joints
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: joint.1
+            definition: (anatomy) the point of connection between two bones or elements of a skeleton
+              (especially if it allows motion).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 连接处, 接合, 关节
+
+            examples:
+              - text: The joint needs lubrication.
+
+          - id: joint.2
+            definition: A disreputable place of entertainment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 连接处, 接合, 关节
+
+            examples:
+              - text: The old joint stayed open late.
+
+          - id: joint.3
+            definition: Junction by which parts or objects are joined together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 连接处, 接合, 关节
+
+            examples:
+              - text: Seal the joint between the two pipes.
+
+          - id: joint.4
+            definition: Marijuana leaves rolled into a cigarette for smoking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 连接处, 接合, 关节
+
+            examples:
+              - text: The report describes the health risks of smoking a joint.
+
+  - headword: joke
+    topics:
+      - Physical and Mental Health
+    ipa: "dʒәuk"
+    word_forms:
+      - form: jokes
+        kind: plural
+        part_of_speech: noun
+
+      - form: joking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: joked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jokes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: joked
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: joke.1
+            definition: A humorous anecdote or remark intended to provoke laughter.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 笑话, 玩笑, 笑柄
+
+            examples:
+              - text: His joke amused everyone.
+
+          - id: joke.2
+            definition: A triviality not to be taken seriously.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 笑话, 玩笑, 笑柄
+
+            examples:
+              - text: Without proper funding, the plan is a joke.
+
+      - part_of_speech: verb
+        senses:
+          - id: joke.3
+            definition: Tell a joke; speak humorously.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开玩笑, 取笑, 作弄
+
+            examples:
+              - text: We often joke about our first meeting.
+
+          - id: joke.4
+            definition: Act in a funny or teasing way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开玩笑, 取笑, 作弄
+
+            examples:
+              - text: Please do not joke with her about that mistake.
+
+  - headword: journal
+    topics:
+      - School Education
+    ipa: "'dʒә:nәl"
+    word_forms:
+      - form: journals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: journal.1
+            definition: A periodical dedicated to a particular subject.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 日记, 杂志, 日报
+
+            examples:
+              - text: She keeps a journal.
+
+          - id: journal.2
+            definition: A record book as a physical object.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 日记, 杂志, 日报
+
+            examples:
+              - text: She placed the leather-bound journal on the desk.
+
+          - id: journal.3
+            definition: The part of the axle contained by a bearing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 日记, 杂志, 日报
+
+            examples:
+              - text: The mechanic inspected the axle's journal.
+
+  - headword: journalist
+    topics:
+      - Entertainment and Sports
+    ipa: "'dʒә:nәlist"
+    word_forms:
+      - form: journalists
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: journalist.1
+            definition: A writer for newspapers and magazines.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 新闻记者, 从事新闻杂志业的人
+
+            examples:
+              - text: The journalist interviewed witnesses.
+
+  - headword: journey
+    topics:
+      - Transport and Travel
+    ipa: "'dʒә:ni"
+    word_forms:
+      - form: journeys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: journey.1
+            definition: The act of traveling from one place to another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 旅程, 旅行, 行程
+
+            examples:
+              - text: Our journey ended safely.
+
+  - headword: joy
+    topics:
+      - Physical and Mental Health
+    ipa: "dʒɒi"
+    word_forms:
+      - form: joys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: joy.1
+            definition: The emotion of great happiness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢喜, 乐事, 高兴
+
+            examples:
+              - text: The news brought joy.
+
+          - id: joy.2
+            definition: Something or someone that provides a source of happiness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 欢喜, 乐事, 高兴
+
+            examples:
+              - text: Their new puppy is a joy.
+
+  - headword: judge
+    topics:
+      - Laws and Regulations
+    ipa: "dʒʌdʒ"
+    word_forms:
+      - form: judges
+        kind: plural
+        part_of_speech: noun
+
+      - form: judged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: judging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: judged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: judges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: judge.1
+            definition: A public official authorized to decide questions brought before a court of justice.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 法官, 裁判员, 审判官, 鉴定人
+
+            examples:
+              - text: The judge heard evidence.
+
+      - part_of_speech: verb
+        senses:
+          - id: judge.2
+            definition: Determine the result of (a competition).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 审理, 鉴定, 判断, 判决, 裁定；下判断, 作评价
+
+            examples:
+              - text: Three experts will judge the competition.
+
+          - id: judge.3
+            definition: Put on trial or hear a case and sit as the judge at the trial of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 审理, 鉴定, 判断, 判决, 裁定；下判断, 作评价
+
+            examples:
+              - text: She will judge the case next week.
+
+  - headword: juice
+    topics:
+      - Diet and Health
+    ipa: "dʒu:s"
+    word_forms:
+      - form: juices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: juice.1
+            definition: The liquid part that can be extracted from plant or animal tissue by squeezing
+              or cooking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汁, 活力, 体液
+
+            examples:
+              - text: He poured orange juice.
+
+          - id: juice.2
+            definition: Energetic vitality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汁, 活力, 体液
+
+            examples:
+              - text: The team seemed to lack juice after the break.
+
+          - id: juice.3
+            definition: Electric current.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汁, 活力, 体液
+
+            examples:
+              - text: The battery still has some juice.
+
+          - id: juice.4
+            definition: Any of several liquids of the body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 汁, 活力, 体液
+
+            examples:
+              - text: The test measured digestive juice production.
+
+  - headword: jump
+    topics:
+      - Entertainment and Sports
+    ipa: "dʒʌmp"
+    word_forms:
+      - form: jumped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: jumping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: jumped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: jumps
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: jumps
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: jump.1
+            definition: To push oneself off a surface into the air.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳；跳跃
+
+            examples:
+              - text: Please jump carefully.
+
+      - part_of_speech: noun
+        senses:
+          - id: jump.2
+            definition: A sudden and decisive increase.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 跳动, 暴涨, 惊跳
+
+            examples:
+              - text: The latest figures show a jump in demand.
+
+          - id: jump.3
+            definition: (film) an abrupt transition from one scene to another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 跳动, 暴涨, 惊跳
+
+            examples:
+              - text: A jump between scenes confused the audience.
+
+          - id: jump.4
+            definition: Descent with a parachute.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 跳动, 暴涨, 惊跳
+
+            examples:
+              - text: She completed her first parachute jump.
+
+          - id: jump.5
+            definition: The act of jumping; propelling yourself off the ground.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 跳跃, 跳动, 暴涨, 惊跳
+
+            examples:
+              - text: His jump cleared the obstacle.
+
+  - headword: jungle
+    topics:
+      - Plant Studies
+    ipa: "'dʒʌŋgl"
+    word_forms:
+      - form: jungles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jungle.1
+            definition: A location marked by an intense competition and struggle for survival.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 丛林, 杂乱的一堆, 弱肉强食的地方
+
+            examples:
+              - text: They explored the jungle.
+
+          - id: jungle.2
+            definition: An impenetrable equatorial forest.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 丛林, 杂乱的一堆, 弱肉强食的地方
+
+            examples:
+              - text: Researchers travelled deep into the jungle.
+
+  - headword: junior
+    topics:
+      - School Education
+    ipa: "'dʒu:njә"
+    word_forms:
+      - form: juniors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: junior.1
+            definition: Having a lower rank or less experience than others.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 初级的；资历较浅的
+
+            examples:
+              - text: The junior doctor assisted.
+
+      - part_of_speech: noun
+        senses:
+          - id: junior.2
+            definition: Term of address for a disrespectful and annoying male.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年少者, 地位较低者, 大学三年级学生
+
+            examples:
+              - text: Take it easy, junior.
+
+          - id: junior.3
+            definition: A third-year undergraduate.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年少者, 地位较低者, 大学三年级学生
+
+            examples:
+              - text: As a junior, she applied for research placements.
+
+          - id: junior.4
+            definition: The younger of two persons.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年少者, 地位较低者, 大学三年级学生
+
+            examples:
+              - text: The junior of the two colleagues presented first.
+
+          - id: junior.5
+            definition: A son who has the same first name as his father.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年少者, 地位较低者, 大学三年级学生
+
+            examples:
+              - text: His family calls him junior to distinguish him from his father.
+
+  - headword: junk
+    topics:
+      - Objects and Materials
+    ipa: "dʒʌŋk"
+    word_forms:
+      - form: junks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: junk.1
+            definition: Any of various Chinese boats with a high poop and lugsails.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 垃圾, 乌七八糟的东西, 舢板
+
+            examples:
+              - text: Remove the junk.
+
+  - headword: jury
+    topics:
+      - Laws and Regulations
+    ipa: "'dʒuәri"
+    word_forms:
+      - form: juries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: jury.1
+            definition: A body of citizens sworn to give a true verdict according to the evidence presented
+              in a court of law.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 陪审团, 评判委员会
+
+            examples:
+              - text: The jury reached a verdict.
+
+          - id: jury.2
+            definition: A committee appointed to judge a competition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 陪审团, 评判委员会
+
+            examples:
+              - text: The jury selected three finalists.
+
+  - headword: just
+    topics:
+      - Laws and Regulations
+    ipa: "dʒʌst"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: just.1
+            definition: Used especially of what is legally or ethically right or proper or fitting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 正直的, 合理的, 正确的, 应得的
+
+            examples:
+              - text: The decision was just.
+
+      - part_of_speech: adverb
+        senses:
+          - id: just.2
+            definition: Only a moment ago.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 刚刚, 正好, 仅仅
+
+            examples:
+              - text: She has just left the office.
+
+          - id: just.3
+            definition: Absolutely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 刚刚, 正好, 仅仅
+
+            examples:
+              - text: The view is just wonderful.
+
+          - id: just.4
+            definition: Exactly at this moment or the moment described;.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 刚刚, 正好, 仅仅
+
+            examples:
+              - text: The train arrived just as we reached the platform.
+
+  - headword: justify
+    topics:
+      - Laws and Regulations
+    ipa: "'dʒʌstifai"
+    word_forms:
+      - form: justified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: justifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: justifying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: justified
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: justify.1
+            definition: Show to be reasonable or provide adequate ground for.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 替...辩护, 证明；证明合法
+
+            examples:
+              - text: Please justify your answer.
+
+          - id: justify.2
+            definition: Show to be right by providing justification or proof.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 替...辩护, 证明；证明合法
+
+            examples:
+              - text: Please justify the proposed expense.
+
+          - id: justify.3
+            definition: Adjust the spaces between words.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 替...辩护, 证明；证明合法
+
+            examples:
+              - text: Please justify the text on both sides.
+
+  - headword: juvenile
+    topics:
+      - Social Roles
+    ipa: "'dʒu:vinail"
+    word_forms:
+      - form: juveniles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: juvenile.2
+            definition: Of or relating to or characteristic of or appropriate for children or young people.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 少年的, 不成熟的, 适于少年的
+
+            examples:
+              - text: The juvenile bird lacked feathers.
+
+      - part_of_speech: noun
+        senses:
+          - id: juvenile.1
+            definition: A young person, not fully developed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 少年, 少年读物
+
+            examples:
+              - text: The juvenile was interviewed with a guardian present.

@@ -1,0 +1,2412 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: nail
+    topics:
+      - Objects and Materials
+    ipa: "neil"
+    word_forms:
+      - form: nails
+        kind: plural
+        part_of_speech: noun
+
+      - form: nailed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: nailing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: nailed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: nails
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nail.2
+            definition: A thin pointed piece of metal that is hammered into materials as a fastener.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钉子, 指甲
+
+            examples:
+              - text: The nail bent.
+
+          - id: nail.1
+            definition: Horny plate covering and protecting part of the dorsal surface of the digits.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钉子, 指甲
+
+            examples:
+              - text: She broke a nail while gardening.
+
+          - id: nail.3
+            definition: A former unit of length for cloth equal to 1/16 of a yard.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 钉子, 指甲
+
+            examples:
+              - text: The textile catalogue records lengths in nails.
+
+      - part_of_speech: verb
+        senses:
+          - id: nail.4
+            definition: Attach something somewhere by means of nails.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用钉钉牢, 使固定, 截住, 揭露
+
+            examples:
+              - text: Please nail the loose board in place.
+
+  - headword: naive
+    topics:
+      - Physical and Mental Health
+    ipa: "nɑ:'i:v"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: naive.1
+            definition: Marked by or showing unaffected simplicity and lack of guile or worldly experience.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天真的, 纯真的, 幼稚的
+
+            examples:
+              - text: His optimism seemed naive.
+
+          - id: naive.2
+            definition: Inexperienced.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 天真的, 纯真的, 幼稚的
+
+            examples:
+              - text: He was naive about workplace politics.
+
+  - headword: naked
+    topics:
+      - Physical and Mental Health
+    ipa: "'neikid"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: naked.1
+            definition: Having no protecting or concealing cover.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 裸体的, 无装饰的, 无保护的, 赤贫的
+
+            examples:
+              - text: The child stood naked.
+
+          - id: naked.2
+            definition: (of the eye or ear e.g.) without the aid of an optical or acoustical device or
+              instrument.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 裸体的, 无装饰的, 无保护的, 赤贫的
+
+            examples:
+              - text: The planet is visible to the naked eye.
+
+          - id: naked.3
+            definition: Devoid of elaboration or diminution or concealment; bare and pure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 裸体的, 无装饰的, 无保护的, 赤贫的
+
+            examples:
+              - text: The figures expose the naked truth.
+
+          - id: naked.4
+            definition: Lacking any cover.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 裸体的, 无装饰的, 无保护的, 赤贫的
+
+            examples:
+              - text: The cable's naked wire was dangerous.
+
+  - headword: nap
+    topics:
+      - Physical and Mental Health
+    ipa: "næp"
+    word_forms:
+      - form: napping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: naps
+        kind: plural
+        part_of_speech: noun
+
+      - form: napped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: napped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: naps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nap.1
+            definition: A soft or fuzzy surface texture.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小睡, 稍睡, 细毛, 孤注一掷
+
+            examples:
+              - text: She took a nap.
+
+          - id: nap.2
+            definition: Sleeping for a short period of time (usually not in bed).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小睡, 稍睡, 细毛, 孤注一掷
+
+            examples:
+              - text: A short nap restored her concentration.
+
+      - part_of_speech: verb
+        senses:
+          - id: nap.3
+            definition: Take a siesta.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小睡, 疏忽；使拉毛, 打盹度过, 预测...为获胜马
+
+            examples:
+              - text: I sometimes nap after lunch.
+
+  - headword: narrate
+    topics:
+      - Language Evolution
+    ipa: "nә'reit"
+    word_forms:
+      - form: narrated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: narrates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: narrating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: narrated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: narrate.1
+            definition: Provide commentary for a film, for example.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 说故事, 说明, 叙述
+
+            examples:
+              - text: Please narrate your experience.
+
+  - headword: narrow
+    topics:
+      - Physical Geography
+    ipa: "'nærәu"
+    word_forms:
+      - form: narrower
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: narrowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: narrowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: narrowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: narrows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: narrowest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: narrow.3
+            definition: Not wide.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狭窄的, 仔细的, 有限的, 勉强的, 狭隘的, 手紧的
+
+            examples:
+              - text: The road is narrow.
+
+          - id: narrow.4
+            definition: Limited in size or scope.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狭窄的, 仔细的, 有限的, 勉强的, 狭隘的, 手紧的
+
+            examples:
+              - text: The course has a narrow focus.
+
+      - part_of_speech: noun
+        senses:
+          - id: narrow.1
+            definition: A narrow strait connecting two bodies of water.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 狭窄部分, 隘路
+
+            examples:
+              - text: The boat passed through the narrow.
+
+      - part_of_speech: verb
+        senses:
+          - id: narrow.2
+            definition: Make or become more narrow or restricted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 变窄；使变狭窄
+
+            examples:
+              - text: New evidence will narrow our search.
+
+  - headword: nasty
+    topics:
+      - Physical and Mental Health
+    ipa: "'nɑ:sti"
+    word_forms:
+      - form: nastier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: nastiest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: nasty.1
+            definition: Offensive or even (of persons) malicious.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 污秽的, 下流的, 险恶的
+
+            examples:
+              - text: The cut looks nasty.
+
+          - id: nasty.2
+            definition: Exasperatingly difficult to handle or circumvent.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 污秽的, 下流的, 险恶的
+
+            examples:
+              - text: The repair presented a nasty problem.
+
+  - headword: nation
+    topics:
+      - Countries and Government
+    ipa: "'neiʃәn"
+    word_forms:
+      - form: nations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nation.1
+            definition: The people who live in a nation or country.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国家, 民族
+
+            examples:
+              - text: The nation celebrated.
+
+          - id: nation.2
+            definition: United States prohibitionist who raided saloons and destroyed bottles of liquor
+              with a hatchet (1846-1911).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国家, 民族
+
+            examples:
+              - text: The exhibition examines Nation's campaign against alcohol.
+
+          - id: nation.3
+            definition: A federation of tribes (especially Native American tribes).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 国家, 民族
+
+            examples:
+              - text: The nation maintained its own tribal institutions.
+
+  - headword: native
+    topics:
+      - Culture and History
+    ipa: "'neitiv"
+    word_forms:
+      - form: natives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: native.4
+            definition: Characteristic of or existing by virtue of geographic origin.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 本国的, 与生俱来的, 自然的
+
+            examples:
+              - text: We planted native trees.
+
+      - part_of_speech: noun
+        senses:
+          - id: native.1
+            definition: An indigenous person who was born in a particular place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 本地人, 土产, 当地人
+
+            examples:
+              - text: The interview features a native of the region.
+
+          - id: native.2
+            definition: A person born in a particular place or country.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 本地人, 土产, 当地人
+
+            examples:
+              - text: She is a native of Glasgow.
+
+          - id: native.3
+            definition: Indigenous plants and animals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 本地人, 土产, 当地人
+
+            examples:
+              - text: The garden protects local natives.
+
+  - headword: natural
+    topics:
+      - Physical Geography
+    ipa: "'nætʃәrәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: natural.4
+            definition: In accordance with nature; relating to or concerning nature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自然的, 自然界的, 本能的, 天然的, 物质的, 正常的, 原始的, 自然数的
+
+            examples:
+              - text: The park preserves natural habitats.
+
+      - part_of_speech: noun
+        senses:
+          - id: natural.1
+            definition: Someone regarded as certain to succeed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白痴
+
+            examples:
+              - text: She is a natural at teaching.
+
+          - id: natural.2
+            definition: A notation cancelling a previous sharp or flat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白痴
+
+            examples:
+              - text: The natural cancels the earlier sharp.
+
+          - id: natural.3
+            definition: (craps) a first roll of 7 or 11 that immediately wins the stake.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白痴
+
+            examples:
+              - text: He won immediately with a natural.
+
+  - headword: nature
+    topics:
+      - Physical Geography
+    ipa: "'neitʃә"
+    word_forms:
+      - form: natures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nature.1
+            definition: The essential qualities or characteristics by which something is recognized.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自然, 大自然, 本性, 性格, 性质
+
+            examples:
+              - text: Nature inspires artists.
+
+          - id: nature.2
+            definition: A causal agent creating and controlling things in the universe.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自然, 大自然, 本性, 性格, 性质
+
+            examples:
+              - text: Nature gradually reclaimed the abandoned building.
+
+          - id: nature.3
+            definition: The natural physical world including plants and animals and landscapes etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自然, 大自然, 本性, 性格, 性质
+
+            examples:
+              - text: We spent the weekend exploring nature.
+
+          - id: nature.4
+            definition: The complex of emotional and intellectual attributes that determine a person's
+              characteristic actions and reactions.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 自然, 大自然, 本性, 性格, 性质
+
+            examples:
+              - text: Generosity is part of her nature.
+
+  - headword: naughty
+    topics:
+      - Physical and Mental Health
+    ipa: "'nɒ:ti"
+    word_forms:
+      - form: naughtiest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: naughtier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: naughty.1
+            definition: Badly behaved.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 顽皮的, 没规矩的, 不适当的, 下流的
+
+            examples:
+              - text: The naughty puppy escaped.
+
+  - headword: naval
+    topics:
+      - War and Conflict
+    ipa: "'neivl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: naval.1
+            definition: Connected with or belonging to or used in a navy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 海军的, 军舰的, 有舰队的
+
+            examples:
+              - text: The naval vessel returned.
+
+  - headword: navigate
+    topics:
+      - Transport and Travel
+    ipa: "'nævigeit"
+    word_forms:
+      - form: navigating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: navigated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: navigated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: navigates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: navigate.1
+            definition: Act as the navigator in a car, plane, or vessel and plan, direct, plot the path
+              and position of the conveyance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 航行；航行于, 驾驶, 操纵, 使通过
+
+            examples:
+              - text: We navigate using stars.
+
+          - id: navigate.2
+            definition: Direct carefully and safely.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 航行；航行于, 驾驶, 操纵, 使通过
+
+            examples:
+              - text: Please navigate the boat through the channel.
+
+  - headword: navigation
+    topics:
+      - Physical Geography
+    ipa: ".nævi'geiʃәn"
+    word_forms:
+      - form: navigations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: navigation.1
+            definition: The guidance of ships or airplanes from place to place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 航行, 航海, 导航
+
+            examples:
+              - text: The course teaches navigation.
+
+          - id: navigation.2
+            definition: Ship traffic.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 航行, 航海, 导航
+
+            examples:
+              - text: The channel remains open to navigation.
+
+  - headword: necessity
+    topics:
+      - Objects and Materials
+    ipa: "ni'sesәti"
+    word_forms:
+      - form: necessities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: necessity.1
+            definition: The condition of being essential or indispensable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 需要, 必需品, 必然
+
+            examples:
+              - text: Clean water is a necessity.
+
+          - id: necessity.2
+            definition: Anything indispensable.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 需要, 必需品, 必然
+
+            examples:
+              - text: Warm clothing is a necessity here.
+
+  - headword: neck
+    topics:
+      - Physical and Mental Health
+    ipa: "nek"
+    word_forms:
+      - form: necks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: neck.1
+            definition: The part of an organism (human or animal) that connects the head to the rest of
+              the body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脖子, 衣领, 颈
+
+            examples:
+              - text: His neck felt stiff.
+
+          - id: neck.2
+            definition: A narrow elongated projecting strip of land.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脖子, 衣领, 颈
+
+            examples:
+              - text: The road follows a narrow neck of land.
+
+          - id: neck.3
+            definition: A cut of meat from the neck of an animal.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脖子, 衣领, 颈
+
+            examples:
+              - text: The stew uses lamb neck.
+
+          - id: neck.4
+            definition: A narrow part of an artifact that resembles a neck in position or form.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 脖子, 衣领, 颈
+
+            examples:
+              - text: The bottle has a narrow neck.
+
+  - headword: necklace
+    topics:
+      - Fashion Trends
+    ipa: "'neklis"
+    word_forms:
+      - form: necklaces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: necklace.1
+            definition: Jewelry consisting of a cord or chain (often bearing gems) worn about the neck
+              as an ornament (especially by women).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 项链
+
+            examples:
+              - text: She wore a necklace.
+
+  - headword: needle
+    topics:
+      - Fashion Trends
+    ipa: "'ni:dl"
+    word_forms:
+      - form: needles
+        kind: plural
+        part_of_speech: noun
+
+      - form: needling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: needled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: needles
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: needled
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: needle.1
+            definition: A slender pointer for indicating the reading on the scale of a measuring instrument.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 针, 尖
+
+            examples:
+              - text: Thread the needle.
+
+          - id: needle.2
+            definition: A sharp pointed implement (usually steel).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 针, 尖
+
+            examples:
+              - text: The probe ends in a fine needle.
+
+      - part_of_speech: verb
+        senses:
+          - id: needle.3
+            definition: Goad or provoke,as by constant criticism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用针缝；缝纫
+
+            examples:
+              - text: Do not needle him about his mistake.
+
+          - id: needle.4
+            definition: Prick with a needle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用针缝；缝纫
+
+            examples:
+              - text: The therapist will needle the selected points carefully.
+
+  - headword: negative
+    topics:
+      - Physical and Mental Health
+    ipa: "'negәtiv"
+    word_forms:
+      - form: negatives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: negative.3
+            definition: Characterized by or displaying negation or denial or opposition or resistance;
+              having no positive features.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 否定的, 消极的, 负的, 阴性的
+
+            examples:
+              - text: The test result was negative.
+
+          - id: negative.4
+            definition: Expressing or consisting of a negation or refusal or denial.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 否定的, 消极的, 负的, 阴性的
+
+            examples:
+              - text: The committee gave a negative response.
+
+      - part_of_speech: noun
+        senses:
+          - id: negative.1
+            definition: A reply of denial.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 否定, 否定语, 负数, 底片；负数, 负值
+
+            examples:
+              - text: She answered in the negative.
+
+          - id: negative.2
+            definition: A piece of photographic film showing an image with light and shade or colors reversed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 否定, 否定语, 负数, 底片；负数, 负值
+
+            examples:
+              - text: The photographer scanned the original negative.
+
+  - headword: neglect
+    topics:
+      - Behaviour and Actions
+    ipa: "ni'glekt"
+    word_forms:
+      - form: neglected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: neglecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: neglects
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: neglected
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: neglect.2
+            definition: Leave undone or leave out.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疏忽, 忽视, 不顾
+
+            examples:
+              - text: Do not neglect maintenance.
+
+          - id: neglect.3
+            definition: Fail to attend to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疏忽, 忽视, 不顾
+
+            examples:
+              - text: Do not neglect the plants while we are away.
+
+          - id: neglect.4
+            definition: Give little or no attention to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疏忽, 忽视, 不顾
+
+            examples:
+              - text: Please do not neglect the final section.
+
+      - part_of_speech: noun
+        senses:
+          - id: neglect.1
+            definition: The state of something that has been unused and neglected.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疏忽, 忽略, 漏做
+
+            examples:
+              - text: The building had suffered years of neglect.
+
+  - headword: negligible
+    topics:
+      - Physical and Mental Health
+    ipa: "'neglidʒәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: negligible.1
+            definition: So small as to be meaningless; insignificant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可以忽略的, 不足取的, 无用的
+
+            examples:
+              - text: The difference was negligible.
+
+          - id: negligible.2
+            definition: Not worth considering.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 可以忽略的, 不足取的, 无用的
+
+            examples:
+              - text: The small saving is negligible.
+
+  - headword: negotiate
+    topics:
+      - Language Evolution
+    ipa: "ni'gәuʃieit"
+    word_forms:
+      - form: negotiating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: negotiated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: negotiated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: negotiates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: negotiate.1
+            definition: Succeed in passing through, around, or over.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 商议, 谈判, 交涉；谈妥, 转让, 处理
+
+            examples:
+              - text: We negotiate fair prices.
+
+  - headword: negotiation
+    topics:
+      - Society and Economy
+    ipa: "ni.gәuʃi'eiʃәn"
+    word_forms:
+      - form: negotiations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: negotiation.1
+            definition: A discussion intended to produce an agreement.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 谈判, 磋商, 交涉
+
+            examples:
+              - text: The negotiation continued.
+
+          - id: negotiation.2
+            definition: The activity or business of negotiating an agreement; coming to terms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 谈判, 磋商, 交涉
+
+            examples:
+              - text: Negotiation produced a workable agreement.
+
+  - headword: neighborhood
+    ref: neighbourhood
+
+  - headword: neighbourhood
+    topics:
+      - Social Roles
+    ipa: "'neibәhud"
+    word_forms:
+      - form: neighbourhoods
+        kind: plural
+        part_of_speech: noun
+
+      - form: neighborhoods
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: neighbourhood.1
+            definition: A surrounding or nearby region.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邻接, 周围, 附近一带, 邻近, 邻居关系, 地区, 街道, 街坊, 四邻
+
+            examples:
+              - text: Our neighbourhood has parks.
+
+          - id: neighbourhood.2
+            definition: People living near one another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邻接, 周围, 附近一带, 邻近, 邻居关系, 地区, 街道, 街坊, 四邻
+
+            examples:
+              - text: Our neighbourhood has parks.
+
+          - id: neighbourhood.3
+            definition: An area within a city or town that has some distinctive features (especially one
+              forming a community).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 附近, 邻近
+
+            examples:
+              - text: The neighbourhood has its own weekly market.
+
+  - headword: nephew
+    topics:
+      - Social Roles
+    ipa: "'nefju:"
+    word_forms:
+      - form: nephews
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nephew.1
+            definition: A son of your brother or sister.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侄子, 外甥
+
+            examples:
+              - text: My nephew visits weekly.
+
+  - headword: nerve
+    topics:
+      - Physical and Mental Health
+    ipa: "nә:v"
+    word_forms:
+      - form: nerves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nerve.1
+            definition: Any bundle of nerve fibers running to various organs and tissues of the body.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 精神, 勇气, 叶脉, 神经
+
+            examples:
+              - text: The injury damaged a nerve.
+
+  - headword: nest
+    topics:
+      - Animal Protection
+    ipa: "nest"
+    word_forms:
+      - form: nests
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nest.1
+            definition: A structure in which animals lay eggs or give birth to their young.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 巢, 窝, 休息所, 隐匿处
+
+            examples:
+              - text: The bird built a nest.
+
+          - id: nest.2
+            definition: A kind of gun emplacement.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 巢, 窝, 休息所, 隐匿处
+
+            examples:
+              - text: The museum's model shows a machine-gun nest.
+
+          - id: nest.3
+            definition: A cosy or secluded retreat.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 巢, 窝, 休息所, 隐匿处
+
+            examples:
+              - text: They created a cosy nest in the attic.
+
+          - id: nest.4
+            definition: A gang of people (criminals or spies or terrorists) assembled in one locality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 巢, 窝, 休息所, 隐匿处
+
+            examples:
+              - text: Police uncovered a nest of spies.
+
+  - headword: network
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'netwә:k"
+    word_forms:
+      - form: networks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: network.1
+            definition: An interconnected system of things or people.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 网络, 广播网, 网状物
+
+            examples:
+              - text: The network connects schools.
+
+          - id: network.2
+            definition: (broadcasting) a communication system consisting of a group of broadcasting stations
+              that all transmit the same programs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 网络, 广播网, 网状物
+
+            examples:
+              - text: The network broadcasts regional news.
+
+          - id: network.3
+            definition: A system of intersecting lines or channels.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 网络, 广播网, 网状物
+
+            examples:
+              - text: A network of canals crosses the region.
+
+          - id: network.4
+            definition: (electronics) a system of interconnected electronic components or circuits.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 网络, 广播网, 网状物
+
+            examples:
+              - text: The circuit forms a passive electrical network.
+
+  - headword: neutral
+    topics:
+      - Countries and Government
+    ipa: "'nju:trәl"
+    word_forms:
+      - form: neutrals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: neutral.2
+            definition: Not supporting or favoring either side in a war, dispute, or contest.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中立的, 中性的, 无色的
+
+            examples:
+              - text: The country remained neutral.
+
+          - id: neutral.3
+            definition: Possessing no distinctive quality or characteristics.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中立的, 中性的, 无色的
+
+            examples:
+              - text: They chose a neutral setting for the interview.
+
+          - id: neutral.4
+            definition: Lacking distinguishing quality or characteristics.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中立的, 中性的, 无色的
+
+            examples:
+              - text: The room's neutral appearance suited many uses.
+
+      - part_of_speech: noun
+        senses:
+          - id: neutral.1
+            definition: One who does not side with any party in a war or dispute.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中立者, 中立国, 非彩色, 空档
+
+            examples:
+              - text: A neutral helped mediate the dispute.
+
+  - headword: New Zealand
+    topics:
+      - Countries and Government
+    ipa: "nju: 'zi:lәnd"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: New Zealand.1
+            definition: A group of islands in the South Pacific Ocean.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 新西兰
+
+            examples:
+              - text: They visited New Zealand.
+
+  - headword: niece
+    topics:
+      - Social Roles
+    ipa: "ni:s"
+    word_forms:
+      - form: nieces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: niece.1
+            definition: A daughter of your brother or sister.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侄女, 甥女
+
+            examples:
+              - text: My niece enjoys painting.
+
+  - headword: night
+    topics:
+      - Time and Dates
+    ipa: "nait"
+    word_forms:
+      - form: nights
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: night.1
+            definition: The time after sunset and before sunrise while it is dark outside.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夜, 夜晚, 晚上, 黑暗, 夜晚的工作
+
+            examples:
+              - text: The night was quiet.
+
+          - id: night.2
+            definition: A period of ignorance or backwardness or gloom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夜, 夜晚, 晚上, 黑暗, 夜晚的工作
+
+            examples:
+              - text: The poem describes a long night of despair.
+
+          - id: night.3
+            definition: The period spent sleeping.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夜, 夜晚, 晚上, 黑暗, 夜晚的工作
+
+            examples:
+              - text: She finally enjoyed an uninterrupted night.
+
+          - id: night.4
+            definition: The dark part of the diurnal cycle considered a time unit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夜, 夜晚, 晚上, 黑暗, 夜晚的工作
+
+            examples:
+              - text: We stayed for one night.
+
+  - headword: nightmare
+    topics:
+      - Behaviour and Actions
+    ipa: "'naitmєә"
+    word_forms:
+      - form: nightmares
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nightmare.1
+            definition: A situation resembling a terrifying dream.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 梦魇, 恶梦, 可怕的事物(或情景、人物)
+
+            examples:
+              - text: A nightmare woke her.
+
+          - id: nightmare.2
+            definition: A terrifying or deeply upsetting dream.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 梦魇, 恶梦, 可怕的事物(或情景、人物)
+
+            examples:
+              - text: The nightmare left him shaken.
+
+  - headword: nobility
+    topics:
+      - Culture and History
+    ipa: "nәu'biliti"
+    word_forms:
+      - form: nobilities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nobility.1
+            definition: A privileged class holding hereditary titles.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 贵族, 高尚, 贵族阶级
+
+            examples:
+              - text: The nobility owned land.
+
+          - id: nobility.2
+            definition: The quality of elevation of mind and exaltation of character or ideals or conduct.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 贵族, 高尚, 贵族阶级
+
+            examples:
+              - text: Her generosity revealed genuine nobility.
+
+          - id: nobility.3
+            definition: The state of being of noble birth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 贵族, 高尚, 贵族阶级
+
+            examples:
+              - text: The archive records his claim to nobility.
+
+  - headword: nocturnal
+    topics:
+      - Animal Protection
+    ipa: "nɒk'tә:nәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: nocturnal.1
+            definition: Belonging to or active during the night.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夜的, 夜曲的
+
+            examples:
+              - text: Owls are nocturnal birds.
+
+          - id: nocturnal.2
+            definition: Of or relating to or occurring in the night.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 夜的, 夜曲的
+
+            examples:
+              - text: The study examines nocturnal temperature changes.
+
+  - headword: nominate
+    topics:
+      - Countries and Government
+    ipa: "'nɒmineit"
+    word_forms:
+      - form: nominated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: nominated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: nominating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: nominates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: nominate.1
+            definition: Propose as a candidate for some honor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 提名, 任命, 命名
+
+            examples:
+              - text: Please nominate a candidate.
+
+          - id: nominate.2
+            definition: Put forward; nominate for appointment to an office or for an honor or position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 提名, 任命, 命名
+
+            examples:
+              - text: We nominate her for the award.
+
+  - headword: norm
+    topics:
+      - Laws and Regulations
+    ipa: "nɒ:m"
+    word_forms:
+      - form: norms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: norm.1
+            definition: A standard or model or pattern regarded as typical.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 基准, 模范, 标准, 准则, 平均数
+
+            examples:
+              - text: Punctuality is the norm.
+
+  - headword: normal
+    topics:
+      - Physical and Mental Health
+    ipa: "'nɒ:ml"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: normal.1
+            definition: Conforming with or constituting a norm or standard or level or type or social
+              norm; not abnormal.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 正常的, 正规的, 标准的, 师范的, 正态的
+
+            examples:
+              - text: His temperature was normal.
+
+          - id: normal.2
+            definition: In accordance with scientific laws.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 正常的, 正规的, 标准的, 师范的, 正态的
+
+            examples:
+              - text: The experiment followed the material's normal response to heat.
+
+          - id: normal.3
+            definition: Being approximately average or within certain limits in e.g. intelligence and
+              development.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 正常的, 正规的, 标准的, 师范的, 正态的
+
+            examples:
+              - text: The assessment found normal development.
+
+          - id: normal.4
+            definition: Forming a right angle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 正常的, 正规的, 标准的, 师范的, 正态的
+
+            examples:
+              - text: Draw a line normal to the surface.
+
+  - headword: northeast
+    topics:
+      - Physical Geography
+    ipa: ".nɒ:θ'i:st"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: northeast.1
+            definition: The compass point midway between north and east; at 45 degrees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 东北
+
+            examples:
+              - text: They travelled northeast.
+
+          - id: northeast.2
+            definition: The northeastern region of the United States.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 东北
+
+            examples:
+              - text: They travelled through the American Northeast.
+
+          - id: northeast.3
+            definition: The direction corresponding to the northeastward compass point.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 东北
+
+            examples:
+              - text: The path leads towards the northeast.
+
+  - headword: northwest
+    topics:
+      - Physical Geography
+    ipa: ".nɒ:θ'west"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: northwest.1
+            definition: Towards the direction halfway between north and west.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 向西北
+
+            examples:
+              - text: The wind blew northwest.
+
+      - part_of_speech: noun
+        senses:
+          - id: northwest.2
+            definition: The northwestern region of the United States.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 西北, 西北方
+
+            examples:
+              - text: They explored the Pacific Northwest.
+
+          - id: northwest.3
+            definition: The direction corresponding to the northwestward compass point.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 西北, 西北方
+
+            examples:
+              - text: The river flows towards the northwest.
+
+          - id: northwest.4
+            definition: The compass point midway between north and west; at 315 degrees.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 西北, 西北方
+
+            examples:
+              - text: The compass indicates northwest.
+
+  - headword: nostalgia
+    topics:
+      - Culture and History
+    ipa: "nɒs'tældʒiә"
+    word_forms:
+      - form: nostalgias
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nostalgia.1
+            definition: Longing for something past.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 乡愁, 向往过去, 怀旧之情
+
+            examples:
+              - text: Old photographs evoke nostalgia.
+
+  - headword: notify
+    topics:
+      - Behaviour and Actions
+    ipa: "'nәutifai"
+    word_forms:
+      - form: notified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: notifying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: notified
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: notifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: notify.1
+            definition: Inform (somebody) of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 通知, 通告, 报告
+
+            examples:
+              - text: Please notify all residents.
+
+  - headword: notorious
+    topics:
+      - School Education
+    ipa: "nәu'tɒ:riәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: notorious.1
+            definition: Known widely and usually unfavorably;.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 声名狼藉的, 臭名昭著的, 众人皆知的
+
+            examples:
+              - text: The area became notorious.
+
+  - headword: noun
+    topics:
+      - Language Evolution
+    ipa: "naun"
+    word_forms:
+      - form: nouns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: noun.1
+            definition: A content word that can be used to refer to a person, place, thing, quality, or
+              action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 名词
+
+            examples:
+              - text: Table is a noun.
+
+          - id: noun.2
+            definition: The word class that can serve as the subject or object of a verb, the object of
+              a preposition, or in apposition.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 名词
+
+            examples:
+              - text: The lesson introduces the noun as a grammatical class.
+
+  - headword: nourish
+    topics:
+      - Behaviour and Actions
+    ipa: "'nә:riʃ"
+    word_forms:
+      - form: nourished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: nourishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: nourishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: nourished
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: nourish.1
+            definition: Provide with nourishment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滋养, 使健壮, 怀有
+
+            examples:
+              - text: These foods nourish children.
+
+  - headword: novice
+    topics:
+      - School Education
+    ipa: "'nɒvis"
+    word_forms:
+      - form: novices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: novice.1
+            definition: Someone new to a field or activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 新手, 初学者
+
+            examples:
+              - text: The novice needed guidance.
+
+  - headword: noxious
+    topics:
+      - School Education
+    ipa: "'nɒkʃәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: noxious.1
+            definition: Injurious to physical or mental health.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有害的, 有毒的, 使道德败坏的
+
+            examples:
+              - text: The factory released noxious fumes.
+
+  - headword: nuance
+    topics:
+      - School Education
+    ipa: "nju:'ɑ:ns"
+    word_forms:
+      - form: nuances
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nuance.1
+            definition: A subtle difference in meaning or opinion or attitude.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 细微差别
+
+            examples:
+              - text: Her translation preserved every nuance.
+
+  - headword: nuclear
+    topics:
+      - War and Conflict
+    ipa: "'nju:kliә"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: nuclear.1
+            definition: (weapons) deriving destructive energy from the release of atomic energy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 核子的, 原子能的, 核的, 中心的
+
+            examples:
+              - text: The plant generates nuclear power.
+
+          - id: nuclear.2
+            definition: Of or relating to or constituting the nucleus of an atom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 核子的, 原子能的, 核的, 中心的
+
+            examples:
+              - text: The experiment measures nuclear reactions.
+
+          - id: nuclear.3
+            definition: Of or relating to or constituting the nucleus of a cell.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 核子的, 原子能的, 核的, 中心的
+
+            examples:
+              - text: The stain reveals nuclear structures in the cell.
+
+          - id: nuclear.4
+            definition: Constituting or like a nucleus.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 核子的, 原子能的, 核的, 中心的
+
+            examples:
+              - text: The report examines the nuclear core of the settlement.
+
+  - headword: nuisance
+    topics:
+      - Physical and Mental Health
+    ipa: "'nju:sns"
+    word_forms:
+      - form: nuisances
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nuisance.1
+            definition: (law) a broad legal concept including anything that disturbs the reasonable use
+              of your property or endangers life and health or is offensive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 讨厌的东西, 讨厌的人, 损害
+
+            examples:
+              - text: Noise became a nuisance.
+
+  - headword: numerate
+    topics:
+      - School Education
+    ipa: "'nju:mәreit"
+    word_forms:
+      - form: numerating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: numerated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: numerates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: numerated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: numerate.2
+            definition: Able to understand and use numbers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 算出来, 列举, 读出
+
+            examples:
+              - text: The course develops numerate graduates.
+
+      - part_of_speech: verb
+        senses:
+          - id: numerate.1
+            definition: Read out loud as words written numbers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 算出来, 列举, 读出
+
+            examples:
+              - text: Please numerate the digits aloud.
+
+  - headword: nurse
+    topics:
+      - Social Roles
+    ipa: "nә:s"
+    word_forms:
+      - form: nurses
+        kind: plural
+        part_of_speech: noun
+
+      - form: nursing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: nursed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: nursed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: nurses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nurse.1
+            definition: One skilled in caring for young children or the sick (usually under the supervision
+              of a physician).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 护士, 保姆, 奶妈
+
+            examples:
+              - text: The nurse checked his pulse.
+
+      - part_of_speech: verb
+        senses:
+          - id: nurse.2
+            definition: Try to cure by special care of treatment, of an illness or injury.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看护, 照顾, 培养；喂奶, 看护病人
+
+            examples:
+              - text: She will nurse the injured ankle carefully.
+
+          - id: nurse.3
+            definition: Serve as a nurse; care for sick or handicapped people.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看护, 照顾, 培养；喂奶, 看护病人
+
+            examples:
+              - text: He stayed home to nurse his mother.
+
+          - id: nurse.4
+            definition: Treat carefully.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看护, 照顾, 培养；喂奶, 看护病人
+
+            examples:
+              - text: We need to nurse our remaining resources.
+
+  - headword: nursery
+    topics:
+      - Buildings and Places
+    ipa: "'nә:sәri"
+    word_forms:
+      - form: nurseries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nursery.1
+            definition: A child's room for a baby.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 托儿所, 苗圃, 温床
+
+            examples:
+              - text: The baby slept in the nursery.
+
+          - id: nursery.2
+            definition: A place where plants are grown for sale or for planting elsewhere.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 苗圃；育苗场
+
+            examples:
+              - text: The nursery grows seedlings for local gardens.
+
+  - headword: nut
+    topics:
+      - Diet and Health
+    ipa: "nʌt"
+    word_forms:
+      - form: nuts
+        kind: plural
+        part_of_speech: noun
+
+      - form: nutting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: nuts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: nutted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: nutted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nut.1
+            definition: Usually large hard-shelled seed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坚果, 核心, 螺帽
+
+            examples:
+              - text: He cracked a nut.
+
+          - id: nut.2
+            definition: Egyptian goddess of the sky.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坚果, 核心, 螺帽
+
+            examples:
+              - text: The temple image depicts Nut above the earth.
+
+          - id: nut.3
+            definition: A small (usually square or hexagonal) metal block with internal screw thread to
+              be fitted onto a bolt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坚果, 核心, 螺帽
+
+            examples:
+              - text: Tighten the nut securely.
+
+      - part_of_speech: verb
+        senses:
+          - id: nut.4
+            definition: Gather nuts.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坚果, 核心, 螺帽
+
+            examples:
+              - text: They go out to nut in the autumn woods.
+
+  - headword: nutrient
+    topics:
+      - Plant Studies
+    ipa: "'nju:triәnt"
+    word_forms:
+      - form: nutrients
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nutrient.1
+            definition: Any substance (such as a chemical element or inorganic compound) that can be taken
+              in by a green plant and used in organic synthesis.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 营养物, 滋养物
+
+            examples:
+              - text: Plants absorb each nutrient.
+
+  - headword: nylon
+    topics:
+      - Objects and Materials
+    ipa: "'nailɒn"
+    word_forms:
+      - form: nylons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: nylon.1
+            definition: A thermoplastic polyamide; a family of strong resilient synthetic fibers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 尼龙
+
+            examples:
+              - text: The rope is nylon.
+
+          - id: nylon.2
+            definition: A synthetic fabric.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 尼龙
+
+            examples:
+              - text: The jacket uses lightweight nylon.

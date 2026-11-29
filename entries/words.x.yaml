@@ -1,0 +1,153 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: X-rated
+    topics:
+      - Entertainment and Sports
+    ipa: "'eks,reitid"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: X-rated.1
+            definition: Rated as suitable only for adults.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 仅限成人观看的
+
+            examples:
+              - text: The cinema screened an X-rated film.
+
+  - headword: X-ray
+    topics:
+      - Physical and Mental Health
+    ipa: "'eks'rei"
+    word_forms:
+      - form: x-rays
+        kind: plural
+        part_of_speech: noun
+
+      - form: x-raying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: x-rayed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: x-rays
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: x-rayed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: X-ray.1
+            definition: An image produced using high-energy radiation to examine the inside of an object
+              or body.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: X 光片
+
+            examples:
+              - text: The X-ray revealed a fracture.
+
+      - part_of_speech: verb
+        senses:
+          - id: X-ray.2
+            definition: Examine by taking x-rays.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用X光检查, 照X光；使用X光
+
+            examples:
+              - text: The dentist will X-ray the affected area.
+
+          - id: X-ray.3
+            definition: Take an x-ray of something or somebody.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 用X光检查, 照X光；使用X光
+
+            examples:
+              - text: They need to X-ray the parcel before opening it.
+
+  - headword: Xerox
+    topics:
+      - Objects and Materials
+    ipa: "'ziәrɒks"
+    word_forms:
+      - form: xeroxes
+        kind: plural
+        part_of_speech: noun
+
+      - form: xeroxed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: Xerox.1
+            definition: To make a photocopy of a document.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 复印
+
+            examples:
+              - text: Please xerox this document.
+
+      - part_of_speech: noun
+        senses:
+          - id: Xerox.2
+            definition: A copy made by a xerographic printer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 静电复印
+
+            examples:
+              - text: Keep a Xerox of the signed agreement.
+
+          - id: Xerox.3
+            definition: A duplicator (trade mark Xerox) that copies graphic matter by the action of light
+              on an electrically charged photoconductive insulating surface in which the latent image
+              is developed with a resinous powder.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 静电复印
+
+            examples:
+              - text: The office replaced its old Xerox with a network printer.

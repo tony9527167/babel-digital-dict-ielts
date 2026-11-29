@@ -1,0 +1,6590 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: ice cream
+    topics:
+      - Diet and Health
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ice cream.1
+            definition: A sweet frozen food usually made with milk or cream.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冰淇淋
+
+            examples:
+              - text: We shared ice cream.
+
+  - headword: icon
+    topics:
+      - Fashion Trends
+    ipa: "'aikɒn"
+    word_forms:
+      - form: icons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: icon.1
+            definition: (computer science) a graphic symbol (usually a simple picture) that denotes a
+              program or a command or a data file or a concept in a graphical user interface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 画像, 肖像, 偶像, 图标, 像标
+
+            examples:
+              - text: Click the printer icon.
+
+          - id: icon.2
+            definition: A conventional religious painting in oil on a small wooden panel; venerated in
+              the Eastern Church.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 画像, 肖像, 偶像, 图标, 像标
+
+            examples:
+              - text: The church restored the icon.
+
+  - headword: identical
+    topics:
+      - School Education
+    ipa: "ai'dentikәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: identical.3
+            definition: (of twins) derived from a single egg or ovum.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同一的, 恒等的, 完全相同的
+
+            examples:
+              - text: The twins wore identical coats.
+
+          - id: identical.1
+            definition: Exactly alike; incapable of being perceived as different.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同一的, 恒等的, 完全相同的
+
+            examples:
+              - text: The samples appear identical.
+
+          - id: identical.2
+            definition: Being the exact same one; not any other:.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同一的, 恒等的, 完全相同的
+
+            examples:
+              - text: She returned to the identical place.
+
+          - id: identical.4
+            definition: Having properties with uniform values along all axes.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 同一的, 恒等的, 完全相同的
+
+            examples:
+              - text: The model assumes identical properties in every direction.
+
+  - headword: ideology
+    topics:
+      - Culture and History
+    ipa: ".aidi'ɒlәdʒi"
+    word_forms:
+      - form: ideologies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ideology.1
+            definition: Imaginary or visionary theorization.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 思想体系, 意识形态, 观念学, 空论
+
+            examples:
+              - text: The party changed its ideology.
+
+  - headword: idiom
+    topics:
+      - Language Evolution
+    ipa: "'idiәm"
+    word_forms:
+      - form: idioms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: idiom.1
+            definition: An expression whose meanings cannot be inferred from the meanings of the words
+              that make it up.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 习语, 成语, 惯用语法, 方言
+
+            examples:
+              - text: This idiom confuses learners.
+
+  - headword: idiot
+    topics:
+      - School Education
+    ipa: "'idiәt"
+    word_forms:
+      - form: idiots
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: idiot.1
+            definition: A person of subnormal intelligence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 白痴, 极蠢之人
+
+            examples:
+              - text: He felt like an idiot.
+
+  - headword: idol
+    topics:
+      - Fashion Trends
+    ipa: "'aidәl"
+    word_forms:
+      - form: idols
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: idol.1
+            definition: A material effigy that is worshipped.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 偶像, 崇拜物, 宠儿, 幻象, 谬论
+
+            examples:
+              - text: The singer became her idol.
+
+          - id: idol.2
+            definition: Someone who is adored blindly and excessively.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 偶像, 崇拜物, 宠儿, 幻象, 谬论
+
+            examples:
+              - text: He treated the performer as an idol.
+
+  - headword: ignorance
+    topics:
+      - Behaviour and Actions
+    ipa: "'ignәrәns"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ignorance.1
+            definition: The lack of knowledge or education.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无知, 愚味
+
+            examples:
+              - text: Ignorance caused unnecessary fear.
+
+  - headword: ignorant
+    topics:
+      - Physical and Mental Health
+    ipa: "'ignәrәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: ignorant.1
+            definition: Uneducated in general; lacking knowledge or sophistication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无知识的, 不知道的, 由无知产生的
+
+            examples:
+              - text: They were ignorant of the rules.
+
+          - id: ignorant.2
+            definition: Uneducated in the fundamentals of a given art or branch of learning; lacking knowledge
+              of a specific field.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无知识的, 不知道的, 由无知产生的
+
+            examples:
+              - text: I am ignorant of engineering.
+
+          - id: ignorant.3
+            definition: Unaware because of a lack of relevant information or knowledge.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 无知识的, 不知道的, 由无知产生的
+
+            examples:
+              - text: They remained ignorant of the delay.
+
+  - headword: illiteracy
+    topics:
+      - School Education
+    ipa: "i'litәrәsi"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: illiteracy.1
+            definition: Ignorance resulting from not reading.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 文盲, 无知
+
+            examples:
+              - text: Education reduces illiteracy.
+
+          - id: illiteracy.2
+            definition: An inability to read.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 文盲, 无知
+
+            examples:
+              - text: The programme addresses adult illiteracy.
+
+  - headword: illness
+    topics:
+      - Physical and Mental Health
+    ipa: "'ilnis"
+    word_forms:
+      - form: illnesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: illness.1
+            definition: Impairment of normal physiological function affecting part or all of an organism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 疾病, 恶意
+
+            examples:
+              - text: Her illness delayed travel.
+
+  - headword: illuminate
+    topics:
+      - Language Evolution
+    ipa: "i'lju:mineit"
+    word_forms:
+      - form: illuminated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: illuminates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: illuminating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: illuminated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: illuminate.1
+            definition: Add embellishments and paintings to (medieval manuscripts).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 照明, 用灯装饰, 阐明, 说明, 使灿烂；照亮, 用灯装饰
+
+            examples:
+              - text: Lamps illuminate the path.
+
+  - headword: illusion
+    topics:
+      - Physical and Mental Health
+    ipa: "i'lju:ʒәn"
+    word_forms:
+      - form: illusions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: illusion.1
+            definition: An erroneous mental representation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 幻影, 错觉, 幻想
+
+            examples:
+              - text: The reflection creates an illusion.
+
+          - id: illusion.2
+            definition: Something many people believe that is false.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 幻影, 错觉, 幻想
+
+            examples:
+              - text: Easy profit proved an illusion.
+
+  - headword: illustrate
+    topics:
+      - School Education
+    ipa: "'ilәstreit"
+    word_forms:
+      - form: illustrated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: illustrates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: illustrating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: illustrated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: illustrate.1
+            definition: Depict with an illustration.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举例说明, 作图解, 阐明；举例说明
+
+            examples:
+              - text: Diagrams illustrate the process.
+
+          - id: illustrate.2
+            definition: Supply with illustrations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 举例说明, 作图解, 阐明；举例说明
+
+            examples:
+              - text: She will illustrate the book.
+
+  - headword: imaginary
+    topics:
+      - Physical and Mental Health
+    ipa: "i'mædʒinәri"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: imaginary.2
+            definition: Not based on fact; unreal.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 想像的, 虚构的, 假想的
+
+            examples:
+              - text: She invented an imaginary friend.
+
+      - part_of_speech: noun
+        senses:
+          - id: imaginary.1
+            definition: (mathematics) a number of the form a+bi where a and b are real numbers and i is
+              the square root of -1.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 想像的, 虚构的, 假想的
+
+            examples:
+              - text: The lecture discusses an imaginary in the complex plane.
+
+  - headword: imitate
+    topics:
+      - Entertainment and Sports
+    ipa: "'imiteit"
+    word_forms:
+      - form: imitating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: imitated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: imitated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: imitates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: imitate.1
+            definition: Reproduce someone's behavior or looks.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 模仿, 效法, 冒充, 仿造
+
+            examples:
+              - text: Children imitate their parents.
+
+          - id: imitate.2
+            definition: Appear like, as in behavior or appearance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 模仿, 效法, 冒充, 仿造
+
+            examples:
+              - text: The design can imitate wood.
+
+          - id: imitate.3
+            definition: Make a reproduction or copy of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 模仿, 效法, 冒充, 仿造
+
+            examples:
+              - text: Artists imitate the original carefully.
+
+  - headword: immediately
+    topics:
+      - Time and Dates
+    ipa: "i'mi:diәtli"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: immediately.1
+            definition: Without delay or hesitation; with no time intervening.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直接地, 立刻, 立即
+
+            examples:
+              - text: Please leave immediately.
+
+          - id: immediately.2
+            definition: Near or close by.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直接地, 立刻, 立即
+
+            examples:
+              - text: The shop is immediately beside us.
+
+          - id: immediately.3
+            definition: Bearing an immediate relation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直接地, 立刻, 立即
+
+            examples:
+              - text: Those immediately concerned received notice.
+
+  - headword: immense
+    topics:
+      - Plant Studies
+    ipa: "i'mens"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: immense.1
+            definition: Unusually great in size or amount or degree or especially extent or scope.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 极广大的, 无边的, 非常好的
+
+            examples:
+              - text: The project requires immense effort.
+
+  - headword: immigrate
+    topics:
+      - Countries and Government
+    ipa: "'imigreit"
+    word_forms:
+      - form: immigrated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: immigrating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: immigrates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: immigrated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: immigrate.1
+            definition: Migrate to a new environment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使移居入境；移入
+
+            examples:
+              - text: They plan to immigrate.
+
+          - id: immigrate.2
+            definition: Introduce or send as immigrants.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使移居入境；移入
+
+            examples:
+              - text: The historical plan sought to immigrate skilled workers.
+
+          - id: immigrate.3
+            definition: Come into a new country and change residency.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使移居入境；移入
+
+            examples:
+              - text: They immigrate seeking greater stability.
+
+  - headword: imminent
+    topics:
+      - Time and Dates
+    ipa: "'iminәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: imminent.1
+            definition: Close in time; about to occur.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 即将来临的, 逼近的
+
+            examples:
+              - text: A storm is imminent.
+
+  - headword: immune
+    topics:
+      - Physical and Mental Health
+    ipa: "i'mju:n"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: immune.2
+            definition: Relating to the condition of immunity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 免疫的, 免除的, 不受影响的
+
+            examples:
+              - text: He is immune to criticism.
+
+          - id: immune.3
+            definition: Secure against.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 免疫的, 免除的, 不受影响的
+
+            examples:
+              - text: The material is immune to corrosion.
+
+          - id: immune.4
+            definition: Relating to or conferring immunity (to disease or infection).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 免疫的, 免除的, 不受影响的
+
+            examples:
+              - text: The vaccine triggers an immune response.
+
+      - part_of_speech: noun
+        senses:
+          - id: immune.1
+            definition: A person who is immune to a particular infection.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 免疫者
+
+            examples:
+              - text: The study compared an immune with a susceptible participant.
+
+  - headword: impact
+    topics:
+      - Plant Studies
+    ipa: "'impækt"
+    word_forms:
+      - form: impacts
+        kind: plural
+        part_of_speech: noun
+
+      - form: impacted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: impacted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: impacting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: impacts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: impact.1
+            definition: The striking of one body against another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冲击, 冲突, 影响, 效果
+
+            examples:
+              - text: The impact damaged the wall.
+
+          - id: impact.2
+            definition: A forceful consequence; a strong effect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冲击, 冲突, 影响, 效果
+
+            examples:
+              - text: The policy had lasting impact.
+
+      - part_of_speech: verb
+        senses:
+          - id: impact.3
+            definition: Press or wedge together; pack together.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 挤入, 撞击, 压紧, 对...发生影响
+
+            examples:
+              - text: Pressure can impact the soil.
+
+  - headword: impair
+    topics:
+      - War and Conflict
+    ipa: "im'pєә"
+    word_forms:
+      - form: impaired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: impaired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: impairs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: impairing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: impair.1
+            definition: Make worse or less effective.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 损害, 减少, 削弱
+
+            examples:
+              - text: Fatigue can impair judgment.
+
+  - headword: impart
+    topics:
+      - Behaviour and Actions
+    ipa: "im'pɑ:t"
+    word_forms:
+      - form: imparted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: imparts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: imparting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: imparted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: impart.1
+            definition: Transmit (knowledge or skills).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给予, 传授, 告知
+
+            examples:
+              - text: Teachers impart knowledge.
+
+          - id: impart.2
+            definition: Transmit or serve as the medium for transmission.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 给予, 传授, 告知
+
+            examples:
+              - text: The fibre will impart the signal.
+
+  - headword: impede
+    topics:
+      - Behaviour and Actions
+    ipa: "im'pi:d"
+    word_forms:
+      - form: impeded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: impeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: impedes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: impeded
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: impede.1
+            definition: Be a hindrance or obstacle to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 妨碍, 阻碍, 阻止
+
+            examples:
+              - text: Snow may impede travel.
+
+  - headword: imperial
+    topics:
+      - Culture and History
+    ipa: "im'piәriәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: imperial.3
+            definition: Relating to or associated with an empire.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 帝王的, 宗主国的, 至尊的, 壮丽的
+
+            examples:
+              - text: The museum displays imperial treasures.
+
+          - id: imperial.4
+            definition: Of or belonging to the British Imperial System of weights and measures.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 帝王的, 宗主国的, 至尊的, 壮丽的
+
+            examples:
+              - text: The scale uses imperial units.
+
+      - part_of_speech: noun
+        senses:
+          - id: imperial.1
+            definition: A small tufted beard worn by Emperor Napoleon III.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 特等品
+
+            examples:
+              - text: The portrait shows an imperial beard.
+
+          - id: imperial.2
+            definition: A piece of luggage carried on top of a coach.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 特等品
+
+            examples:
+              - text: The coach's imperial held luggage.
+
+  - headword: impetus
+    topics:
+      - School Education
+    ipa: "'impitәs"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: impetus.1
+            definition: A force that moves something along.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 动力, 推动力, 动量
+
+            examples:
+              - text: Funding gave the project impetus.
+
+          - id: impetus.2
+            definition: The act of applying force suddenly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 动力, 推动力, 动量
+
+            examples:
+              - text: A sudden impetus moved the cart.
+
+  - headword: implement
+    topics:
+      - Countries and Government
+    ipa: "'implimәnt"
+    word_forms:
+      - form: implemented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: implementing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: implements
+        kind: plural
+        part_of_speech: noun
+
+      - form: implements
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: implemented
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: implement.2
+            definition: Apply in a manner consistent with its purpose or design.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 实现, 使生效, 执行
+
+            examples:
+              - text: We will implement these changes.
+
+      - part_of_speech: noun
+        senses:
+          - id: implement.1
+            definition: Instrumentation (a piece of equipment or tool) used to effect an end.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工具, 器具, 手段
+
+            examples:
+              - text: Choose a suitable implement.
+
+  - headword: implicit
+    topics:
+      - Physical and Mental Health
+    ipa: "im'plisit"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: implicit.1
+            definition: Implied though not directly expressed; inherent in the nature of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示的, 含蓄的, 固有的, 绝对的
+
+            examples:
+              - text: The agreement carried implicit obligations.
+
+          - id: implicit.2
+            definition: Being without doubt or reserve.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示的, 含蓄的, 固有的, 绝对的
+
+            examples:
+              - text: She had implicit trust in him.
+
+  - headword: imply
+    topics:
+      - School Education
+    ipa: "im'plai"
+    word_forms:
+      - form: implies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: implied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: implying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: implied
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: imply.1
+            definition: Express or state indirectly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 意味
+
+            examples:
+              - text: These results imply further problems.
+
+          - id: imply.2
+            definition: Suggest as a logically necessary consequence; in logic.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 意味
+
+            examples:
+              - text: These premises imply the conclusion.
+
+          - id: imply.3
+            definition: Have as a necessary feature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 意味
+
+            examples:
+              - text: The role implies responsibility.
+
+  - headword: import
+    topics:
+      - Society and Economy
+    ipa: "im'pɒ:t"
+    word_forms:
+      - form: imports
+        kind: plural
+        part_of_speech: noun
+
+      - form: imported
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: importing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: imported
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: imports
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: import.3
+            definition: Bring in from abroad.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 输入, 引入, 进口, 含...的意思, 重要；有关系
+
+            examples:
+              - text: We import fresh fruit.
+
+          - id: import.4
+            definition: Transfer (electronic data) into a database or document.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 输入, 引入, 进口, 含...的意思, 重要；有关系
+
+            examples:
+              - text: Please import the spreadsheet.
+
+      - part_of_speech: noun
+        senses:
+          - id: import.1
+            definition: Commodities (goods or services) bought from a foreign country.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 进口货, 进口, 输入, 含义, 重要性
+
+            examples:
+              - text: Coffee is a major import.
+
+          - id: import.2
+            definition: An imported person brought from a foreign country.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 进口货, 进口, 输入, 含义, 重要性
+
+            examples:
+              - text: The team recruited an overseas import.
+
+  - headword: importance
+    topics:
+      - Countries and Government
+    ipa: "im'pɒ:tәns"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: importance.1
+            definition: The quality of being important and worthy of note.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 重要, 重要性, 重要地位, 自大
+
+            examples:
+              - text: Her work has lasting importance.
+
+          - id: importance.2
+            definition: A prominent status.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 重要, 重要性, 重要地位, 自大
+
+            examples:
+              - text: The position carries considerable importance.
+
+  - headword: impose
+    topics:
+      - Society and Economy
+    ipa: "im'pәuz"
+    word_forms:
+      - form: imposed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: imposed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: imposes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: imposing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: impose.1
+            definition: Compel to behave in a certain way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 征(税), 把...强加于, 以...欺骗；利用, 欺骗, 施加影响
+
+            examples:
+              - text: They impose strict limits.
+
+          - id: impose.2
+            definition: Impose something unpleasant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 征(税), 把...强加于, 以...欺骗；利用, 欺骗, 施加影响
+
+            examples:
+              - text: Do not impose unnecessary burdens.
+
+          - id: impose.3
+            definition: Impose and collect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 征(税), 把...强加于, 以...欺骗；利用, 欺骗, 施加影响
+
+            examples:
+              - text: The authority can impose a levy.
+
+  - headword: impress
+    topics:
+      - Behaviour and Actions
+    ipa: "im'pres"
+    word_forms:
+      - form: impressed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: impressed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: impressing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: impresses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: impress.2
+            definition: Impress positively.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使有印象, 印, 铭刻, 传送, 影响, 强征；给人印象
+
+            examples:
+              - text: Your skills impress everyone.
+
+          - id: impress.3
+            definition: Produce or try to produce a vivid impression of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使有印象, 印, 铭刻, 传送, 影响, 强征；给人印象
+
+            examples:
+              - text: We impress the need for care upon everyone.
+
+          - id: impress.4
+            definition: Mark or stamp with or as if with pressure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使有印象, 印, 铭刻, 传送, 影响, 强征；给人印象
+
+            examples:
+              - text: The stamp will impress the seal.
+
+      - part_of_speech: noun
+        senses:
+          - id: impress.1
+            definition: The act of coercing someone into government service.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 印象, 特征, 印记
+
+            examples:
+              - text: The archive examines the impress of sailors.
+
+  - headword: improve
+    topics:
+      - Society and Economy
+    ipa: "im'pru:v"
+    word_forms:
+      - form: improved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: improving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: improves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: improved
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: improve.1
+            definition: To make better.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 改良, 提高...的价值, 改善, 利用；变得更好, 增加
+
+            examples:
+              - text: Practice will improve your fluency.
+
+          - id: improve.2
+            definition: Get better.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 改良, 提高...的价值, 改善, 利用；变得更好, 增加
+
+            examples:
+              - text: Conditions should improve.
+
+  - headword: improvise
+    topics:
+      - Entertainment and Sports
+    ipa: "'imprәvaiz"
+    word_forms:
+      - form: improvising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: improvised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: improvised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: improvises
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: improvise.1
+            definition: Perform without preparation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 即席创作, 临时做
+
+            examples:
+              - text: We had to improvise.
+
+          - id: improvise.2
+            definition: Manage in a makeshift way; do with whatever is at hand.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 即席创作, 临时做
+
+            examples:
+              - text: We improvise with available materials.
+
+  - headword: impulse
+    topics:
+      - Physical and Mental Health
+    ipa: "'impʌls"
+    word_forms:
+      - form: impulses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: impulse.1
+            definition: The act of applying force suddenly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 冲动, 驱使, 刺激, 推动, 冲力, 建议, 脉冲
+
+            examples:
+              - text: He resisted the impulse.
+
+  - headword: inappropriate
+    topics:
+      - Physical Geography
+    ipa: ".inә'prәupriәt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inappropriate.1
+            definition: Not suitable for a particular occasion etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不适当的, 不相称的
+
+            examples:
+              - text: The joke was inappropriate.
+
+          - id: inappropriate.2
+            definition: Not in keeping with what is correct or proper.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不适当的, 不相称的
+
+            examples:
+              - text: The comment was inappropriate.
+
+  - headword: incentive
+    topics:
+      - Society and Economy
+    ipa: "in'sentiv"
+    word_forms:
+      - form: incentives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: incentive.1
+            definition: A positive motivational influence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 动机
+
+            examples:
+              - text: The bonus provides an incentive.
+
+  - headword: incident
+    topics:
+      - Culture and History
+    ipa: "'insidәnt"
+    word_forms:
+      - form: incidents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: incident.1
+            definition: A single distinct event.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 事件, 事变, 小事
+
+            examples:
+              - text: Police investigated the incident.
+
+          - id: incident.2
+            definition: A public disturbance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 事件, 事变, 小事
+
+            examples:
+              - text: The incident disrupted the gathering.
+
+      - part_of_speech: adjective
+        senses:
+          - id: incident.3
+            definition: Falling or striking of light rays on something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 附带的, 易于发生的, 外来的, 入射的
+
+            examples:
+              - text: Measure the incident light.
+
+  - headword: incidentally
+    topics:
+      - Time and Dates
+    ipa: ".insi'dentәli"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: incidentally.1
+            definition: Of a minor or subordinate nature.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伴随地, 偶然, 顺便
+
+            examples:
+              - text: Incidentally, your parcel arrived.
+
+  - headword: incline
+    topics:
+      - Behaviour and Actions
+    ipa: "in'klain"
+    word_forms:
+      - form: inclined
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inclining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inclined
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inclines
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: incline.2
+            definition: Lower or bend (the head or upper body), as in a nod or bow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使倾向于, 使倾斜；倾向, 倾斜, 爱好, 易于
+
+            examples:
+              - text: Please incline your head slightly.
+
+          - id: incline.1
+            definition: Bend or turn (one's ear) towards a speaker in order to listen well.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使倾向于, 使倾斜；倾向, 倾斜, 爱好, 易于
+
+            examples:
+              - text: She will incline her ear towards the speaker.
+
+          - id: incline.3
+            definition: Feel favorably disposed or willing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使倾向于, 使倾斜；倾向, 倾斜, 爱好, 易于
+
+            examples:
+              - text: I incline to agree.
+
+  - headword: income
+    topics:
+      - Society and Economy
+    ipa: "'inkʌm"
+    word_forms:
+      - form: incomes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: income.1
+            definition: The financial gain (earned or unearned) accruing over a given period of time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 收入, 收益, 流入
+
+            examples:
+              - text: Their income increased.
+
+  - headword: increase
+    topics:
+      - Society and Economy
+    ipa: "in'kri:s"
+    word_forms:
+      - form: increased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: increasing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: increases
+        kind: plural
+        part_of_speech: noun
+
+      - form: increases
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: increased
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: increase.1
+            definition: To become greater in number, amount, or size.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加；增长
+
+            examples:
+              - text: Prices continue to increase.
+
+      - part_of_speech: noun
+        senses:
+          - id: increase.2
+            definition: A change resulting in an increase.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加, 增进, 利益
+
+            examples:
+              - text: The increase was substantial.
+
+          - id: increase.3
+            definition: A process of becoming larger or longer or more numerous or more important.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加, 增进, 利益
+
+            examples:
+              - text: The increase continued steadily.
+
+          - id: increase.4
+            definition: The amount by which something increases.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加, 增进, 利益
+
+            examples:
+              - text: The increase amounted to ten per cent.
+
+          - id: increase.5
+            definition: The act of increasing something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加, 增进, 利益
+
+            examples:
+              - text: The increase of capacity requires funding.
+
+  - headword: increment
+    topics:
+      - Society and Economy
+    ipa: "'inkrimәnt"
+    word_forms:
+      - form: increments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: increment.1
+            definition: A process of becoming larger or longer or more numerous or more important.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加, 增值, 盈余
+
+            examples:
+              - text: Each increment raises the total.
+
+          - id: increment.2
+            definition: The amount by which something increases.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 增加, 增值, 盈余
+
+            examples:
+              - text: Each increment adds five units.
+
+  - headword: independence
+    topics:
+      - Countries and Government
+    ipa: ".indi'pendәns"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: independence.1
+            definition: Freedom from control or influence of another or others.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 独立, 自立, 自主
+
+            examples:
+              - text: They celebrated independence.
+
+          - id: independence.2
+            definition: The successful ending of the American Revolution.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 独立, 自立, 自主
+
+            examples:
+              - text: The exhibit marks American independence.
+
+          - id: independence.3
+            definition: A city in western Missouri; the beginning of the Santa Fe Trail.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 独立, 自立, 自主
+
+            examples:
+              - text: They visited Independence in Missouri.
+
+  - headword: index
+    topics:
+      - School Education
+    ipa: "'indeks"
+    word_forms:
+      - form: indices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: index.1
+            definition: A numerical scale used to compare variables with one another or with some reference
+              number.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 索引, 指针, 指数, 指标
+
+            examples:
+              - text: Consult the index.
+
+          - id: index.2
+            definition: A number or ratio (a value on a scale of measurement) derived from a series of
+              observed facts; can reveal relative changes as a function of time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 索引, 指针, 指数, 指标
+
+            examples:
+              - text: The index tracks price changes.
+
+          - id: index.3
+            definition: An alphabetical listing of names and topics along with page numbers where they
+              are discussed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 索引, 指针, 指数, 指标
+
+            examples:
+              - text: Consult the alphabetical index.
+
+          - id: index.4
+            definition: The finger next to the thumb.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 索引, 指针, 指数, 指标
+
+            examples:
+              - text: She pointed with her index finger.
+
+  - headword: Indian
+    topics:
+      - Countries and Government
+    ipa: "'indiәn"
+    word_forms:
+      - form: indians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: Indian.3
+            definition: Of or relating to or characteristic of India or the East Indies or their peoples
+              or languages or cultures.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 印度的, 印度群岛的, 印第安语的
+
+            examples:
+              - text: We enjoyed Indian cuisine.
+
+      - part_of_speech: noun
+        senses:
+          - id: Indian.1
+            definition: A member of the race of people living in America when Europeans arrived.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 印度人, 印第安人, 印第安语
+
+            examples:
+              - text: The historical register describes him as an Indian from the Plains.
+
+          - id: Indian.2
+            definition: A native or inhabitant of India.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 印度人, 印第安人, 印第安语
+
+            examples:
+              - text: An Indian colleague joined us.
+
+  - headword: indifferent
+    topics:
+      - Physical and Mental Health
+    ipa: "in'difәrәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: indifferent.1
+            definition: Showing no care or concern in attitude or action.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漠不关心的, 无重要性的, 中立的
+
+            examples:
+              - text: He seemed indifferent.
+
+          - id: indifferent.2
+            definition: Fairly poor to not very good.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漠不关心的, 无重要性的, 中立的
+
+            examples:
+              - text: The food was indifferent.
+
+          - id: indifferent.3
+            definition: Marked by no especial liking or dislike or preference for one thing over another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漠不关心的, 无重要性的, 中立的
+
+            examples:
+              - text: She remained indifferent between the options.
+
+          - id: indifferent.4
+            definition: Characterized by a lack of partiality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 漠不关心的, 无重要性的, 中立的
+
+            examples:
+              - text: An indifferent observer reviewed the evidence.
+
+  - headword: indignant
+    topics:
+      - Physical and Mental Health
+    ipa: "in'dignәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: indignant.1
+            definition: Angered at something unjust or wrong.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 愤怒的, 愤慨的
+
+            examples:
+              - text: The unfairness made her indignant.
+
+  - headword: indignity
+    topics:
+      - Behaviour and Actions
+    ipa: "in'digniti"
+    word_forms:
+      - form: indignities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: indignity.1
+            definition: An affront to one's dignity or self-esteem.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侮辱
+
+            examples:
+              - text: He endured another indignity.
+
+  - headword: individual
+    topics:
+      - Social Roles
+    ipa: ".indi'vidʒuәl"
+    word_forms:
+      - form: individuals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: individual.1
+            definition: A single organism.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 人, 个人, 个体
+
+            examples:
+              - text: Each individual matters.
+
+      - part_of_speech: adjective
+        senses:
+          - id: individual.2
+            definition: Being or characteristic of a single thing or person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 个别的, 个人的, 独特的
+
+            examples:
+              - text: Respect each person's individual needs.
+
+          - id: individual.3
+            definition: Separate and distinct from others of the same kind.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 个别的, 个人的, 独特的
+
+            examples:
+              - text: Each individual sample was labelled.
+
+          - id: individual.4
+            definition: Characteristic of or meant for a single person or thing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 个别的, 个人的, 独特的
+
+            examples:
+              - text: The advice suits individual circumstances.
+
+  - headword: indoor
+    topics:
+      - Entertainment and Sports
+    ipa: "'indɒ:"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: indoor.1
+            definition: Located, suited for, or taking place within a building.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 户内的, 室内的
+
+            examples:
+              - text: They built an indoor pool.
+
+          - id: indoor.2
+            definition: Within doors.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 户内的, 室内的
+
+            examples:
+              - text: The equipment is for indoor use.
+
+  - headword: induce
+    topics:
+      - Behaviour and Actions
+    ipa: "in'dju:s"
+    word_forms:
+      - form: induced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: induced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: induces
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: inducing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: induce.1
+            definition: Cause to arise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引诱, 招致, 归纳出, 感应
+
+            examples:
+              - text: These medicines induce sleep.
+
+          - id: induce.2
+            definition: Cause to do; cause to act in a specified manner.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引诱, 招致, 归纳出, 感应
+
+            examples:
+              - text: The offer may induce applicants to return.
+
+          - id: induce.3
+            definition: Cause to occur rapidly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引诱, 招致, 归纳出, 感应
+
+            examples:
+              - text: The medicine can induce sleep.
+
+          - id: induce.4
+            definition: Reason or establish by induction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引诱, 招致, 归纳出, 感应
+
+            examples:
+              - text: We induce the rule from repeated observations.
+
+  - headword: inductive
+    topics:
+      - School Education
+    ipa: "in'dʌktiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inductive.2
+            definition: Of reasoning; proceeding from particular facts to a general conclusion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 归纳的, 感应的
+
+            examples:
+              - text: The argument uses inductive reasoning.
+
+          - id: inductive.1
+            definition: Arising from inductance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 归纳的, 感应的
+
+            examples:
+              - text: The circuit has inductive resistance.
+
+          - id: inductive.3
+            definition: Inducing or influencing; leading on.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 归纳的, 感应的
+
+            examples:
+              - text: The speaker used inductive persuasion.
+
+  - headword: indulge
+    topics:
+      - School Education
+    ipa: "in'dʌldʒ"
+    word_forms:
+      - form: indulging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: indulged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: indulged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: indulges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: indulge.1
+            definition: Give free rein to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 纵情于, 使高兴, 放任, 迁就；沉溺
+
+            examples:
+              - text: Do not indulge every whim.
+
+          - id: indulge.2
+            definition: Enjoy to excess.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 纵情于, 使高兴, 放任, 迁就；沉溺
+
+            examples:
+              - text: Do not indulge in endless speculation.
+
+  - headword: industry
+    topics:
+      - Society and Economy
+    ipa: "'indәstri"
+    word_forms:
+      - form: industries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: industry.1
+            definition: The people or companies engaged in a particular kind of commercial enterprise.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 勤劳, 工业, 企业, 产业, 有组织的劳动
+
+            examples:
+              - text: Industry creates local jobs.
+
+          - id: industry.2
+            definition: The organized action of making of goods and services for sale.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 勤劳, 工业, 企业, 产业, 有组织的劳动
+
+            examples:
+              - text: Industry expanded rapidly.
+
+  - headword: inert
+    topics:
+      - School Education
+    ipa: "i'nә:t"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inert.2
+            definition: Having only a limited ability to react chemically; chemically inactive.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 惰性的, 迟钝的, 无活力的, 呆滞的
+
+            examples:
+              - text: The gas is chemically inert.
+
+          - id: inert.1
+            definition: Unable to move or resist motion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 惰性的, 迟钝的, 无活力的, 呆滞的
+
+            examples:
+              - text: The patient lay inert.
+
+          - id: inert.3
+            definition: Slow and apathetic.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 惰性的, 迟钝的, 无活力的, 呆滞的
+
+            examples:
+              - text: The committee seemed inert.
+
+  - headword: inevitable
+    topics:
+      - Physical Geography
+    ipa: "in'evitәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inevitable.2
+            definition: Incapable of being avoided or prevented.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不可避免的, 必然的
+
+            examples:
+              - text: Some delays are inevitable.
+
+          - id: inevitable.3
+            definition: Invariably occurring or appearing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不可避免的, 必然的
+
+            examples:
+              - text: The inevitable interruptions began.
+
+      - part_of_speech: noun
+        senses:
+          - id: inevitable.1
+            definition: An unavoidable event.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不可避免的, 必然的
+
+            examples:
+              - text: They prepared for the inevitable.
+
+  - headword: infant
+    topics:
+      - Social Roles
+    ipa: "'infәnt"
+    word_forms:
+      - form: infants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: infant.1
+            definition: A very young child (birth to 1 year) who has not yet begun to walk or talk.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 婴儿, 儿童, 初学者
+
+            examples:
+              - text: The infant slept peacefully.
+
+  - headword: infection
+    topics:
+      - Physical and Mental Health
+    ipa: "in'fekʃәn"
+    word_forms:
+      - form: infections
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: infection.1
+            definition: The pathological state resulting from the invasion of the body by pathogenic microorganisms.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 传染, 影响, 传染病
+
+            examples:
+              - text: The infection cleared.
+
+          - id: infection.2
+            definition: (phonetics) the alteration of a speech sound under the influence of a neighboring
+              sound.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 传染, 影响, 传染病
+
+            examples:
+              - text: The linguist discussed vowel infection.
+
+          - id: infection.3
+            definition: (medicine) the invasion of the body by pathogenic microorganisms and their multiplication
+              which can lead to tissue damage and disease.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 传染, 影响, 传染病
+
+            examples:
+              - text: The infection required treatment.
+
+          - id: infection.4
+            definition: An incident in which an infectious disease is transmitted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 传染, 影响, 传染病
+
+            examples:
+              - text: The clinic recorded another infection.
+
+  - headword: infer
+    topics:
+      - School Education
+    ipa: "in'fә:"
+    word_forms:
+      - form: inferred
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inferring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: infers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: inferred
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: infer.1
+            definition: Reason by deduction; establish by deduction.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 推论出, 推断；作推论
+
+            examples:
+              - text: We infer a connection.
+
+          - id: infer.2
+            definition: Draw from specific cases for more general cases.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 推论出, 推断；作推论
+
+            examples:
+              - text: We infer a general pattern.
+
+          - id: infer.3
+            definition: Conclude by reasoning; in logic.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 推论出, 推断；作推论
+
+            examples:
+              - text: These premises let us infer the answer.
+
+          - id: infer.4
+            definition: Guess correctly; solve by guessing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 推论出, 推断；作推论
+
+            examples:
+              - text: She could infer the missing word.
+
+          - id: infer.5
+            definition: Believe to be the case.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 推论出, 推断；作推论
+
+            examples:
+              - text: I infer that he agreed.
+
+  - headword: inferior
+    topics:
+      - Objects and Materials
+    ipa: "in'fiәriә"
+    word_forms:
+      - form: inferiors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inferior.2
+            definition: Of or characteristic of low rank or importance.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次等的, 较差的, 下方的, 下级的
+
+            examples:
+              - text: The substitute was inferior.
+
+          - id: inferior.3
+            definition: Of low or inferior quality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次等的, 较差的, 下方的, 下级的
+
+            examples:
+              - text: The substitute is inferior.
+
+          - id: inferior.4
+            definition: Having an orbit between the sun and the Earth's orbit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 次等的, 较差的, 下方的, 下级的
+
+            examples:
+              - text: Venus is an inferior planet.
+
+      - part_of_speech: noun
+        senses:
+          - id: inferior.1
+            definition: One of lesser rank or station or quality.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 部下, 次品, 下标(符号)
+
+            examples:
+              - text: He treated nobody as an inferior.
+
+  - headword: inflation
+    topics:
+      - Society and Economy
+    ipa: "in'fleiʃәn"
+    word_forms:
+      - form: inflations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: inflation.1
+            definition: A general and progressive increase in prices.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 胀大, 夸张, 通货膨胀
+
+            examples:
+              - text: Inflation reduced purchasing power.
+
+          - id: inflation.2
+            definition: (cosmology) a brief exponential expansion of the universe (faster than the speed
+              of light) postulated to have occurred shortly after the big bang.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 胀大, 夸张, 通货膨胀
+
+            examples:
+              - text: The model includes cosmic inflation.
+
+          - id: inflation.3
+            definition: The act of filling something with air.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 胀大, 夸张, 通货膨胀
+
+            examples:
+              - text: Inflation of the balloon took seconds.
+
+  - headword: inflection
+    topics:
+      - Language Evolution
+    ipa: "in'flekʃәn"
+    word_forms:
+      - form: inflections
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: inflection.1
+            definition: A change in the form of a word (usually by adding a suffix) to indicate a change
+              in its grammatical function.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 屈曲, 变调, 音调变化
+
+            examples:
+              - text: Her inflection suggested surprise.
+
+          - id: inflection.2
+            definition: Deviation from a straight or normal course.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 屈曲, 变调, 音调变化
+
+            examples:
+              - text: The line shows a slight inflection.
+
+  - headword: influence
+    topics:
+      - Countries and Government
+    ipa: "'influәns"
+    word_forms:
+      - form: influences
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: influence.1
+            definition: A power to affect persons or events especially power based on prestige etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 影响力, 权力, 势力
+
+            examples:
+              - text: His influence extended widely.
+
+          - id: influence.2
+            definition: Causing something without any direct or apparent effort.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 影响力, 权力, 势力
+
+            examples:
+              - text: Her influence helped secure support.
+
+          - id: influence.3
+            definition: A cognitive factor that tends to have an effect on what you do.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 影响力, 权力, 势力
+
+            examples:
+              - text: Habit is an influence on behaviour.
+
+          - id: influence.4
+            definition: The effect of one thing (or person) on another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 影响力, 权力, 势力
+
+            examples:
+              - text: The study measured parental influence.
+
+  - headword: influenze
+    topics:
+      - Physical and Mental Health
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: influenze.1
+            definition: A misspelling of influenza, a viral respiratory illness.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 流感（influenza 的误拼）
+
+            examples:
+              - text: The form misspells influenza as influenze.
+
+  - headword: influx
+    topics:
+      - Society and Economy
+    ipa: "'inflʌks"
+    word_forms:
+      - form: influxes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: influx.1
+            definition: The process of flowing in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 流入, 河口, 汇集
+
+            examples:
+              - text: An influx of visitors arrived.
+
+  - headword: infrastructure
+    topics:
+      - Buildings and Places
+    ipa: "'infrәstrʌktʃә"
+    word_forms:
+      - form: infrastructures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: infrastructure.2
+            definition: The stock of basic facilities and capital equipment needed for the functioning
+              of a country or area.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 基础结构, 基础设施
+
+            examples:
+              - text: The city needs better infrastructure.
+
+          - id: infrastructure.1
+            definition: The basic structure or features of a system or organization.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 基础结构, 基础设施
+
+            examples:
+              - text: The infrastructure supports the organisation.
+
+  - headword: infringe
+    topics:
+      - Plant Studies
+    ipa: "in'frindʒ"
+    word_forms:
+      - form: infringed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: infringing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: infringed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: infringes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: infringe.1
+            definition: Go against, as of rules and laws.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 破坏, 侵犯, 违反
+
+            examples:
+              - text: Do not infringe their rights.
+
+          - id: infringe.2
+            definition: Advance beyond the usual limit.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 破坏, 侵犯, 违反
+
+            examples:
+              - text: The proposal may infringe on neighbouring land.
+
+  - headword: ingredient
+    topics:
+      - Diet and Health
+    ipa: "in'gri:diәnt"
+    word_forms:
+      - form: ingredients
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ingredient.1
+            definition: A component of a mixture or compound.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 成分, 因素
+
+            examples:
+              - text: Flour is the main ingredient.
+
+          - id: ingredient.2
+            definition: Food that is a component of a mixture in cooking.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 成分, 因素
+
+            examples:
+              - text: Add each ingredient separately.
+
+  - headword: inhabit
+    topics:
+      - Buildings and Places
+    ipa: "in'hæbit"
+    word_forms:
+      - form: inhabited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inhabited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inhabits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: inhabiting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: inhabit.1
+            definition: Be present in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 居住于, 占据, 栖息
+
+            examples:
+              - text: These birds inhabit wetlands.
+
+  - headword: inhabitant
+    topics:
+      - Culture and History
+    ipa: "in'hæbitәnt"
+    word_forms:
+      - form: inhabitants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: inhabitant.1
+            definition: A person who inhabits a particular place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 居民, 居住者
+
+            examples:
+              - text: Each inhabitant received assistance.
+
+  - headword: inherent
+    topics:
+      - School Education
+    ipa: "in'hiәrәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inherent.1
+            definition: Existing as an essential constituent or characteristic.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 固有的, 与生俱来的
+
+            examples:
+              - text: The process carries inherent risks.
+
+          - id: inherent.2
+            definition: In the nature of something though not readily apparent.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 固有的, 与生俱来的
+
+            examples:
+              - text: There is inherent uncertainty here.
+
+  - headword: inherit
+    topics:
+      - Culture and History
+    ipa: "in'herit"
+    word_forms:
+      - form: inherited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inherited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inheriting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inherits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: inherit.3
+            definition: Receive by genetic transmission.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 继承, 遗传；接受遗产
+
+            examples:
+              - text: Children inherit genetic traits.
+
+          - id: inherit.1
+            definition: Obtain from someone after their death.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 继承, 遗传；接受遗产
+
+            examples:
+              - text: She will inherit the cottage.
+
+          - id: inherit.2
+            definition: Receive from a predecessor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 继承, 遗传；接受遗产
+
+            examples:
+              - text: The new manager will inherit these problems.
+
+  - headword: initially
+    topics:
+      - Time and Dates
+    ipa: "i'niʃәli"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: initially.1
+            definition: At the beginning.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 最初, 开头
+
+            examples:
+              - text: Initially, we lacked funding.
+
+  - headword: injection
+    topics:
+      - Physical and Mental Health
+    ipa: "in'dʒekʃәn"
+    word_forms:
+      - form: injections
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: injection.1
+            definition: The forceful insertion of a substance under pressure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 注射, 注射剂
+
+            examples:
+              - text: The nurse administered an injection.
+
+          - id: injection.2
+            definition: Any solution that is injected (as into the skin).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 注射, 注射剂
+
+            examples:
+              - text: The injection contains medication.
+
+          - id: injection.3
+            definition: The act of putting a liquid into the body by means of a syringe.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 注射, 注射剂
+
+            examples:
+              - text: The injection took seconds.
+
+  - headword: injure
+    topics:
+      - Physical and Mental Health
+    ipa: "'indʒә"
+    word_forms:
+      - form: injured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: injured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: injuring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: injures
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: injure.1
+            definition: Cause injuries or bodily harm to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, 损害, 使受冤屈
+
+            examples:
+              - text: Sharp edges can injure hands.
+
+  - headword: injury
+    topics:
+      - Physical and Mental Health
+    ipa: "'indʒәri"
+    word_forms:
+      - form: injuries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: injury.1
+            definition: Any physical damage to the body caused by violence or accident or fracture etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, 侮辱
+
+            examples:
+              - text: The injury healed.
+
+          - id: injury.2
+            definition: An accident that results in physical damage or hurt.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, 侮辱
+
+            examples:
+              - text: The injury occurred during training.
+
+          - id: injury.3
+            definition: An act that causes someone or something to receive physical damage.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, 侮辱
+
+            examples:
+              - text: The court examined the deliberate injury.
+
+          - id: injury.4
+            definition: Wrongdoing that violates another's rights and is unjustly inflicted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 伤害, 侮辱
+
+            examples:
+              - text: They sought redress for the injury.
+
+  - headword: ink
+    topics:
+      - Objects and Materials
+    ipa: "iŋk"
+    word_forms:
+      - form: inks
+        kind: plural
+        part_of_speech: noun
+
+      - form: inked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ink.1
+            definition: A liquid used for printing or writing or drawing.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 墨水, 墨汁
+
+            examples:
+              - text: The pen needs ink.
+
+          - id: ink.2
+            definition: Dark protective fluid ejected into the water by cuttlefish and other cephalopods.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 墨水, 墨汁
+
+            examples:
+              - text: The cuttlefish released ink.
+
+      - part_of_speech: verb
+        senses:
+          - id: ink.3
+            definition: Append one's signature to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涂墨水于, 签署, 加墨水
+
+            examples:
+              - text: They will ink the agreement tomorrow.
+
+          - id: ink.4
+            definition: Mark, coat, cover, or stain with ink.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 涂墨水于, 签署, 加墨水
+
+            examples:
+              - text: Please ink the outline.
+
+  - headword: inner
+    topics:
+      - Buildings and Places
+    ipa: "'inә"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: inner.1
+            definition: Located inward.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 内心的
+
+            examples:
+              - text: The inner door was locked.
+
+          - id: inner.2
+            definition: Located or occurring within or closer to a center.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 内心的
+
+            examples:
+              - text: The inner layer remains dry.
+
+          - id: inner.3
+            definition: Innermost or essential.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 内心的
+
+            examples:
+              - text: She trusted her inner judgment.
+
+          - id: inner.4
+            definition: Exclusive to a center; especially a center of influence.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 内心的
+
+            examples:
+              - text: The decision came from the inner circle.
+
+  - headword: innovate
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'inәuveit"
+    word_forms:
+      - form: innovated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: innovates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: innovating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: innovated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: innovate.1
+            definition: Bring something new to an environment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 改革, 创新
+
+            examples:
+              - text: Small firms innovate rapidly.
+
+  - headword: input
+    topics:
+      - Society and Economy
+    ipa: "'input"
+    word_forms:
+      - form: inputs
+        kind: plural
+        part_of_speech: noun
+
+      - form: inputting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inputs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: input.1
+            definition: A component of production; something that goes into the production of output.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 输入, 输入电路
+
+            examples:
+              - text: We welcome your input.
+
+      - part_of_speech: verb
+        senses:
+          - id: input.2
+            definition: Enter (data or a program) into a computer.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 输入
+
+            examples:
+              - text: Please input the figures.
+
+  - headword: inquire
+    topics:
+      - School Education
+    ipa: "in'kwaiә"
+    word_forms:
+      - form: inquired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inquiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inquired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inquires
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: inquire.1
+            definition: Inquire about.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 询问, 问明, 查究
+
+            examples:
+              - text: Please inquire at reception.
+
+          - id: inquire.2
+            definition: Have a wish or desire to know something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 询问, 问明, 查究
+
+            examples:
+              - text: We inquire because details matter.
+
+          - id: inquire.3
+            definition: Conduct an inquiry or investigation of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 询问, 问明, 查究
+
+            examples:
+              - text: Officials inquire into the complaint.
+
+  - headword: insane
+    topics:
+      - Physical and Mental Health
+    ipa: "in'sein"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: insane.1
+            definition: Afflicted with or characteristic of mental derangement.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 患精神病的, 极愚蠢的
+
+            examples:
+              - text: The plan seemed insane.
+
+  - headword: insect
+    topics:
+      - Animal Protection
+    ipa: "'insekt"
+    word_forms:
+      - form: insects
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: insect.1
+            definition: Small air-breathing arthropod.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 昆虫, 卑鄙的人
+
+            examples:
+              - text: An insect landed nearby.
+
+  - headword: insert
+    topics:
+      - Behaviour and Actions
+    ipa: "in'sә:t"
+    word_forms:
+      - form: inserted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inserting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inserted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inserts
+        kind: plural
+        part_of_speech: noun
+
+      - form: inserts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: insert.3
+            definition: Put or introduce into something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入, 把(人造卫星)射入(轨道), 添写；附着
+
+            examples:
+              - text: Please insert your card.
+
+          - id: insert.4
+            definition: Introduce.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入, 把(人造卫星)射入(轨道), 添写；附着
+
+            examples:
+              - text: The lecturer will insert a short explanation.
+
+      - part_of_speech: noun
+        senses:
+          - id: insert.1
+            definition: A folded section placed between the leaves of another publication.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入物
+
+            examples:
+              - text: The newspaper includes an insert.
+
+          - id: insert.2
+            definition: An artifact that is inserted or is to be inserted.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入物
+
+            examples:
+              - text: The insert fits the opening.
+
+  - headword: insist
+    topics:
+      - School Education
+    ipa: "in'sist"
+    word_forms:
+      - form: insisted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: insists
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: insisting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: insisted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: insist.1
+            definition: Be emphatic or resolute and refuse to budge.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坚持, 坚决主张, 强调
+
+            examples:
+              - text: I insist on accuracy.
+
+          - id: insist.2
+            definition: Assert to be true.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 坚持, 坚决主张, 强调
+
+            examples:
+              - text: He continued to insist that the claim was true.
+
+  - headword: insomnia
+    topics:
+      - Physical and Mental Health
+    ipa: "in'sɒmniә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: insomnia.1
+            definition: An inability to sleep; chronic sleeplessness.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 失眠症
+
+            examples:
+              - text: Stress can cause insomnia.
+
+  - headword: inspect
+    topics:
+      - School Education
+    ipa: "in'spekt"
+    word_forms:
+      - form: inspected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inspecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inspected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inspects
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: inspect.1
+            definition: Look over carefully.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 检查, 检阅, 检验；检查
+
+            examples:
+              - text: Please inspect the equipment.
+
+  - headword: inspire
+    topics:
+      - School Education
+    ipa: "in'spaiә"
+    word_forms:
+      - form: inspired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inspired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inspires
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: inspiring
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: inspire.1
+            definition: Heighten or intensify.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使感动, 激发, 启示, 吸入, 鼓舞, 产生, 使生灵感；吸入, 赋予灵感
+
+            examples:
+              - text: Her achievements inspire students.
+
+          - id: inspire.2
+            definition: Supply the inspiration for.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使感动, 激发, 启示, 吸入, 鼓舞, 产生, 使生灵感；吸入, 赋予灵感
+
+            examples:
+              - text: The landscape will inspire her next painting.
+
+  - headword: install
+    topics:
+      - Buildings and Places
+    ipa: "in'stɒ:l"
+    word_forms:
+      - form: installed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: installing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: installed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: installs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: install.1
+            definition: Set up for use.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安装, 安置, 使就职
+
+            examples:
+              - text: Please install the software.
+
+          - id: install.2
+            definition: Put into an office or a position.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安装, 安置, 使就职
+
+            examples:
+              - text: They install the new director tomorrow.
+
+          - id: install.3
+            definition: Place.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 安装, 安置, 使就职
+
+            examples:
+              - text: Please install yourself comfortably by the window.
+
+  - headword: installment
+    ref: instalment
+
+  - headword: instalment
+    topics:
+      - Society and Economy
+    ipa: "in'stɒ:lmәnt"
+    word_forms:
+      - form: instalments
+        kind: plural
+        part_of_speech: noun
+
+      - form: installments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: instalment.1
+            definition: A part of a broadcast serial.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 就职, 装设, 分期付款
+
+            examples:
+              - text: The final instalment is due.
+
+          - id: instalment.2
+            definition: A part of a published serial.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 就职, 装设, 分期付款
+
+            examples:
+              - text: The next instalment appears Friday.
+
+          - id: instalment.3
+            definition: The act of installing something (as equipment).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 就职, 装设, 分期付款
+
+            examples:
+              - text: The archive records the instalment of new machinery.
+
+          - id: instalment.4
+            definition: A payment of part of a debt; usually paid at regular intervals.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 就职, 装设, 分期付款
+
+            examples:
+              - text: The final instalment is due.
+
+  - headword: instance
+    topics:
+      - School Education
+    ipa: "'instәns"
+    word_forms:
+      - form: instances
+        kind: plural
+        part_of_speech: noun
+
+      - form: instanced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: instancing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: instanced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: instances
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: instance.1
+            definition: An occurrence of something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 建议, 情况, 例子, 场合
+
+            examples:
+              - text: This instance illustrates the problem.
+
+          - id: instance.2
+            definition: An item of information that is typical of a class or group.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 建议, 情况, 例子, 场合
+
+            examples:
+              - text: This instance represents a wider pattern.
+
+      - part_of_speech: verb
+        senses:
+          - id: instance.3
+            definition: Clarify by giving an example of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 引以为例, 举例说明
+
+            examples:
+              - text: We can instance several successful projects.
+
+  - headword: instant
+    topics:
+      - Time and Dates
+    ipa: "'instәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: instant.1
+            definition: In or of the present month.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 紧急的, 立即的, 即时的
+
+            examples:
+              - text: The change was instant.
+
+  - headword: instil
+    topics:
+      - School Education
+    ipa: "in'stil"
+    word_forms:
+      - form: instilled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: instilled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: instilling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: instils
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: instills
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: instil.1
+            definition: Enter drop by drop.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滴注, 逐渐灌输, 不断灌输
+
+            examples:
+              - text: Teachers instil confidence.
+
+          - id: instil.2
+            definition: Impart gradually.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 滴注, 慢慢地灌输
+
+            examples:
+              - text: Teachers instil confidence.
+
+  - headword: instill
+    ref: instil
+
+  - headword: instinct
+    topics:
+      - Animal Protection
+    ipa: "'instiŋkt"
+    word_forms:
+      - form: instincts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: instinct.1
+            definition: Inborn pattern of behavior often responsive to specific stimuli.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 本能, 直觉
+
+            examples:
+              - text: Instinct guided the animal.
+
+      - part_of_speech: adjective
+        senses:
+          - id: instinct.2
+            definition: (followed by `with')deeply filled or permeated.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 充满着的
+
+            examples:
+              - text: The performance was instinct with energy.
+
+  - headword: institute
+    topics:
+      - School Education
+    ipa: "'institju:t"
+    word_forms:
+      - form: institutes
+        kind: plural
+        part_of_speech: noun
+
+      - form: instituted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: instituted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: instituting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: institutes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: institute.1
+            definition: An association organized to promote art or science or education.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 学会, 学院, 协会
+
+            examples:
+              - text: The institute funds research.
+
+      - part_of_speech: verb
+        senses:
+          - id: institute.2
+            definition: Advance or set forth in court.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 创立, 开始, 制定, 任命
+
+            examples:
+              - text: The claimant may institute proceedings.
+
+  - headword: institution
+    topics:
+      - Countries and Government
+    ipa: ".insti'tju:ʃәn"
+    word_forms:
+      - form: institutions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: institution.1
+            definition: An organization founded and united for a specific purpose.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 机构, 惯例, 制度
+
+            examples:
+              - text: The institution welcomed reform.
+
+          - id: institution.2
+            definition: An establishment consisting of a building or complex of buildings where an organization
+              for the promotion of some cause is situated.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 机构, 惯例, 制度
+
+            examples:
+              - text: The institution occupies several buildings.
+
+          - id: institution.3
+            definition: A custom that for a long time has been an important feature of some group or society.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 机构, 惯例, 制度
+
+            examples:
+              - text: The weekly market is a local institution.
+
+  - headword: instruct
+    topics:
+      - Laws and Regulations
+    ipa: "in'strʌkt"
+    word_forms:
+      - form: instructed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: instructed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: instructing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: instructs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: instruct.1
+            definition: Give instructions or directions for some task.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 教, 教育, 命令, 通知
+
+            examples:
+              - text: Please instruct new staff.
+
+          - id: instruct.2
+            definition: Make aware of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 教, 教育, 命令, 通知
+
+            examples:
+              - text: Please instruct us about any special requirements.
+
+  - headword: instrument
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "'instrumәnt"
+    word_forms:
+      - form: instruments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: instrument.1
+            definition: A device that requires skill for proper use.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工具, 手段, 仪器
+
+            examples:
+              - text: The instrument measures pressure.
+
+          - id: instrument.2
+            definition: The means whereby some act is accomplished.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工具, 手段, 仪器
+
+            examples:
+              - text: The policy became an instrument of change.
+
+          - id: instrument.3
+            definition: A person used by another to gain an end.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工具, 手段, 仪器
+
+            examples:
+              - text: He refused to become their instrument.
+
+      - part_of_speech: verb
+        senses:
+          - id: instrument.4
+            definition: Equip with instruments for measuring, recording, or controlling.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 工具, 手段, 仪器
+
+            examples:
+              - text: Engineers instrument the test vehicle.
+
+  - headword: insult
+    topics:
+      - Physical and Mental Health
+    ipa: "'insʌlt"
+    word_forms:
+      - form: insults
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: insult.1
+            definition: A deliberately offensive act or something producing the effect of deliberate disrespect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侮辱, 无礼, 损害
+
+            examples:
+              - text: His insult offended her.
+
+  - headword: insure
+    topics:
+      - Society and Economy
+    ipa: "in'ʃuә"
+    word_forms:
+      - form: insured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: insured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: insuring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: insures
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: insure.1
+            definition: Take out insurance for.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 保险, 确保；投保
+
+            examples:
+              - text: We insure our property.
+
+  - headword: intake
+    topics:
+      - Behaviour and Actions
+    ipa: "'inteik"
+    word_forms:
+      - form: intakes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intake.1
+            definition: An opening through which fluid is admitted to a tube or container.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 入口, 吸入, 吸入量
+
+            examples:
+              - text: Reduce your salt intake.
+
+  - headword: integrate
+    topics:
+      - Behaviour and Actions
+    ipa: "'intigreit"
+    word_forms:
+      - form: integrated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: integrating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: integrates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: integrated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: integrate.1
+            definition: Make into a whole or make part of a whole.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 综合, 使完整, 使成整体；成一体
+
+            examples:
+              - text: We integrate theory and practice.
+
+          - id: integrate.2
+            definition: Become one; become integrated.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 综合, 使完整, 使成整体；成一体
+
+            examples:
+              - text: The systems integrate smoothly.
+
+          - id: integrate.3
+            definition: Calculate the integral of; calculate by integration.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 综合, 使完整, 使成整体；成一体
+
+            examples:
+              - text: Please integrate this expression.
+
+  - headword: intelligence
+    topics:
+      - Animal Protection
+    ipa: "in'telidʒәns"
+    word_forms:
+      - form: intelligences
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intelligence.1
+            definition: The ability to comprehend; to understand and profit from experience.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智力, 情报, 信息
+
+            examples:
+              - text: The test measures intelligence.
+
+          - id: intelligence.2
+            definition: A unit responsible for gathering and interpreting information about an enemy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智力, 情报, 信息
+
+            examples:
+              - text: Intelligence reviewed the report.
+
+          - id: intelligence.3
+            definition: Secret information about an enemy (or potential enemy).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智力, 情报, 信息
+
+            examples:
+              - text: They gathered reliable intelligence.
+
+          - id: intelligence.4
+            definition: The operation of gathering information about an enemy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 智力, 情报, 信息
+
+            examples:
+              - text: The operation involved extensive intelligence.
+
+  - headword: intelligent
+    topics:
+      - School Education
+    ipa: "in'telidʒәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: intelligent.1
+            definition: Having the capacity for thought and reason especially to a high degree.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 聪明的, 智能的, 了解的
+
+            examples:
+              - text: She offered an intelligent answer.
+
+          - id: intelligent.2
+            definition: Possessing sound knowledge.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 聪明的, 智能的, 了解的
+
+            examples:
+              - text: Her answer was intelligent and informed.
+
+          - id: intelligent.3
+            definition: Endowed with the capacity to reason.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 聪明的, 智能的, 了解的
+
+            examples:
+              - text: The animal is intelligent.
+
+  - headword: intensity
+    topics:
+      - Physical Geography
+    ipa: "in'tensәti"
+    word_forms:
+      - form: intensities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intensity.1
+            definition: The amount of energy transmitted (as by acoustic or electromagnetic radiation).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 强烈, 紧张, 强度
+
+            examples:
+              - text: The storm increased in intensity.
+
+          - id: intensity.2
+            definition: High level or degree; the property of being intense.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 强烈, 紧张, 强度
+
+            examples:
+              - text: The discussion increased in intensity.
+
+  - headword: intensive
+    topics:
+      - Physical Geography
+    ipa: "in'tensiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: intensive.1
+            definition: Characterized by a high degree or intensity; often used as a combining form.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加强的, 内涵的, 集中的
+
+            examples:
+              - text: The course requires intensive study.
+
+          - id: intensive.2
+            definition: Tending to give force or emphasis.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加强的, 内涵的, 集中的
+
+            examples:
+              - text: The intensive pronoun adds emphasis.
+
+          - id: intensive.3
+            definition: Of agriculture; intended to increase productivity of a fixed area by expending
+              more capital and labor.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 加强的, 内涵的, 集中的
+
+            examples:
+              - text: The farm uses intensive cultivation.
+
+  - headword: interbreed
+    topics:
+      - Animal Protection
+    ipa: ".intә'bri:d"
+    word_forms:
+      - form: interbreeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: interbreeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: interbred
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: interbred
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: interbreed.1
+            definition: Breed animals or plants using parents of different races and varieties.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: (使)异种交配, (使)混种, (使)杂种繁殖
+
+            examples:
+              - text: These species can interbreed.
+
+  - headword: interest
+    topics:
+      - Society and Economy
+    ipa: "'intrist"
+    word_forms:
+      - form: interests
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: interest.1
+            definition: A sense of concern with and curiosity about someone or something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兴趣, 嗜好, 利息, 利益, 爱好, 趣味, 势力
+
+            examples:
+              - text: The account earns interest.
+
+          - id: interest.2
+            definition: The power of attracting or holding one's attention (because it is unusual or exciting
+              etc.).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兴趣, 嗜好, 利息, 利益, 爱好, 趣味, 势力
+
+            examples:
+              - text: The topic held considerable interest.
+
+          - id: interest.3
+            definition: A fixed charge for borrowing money; usually a percentage of the amount borrowed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兴趣, 嗜好, 利息, 利益, 爱好, 趣味, 势力
+
+            examples:
+              - text: The lender charges interest.
+
+          - id: interest.4
+            definition: (law) a right or legal share of something; a financial involvement with something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 兴趣, 嗜好, 利息, 利益, 爱好, 趣味, 势力
+
+            examples:
+              - text: She retains an interest in the company.
+
+  - headword: interesting
+    topics:
+      - Physical Geography
+    ipa: "'intristiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: interesting.1
+            definition: Arousing or holding the attention.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有趣的
+
+            examples:
+              - text: The lecture was interesting.
+
+  - headword: interfere
+    topics:
+      - War and Conflict
+    ipa: ".intә'fiә"
+    word_forms:
+      - form: interfering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: interfered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: interferes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: interfered
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: interfere.1
+            definition: Come between so as to be hindrance or obstacle.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 妨碍, 冲突, 干涉, 抵触
+
+            examples:
+              - text: Do not interfere with the equipment.
+
+  - headword: interior
+    topics:
+      - Buildings and Places
+    ipa: "in'tiәriә"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: interior.1
+            definition: Situated within or suitable for inside a building.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 心灵的, 内地的, 内政的
+
+            examples:
+              - text: The interior needs decorating.
+
+          - id: interior.2
+            definition: Inside and toward a center.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 心灵的, 内地的, 内政的
+
+            examples:
+              - text: The interior wall needs painting.
+
+          - id: interior.3
+            definition: Of or coming from the middle of a region or country.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内部的, 心灵的, 内地的, 内政的
+
+            examples:
+              - text: Transport links connect the interior regions.
+
+  - headword: intermediate
+    topics:
+      - Time and Dates
+    ipa: ".intә'mi:diәt"
+    word_forms:
+      - form: intermediates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: intermediate.2
+            definition: Lying between two extremes in time or space or state.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中间的, 中级的
+
+            examples:
+              - text: She joined the intermediate class.
+
+      - part_of_speech: noun
+        senses:
+          - id: intermediate.1
+            definition: A substance formed during a chemical process before the desired product is obtained.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中间物, 调停者, 中级
+
+            examples:
+              - text: The reaction produces an intermediate.
+
+  - headword: internal
+    topics:
+      - Buildings and Places
+    ipa: "in'tә:nәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: internal.1
+            definition: Happening or arising or located within some limits or especially surface.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内在的, 国内的
+
+            examples:
+              - text: The report is for internal use.
+
+          - id: internal.2
+            definition: Occurring within an institution or community.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内在的, 国内的
+
+            examples:
+              - text: The matter requires internal discussion.
+
+  - headword: interpret
+    topics:
+      - Language Evolution
+    ipa: "in'tә:prit"
+    word_forms:
+      - form: interpreted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: interpreting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: interpreted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: interprets
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: interpret.1
+            definition: Make sense of; assign a meaning to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 解释, 演出, 翻译, 理解；翻译, 解释
+
+            examples:
+              - text: Please interpret these results.
+
+          - id: interpret.2
+            definition: Give an interpretation or rendition of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 解释, 演出, 翻译, 理解；翻译, 解释
+
+            examples:
+              - text: She will interpret the sonata differently.
+
+  - headword: interrupt
+    topics:
+      - War and Conflict
+    ipa: ".intә'rʌpt"
+    word_forms:
+      - form: interrupted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: interrupted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: interrupting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: interrupts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: interrupts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: interrupt.2
+            definition: Make a break in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中断, 妨碍, 插嘴；打断
+
+            examples:
+              - text: Do not interrupt the speaker.
+
+          - id: interrupt.3
+            definition: Destroy the peace or tranquility of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中断, 妨碍, 插嘴；打断
+
+            examples:
+              - text: Noise can interrupt their peace.
+
+          - id: interrupt.4
+            definition: Interfere in someone else's activity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中断, 妨碍, 插嘴；打断
+
+            examples:
+              - text: Please do not interrupt the experiment.
+
+      - part_of_speech: noun
+        senses:
+          - id: interrupt.1
+            definition: A signal that temporarily stops the execution of a program so that another procedure
+              can be carried out.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 中断
+
+            examples:
+              - text: The processor received an interrupt.
+
+  - headword: intersection
+    topics:
+      - Transport and Travel
+    ipa: ".intә'sekʃәn"
+    word_forms:
+      - form: intersections
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intersection.1
+            definition: A point where lines intersect.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 交集, 十字路口, 交叉点
+
+            examples:
+              - text: Turn left at the intersection.
+
+          - id: intersection.2
+            definition: A junction where one street or road crosses another.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 交集, 十字路口, 交叉点
+
+            examples:
+              - text: Turn at the intersection.
+
+          - id: intersection.3
+            definition: A point or set of points common to two or more geometric configurations.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 交集, 十字路口, 交叉点
+
+            examples:
+              - text: Mark the intersection of the circles.
+
+  - headword: interstellar
+    topics:
+      - Space Exploration
+    ipa: "'intә'stelә"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: interstellar.1
+            definition: Between or among stars.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 星际的
+
+            examples:
+              - text: The probe studies interstellar space.
+
+  - headword: intervene
+    topics:
+      - Behaviour and Actions
+    ipa: ".intә'vi:n"
+    word_forms:
+      - form: intervened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: intervened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: intervenes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: intervening
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: intervene.1
+            definition: Get involved, so as to alter or hinder an action, or through force or threat of
+              force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入, 调停, 干涉
+
+            examples:
+              - text: Officials may intervene.
+
+          - id: intervene.2
+            definition: Be placed or located between other things or extend between spaces and events.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入, 调停, 干涉
+
+            examples:
+              - text: A courtyard will intervene between buildings.
+
+          - id: intervene.3
+            definition: Occur between other event or between certain points of time.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 插入, 调停, 干涉
+
+            examples:
+              - text: Several weeks intervene between sessions.
+
+  - headword: interview
+    topics:
+      - Society and Economy
+    ipa: "'intәvju:"
+    word_forms:
+      - form: interviews
+        kind: plural
+        part_of_speech: noun
+
+      - form: interviewed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: interviewed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: interviewing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: interviews
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: interview.1
+            definition: The questioning of a person (or a conversation in which information is elicited);
+              often conducted by journalists.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 面谈, 访问, 接见, 面试
+
+            examples:
+              - text: The interview lasted an hour.
+
+      - part_of_speech: verb
+        senses:
+          - id: interview.2
+            definition: Conduct an interview in television, newspaper, and radio reporting.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 接见, 对...进行面谈(试)
+
+            examples:
+              - text: The reporter will interview witnesses.
+
+          - id: interview.3
+            definition: Discuss formally with (somebody) for the purpose of an evaluation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 接见, 对...进行面谈(试)
+
+            examples:
+              - text: The panel will interview applicants.
+
+          - id: interview.4
+            definition: Go for an interview in the hope of being hired.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 接见, 对...进行面谈(试)
+
+            examples:
+              - text: She will interview tomorrow.
+
+  - headword: intestine
+    topics:
+      - Physical and Mental Health
+    ipa: "in'testin"
+    word_forms:
+      - form: intestines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intestine.1
+            definition: The part of the alimentary canal between the stomach and the anus.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 肠
+
+            examples:
+              - text: Nutrients pass through the intestine.
+
+  - headword: intimate
+    topics:
+      - Social Roles
+    ipa: "'intimәt"
+    word_forms:
+      - form: intimated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: intimated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: intimates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: intimating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: intimate.2
+            definition: Marked by close acquaintance, association, or familiarity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亲密的, 私人的, 秘密的
+
+            examples:
+              - text: They are intimate friends.
+
+          - id: intimate.3
+            definition: Involved in a sexual relationship.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亲密的, 私人的, 秘密的
+
+            examples:
+              - text: The novel describes an intimate relationship.
+
+          - id: intimate.4
+            definition: Thoroughly acquainted through study or experience.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 亲密的, 私人的, 秘密的
+
+            examples:
+              - text: He has intimate knowledge of the area.
+
+      - part_of_speech: verb
+        senses:
+          - id: intimate.1
+            definition: Give to understand.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 暗示, 通知, 告诉
+
+            examples:
+              - text: Her reply seemed to intimate agreement.
+
+  - headword: intonation
+    topics:
+      - Language Evolution
+    ipa: ".intәu'neiʃәn"
+    word_forms:
+      - form: intonations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intonation.1
+            definition: Rise and fall of the voice pitch.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 朗诵, 语调, 唱
+
+            examples:
+              - text: Her intonation indicated a question.
+
+          - id: intonation.2
+            definition: Singing by a soloist of the opening piece of plainsong.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 朗诵, 语调, 唱
+
+            examples:
+              - text: The soloist began the intonation.
+
+          - id: intonation.3
+            definition: The act of singing in a monotonous tone.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 朗诵, 语调, 唱
+
+            examples:
+              - text: The intonation remained steady throughout the chant.
+
+  - headword: introduce
+    topics:
+      - School Education
+    ipa: ".intrә'dju:s"
+    word_forms:
+      - form: introduced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: introducing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: introduced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: introduces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: introduce.1
+            definition: Cause to come to know personally.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 介绍, 引入, 采用, 输入
+
+            examples:
+              - text: Please introduce yourself.
+
+          - id: introduce.2
+            definition: Bring something new to an environment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 介绍, 引入, 采用, 输入
+
+            examples:
+              - text: They introduce new technology carefully.
+
+          - id: introduce.3
+            definition: Bring in or establish in a new place or environment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 介绍, 引入, 采用, 输入
+
+            examples:
+              - text: The scheme will introduce the service locally.
+
+          - id: introduce.4
+            definition: Bring before the public for the first time, as of an actor, song, etc.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 介绍, 引入, 采用, 输入
+
+            examples:
+              - text: The festival will introduce new performers.
+
+  - headword: intrude
+    topics:
+      - War and Conflict
+    ipa: "in'tru:d"
+    word_forms:
+      - form: intruding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: intruded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: intrudes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: intruded
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: intrude.1
+            definition: Enter uninvited.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闯入, 侵入；强加于
+
+            examples:
+              - text: Do not intrude on their privacy.
+
+          - id: intrude.2
+            definition: Search or inquire in a meddlesome way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闯入, 侵入；强加于
+
+            examples:
+              - text: Do not intrude into private matters.
+
+          - id: intrude.3
+            definition: Thrust oneself in as if by force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 闯入, 侵入；强加于
+
+            examples:
+              - text: He tried to intrude into the discussion.
+
+  - headword: intuition
+    topics:
+      - Physical and Mental Health
+    ipa: ".intju:'iʃәn"
+    word_forms:
+      - form: intuitions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: intuition.1
+            definition: Instinctive knowing (without the use of rational processes).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直觉, 直觉的知识
+
+            examples:
+              - text: Her intuition proved correct.
+
+          - id: intuition.2
+            definition: An impression that something might be the case.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直觉, 直觉的知识
+
+            examples:
+              - text: I had an intuition that something changed.
+
+  - headword: intuitive
+    topics:
+      - Animal Protection
+    ipa: "in'tju:itiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: intuitive.1
+            definition: Spontaneously derived from or prompted by a natural tendency.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直觉的
+
+            examples:
+              - text: The controls are intuitive.
+
+          - id: intuitive.2
+            definition: Obtained through intuition rather than from reasoning or observation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 直觉的
+
+            examples:
+              - text: Her response was intuitive.
+
+  - headword: invade
+    topics:
+      - War and Conflict
+    ipa: "in'veid"
+    word_forms:
+      - form: invaded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: invaded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: invading
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: invades
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: invade.1
+            definition: March aggressively into another's territory by military force for the purposes
+              of conquest and occupation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侵入, 拥入, 侵略, 侵袭
+
+            examples:
+              - text: Troops may invade tomorrow.
+
+          - id: invade.2
+            definition: Occupy in large numbers or live on a host.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侵入, 拥入, 侵略, 侵袭
+
+            examples:
+              - text: Insects invade the stored grain.
+
+          - id: invade.3
+            definition: Penetrate or assault, in a harmful or injurious way.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 侵入, 拥入, 侵略, 侵袭
+
+            examples:
+              - text: The disease can invade healthy tissue.
+
+  - headword: invalid
+    topics:
+      - Physical and Mental Health
+    ipa: "in'vælid"
+    word_forms:
+      - form: invalids
+        kind: plural
+        part_of_speech: noun
+
+      - form: invaliding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: invalided
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: invalids
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: invalided
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: invalid.3
+            definition: Having no cogency or legal force.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有病的, 无效的
+
+            examples:
+              - text: The ticket is invalid.
+
+          - id: invalid.4
+            definition: No longer valid.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 有病的, 无效的
+
+            examples:
+              - text: The permit is now invalid.
+
+      - part_of_speech: noun
+        senses:
+          - id: invalid.1
+            definition: Someone who is incapacitated by a chronic illness or injury.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 病人, 残废者
+
+            examples:
+              - text: The memoir describes life as an invalid.
+
+      - part_of_speech: verb
+        senses:
+          - id: invalid.2
+            definition: Force to retire, remove from active duty, as of firemen.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 病人, 残废者；有病的, 无效的
+
+            examples:
+              - text: The injury may invalid him out of service.
+
+  - headword: invent
+    topics:
+      - Scientific and Technological Inventions
+    ipa: "in'vent"
+    word_forms:
+      - form: invented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: invented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inventing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: invents
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: invent.1
+            definition: Come up with (an idea, plan, explanation, theory, or principle) after a mental
+              effort.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发明, 创作, 虚构
+
+            examples:
+              - text: Engineers invent new tools.
+
+  - headword: inventory
+    topics:
+      - School Education
+    ipa: "'invәntәri"
+    word_forms:
+      - form: inventories
+        kind: plural
+        part_of_speech: noun
+
+      - form: inventoried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: inventoried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: inventorying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: inventories
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: inventory.1
+            definition: A detailed list of all the items in stock.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 详细目录, 存货清单
+
+            examples:
+              - text: We checked the inventory.
+
+          - id: inventory.2
+            definition: (accounting) the value of a firm's current assets including raw materials and
+              work in progress and finished goods.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 详细目录, 存货清单
+
+            examples:
+              - text: The inventory has considerable value.
+
+          - id: inventory.3
+            definition: Making an itemized list of merchandise or supplies on hand.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 详细目录, 存货清单
+
+            examples:
+              - text: The inventory took all morning.
+
+      - part_of_speech: verb
+        senses:
+          - id: inventory.4
+            definition: Make or include in an itemized record or report.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 列入详细目录, 清点存货
+
+            examples:
+              - text: Please inventory the remaining supplies.
+
+  - headword: invest
+    topics:
+      - Society and Economy
+    ipa: "in'vest"
+    word_forms:
+      - form: invested
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: investing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: invested
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: invests
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: invest.1
+            definition: Make an investment.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投资, 花费, 笼罩, 授予；投资, 利用
+
+            examples:
+              - text: They invest in renewable energy.
+
+          - id: invest.2
+            definition: Furnish with power or authority; of kings or emperors.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投资, 花费, 笼罩, 授予；投资, 利用
+
+            examples:
+              - text: The ceremony will invest the monarch with authority.
+
+          - id: invest.3
+            definition: Provide with power and authority.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 投资, 花费, 笼罩, 授予；投资, 利用
+
+            examples:
+              - text: The board can invest her with additional powers.
+
+  - headword: investigate
+    topics:
+      - Laws and Regulations
+    ipa: "in'vestigeit"
+    word_forms:
+      - form: investigated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: investigating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: investigated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: investigates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: investigate.1
+            definition: Investigate scientifically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 调查, 审查
+
+            examples:
+              - text: Police investigate suspicious activity.
+
+          - id: investigate.2
+            definition: Conduct an inquiry or investigation of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 调查, 审查
+
+            examples:
+              - text: Officials investigate the complaint.
+
+  - headword: invisible
+    topics:
+      - Space Exploration
+    ipa: "in'vizәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: invisible.1
+            definition: Impossible or nearly impossible to see; imperceptible by the eye.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 看不见的, 无形的
+
+            examples:
+              - text: The gas is invisible.
+
+  - headword: invite
+    topics:
+      - Behaviour and Actions
+    ipa: "in'vait"
+    word_forms:
+      - form: invited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: invited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: invites
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: inviting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: invite.2
+            definition: Increase the likelihood of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邀请, 请求, 引起, 招致
+
+            examples:
+              - text: Please invite your neighbours.
+
+          - id: invite.3
+            definition: Invite someone to one's house.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邀请, 请求, 引起, 招致
+
+            examples:
+              - text: Please invite them home.
+
+          - id: invite.4
+            definition: Ask someone in a friendly way to do something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邀请, 请求, 引起, 招致
+
+            examples:
+              - text: We invite you to respond.
+
+      - part_of_speech: noun
+        senses:
+          - id: invite.1
+            definition: A colloquial expression for invitation.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 邀请
+
+            examples:
+              - text: Thank you for the invite.
+
+  - headword: invoice
+    topics:
+      - Society and Economy
+    ipa: "'invɒis"
+    word_forms:
+      - form: invoices
+        kind: plural
+        part_of_speech: noun
+
+      - form: invoiced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: invoiced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: invoicing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: invoices
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: invoice.1
+            definition: A document listing goods or services supplied and the amount due.
+            source_ids:
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发票；账单
+
+            examples:
+              - text: The invoice arrived yesterday.
+
+      - part_of_speech: verb
+        senses:
+          - id: invoice.2
+            definition: Send an bill to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 开发票, 记清单
+
+            examples:
+              - text: We invoice clients monthly.
+
+  - headword: invoke
+    topics:
+      - Behaviour and Actions
+    ipa: "in'vәuk"
+    word_forms:
+      - form: invoked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: invoking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: invoked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: invokes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: invoke.1
+            definition: Cite as an authority; resort to.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 祈求, 恳求, 实行, 援引, 引起
+
+            examples:
+              - text: They invoke constitutional protections.
+
+  - headword: involve
+    topics:
+      - Behaviour and Actions
+    ipa: "in'vɒlv"
+    word_forms:
+      - form: involved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: involving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: involves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: involved
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: involve.1
+            definition: Connect closely and often incriminatingly.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 包括, 使陷于, 潜心于, 包围
+
+            examples:
+              - text: The job will involve travel.
+
+          - id: involve.2
+            definition: Engage as a participant.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 包括, 使陷于, 潜心于, 包围
+
+            examples:
+              - text: Please involve residents in planning.
+
+          - id: involve.3
+            definition: Contain as a part.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 包括, 使陷于, 潜心于, 包围
+
+            examples:
+              - text: The process will involve several stages.
+
+          - id: involve.4
+            definition: Occupy or engage the interest of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 包括, 使陷于, 潜心于, 包围
+
+            examples:
+              - text: The project can involve every volunteer.
+
+  - headword: inward
+    topics:
+      - Buildings and Places
+    ipa: "'inwәd"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: inward.2
+            definition: Toward the center or interior.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内心的, 向内的, 本来的
+
+            examples:
+              - text: The door opens inward.
+
+      - part_of_speech: adjective
+        senses:
+          - id: inward.1
+            definition: Relating to or existing in the mind or thoughts.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 内心的, 向内的, 本来的
+
+            examples:
+              - text: She felt an inward unease.
+
+  - headword: ion
+    topics:
+      - Space Exploration
+    ipa: "'aiәn"
+    word_forms:
+      - form: ions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ion.1
+            definition: A particle that is electrically charged (positive or negative); an atom or molecule
+              or group that has lost or gained one or more electrons.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 离子
+
+            examples:
+              - text: The ion carries a charge.
+
+  - headword: iron
+    topics:
+      - Objects and Materials
+    ipa: "'aiәn"
+    word_forms:
+      - form: irons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: iron.1
+            definition: A heavy ductile magnetic metallic element; is silver-white in pure form but readily
+              rusts; used in construction and tools and armament; plays a role in the transport of oxygen
+              by the blood.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铁, 熨斗, 铁器, 坚强, 烙铁, 镣铐
+
+            examples:
+              - text: The bridge contains iron.
+
+          - id: iron.2
+            definition: A golf club that has a relatively narrow metal head.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铁, 熨斗, 铁器, 坚强, 烙铁, 镣铐
+
+            examples:
+              - text: He selected a short iron.
+
+          - id: iron.3
+            definition: Implement used to brand live stock.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铁, 熨斗, 铁器, 坚强, 烙铁, 镣铐
+
+            examples:
+              - text: The museum displays a branding iron.
+
+          - id: iron.4
+            definition: Home appliance consisting of a flat metal base that is heated and used to smooth
+              cloth.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 铁, 熨斗, 铁器, 坚强, 烙铁, 镣铐
+
+            examples:
+              - text: Unplug the iron after use.
+
+  - headword: irony
+    topics:
+      - Behaviour and Actions
+    ipa: "'aiәrәni"
+    word_forms:
+      - form: ironies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: irony.1
+            definition: Incongruity between what might be expected and what actually occurs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 反语, 讽刺, 具有讽刺意味的事
+
+            examples:
+              - text: His remark was full of irony.
+
+          - id: irony.2
+            definition: A trope that involves incongruity between what is expected and what occurs.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 反语, 讽刺, 具有讽刺意味的事
+
+            examples:
+              - text: The irony of the outcome amused her.
+
+  - headword: irregularly
+    topics:
+      - Physical Geography
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: irregularly.1
+            definition: In an irregular manner.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不规则, 不整齐, 不合法
+
+            examples:
+              - text: The bus runs irregularly.
+
+          - id: irregularly.2
+            definition: Having an irregular form.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不规则, 不整齐, 不合法
+
+            examples:
+              - text: The rock was irregularly shaped.
+
+  - headword: irreversible
+    topics:
+      - Physical Geography
+    ipa: ",iri'vә:sәbl,-sib-"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: irreversible.1
+            definition: Incapable of being reversed.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 不可逆的, 不可改变的, 不能倒置的, 不能翻转的, 不能倒转的, 不可撤销的
+
+            examples:
+              - text: The damage was irreversible.
+
+  - headword: irritate
+    topics:
+      - Physical and Mental Health
+    ipa: "'iriteit"
+    word_forms:
+      - form: irritated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: irritated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: irritates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: irritating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: irritate.1
+            definition: Excite to an abnormal condition, or chafe or inflame.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 激怒, 使发怒, 使兴奋, 使发炎；引起不快
+
+            examples:
+              - text: Dust can irritate eyes.
+
+          - id: irritate.2
+            definition: Excite to some characteristic action or condition, such as motion, contraction,
+              or nervous impulse, by the application of a stimulus.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 激怒, 使发怒, 使兴奋, 使发炎；引起不快
+
+            examples:
+              - text: The stimulus can irritate the nerve.
+
+  - headword: isolate
+    topics:
+      - Physical and Mental Health
+    ipa: "'aisәleit"
+    word_forms:
+      - form: isolated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: isolated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: isolates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: isolating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: isolate.1
+            definition: Place or set apart.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使隔离, 使孤立, 使绝缘
+
+            examples:
+              - text: Please isolate the faulty component.
+
+          - id: isolate.2
+            definition: Obtain in pure form.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使隔离, 使孤立, 使绝缘
+
+            examples:
+              - text: Researchers isolate the compound.
+
+          - id: isolate.3
+            definition: Separate (experiences) from the emotions relating to them.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 使隔离, 使孤立, 使绝缘
+
+            examples:
+              - text: The therapist helped him isolate the memory from overwhelming emotion.
+
+  - headword: issue
+    topics:
+      - School Education
+    ipa: "'isju"
+    word_forms:
+      - form: issues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: issue.1
+            definition: An important question that is in dispute and must be settled.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发行, 问题, 后果, 流出, 出口, 争端
+
+            examples:
+              - text: The issue remains unresolved.
+
+          - id: issue.2
+            definition: One of a series published periodically.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发行, 问题, 后果, 流出, 出口, 争端
+
+            examples:
+              - text: The latest issue arrived.
+
+          - id: issue.3
+            definition: The act of providing an item for general use or for official purposes (usually
+              in quantity).
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发行, 问题, 后果, 流出, 出口, 争端
+
+            examples:
+              - text: The issue of equipment begins tomorrow.
+
+          - id: issue.4
+            definition: Supplies (as food or clothing or ammunition) issued by the government.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发行, 问题, 后果, 流出, 出口, 争端
+
+            examples:
+              - text: The uniform is standard issue.
+
+  - headword: Italian
+    topics:
+      - Countries and Government
+    ipa: "i'tæljәn"
+    word_forms:
+      - form: italians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: Italian.3
+            definition: Of or pertaining to or characteristic of Italy or its people or culture or language.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意大利的, 意大利语的
+
+            examples:
+              - text: She enjoys Italian opera.
+
+      - part_of_speech: noun
+        senses:
+          - id: Italian.1
+            definition: A native or inhabitant of Italy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意大利人, 意大利语
+
+            examples:
+              - text: An Italian joined the group.
+
+          - id: Italian.2
+            definition: The Romance language spoken in Italy.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 意大利人, 意大利语
+
+            examples:
+              - text: She speaks Italian.
+
+  - headword: itch
+    topics:
+      - Behaviour and Actions
+    ipa: "itʃ"
+    word_forms:
+      - form: itching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: itched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: itches
+        kind: plural
+        part_of_speech: noun
+
+      - form: itches
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: itched
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: itch.2
+            definition: Have or perceive an itch.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发痒, 渴望
+
+            examples:
+              - text: The bite began to itch.
+
+          - id: itch.3
+            definition: Cause to perceive an itch.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发痒, 渴望
+
+            examples:
+              - text: The fabric may itch your skin.
+
+          - id: itch.4
+            definition: Have a strong desire or urge to do something.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 发痒, 渴望
+
+            examples:
+              - text: I itch to begin the project.
+
+      - part_of_speech: noun
+        senses:
+          - id: itch.1
+            definition: An irritating cutaneous sensation that produces a desire to scratch.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 痒, 渴望, 疥疮
+
+            examples:
+              - text: The itch soon faded.
+
+  - headword: item
+    topics:
+      - Objects and Materials
+      - Laws and Regulations
+    ipa: "'aitәm"
+    word_forms:
+      - form: items
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: item.1
+            definition: A distinct part that can be specified separately in a group of things that could
+              be enumerated on a list.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 项目, 条款, 一则, 项
+
+            examples:
+              - text: Each item has a label.
+
+          - id: item.2
+            definition: A whole individual unit; especially when included in a list or collection.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 项目, 条款, 一则, 项
+
+            examples:
+              - text: Each item was checked.
+
+      - part_of_speech: adverb
+        senses:
+          - id: item.3
+            definition: (used when listing or enumerating items) also.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 项目, 条款, 一则, 项
+
+            examples:
+              - text: 'The old inventory reads: item, two wooden chairs.'
+
+  - headword: itinerary
+    topics:
+      - Transport and Travel
+    ipa: "ai'tinәrәri"
+    word_forms:
+      - form: itineraries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: itinerary.1
+            definition: An established line of travel or access.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 旅程, 旅行指南, 游记
+
+            examples:
+              - text: Please check the itinerary.
+
+          - id: itinerary.2
+            definition: A guidebook for travelers.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 旅程, 旅行指南, 游记
+
+            examples:
+              - text: The itinerary includes practical advice.
+
+          - id: itinerary.3
+            definition: A proposed route of travel.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 旅程, 旅行指南, 游记
+
+            examples:
+              - text: We discussed the proposed itinerary.
+
+  - headword: ivory
+    topics:
+      - Animal Protection
+    ipa: "'aivәri"
+    word_forms:
+      - form: ivories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: ivory.1
+            definition: A hard smooth ivory colored dentine that makes up most of the tusks of elephants
+              and walruses.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 象牙, 乳白色
+
+            examples:
+              - text: The carving is ivory.

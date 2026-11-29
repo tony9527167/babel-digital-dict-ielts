@@ -1,0 +1,466 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: ecdict
+    name: ECDICT English definitions
+    license: MIT
+    url: https://github.com/skywind3000/ECDICT
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: yawn
+    topics:
+      - Physical and Mental Health
+    ipa: "jɒ:n"
+    word_forms:
+      - form: yawned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: yawning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: yawns
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: yawns
+        kind: plural
+        part_of_speech: noun
+
+      - form: yawned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: yawn.2
+            definition: Utter a yawn, as from lack of oxygen or when one is tired.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 打哈欠, 裂开；打着哈欠说
+
+            examples:
+              - text: She tried not to yawn.
+
+      - part_of_speech: noun
+        senses:
+          - id: yawn.1
+            definition: An involuntary intake of breath through a wide open mouth; usually triggered by
+              fatigue or boredom.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 哈欠
+
+            examples:
+              - text: She covered her mouth during a yawn.
+
+  - headword: yearly
+    topics:
+      - Time and Dates
+    ipa: "'jiәli"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: yearly.2
+            definition: Occurring or payable every year.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 每年的, 一年一度的
+
+            examples:
+              - text: We hold yearly meetings.
+
+      - part_of_speech: noun
+        senses:
+          - id: yearly.1
+            definition: A reference book that is published regularly once every year.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 每年的, 一年一度的；一年一次, 每年
+
+            examples:
+              - text: The library keeps each yearly in its reference collection.
+
+      - part_of_speech: adverb
+        senses:
+          - id: yearly.3
+            definition: Without missing a year.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 一年一次, 每年
+
+            examples:
+              - text: The charity holds its yearly fundraising dinner.
+
+  - headword: yearn
+    topics:
+      - Behaviour and Actions
+    ipa: "jә:n"
+    word_forms:
+      - form: yearning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: yearned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: yearns
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: yearned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: yearn.1
+            definition: Have affection for; feel tenderness for.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 渴望, 想念, 怀念, 同情
+
+            examples:
+              - text: They yearn for peace.
+
+  - headword: yellow
+    topics:
+      - Fashion Trends
+    ipa: "'jelәu"
+    word_forms:
+      - form: yellows
+        kind: plural
+        part_of_speech: noun
+
+      - form: yellower
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: yellowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: yellowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: yellows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: yellowed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: yellow.3
+            definition: Of the color intermediate between green and orange in the color spectrum; of something
+              resembling the color of an egg yolk.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 黄色的
+
+            examples:
+              - text: The flowers are yellow.
+
+          - id: yellow.4
+            definition: Changed to a yellowish color by age.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 黄色的
+
+            examples:
+              - text: The archive carefully preserved the yellow pages.
+
+      - part_of_speech: noun
+        senses:
+          - id: yellow.1
+            definition: Yellow color or pigment; the chromatic color resembling the hue of sunflowers
+              or ripe lemons.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 黄色
+
+            examples:
+              - text: A little yellow brightened the design.
+
+      - part_of_speech: verb
+        senses:
+          - id: yellow.2
+            definition: Turn yellow.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 黄色；黄色的
+
+            examples:
+              - text: Direct sunlight can yellow the paper.
+
+  - headword: yield
+    topics:
+      - Plant Studies
+    ipa: "ji:ld"
+    word_forms:
+      - form: yields
+        kind: plural
+        part_of_speech: noun
+
+      - form: yields
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: yielded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: yielded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: yielding
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: yield.1
+            definition: An amount of a product.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 生产量, 投资收益
+
+            examples:
+              - text: The crop's yield increased.
+
+      - part_of_speech: verb
+        senses:
+          - id: yield.2
+            definition: Be the cause or source of.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 出产, 给予, 让出, 放弃, 使屈服；出产, 屈服, 投降, 倒塌
+
+            examples:
+              - text: The new approach should yield better results.
+
+          - id: yield.3
+            definition: Give in, as to influence or pressure.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 出产, 给予, 让出, 放弃, 使屈服；出产, 屈服, 投降, 倒塌
+
+            examples:
+              - text: The committee refused to yield to pressure.
+
+          - id: yield.4
+            definition: Bring in.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 出产, 给予, 让出, 放弃, 使屈服；出产, 屈服, 投降, 倒塌
+
+            examples:
+              - text: The investment may yield a modest return.
+
+  - headword: yoga
+    topics:
+      - Entertainment and Sports
+    ipa: "'jәugә"
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: yoga.1
+            definition: Hindu discipline aimed at training the consciousness for a state of perfect spiritual
+              insight and tranquility that is achieved through the three paths of actions and knowledge
+              and devotion.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 瑜珈
+
+            examples:
+              - text: She practises yoga.
+
+          - id: yoga.2
+            definition: A system of exercises practiced as part of the Hindu discipline to promote control
+              of the body and mind.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 瑜珈
+
+            examples:
+              - text: Her yoga practice combines breathing and movement.
+
+  - headword: yogurt
+    topics:
+      - Diet and Health
+    ipa: "'jɔ^әt"
+    word_forms:
+      - form: yogurts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: yogurt.1
+            definition: A custard-like food made from curdled milk.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 酸乳酪
+
+            examples:
+              - text: He ate yogurt.
+
+  - headword: youngster
+    topics:
+      - Social Roles
+    ipa: "'jʌŋstә"
+    word_forms:
+      - form: youngsters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: youngster.1
+            definition: A young person of either sex.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 小孩, 年轻人, 少年
+
+            examples:
+              - text: The youngster smiled.
+
+  - headword: youth
+    topics:
+      - Social Roles
+    ipa: "ju:θ"
+    word_forms:
+      - form: youths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: youth.1
+            definition: The time of life between childhood and maturity.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年轻, 青年时代, 青年们, 青春
+
+            examples:
+              - text: She remembered her youth.
+
+          - id: youth.2
+            definition: Early maturity; the state of being young or immature or inexperienced.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年轻, 青年时代, 青年们, 青春
+
+            examples:
+              - text: In her youth, she travelled widely.
+
+          - id: youth.3
+            definition: An early period of development.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年轻, 青年时代, 青年们, 青春
+
+            examples:
+              - text: The company is still in its youth.
+
+          - id: youth.4
+            definition: The freshness and vitality characteristic of a young person.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 年轻, 青年时代, 青年们, 青春
+
+            examples:
+              - text: His enthusiasm gave him an air of youth.
+
+  - headword: yummy
+    topics:
+      - Diet and Health
+    ipa: "'jʌmi"
+    word_forms:
+      - form: yummiest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: yummy.1
+            definition: Extremely pleasing to the sense of taste.
+            source_ids:
+              - ecdict
+              - chatgpt-6_1-sol
+            translations:
+              zh-CN: 美味的, 可口的, 赏心悦目的, 愉快的
+
+            examples:
+              - text: The cake was yummy.
