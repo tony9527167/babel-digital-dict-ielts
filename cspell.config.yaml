@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json
+
+version: "0.2"
+language: en-GB,en-US
+useGitignore: true
+
+dictionaries:
+  - python
+  - my-dict
+
+dictionaryDefinitions:
+  - name: my-dict
+    path: ./dictionaries/my-dict.dic
+
+ignorePaths:
+  - cspell.config.yaml
+  - package-lock.json
+  - dictionaries/**
+  - third_party/**
+  - entries/**.yaml
+
+overrides:
+  - filename: "entries/*.yaml"
+    # Phonetic transcriptions are not English prose.
+    ignoreRegExpList:
+      - '/^\s*ipa:.*$/gm'
+
+files:
+  - "**/*.{py,md,json,yaml,yml}"
+  - ".github/**/*.{yml,yaml}"
+  - ".vscode/*.json"

@@ -1,0 +1,12 @@
+{
+  "name": "babel-digital-dict-ielts",
+  "private": true,
+  "scripts": {
+    "spell:check": "cspell --no-progress",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "cspell": "10.5.2",
+    "husky": "9.1.7"
+  }
+}

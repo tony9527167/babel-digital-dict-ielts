@@ -1,0 +1,2 @@
+npm run spell:check
+git diff --cached --check

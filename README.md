@@ -45,6 +45,21 @@ python3 querier.py aba
 
 Exact matches show IPA, all definitions, examples, and available Simplified Chinese translations. Prefix matches show up to three definitions per headword. Searches ignore case and include spelling references and word forms; repeated matches for the same entry appear once.
 
+## Spell checking
+
+Install the development dependency and check spelling:
+
+```sh
+npm install
+npm run spell:check
+```
+
+CSpell checks the Python scripts, documentation, and dictionary YAML, including both UK and US spellings. IPA transcriptions and third-party files are excluded. Add project-specific terms to `dictionaries/my-dict.dic`.
+
+`npm install` also installs Husky's pre-commit hook, which runs the spelling check and checks staged changes for whitespace errors.
+
+GitHub Actions runs the spelling check and builds `ielts.dddc` on pushes, pull requests, and manual runs. Download the `ielts-dddc` artifact from the workflow run. The build runs independently of the spelling check.
+
 ## LICENSE
 
 This project is distributed under the MIT License; see [LICENSE](./LICENSE).
