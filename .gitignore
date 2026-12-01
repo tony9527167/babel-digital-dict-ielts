@@ -12,3 +12,6 @@
 TODO.*
 
 .issues/
+
+# Build
+build/
