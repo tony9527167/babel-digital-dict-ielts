@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Query build/ielts.dddc by exact word or prefix."""
+import argparse
+import pathlib
+import struct
+import sys
+from dataclasses import dataclass
+from typing import Any, Iterator
+
+import msgpack
+
+HEADER = struct.Struct("<4s9I")
+SEARCH_RECORD = struct.Struct("<3I")
+ENTRY_RECORD = struct.Struct("<2I")
+PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent / "build" / "ielts.dddc"
+POS_ABBREVIATIONS = {
+    "adjective": "adj",
+    "adverb": "adv",
+    "noun": "n",
+    "preposition": "prep",
+    "verb": "v",
+}
+
+
+@dataclass
+class Dictionary:
+  data: bytes
+  search_records: list[tuple[bytes, int]]
+  entry_records: list[tuple[int, int]]
+
+  def entry(self, entry_id: int) -> dict[str, Any]:
+    offset, size = self.entry_records[entry_id]
+    entry = msgpack.unpackb(self.data[offset:offset + size], raw=False)
+    if not isinstance(entry, dict):
+      raise ValueError("Invalid entry: expected a mapping")
+    return entry
+
+
+def load_dictionary(path: pathlib.Path) -> Dictionary:
+  data = path.read_bytes()
+  if len(data) < HEADER.size:
+    raise ValueError("Truncated Compact v1 header")
+
+  (magic, version, compression, entry_count, search_count, metadata_offset, search_offset, keys_offset, entries_offset,
+   data_offset) = HEADER.unpack_from(data)
+  if magic != b"DDDC" or version != 1 or compression != 0:
+    raise ValueError("Expected an uncompressed DDDC Compact v1 file")
+  if not (HEADER.size == metadata_offset <= search_offset <= keys_offset <= entries_offset <= data_offset <= len(data)):
+    raise ValueError("Invalid section offsets")
+  if (search_offset + search_count * SEARCH_RECORD.size != keys_offset
+      or entries_offset + entry_count * ENTRY_RECORD.size != data_offset):
+    raise ValueError("Invalid directory sizes")
+
+  search_records: list[tuple[bytes, int]] = []
+  for index in range(search_count):
+    offset, size, entry_id = SEARCH_RECORD.unpack_from(data, search_offset + index * SEARCH_RECORD.size)
+    if not (keys_offset <= offset <= offset + size <= entries_offset) or entry_id >= entry_count:
+      raise ValueError("Invalid search record")
+    search_records.append((data[offset:offset + size], entry_id))
+
+  entry_records: list[tuple[int, int]] = []
+  for index in range(entry_count):
+    offset, size = ENTRY_RECORD.unpack_from(data, entries_offset + index * ENTRY_RECORD.size)
+    if not data_offset <= offset <= offset + size <= len(data):
+      raise ValueError("Invalid entry record")
+    entry_records.append((offset, size))
+
+  return Dictionary(data, search_records, entry_records)
+
+
+def find_matches(dictionary: Dictionary, query: str) -> tuple[list[int], bool]:
+  key = query.lower().encode("utf-8")
+  matches = [(word, entry_id) for word, entry_id in dictionary.search_records if word.startswith(key)]
+  exact_ids = list(dict.fromkeys(entry_id for word, entry_id in matches if word == key))
+  if exact_ids:
+    return exact_ids, True
+  return list(dict.fromkeys(entry_id for _, entry_id in matches)), False
+
+
+def senses(entry: dict[str, Any]) -> Iterator[tuple[str, dict[str, Any]]]:
+  for part in entry.get("parts_of_speech", []):
+    for sense in part.get("senses", []):
+      yield part["part_of_speech"], sense
+
+
+def print_entry(entry: dict[str, Any], detailed: bool) -> None:
+  heading = entry["headword"]
+  if detailed and entry.get("ipa"):
+    heading += f"  |  {entry['ipa']}"
+  print("\n" + heading)
+  for index, (pos, sense) in enumerate(senses(entry)):
+    if not detailed and index == 3:
+      break
+
+    pos = POS_ABBREVIATIONS.get(pos, pos)
+    print(f"  {pos}. {sense['definition']}")
+    if not detailed:
+      continue
+
+    indent = " " * (len(pos) + 4)
+    translation = sense.get("translations", {}).get("zh-CN")
+    if translation:
+      print(f"{indent}{translation}")
+
+    for example in sense.get("examples", []):
+      print(f"{indent}{example['text']}")
+      translation = example.get("translations", {}).get("zh-CN")
+      if translation:
+        print(f"{indent}{translation} ")
+
+
+def main() -> int:
+  parser = argparse.ArgumentParser(description=__doc__)
+  parser.add_argument("word", help="exact word or word prefix (case-insensitive)")
+  args = parser.parse_args()
+  query = args.word.strip()
+  if not query:
+    parser.error("word must not be empty")
+
+  try:
+    dictionary = load_dictionary(PATH_DICTIONARY)
+    entry_ids, detailed = find_matches(dictionary, query)
+    if not entry_ids:
+      print(f"No matches for {query!r}.", file=sys.stderr)
+      return 1
+
+    for entry_id in entry_ids:
+      print_entry(dictionary.entry(entry_id), detailed)
+
+    print("")
+  except (OSError, ValueError, KeyError, TypeError, msgpack.UnpackException) as error:
+    print(f"Error: {error}", file=sys.stderr)
+    return 1
+
+  return 0
+
+
+if __name__ == "__main__":
+  sys.exit(main())

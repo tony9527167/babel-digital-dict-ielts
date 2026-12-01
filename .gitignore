@@ -4,6 +4,9 @@
 # IDE
 !.vscode/
 
+# Python temporary files
+__pycache__/
+
 # Temporary files
 .DS_Store
 *.swp

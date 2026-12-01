@@ -34,6 +34,17 @@ python3 dddf_convert.py --src entries --output build/ielts.dddc
 
 The converter creates the output directory automatically. Omit `--src` to use the repository's `entries/` directory by default.
 
+## Query compact format
+
+Query `build/ielts.dddc` with an exact word or prefix:
+
+```sh
+python3 querier.py abandon
+python3 querier.py aba
+```
+
+Exact matches show IPA, all definitions, examples, and available Simplified Chinese translations. Prefix matches show up to three definitions per headword. Searches ignore case and include spelling references and word forms; repeated matches for the same entry appear once.
+
 ## LICENSE
 
 This project is distributed under the MIT License; see [LICENSE](./LICENSE).
