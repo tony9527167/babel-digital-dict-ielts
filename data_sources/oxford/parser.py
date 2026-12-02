@@ -1,5 +1,5 @@
 # cSpell:ignore indentless
-"""Parse downloaded Oxford vocabulary PDFs and AWL HTML into JSON and DDDF YAML."""
+"""Parse downloaded Oxford vocabulary PDFs, AWL and topic HTML into JSON and DDDF YAML."""
 
 import argparse
 import collections
@@ -21,9 +21,16 @@ import data_sources.oxford.phrases
 import data_sources.oxford.headwords
 import data_sources.oxford.vocabulary
 import data_sources.oxford.awl
+import data_sources.oxford.topics
 
 PATH_PDFS = pathlib.Path(__file__).resolve().parent
 OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
+BLACKLISTED_HEADWORDS = frozenset({"18"})
+
+
+def is_excluded_headword(headword: str) -> bool:
+  """Exclude blacklisted words and bound forms such as suffixes."""
+  return headword in BLACKLISTED_HEADWORDS or headword.startswith("-")
 
 
 def parse_pdf(path: str | pathlib.Path) -> list[data_sources.oxford.cefr.Entry]:
@@ -52,7 +59,7 @@ class SourceDumper(yaml.SafeDumper):
     return super().increase_indent(flow, False)
 
 
-def vocabulary_list_for_path(path: pathlib.Path) -> str:
+def vocabulary_list_for_path(path: pathlib.Path) -> str | None:
   """Identify the actual imported list without inferring overlapping membership."""
   for marker, identifier in (
       ("The_Oxford_3000_", "oxford-3000"),
@@ -64,6 +71,9 @@ def vocabulary_list_for_path(path: pathlib.Path) -> str:
     if marker in path.name:
       return identifier
 
+  if "Oxford-Topic-" in path.name or data_sources.oxford.topics.HIERARCHY_FILENAME.fullmatch(path.name):
+    return None
+
   raise ValueError(f"Unsupported Oxford vocabulary list filename: {path.name}")
 
 
@@ -73,11 +83,21 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
   words: dict[str, dict[str, typing.Any]] = {}
 
   for entry in entries:
-    if vocabulary_list == "oxford-awl" and entry["headword"].startswith("-"):
+    if is_excluded_headword(entry["headword"]):
       continue
+
+    if entry.get("topics"):
+      word = words.setdefault(entry["headword"], {"headword": entry["headword"], "source_ids": [OXFORD_SOURCE["id"]]})
+      topics = word.setdefault("topics", [])
+      topics.extend(topic for topic in entry.get("topics", []) if topic not in topics)
+      if not entry["pos"]:
+        continue
 
     if not entry["pos"]:
       for headword in data_sources.oxford.headwords.expand_phrase_headwords(entry["headword"]):
+        if is_excluded_headword(headword):
+          continue
+
         words.setdefault(headword, {"headword": headword, "source_ids": [OXFORD_SOURCE["id"]]})
       continue
 
@@ -137,6 +157,7 @@ def render_source(document: dict[str, typing.Any]) -> str:
 
 
 def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Entry]) -> None:
+  entries = [entry for entry in entries if not is_excluded_headword(entry["headword"])]
   document = build_source(entries, vocabulary_list_for_path(path))
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                                        encoding="utf-8",
@@ -154,7 +175,9 @@ def main() -> int:
   paths = sorted({
       pdf
       for path in options.paths or [PATH_PDFS]
-      for pdf in (list(path.glob("*.pdf")) + list(path.glob("*.Oxford-AWL-*.html")) if path.is_dir() else [path])
+      for pdf in (list(path.glob("*.pdf")) + list(path.glob("*.Oxford-AWL-*.html")) +
+                  list(path.glob("*.Oxford-Topic-*.html")) +
+                  list(path.glob("*.topic.*.*.html")) if path.is_dir() else [path])
   })
   if not paths:
     arguments.error("No Oxford PDF or AWL HTML files found")
@@ -162,7 +185,9 @@ def main() -> int:
   try:
     for path in paths:
       if path.suffix.lower() == ".html":
-        entries = data_sources.oxford.awl.parse_awl(path)
+        entries = (data_sources.oxford.topics.parse_topic(path)
+                   if "Oxford-Topic-" in path.name or data_sources.oxford.topics.HIERARCHY_FILENAME.fullmatch(path.name)
+                   else data_sources.oxford.awl.parse_awl(path))
       elif path.suffix.lower() == ".pdf":
         entries = parse_pdf(path)
       else:

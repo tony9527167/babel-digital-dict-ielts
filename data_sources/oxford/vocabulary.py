@@ -1,6 +1,14 @@
 """Shared Oxford vocabulary labels and CEFR ordering."""
 
-CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1")
+CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+
+TOPIC_CATEGORIES = {
+    label.lower().replace(" ", "_"): label
+    for label in ("Animals", "Appearance", "Communication", "Culture", "Food and drink", "Functions", "Health",
+                  "Homes and buildings", "Leisure", "Notions", "People", "Politics and society",
+                  "Science and technology", "Sport", "The natural world", "Time and space", "Travel",
+                  "Work and business")
+}
 
 # Oxford prints parts of speech as abbreviations; entries spell them out.
 POS_NAMES = {

@@ -1,4 +1,4 @@
-"""Download Oxford vocabulary PDFs and Academic Word List HTML pages."""
+"""Download Oxford vocabulary PDFs, Academic Word List and topic HTML pages."""
 
 import argparse
 import datetime
@@ -13,6 +13,8 @@ if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
 import data_sources.oxford.awl
+import data_sources.oxford.topics
+import data_sources.oxford.vocabulary
 
 URL_BASE = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/"
 PDF_PATHS = (
@@ -30,7 +32,7 @@ SHANGHAI_TIMEZONE = datetime.timezone(datetime.timedelta(hours=8))
 
 
 def download_content(url: str) -> bytes:
-  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/pdf"})
+  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/pdf,text/html"})
 
   with urllib.request.urlopen(request, timeout=DOWNLOAD_TIMEOUT_SECONDS) as response:
     content = response.read()
@@ -76,16 +78,58 @@ def fetch_awl(directory: pathlib.Path, date: datetime.date) -> None:
     if identity in visited:
       continue
 
-    content = download_content(url)
-    page = data_sources.oxford.awl.read_page(content.decode("utf-8"))
     destination = directory / f"{date.isoformat()}.Oxford-AWL-sublist{sublist:02}-page{page_number:02}.html"
-    replace_download(content, destination)
-    print(f"Downloaded {destination.name}")
+    if destination.exists():
+      page = data_sources.oxford.awl.read_page(destination.read_text(encoding="utf-8"))
+      print(f"Skipped {destination.name}")
+    else:
+      content = download_content(url)
+      page = data_sources.oxford.awl.read_page(content.decode("utf-8"))
+      replace_download(content, destination)
+      print(f"Downloaded {destination.name}")
+
     visited.add(identity)
     pending.extend(data_sources.oxford.awl.navigation_pages(page))
 
   if {sublist for sublist, _ in visited} != set(range(1, data_sources.oxford.awl.AWL_SUBLIST_COUNT + 1)):
     raise ValueError("Incomplete Academic Word List download: expected all sublists")
+
+
+def fetch_topics(directory: pathlib.Path, date: datetime.date) -> None:
+  directory.mkdir(parents=True, exist_ok=True)
+  index = data_sources.oxford.topics.read_page(download_content(data_sources.oxford.topics.TOPICS_URL).decode("utf-8"))
+  visited: set[tuple[str, str]] = set()
+
+  for category_url in data_sources.oxford.topics.navigation_pages(index):
+    category_page = data_sources.oxford.topics.read_page(download_content(category_url).decode("utf-8"))
+    category_label = " ".join("".join(category_page.title).split())
+    category_key = category_label.lower().replace(" ", "_")
+    if category_key not in data_sources.oxford.vocabulary.TOPIC_CATEGORIES:
+      raise ValueError(f"Unknown Oxford topic category: {category_label}")
+
+    category_slug = category_key.replace("_", "-")
+    for topic_url in data_sources.oxford.topics.navigation_pages(category_page):
+      if "/category/" in urllib.parse.urlsplit(topic_url).path:
+        continue
+
+      identity = (category_slug, topic_url)
+      if identity in visited:
+        continue
+
+      visited.add(identity)
+      topic_slug = urllib.parse.urlsplit(topic_url).path.rsplit("/", 1)[1]
+      destination = directory / f"{date:%Y.%m.%d}.topic.{category_slug}.{topic_slug}.html"
+      if destination.exists():
+        print(f"Skipped {destination.name}")
+        continue
+
+      content = download_content(topic_url)
+      page = data_sources.oxford.topics.read_page(content.decode("utf-8"), require_entries=True)
+      if any(entry.get("topics", [None])[0] != category_label for entry in page.entries):
+        raise ValueError(f"Oxford topic page does not match category {category_label}: {topic_url}")
+
+      replace_download(content, destination)
+      print(f"Downloaded {destination.name}")
 
 
 def fetch_pdfs(directory: pathlib.Path, date: datetime.date) -> None:
@@ -94,6 +138,10 @@ def fetch_pdfs(directory: pathlib.Path, date: datetime.date) -> None:
   for relative_url in PDF_PATHS:
     filename = urllib.parse.unquote(relative_url.rsplit("/", 1)[1]).replace(" ", "-")
     destination = directory / f"{date.isoformat()}.{filename}"
+    if destination.exists():
+      print(f"Skipped {destination.name}")
+      continue
+
     download_pdf(URL_BASE + relative_url, destination)
     print(f"Downloaded {destination.name}")
 
@@ -110,6 +158,7 @@ def main() -> int:
   try:
     fetch_pdfs(options.output, options.date)
     fetch_awl(options.output, options.date)
+    fetch_topics(options.output, options.date)
   except (OSError, ValueError, urllib.error.URLError) as error:
     print(f"Download failed: {error}", file=sys.stderr)
     return 1

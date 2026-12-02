@@ -12,6 +12,7 @@ import sys
 import time
 import collections.abc
 import typing
+import unicodedata
 
 import ruamel.yaml
 import ruamel.yaml.comments
@@ -46,6 +47,14 @@ def yaml_codec() -> ruamel.yaml.YAML:
 
 def normalize(label: str) -> str:
   return " ".join(label.replace("’", "'").replace("™", "").replace("®", "").split()).casefold()
+
+
+def headword_bucket(headword: str) -> str:
+  """Choose an entry file without changing the searchable headword spelling."""
+  label = normalize(headword).lstrip("'-")
+  letters = unicodedata.normalize("NFKD", label)
+  initial = letters[:1]
+  return initial if initial and initial in "abcdefghijklmnopqrstuvwxyz" else "other"
 
 
 def identity(value: typing.Any, field: str) -> typing.Any:
@@ -218,7 +227,7 @@ def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None
       incoming[key] = copy.deepcopy(value)
 
   incoming["entries"] = [
-      copy.deepcopy(entry) for entry in source["entries"] if normalize(entry["headword"])[0] == letter
+      copy.deepcopy(entry) for entry in source["entries"] if headword_bucket(entry["headword"]) == letter
   ]
   if not incoming["entries"]:
     data_sources.metadata.prepare_sources(target)
@@ -262,17 +271,15 @@ def main() -> int:
   parser.add_argument("--with-phrases", action="store_true", help="Merge both words and phrases (default: words only)")
   options = parser.parse_args()
 
+  merge_started = time.perf_counter()
   try:
     source = load_sources(options.sources or [PATH_SOURCES], with_phrases=options.with_phrases)
     pending = []
     elapsed_seconds: dict[pathlib.Path, float] = {}
-    letters = sorted({normalize(entry["headword"])[0] for entry in source["entries"]})
+    letters = sorted({headword_bucket(entry["headword"]) for entry in source["entries"]})
     print(f"Processing {len(letters)} letter files (dry run: {options.dry_run}).", file=sys.stderr, flush=True)
 
     for index, letter in enumerate(letters, start=1):
-      if letter not in "abcdefghijklmnopqrstuvwxyz":
-        raise ValueError(f"Unsupported headword initial: {letter!r}")
-
       path = options.entries / f"words.{letter}.yaml"
       print(f"Letter [{index}/{len(letters)}] Loading {path}", file=sys.stderr, flush=True)
       started = time.perf_counter()
@@ -298,6 +305,7 @@ def main() -> int:
       print(f"  {path.name}: {seconds:.3f} seconds", flush=True)
 
     print(f"Files {'to update' if options.dry_run else 'updated'}: {len(pending)}")
+    print(f"Total elapsed time: {time.perf_counter() - merge_started:.3f} seconds", flush=True)
     return 0
   except (ValueError, OSError) as error:
     parser.exit(1, f"{error}\n")

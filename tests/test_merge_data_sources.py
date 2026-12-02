@@ -18,6 +18,44 @@ HEADER = 'format: DDDF\nversion: 1\nlanguage: en\nentries:\n'
 
 class MergeTests(unittest.TestCase):
 
+  def test_headword_buckets_preserve_punctuation_accents_and_numbers(self) -> None:
+    for headword, bucket in [("’cause", "c"), ("'cause", "c"), ("étude", "e"), ("émigré", "e"), ("-core", "c"),
+                             ("18", "other"), ("apple", "a")]:
+      with self.subTest(headword=headword):
+        self.assertEqual(tools.merge_data_sources.headword_bucket(headword), bucket)
+
+  def test_cli_merges_topic_headwords_with_non_ascii_initials(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      root = pathlib.Path(directory)
+      source = root / "source.yaml"
+      source.write_text(HEADER + '''  - headword: ’cause
+    topics: [Language]
+  - headword: étude
+    topics: [Music]
+  - headword: émigré
+    topics: [People]
+  - headword: -core
+    topics: [Language]
+  - headword: '18'
+    topics: [Film]
+''',
+                        encoding="utf-8")
+      entries = root / "entries"
+      script = pathlib.Path(__file__).resolve().parents[1] / "tools" / "merge_data_sources.py"
+      command = [sys.executable, str(script), str(source), "--entries", str(entries)]
+
+      subprocess.run(command, capture_output=True, text=True, encoding="utf-8", check=True)
+      codec = tools.merge_data_sources.yaml_codec()
+      groups = {path.stem: codec.load(path.read_text(encoding="utf-8"))["entries"] for path in entries.glob("*.yaml")}
+
+      self.assertEqual({entry["headword"] for entry in groups["words.c"]}, {"’cause", "-core"})
+      self.assertEqual({entry["headword"] for entry in groups["words.e"]}, {"étude", "émigré"})
+      self.assertEqual(groups["words.other"], [{"headword": "18", "topics": ["Film"]}])
+      encoded = tools.dddf_convert.encode_entries([entry for group in groups.values() for entry in group])
+      self.assertEqual(len(encoded), 5)
+      again = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", check=True)
+      self.assertIn("Files updated: 0", again.stdout)
+
   def test_source_progress_is_flushed_before_loading(self) -> None:
     source = pathlib.Path("example.yaml")
 
@@ -168,6 +206,7 @@ class MergeTests(unittest.TestCase):
       dry = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
 
       self.assertIn("Files to update: 1", dry.stdout)
+      self.assertRegex(dry.stdout, r"Total elapsed time: \d+\.\d{3} seconds")
       self.assertIn("Per-file elapsed time (processing + writing):", dry.stdout)
       self.assertRegex(dry.stdout, r"words\.a\.yaml: \d+\.\d{3} seconds")
       self.assertIn("Source [1/1] Loading", dry.stderr)
@@ -179,11 +218,13 @@ class MergeTests(unittest.TestCase):
       written = subprocess.run(command, capture_output=True, text=True, check=True)
 
       self.assertIn("Writing [1/1]", written.stderr)
+      self.assertRegex(written.stdout, r"Total elapsed time: \d+\.\d{3} seconds")
       output = entries / "words.a.yaml"
       original = output.read_bytes()
       again = subprocess.run(command, capture_output=True, text=True, check=True)
 
       self.assertIn("Files updated: 0", again.stdout)
+      self.assertRegex(again.stdout, r"Total elapsed time: \d+\.\d{3} seconds")
       self.assertRegex(again.stdout, r"words\.a\.yaml: \d+\.\d{3} seconds")
       self.assertIn("Unchanged.", again.stderr)
       self.assertEqual(output.read_bytes(), original)

@@ -23,11 +23,13 @@ class FetchTests(unittest.TestCase):
                                ["fetch.py", "--output", str(output), "--date",
                                 date.isoformat()]), unittest.mock.patch.object(
                                     data_sources.oxford.fetch, "fetch_pdfs") as pdfs, unittest.mock.patch.object(
-                                        data_sources.oxford.fetch, "fetch_awl") as awl:
+                                        data_sources.oxford.fetch, "fetch_awl") as awl, unittest.mock.patch.object(
+                                            data_sources.oxford.fetch, "fetch_topics") as topics:
         self.assertEqual(data_sources.oxford.fetch.main(), 0)
 
       pdfs.assert_called_once_with(output, date)
       awl.assert_called_once_with(output, date)
+      topics.assert_called_once_with(output, date)
 
   def response(self, content: bytes, length: int | None = None) -> io.BytesIO:
     response = io.BytesIO(content)
@@ -46,11 +48,13 @@ class FetchTests(unittest.TestCase):
         data_sources.oxford.fetch.fetch_pdfs(output, datetime.date(2026, 12, 2))
 
       self.assertEqual(len(list(output.glob("*.pdf"))), 7)
-      self.assertEqual(existing.read_bytes(), PDF_CONTENT)
+      self.assertEqual(existing.read_bytes(), b"previous PDF")
       self.assertTrue((output / "2026-12-02.The_Oxford_3000_by_CEFR_level.pdf").exists())
       self.assertTrue((output / "2026-12-02.Oxford-Phrase-List.pdf").exists())
-      self.assertEqual([call.args[0].full_url for call in opened.call_args_list],
-                       [data_sources.oxford.fetch.URL_BASE + path for path in data_sources.oxford.fetch.PDF_PATHS])
+      self.assertEqual([call.args[0].full_url for call in opened.call_args_list], [
+          data_sources.oxford.fetch.URL_BASE + path
+          for path in data_sources.oxford.fetch.PDF_PATHS if "OPAL_spoken%20phrases.pdf" not in path
+      ])
 
   def test_invalid_or_incomplete_download_preserves_existing_file(self) -> None:
     for content, length in [(b"<html>Access denied</html>", None), (PDF_CONTENT, len(PDF_CONTENT) + 1)]:

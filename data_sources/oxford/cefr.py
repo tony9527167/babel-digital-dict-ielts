@@ -12,6 +12,9 @@ import data_sources.oxford.vocabulary
 
 
 class EntryDetails(typing.TypedDict, total=False):
+  topics: list[str]
+  subtopics: list[str]
+  word_class: str
   sublist: int
   functional_area: str
   illustrations: list[str]
