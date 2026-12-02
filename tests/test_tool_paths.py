@@ -6,7 +6,11 @@ import sys
 import tempfile
 import unittest
 
-from tools import merge_data_sources, check_oxford_coverage, count_entries, dddf_convert, querier
+import tools.merge_data_sources
+import tools.check_oxford_coverage
+import tools.count_entries
+import tools.dddf_convert
+import tools.querier
 
 PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -14,16 +18,16 @@ PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
 class ToolPathTests(unittest.TestCase):
 
   def test_defaults_point_to_repository_data(self) -> None:
-    self.assertEqual(merge_data_sources.PATH_ENTRIES, PATH_ROOT / "entries")
-    self.assertEqual(merge_data_sources.PATH_SOURCES, PATH_ROOT / "data_sources")
-    self.assertEqual(check_oxford_coverage.PATH_BASE, PATH_ROOT)
-    self.assertEqual(count_entries.PATH_BASE, PATH_ROOT / "entries")
-    self.assertEqual(pathlib.Path(dddf_convert.PATH_SOURCE_DEFAULT), PATH_ROOT / "entries")
-    self.assertEqual(querier.PATH_DICTIONARY, PATH_ROOT / "build" / "ielts.dddc")
+    self.assertEqual(tools.merge_data_sources.PATH_ENTRIES, PATH_ROOT / "entries")
+    self.assertEqual(tools.merge_data_sources.PATH_SOURCES, PATH_ROOT / "data_sources")
+    self.assertEqual(tools.check_oxford_coverage.PATH_BASE, PATH_ROOT)
+    self.assertEqual(tools.count_entries.PATH_BASE, PATH_ROOT / "entries")
+    self.assertEqual(pathlib.Path(tools.dddf_convert.PATH_SOURCE_DEFAULT), PATH_ROOT / "entries")
+    self.assertEqual(tools.querier.PATH_DICTIONARY, PATH_ROOT / "build" / "ielts.dddc")
 
   def test_command_entry_points_from_another_directory(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
-      for module in (merge_data_sources, check_oxford_coverage, dddf_convert, querier):
+      for module in (tools.merge_data_sources, tools.check_oxford_coverage, tools.dddf_convert, tools.querier):
         with self.subTest(module=module.__name__):
           assert module.__file__ is not None
           result = subprocess.run(
@@ -32,6 +36,7 @@ class ToolPathTests(unittest.TestCase):
               capture_output=True,
               text=True,
               check=False)
+
           self.assertEqual(result.returncode, 0, result.stderr)
           self.assertIn("usage:", result.stdout.lower())
 

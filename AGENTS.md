@@ -3,9 +3,12 @@
 ## Coding style
 
 - Use UTF-8, LF, and Python 3 with type hint.
+- Import Python modules with `import package` or `import package.module`, and access their members through the module namespace. Do not use `from ... import ...` or aliases that hide the module namespace. Use absolute imports for repository modules.
 - Keep functions under 100 lines and files under 500 lines.
 - Declare and initialize variables near first use; keep related operations together.
-- Separate logical steps with blank lines, not individual statements.
+- Use one blank line between logical steps inside functions: setup and iteration, completed loops and subsequent processing, independent validation guards, and result preparation and return or output. Separate test setup, execution, and assertions in the same way.
+- Keep closely related statements together, including a value and its immediate validation, consecutive assignments, and updates to the same state. Do not insert a blank line after every statement or immediately after a block header.
+- Separate long `if` / `elif` / `else` branches with one blank line when they implement distinct processing paths; keep short, tightly related alternatives compact. Use `tools/merge_data_sources.py` as a reference for this spacing style.
 - Give functions one responsibility. Extract cohesive logic, not trivial helpers just to shorten code.
 - Group related state in small structs and update consistent fields together.
 - Prefer guard clauses over deep nesting, and switches or named helpers over nested ternaries.

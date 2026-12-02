@@ -6,11 +6,11 @@ import io
 import pathlib
 import tempfile
 import unittest
-from unittest.mock import patch
+import unittest.mock
 
 import yaml
 
-from data_sources.oxford import parser
+import data_sources.oxford.parser
 
 PATH_SOURCES = pathlib.Path(__file__).resolve().parents[1] / "data_sources" / "oxford"
 EXPECTED_ROWS = {
@@ -29,19 +29,23 @@ class OxfordParserTests(unittest.TestCase):
   @classmethod
   def setUpClass(cls) -> None:
     cls.records = {}
+
     for stem in EXPECTED_ROWS:
       paths = sorted(PATH_SOURCES.glob(f"*.{stem}.pdf"))
       if not paths:
         raise AssertionError(f"Missing regression PDF: {stem}")
-      cls.records[stem] = parser.parse_pdf(paths[-1])
+
+      cls.records[stem] = data_sources.oxford.parser.parse_pdf(paths[-1])
 
   def test_all_seven_pdfs_have_expected_counts_and_round_trip_dddf(self) -> None:
     for stem, expected in EXPECTED_ROWS.items():
       with self.subTest(source=stem):
         records = self.records[stem]
+
         self.assertEqual(len(records), expected)
-        document = parser.build_source(records)
-        text = parser.render_source(document)
+        document = data_sources.oxford.parser.build_source(records)
+        text = data_sources.oxford.parser.render_source(document)
+
         self.assertEqual(yaml.safe_load(text), document)
         self.assertNotIn("entries:\n\n", text)
         self.assertNotIn("parts_of_speech:\n\n", text)
@@ -50,7 +54,8 @@ class OxfordParserTests(unittest.TestCase):
   def test_all_exports_declare_and_resolve_oxford_provenance(self) -> None:
     for stem, records in self.records.items():
       with self.subTest(source=stem):
-        document = parser.build_source(records)
+        document = data_sources.oxford.parser.build_source(records)
+
         self.assertEqual(document["sources"], [{
             "id": "oxford",
             "name": "Oxford Learner's Dictionary",
@@ -59,16 +64,22 @@ class OxfordParserTests(unittest.TestCase):
             "attribution": "(c) Oxford University Press"
         }])
         self.assertTrue(all(entry["source_ids"] == ["oxford"] for entry in document["entries"]))
+
         for entry in document["entries"]:
           self.assertNotIn("source", entry)
+
           for part in entry.get("parts_of_speech", []):
             for sense in part.get("senses", []):
               self.assertEqual(sense["source_ids"], ["oxford"])
-        text = parser.render_source(document)
+
+        text = data_sources.oxford.parser.render_source(document)
+
         self.assertIn("\n\nsources:\n  - id: oxford", text)
         self.assertIn("\n\nentries:\n", text)
         document["sources"][0]["name"] = "Changed by caller"
-        self.assertEqual(parser.build_source(records)["sources"][0]["name"], "Oxford Learner's Dictionary")
+
+        self.assertEqual(
+            data_sources.oxford.parser.build_source(records)["sources"][0]["name"], "Oxford Learner's Dictionary")
 
   def test_academic_sublists_have_one_hundred_words_and_no_inferred_cefr(self) -> None:
     for mode, sublists in [("spoken", 6), ("written", 12)]:
@@ -77,12 +88,14 @@ class OxfordParserTests(unittest.TestCase):
                        {number: 100
                         for number in range(1, sublists + 1)})
       self.assertTrue(all(record["level"] is None for record in records))
-      document = parser.build_source(records)
+      document = data_sources.oxford.parser.build_source(records)
       self.assertTrue(all("cefr" not in part for entry in document["entries"] for part in entry["parts_of_speech"]))
+
     spoken = {
         entry["headword"]: entry
-        for entry in parser.build_source(self.records["OPAL_spoken-single-words"])["entries"]
+        for entry in data_sources.oxford.parser.build_source(self.records["OPAL_spoken-single-words"])["entries"]
     }
+
     self.assertEqual(spoken["become"]["parts_of_speech"], [{"part_of_speech": "linking verb"}])
     self.assertEqual(spoken["less"]["parts_of_speech"], [{
         "part_of_speech": "determiner"
@@ -95,10 +108,12 @@ class OxfordParserTests(unittest.TestCase):
   def test_phrase_groups_and_wrapped_headwords_are_preserved(self) -> None:
     spoken = self.records["OPAL_spoken-phrases"]
     written = self.records["OPAL_written-phrases"]
+
     self.assertEqual(len({entry["functional_area"] for entry in spoken}), 16)
     self.assertEqual(len({entry["functional_area"] for entry in written}), 15)
     self.assertIn("I want to talk about / look at / say", {entry["headword"] for entry in spoken})
     words = {entry["headword"]: entry for entry in written}
+
     self.assertIn("beyond the scope of (this book/article/chapter)", words)
     self.assertIn("the aim/purpose of this study/chapter/article", words)
     self.assertEqual(words["the extent of"]["functional_area"], "Expressing quantity/degree and increase/decrease")
@@ -106,6 +121,7 @@ class OxfordParserTests(unittest.TestCase):
 
   def test_phrase_list_cefr_and_illustrations_stay_in_json_records(self) -> None:
     records = self.records["Oxford-Phrase-List"]
+
     self.assertEqual(collections.Counter(record["level"] for record in records), {
         "A1": 200,
         "A2": 175,
@@ -114,20 +130,28 @@ class OxfordParserTests(unittest.TestCase):
         "C1": 75
     })
     words = {entry["headword"]: entry for entry in records}
+
     self.assertEqual(words["kind of sb/sth"]["illustrations"], ["What kind of music do you like?"])
     self.assertEqual(words["important for sb/sth"]["illustrations"], ["It is important for sb/sth to do sth"])
     self.assertEqual(len(words["go off"]["illustrations"]), 4)
+
     for stem in ["Oxford-Phrase-List", "OPAL_spoken-phrases", "OPAL_written-phrases"]:
-      identifier = parser.vocabulary_list_for_path(pathlib.Path(stem + ".pdf"))
-      for entry in parser.build_source(self.records[stem], identifier)["entries"]:
+      identifier = data_sources.oxford.parser.vocabulary_list_for_path(pathlib.Path(stem + ".pdf"))
+
+      for entry in data_sources.oxford.parser.build_source(self.records[stem], identifier)["entries"]:
         self.assertEqual(set(entry), {"headword", "source_ids", "vocabulary_lists"})
         self.assertEqual(entry["vocabulary_lists"], [identifier])
 
   def test_generated_phrase_headwords_have_no_editorial_markers(self) -> None:
     for stem in ["Oxford-Phrase-List", "OPAL_spoken-phrases", "OPAL_written-phrases"]:
-      for entry in parser.build_source(self.records[stem])["entries"]:
+      for entry in data_sources.oxford.parser.build_source(self.records[stem])["entries"]:
         self.assertNotRegex(entry["headword"], r"[()/…]|\.{3}|\b(?:sb|sth)\b")
-    spoken = {entry["headword"] for entry in parser.build_source(self.records["OPAL_spoken-phrases"])["entries"]}
+
+    spoken = {
+        entry["headword"]
+        for entry in data_sources.oxford.parser.build_source(self.records["OPAL_spoken-phrases"])["entries"]
+    }
+
     self.assertIn("I was going to", spoken)
     self.assertIn("we are going to", spoken)
     self.assertIn("I want to look at", spoken)
@@ -139,18 +163,22 @@ class OxfordParserTests(unittest.TestCase):
       output = pathlib.Path(directory)
       pdf = output / "2026-12-02.OPAL_spoken-phrases.pdf"
       pdf.touch()
-      with patch.object(parser, "PATH_PDFS",
-                        output), patch.object(parser, "parse_pdf",
-                                              return_value=self.records["OPAL_spoken-phrases"]), patch(
-                                                  "sys.argv", ["parser.py"]), contextlib.redirect_stdout(io.StringIO()):
-        self.assertEqual(parser.main(), 0)
+
+      with unittest.mock.patch.object(data_sources.oxford.parser, "PATH_PDFS",
+                                      output), unittest.mock.patch.object(
+                                          data_sources.oxford.parser,
+                                          "parse_pdf",
+                                          return_value=self.records["OPAL_spoken-phrases"]), unittest.mock.patch(
+                                              "sys.argv", ["parser.py"]), contextlib.redirect_stdout(io.StringIO()):
+        self.assertEqual(data_sources.oxford.parser.main(), 0)
+
       self.assertTrue(pdf.with_suffix(".json").exists())
       self.assertEqual(yaml.safe_load(pdf.with_suffix(".yaml").read_text(encoding="utf-8")),
-                       parser.build_source(self.records["OPAL_spoken-phrases"], "oxford-opal"))
+                       data_sources.oxford.parser.build_source(self.records["OPAL_spoken-phrases"], "oxford-opal"))
 
   def test_rejects_unsupported_pdf_names(self) -> None:
     with self.assertRaisesRegex(ValueError, "Unsupported Oxford PDF"):
-      parser.parse_pdf("unknown.pdf")
+      data_sources.oxford.parser.parse_pdf("unknown.pdf")
 
 
 if __name__ == "__main__":

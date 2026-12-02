@@ -7,17 +7,42 @@ import tempfile
 import unittest
 
 import msgpack
+import ruamel.yaml.comments
 
-from tools.dddf_convert import encode_entries
-from tools.merge_data_sources import load_sources, merge_documents, render, yaml_codec
+import tools.dddf_convert
+import tools.merge_data_sources
 
 HEADER = 'format: DDDF\nversion: 1\nlanguage: en\nentries:\n'
 
 
 class MergeTests(unittest.TestCase):
 
+  def test_inserts_missing_level_after_part_of_speech_in_yaml_mapping(self) -> None:
+    target = tools.merge_data_sources.yaml_codec().load("part_of_speech: noun\nsenses: []\n")
+
+    tools.merge_data_sources.merge_value(target, {"cefr": "A1"})
+
+    self.assertEqual(list(target), ["part_of_speech", "cefr", "senses"])
+    self.assertEqual(target["cefr"], "A1")
+
+  def test_style_reorders_level_in_yaml_mapping(self) -> None:
+    value = tools.merge_data_sources.yaml_codec().load("cefr: A1\npart_of_speech: noun\nsenses: []\n")
+
+    tools.merge_data_sources.prepare_style(value)
+
+    self.assertIsInstance(value, ruamel.yaml.comments.CommentedMap)
+    self.assertEqual(list(value), ["part_of_speech", "cefr", "senses"])
+
+  def test_merge_and_style_accept_plain_mappings(self) -> None:
+    value = {"part_of_speech": "noun", "senses": []}
+
+    tools.merge_data_sources.merge_value(value, {"cefr": "A1"})
+    tools.merge_data_sources.prepare_style(value)
+
+    self.assertEqual(value, {"part_of_speech": "noun", "senses": [], "cefr": "A1"})
+
   def test_vocabulary_lists_merge_as_unique_memberships_and_survive_encoding(self) -> None:
-    codec = yaml_codec()
+    codec = tools.merge_data_sources.yaml_codec()
     target = codec.load(HEADER + '''  - headword: apple
     vocabulary_lists: [ielts, oxford-3000]
 
@@ -34,17 +59,20 @@ class MergeTests(unittest.TestCase):
   - headword: alternate
     vocabulary_lists: [oxford-3000]
 ''')
-    merge_documents(target, source, 'a')
+    tools.merge_data_sources.merge_documents(target, source, 'a')
     entries = {entry['headword']: entry for entry in target['entries']}
+
     self.assertEqual(entries['apple']['vocabulary_lists'], ['ielts', 'oxford-3000', 'oxford-5000'])
     self.assertEqual(entries['apple']['source_ids'], ['oxford'])
     self.assertEqual(entries['alternate'], {'headword': 'alternate', 'ref': 'alternative'})
     self.assertNotIn('parts_of_speech', entries['as a result'])
-    encoded = encode_entries([entries['apple'], entries['as a result']])
+    encoded = tools.dddf_convert.encode_entries([entries['apple'], entries['as a result']])
+
     self.assertEqual(msgpack.unpackb(encoded[0], raw=False)['vocabulary_lists'], entries['apple']['vocabulary_lists'])
-    once = render(target)
-    merge_documents(target, source, 'a')
-    self.assertEqual(render(target), once)
+    once = tools.merge_data_sources.render(target)
+    tools.merge_data_sources.merge_documents(target, source, 'a')
+
+    self.assertEqual(tools.merge_data_sources.render(target), once)
 
   def test_cli_pattern_updates_existing_and_creates_missing_letter(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
@@ -74,23 +102,28 @@ class MergeTests(unittest.TestCase):
       command = [sys.executable, str(script), str(sources / "*.yaml"), "--entries", str(entries)]
       before = existing.read_bytes()
       preview = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
+
       self.assertIn("Files to update: 2", preview.stdout)
       self.assertEqual(existing.read_bytes(), before)
       self.assertFalse((entries / "words.b.yaml").exists())
       subprocess.run(command, capture_output=True, text=True, check=True)
-      apple = yaml_codec().load(existing.read_text(encoding="utf-8"))["entries"]
+      apple = tools.merge_data_sources.yaml_codec().load(existing.read_text(encoding="utf-8"))["entries"]
+
       self.assertEqual(len(apple), 1)
       self.assertEqual(apple[0]["ipa"], "fruit")
       self.assertEqual(apple[0]["parts_of_speech"][0]["cefr"], "A1")
-      phrases = yaml_codec().load((entries / "words.b.yaml").read_text(encoding="utf-8"))["entries"]
+      phrases = tools.merge_data_sources.yaml_codec().load(
+          (entries / "words.b.yaml").read_text(encoding="utf-8"))["entries"]
+
       self.assertEqual(phrases, [{"headword": "by the way"}])
       again = subprocess.run(command, capture_output=True, text=True, check=True)
+
       self.assertIn("Files updated: 0", again.stdout)
 
   def test_rejects_unmatched_source_pattern(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
       with self.assertRaisesRegex(ValueError, "No DDDF YAML source files match"):
-        load_sources([pathlib.Path(directory) / "*.yaml"])
+        tools.merge_data_sources.load_sources([pathlib.Path(directory) / "*.yaml"])
 
   def test_cli_dry_run_write_and_idempotence(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
@@ -101,18 +134,20 @@ class MergeTests(unittest.TestCase):
       script = pathlib.Path(__file__).resolve().parents[1] / "tools" / "merge_data_sources.py"
       command = [sys.executable, str(script), str(source), "--entries", str(entries)]
       dry = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
+
       self.assertIn("Files to update: 1", dry.stdout)
       self.assertFalse(entries.exists())
       subprocess.run(command, capture_output=True, text=True, check=True)
       output = entries / "words.a.yaml"
       original = output.read_bytes()
       again = subprocess.run(command, capture_output=True, text=True, check=True)
+
       self.assertIn("Files updated: 0", again.stdout)
       self.assertEqual(output.read_bytes(), original)
       self.assertNotIn(b"\r", original)
 
   def test_merges_fields_entities_and_earliest_level(self) -> None:
-    codec = yaml_codec()
+    codec = tools.merge_data_sources.yaml_codec()
     target = codec.load(HEADER + '''  - headword: access
     ipa: "sample"
     parts_of_speech:
@@ -137,21 +172,23 @@ class MergeTests(unittest.TestCase):
       - part_of_speech: noun
         cefr: A2
 ''')
-    merge_documents(target, source, 'a')
+    tools.merge_data_sources.merge_documents(target, source, 'a')
     entry = target['entries'][0]
+
     self.assertEqual(entry['ipa'], 'sample')
     self.assertEqual(entry['topics'], ['Education'])
     self.assertEqual(entry['parts_of_speech'][0]['cefr'], 'B1')
     self.assertEqual(entry['parts_of_speech'][0]['senses'][0]['definition'], 'Existing definition.')
     self.assertEqual(len(entry['parts_of_speech']), 2)
-    once = render(target)
-    merge_documents(target, source, 'a')
-    self.assertEqual(render(target), once)
+    once = tools.merge_data_sources.render(target)
+    tools.merge_data_sources.merge_documents(target, source, 'a')
+
+    self.assertEqual(tools.merge_data_sources.render(target), once)
     self.assertIn('ipa: "sample"', once)
     self.assertIn('part_of_speech: verb\n        cefr: B1', once)
 
   def test_preserves_comments_references_and_multiline_values(self) -> None:
-    codec = yaml_codec()
+    codec = tools.merge_data_sources.yaml_codec()
     text = HEADER + '''  - headword: analyzer # spelling reference
     ref: analyser
 
@@ -170,8 +207,9 @@ class MergeTests(unittest.TestCase):
   - headword: apple
     topics: [Food]
 ''')
-    merge_documents(target, source, 'a')
-    output = render(target)
+    tools.merge_data_sources.merge_documents(target, source, 'a')
+    output = tools.merge_data_sources.render(target)
+
     self.assertEqual(target['entries'][0], original['entries'][0])
     self.assertIn('# spelling reference', output)
     self.assertEqual(codec.load(output)['entries'][1]['note'], original['entries'][1]['note'])
@@ -188,7 +226,8 @@ class MergeTests(unittest.TestCase):
         cefr: A1
 ''',
           encoding='utf-8')
-      source = load_sources([pathlib.Path(directory)])
+      source = tools.merge_data_sources.load_sources([pathlib.Path(directory)])
+
       self.assertEqual([entry['headword'] for entry in source['entries']], ['a', 'an'])
       self.assertEqual(source['sources'][0]['id'], 'source')
 

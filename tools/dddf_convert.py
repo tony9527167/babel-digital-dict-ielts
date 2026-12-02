@@ -77,6 +77,7 @@ def load_docs(path_src: pathlib.Path) -> list[dict[str, typing.Any]]:
           raise ValueError(f"{file_path}: entry {idx} has invalid headword")
 
       docs.append(doc)
+
   return docs
 
 
@@ -180,6 +181,7 @@ def build_compact(encoded_metadata: bytes, search_idx: list[tuple[bytes, int]], 
 
   search_directory = bytearray()
   search_keys = bytearray()
+
   for key, entry_id in search_idx:
     key_offset = search_keys_offset + len(search_keys)
     search_directory.extend(SEARCH_RECORD.pack(key_offset, len(key), entry_id))
@@ -187,6 +189,7 @@ def build_compact(encoded_metadata: bytes, search_idx: list[tuple[bytes, int]], 
 
   entry_directory = bytearray()
   entry_data = bytearray()
+
   for data in encoded_entries:
     data_offset = entry_data_offset + len(entry_data)
     entry_directory.extend(ENTRY_RECORD.pack(data_offset, len(data)))

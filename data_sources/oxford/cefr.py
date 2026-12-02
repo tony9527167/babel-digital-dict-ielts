@@ -8,7 +8,7 @@ import typing
 import pdfplumber
 import pdfplumber.pdf
 
-from .vocabulary import CEFR_LEVELS, POS_NAMES
+import data_sources.oxford.vocabulary
 
 
 class EntryDetails(typing.TypedDict, total=False):
@@ -26,7 +26,7 @@ class Entry(EntryDetails):
   page: int
 
 
-LEVELS = set(CEFR_LEVELS)
+LEVELS = set(data_sources.oxford.vocabulary.CEFR_LEVELS)
 
 POS = (r"(?:indefinite article|definite article|infinitive marker|auxiliary v\.|modal v\.|"
        r"phrasal v\.|linking v\.|number|exclam\.?|pron\.?|prep\.|conj\.|"
@@ -41,6 +41,7 @@ def column_starts(pdf: pdfplumber.pdf.PDF) -> list[float]:
   columns = counts.most_common(4)
   if len(columns) != 4 or columns[-1][1] < 10:
     raise ValueError("Could not locate four vocabulary columns on page 1")
+
   return sorted(x for x, _ in columns)
 
 
@@ -53,23 +54,32 @@ def parse_entry(text: str, level: str | None, page_number: int, *, require_level
   head = HEAD.fullmatch(re.sub(r"\s+(\d+)(?=\s*\(|$)", r"\1", raw_head))
   if head is None:
     raise ValueError(f"Page {page_number}: invalid headword {raw_head!r}")
+
   return {
-      "headword": head["word"],
-      "level": level,
-      "pos": [part if part in POS_NAMES else part + "." for part in re.split(r"\s*[,/]\s*", match["pos"])],
+      "headword":
+      head["word"],
+      "level":
+      level,
+      "pos": [
+          part if part in data_sources.oxford.vocabulary.POS_NAMES else part + "."
+          for part in re.split(r"\s*[,/]\s*", match["pos"])
+      ],
       # A homograph number distinguishes separate entries with the same spelling.
       # In this PDF, "last1 (final) det." -> headword "last", homograph 1.
       # The PDF also prints "last1 (taking time) v." with the same number.
       # Preserve the source number; do not infer it from the meaning or POS.
       # No number -> None.
-      "homograph": int(head["homograph"]) if head["homograph"] else None,
+      "homograph":
+      int(head["homograph"]) if head["homograph"] else None,
       # A gloss is a short meaning hint in parentheses, not a full definition.
       # "last1 (final) det." -> gloss "final": "the last bus".
       # "last1 (final) adv., n." also has gloss "final": "I arrived last".
       # "last1 (taking time) v." -> gloss "taking time": "The lesson lasts an hour".
       # Parentheses are removed from the stored gloss; no hint -> None.
-      "gloss": head["gloss"],
-      "page": page_number,
+      "gloss":
+      head["gloss"],
+      "page":
+      page_number,
   }
 
 
@@ -86,6 +96,7 @@ def parse_cefr_pdf(path: str | pathlib.Path) -> list[Entry]:
         intro = page.search(r"most important words to learn in English|which are listed here\.")
         if not intro:
           raise ValueError("Could not locate the page 1 introduction")
+
         top = intro[0]["bottom"]
 
       footer = page.search("Oxford University Press")

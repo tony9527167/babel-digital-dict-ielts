@@ -5,7 +5,7 @@ import pathlib
 import tempfile
 import unittest
 
-from tools.check_oxford_coverage import check_coverage
+import tools.check_oxford_coverage
 
 
 class CoverageTests(unittest.TestCase):
@@ -17,11 +17,12 @@ class CoverageTests(unittest.TestCase):
           "entries:\n  - headword: a\n  - headword: colour\n"
           "  - headword: color\n    ref: colour\n",
           encoding="utf-8")
+
       for filename, words in [("first.json", ["a, an", "COLOR", "absent", "absent"]),
                               ("second.json", ["absent", "  colour  ", "another"])]:
         (root / filename).write_text(json.dumps([{"headword": word} for word in words]), encoding="utf-8")
 
-      report = check_coverage(root, root)
+      report = tools.check_oxford_coverage.check_coverage(root, root)
 
     self.assertEqual(report["dictionary_headwords"], 3)
     self.assertEqual(report["dictionary"], {"words": 2, "headwords": 3, "exclusive_words": 0, "exclusive_headwords": 0})
@@ -47,7 +48,7 @@ class CoverageTests(unittest.TestCase):
       }]),
                                        encoding="utf-8")
 
-      report = check_coverage(root, root)
+      report = tools.check_oxford_coverage.check_coverage(root, root)
 
     self.assertEqual(report["dictionary"], {"words": 3, "headwords": 4, "exclusive_words": 2, "exclusive_headwords": 3})
     self.assertEqual(report["dictionary_only"], ["color", "colour", "walk"])
@@ -59,7 +60,7 @@ class CoverageTests(unittest.TestCase):
       (root / "words.a.yaml").write_text("entries: []\n", encoding="utf-8")
       (root / "first.json").write_text("[]\n", encoding="utf-8")
 
-      report = check_coverage(root, root)
+      report = tools.check_oxford_coverage.check_coverage(root, root)
 
     for key in ("dictionary", "oxford"):
       self.assertEqual(report[key], {"words": 0, "headwords": 0, "exclusive_words": 0, "exclusive_headwords": 0})
@@ -72,18 +73,19 @@ class CoverageTests(unittest.TestCase):
       words = [{"headword": "wi-fi\u2122"}, {"headword": "per cent noun.,"}, {"headword": "o\u2019clock"}]
       (root / "first.json").write_text(json.dumps(words), encoding="utf-8")
 
-      report = check_coverage(root, root)
+      report = tools.check_oxford_coverage.check_coverage(root, root)
 
     self.assertEqual(report["missing"], [])
 
   def test_rejects_missing_dictionary_files(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
       with self.assertRaisesRegex(ValueError, "No words"):
-        check_coverage(pathlib.Path(directory), pathlib.Path(directory))
+        tools.check_oxford_coverage.check_coverage(pathlib.Path(directory), pathlib.Path(directory))
 
   def test_rejects_missing_oxford_files(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
       root = pathlib.Path(directory)
       (root / "words.a.yaml").write_text("entries: []\n", encoding="utf-8")
+
       with self.assertRaisesRegex(ValueError, "No Oxford JSON"):
-        check_coverage(root, root)
+        tools.check_oxford_coverage.check_coverage(root, root)

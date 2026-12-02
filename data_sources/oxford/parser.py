@@ -14,12 +14,12 @@ import yaml
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
-from data_sources.oxford.cefr import Entry, parse_cefr_pdf, parse_entry
-from data_sources.oxford.academic import parse_academic_phrases, parse_academic_words
-from data_sources.oxford.phrases import parse_phrase_list
-from data_sources.oxford.headwords import expand_phrase_headwords
-from data_sources.oxford.vocabulary import CEFR_LEVELS, POS_NAMES
-from data_sources.oxford.awl import parse_awl
+import data_sources.oxford.cefr
+import data_sources.oxford.academic
+import data_sources.oxford.phrases
+import data_sources.oxford.headwords
+import data_sources.oxford.vocabulary
+import data_sources.oxford.awl
 
 PATH_PDFS = pathlib.Path(__file__).resolve().parent
 OXFORD_SOURCE = {
@@ -31,18 +31,22 @@ OXFORD_SOURCE = {
 }
 
 
-def parse_pdf(path: str | pathlib.Path) -> list[Entry]:
+def parse_pdf(path: str | pathlib.Path) -> list[data_sources.oxford.cefr.Entry]:
   path = pathlib.Path(path)
   name = path.name
   if "The_Oxford_" in name and "_by_CEFR_level" in name:
-    return parse_cefr_pdf(path)
+    return data_sources.oxford.cefr.parse_cefr_pdf(path)
+
   if "OPAL_" in name:
     if "single-words" in name:
-      return parse_academic_words(path)
+      return data_sources.oxford.academic.parse_academic_words(path)
+
     if "phrases" in name:
-      return parse_academic_phrases(path)
+      return data_sources.oxford.academic.parse_academic_phrases(path)
+
   if "Oxford-Phrase-List" in name:
-    return parse_phrase_list(path)
+    return data_sources.oxford.phrases.parse_phrase_list(path)
+
   raise ValueError(f"Unsupported Oxford PDF filename: {path.name}")
 
 
@@ -64,31 +68,38 @@ def vocabulary_list_for_path(path: pathlib.Path) -> str:
   ):
     if marker in path.name:
       return identifier
+
   raise ValueError(f"Unsupported Oxford vocabulary list filename: {path.name}")
 
 
-def build_source(entries: list[Entry], vocabulary_list: str | None = None) -> dict[str, typing.Any]:
+def build_source(entries: list[data_sources.oxford.cefr.Entry],
+                 vocabulary_list: str | None = None) -> dict[str, typing.Any]:
   """Merge source records into DDDF entries without inventing missing content."""
   words: dict[str, dict[str, typing.Any]] = {}
+
   for entry in entries:
     if vocabulary_list == "oxford-awl" and entry["headword"].startswith("-"):
       continue
+
     if not entry["pos"]:
-      for headword in expand_phrase_headwords(entry["headword"]):
+      for headword in data_sources.oxford.headwords.expand_phrase_headwords(entry["headword"]):
         words.setdefault(headword, {"headword": headword, "source_ids": [OXFORD_SOURCE["id"]]})
       continue
+
     word = words.setdefault(entry["headword"], {"headword": entry["headword"], "source_ids": [OXFORD_SOURCE["id"]]})
     parts = word.setdefault("parts_of_speech", [])
+
     for abbreviation in entry["pos"]:
-      name = POS_NAMES[abbreviation]
+      name = data_sources.oxford.vocabulary.POS_NAMES[abbreviation]
       part: dict[str, typing.Any] | None = next((part for part in parts if part["part_of_speech"] == name), None)
       if part is None:
         part = {"part_of_speech": name}
         if entry["level"] is not None:
           part["cefr"] = entry["level"]
+
         parts.append(part)
-      elif entry["level"] is not None and ("cefr" not in part
-                                           or CEFR_LEVELS.index(entry["level"]) < CEFR_LEVELS.index(part["cefr"])):
+      elif entry["level"] is not None and ("cefr" not in part or data_sources.oxford.vocabulary.CEFR_LEVELS.index(
+          entry["level"]) < data_sources.oxford.vocabulary.CEFR_LEVELS.index(part["cefr"])):
         part["cefr"] = entry["level"]
 
       if entry["gloss"]:
@@ -99,7 +110,9 @@ def build_source(entries: list[Entry], vocabulary_list: str | None = None) -> di
   for word in words.values():
     if vocabulary_list is not None:
       word["vocabulary_lists"] = [vocabulary_list]
+
     sense_number = 0
+
     for source_part in word.get("parts_of_speech", []):
       for sense in source_part.get("senses", []):
         sense_number += 1
@@ -117,15 +130,18 @@ def build_source(entries: list[Entry], vocabulary_list: str | None = None) -> di
 def render_source(document: dict[str, typing.Any]) -> str:
   text = yaml.dump(document, Dumper=SourceDumper, allow_unicode=True, sort_keys=False, width=120)
   lines: list[str] = []
+
   for line in text.splitlines():
     entity = line.lstrip().startswith(("- headword:", "- id:", "- part_of_speech:", "- definition:"))
     if lines and (line in ("sources:", "entries:") or (entity and not lines[-1].endswith(":"))):
       lines.append("")
+
     lines.append(line)
+
   return "\n".join(lines) + "\n"
 
 
-def write_results(path: pathlib.Path, entries: list[Entry]) -> None:
+def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Entry]) -> None:
   document = build_source(entries, vocabulary_list_for_path(path))
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                                        encoding="utf-8",
@@ -147,16 +163,19 @@ def main() -> int:
   })
   if not paths:
     arguments.error("No Oxford PDF or AWL HTML files found")
+
   try:
     for path in paths:
       if path.suffix.lower() == ".html":
-        entries = parse_awl(path)
+        entries = data_sources.oxford.awl.parse_awl(path)
       elif path.suffix.lower() == ".pdf":
         entries = parse_pdf(path)
       else:
         raise ValueError(f"Input file must be a PDF or AWL HTML: {path}")
+
       if not entries:
         raise ValueError(f"No entries found in {path}")
+
       write_results(path, entries)
       print(f"{path.name}: {len(entries)} rows, {len({entry['headword'] for entry in entries})} unique headwords")
       levels = collections.Counter(entry["level"] for entry in entries if entry["level"] is not None)
@@ -164,6 +183,7 @@ def main() -> int:
         print(dict(levels))
   except (OSError, ValueError) as error:
     arguments.exit(1, f"Error: {error}\n")
+
   return 0
 
 

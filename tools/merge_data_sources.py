@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# cSpell:ignore scalarstring
 """Merge DDDF YAML data sources into entries, preserving existing content and YAML style."""
 
 import argparse
@@ -8,11 +9,12 @@ import io
 import pathlib
 import re
 import sys
-from collections.abc import MutableMapping, MutableSequence
-from typing import Any
+import collections.abc
+import typing
 
-from ruamel.yaml import YAML
-from ruamel.yaml.scalarstring import DoubleQuotedScalarString  # cSpell:ignore scalarstring
+import ruamel.yaml
+import ruamel.yaml.comments
+import ruamel.yaml.scalarstring
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_ENTRIES = PATH_BASE / "entries"
@@ -28,8 +30,8 @@ ENTITY_KEYS = {
 }
 
 
-def yaml_codec() -> YAML:
-  codec = YAML()
+def yaml_codec() -> ruamel.yaml.YAML:
+  codec = ruamel.yaml.YAML()
   codec.preserve_quotes = True
   codec.indent(mapping=2, sequence=4, offset=2)
   codec.width = 100
@@ -40,21 +42,23 @@ def normalize(label: str) -> str:
   return " ".join(label.replace("’", "'").replace("™", "").replace("®", "").split()).casefold()
 
 
-def identity(value: Any, field: str) -> Any:
-  if not isinstance(value, MutableMapping):
+def identity(value: typing.Any, field: str) -> typing.Any:
+  if not isinstance(value, collections.abc.MutableMapping):
     return value
+
   keys = ENTITY_KEYS.get(field)
   if keys is None or any(key not in value for key in keys):
     return value
+
   return tuple(normalize(str(value[key])) if key == "headword" else value[key] for key in keys)
 
 
-def merge_value(target: Any, incoming: Any, field: str = "") -> None:
+def merge_value(target: typing.Any, incoming: typing.Any, field: str = "") -> None:
   """Fill missing fields and merge identified entities; existing scalar values win."""
-  if isinstance(target, MutableMapping) and isinstance(incoming, MutableMapping):
+  if isinstance(target, collections.abc.MutableMapping) and isinstance(incoming, collections.abc.MutableMapping):
     for key, value in incoming.items():
       if key not in target:
-        if key == "cefr" and "part_of_speech" in target:
+        if key == "cefr" and "part_of_speech" in target and isinstance(target, ruamel.yaml.comments.CommentedMap):
           target.insert(list(target).index("part_of_speech") + 1, key, copy.deepcopy(value))
         else:
           target[key] = copy.deepcopy(value)
@@ -62,12 +66,15 @@ def merge_value(target: Any, incoming: Any, field: str = "") -> None:
         target[key] = min((target[key], value), key=CEFR_LEVELS.index)
       else:
         merge_value(target[key], value, key)
-  elif isinstance(target, MutableSequence) and isinstance(incoming, MutableSequence):
+
+  elif isinstance(target, collections.abc.MutableSequence) and isinstance(incoming, collections.abc.MutableSequence):
     indexed = {identity(item, field): item for item in target if isinstance(identity(item, field), tuple)}
+
     for value in incoming:
       key = identity(value, field)
       match = indexed.get(key) if isinstance(key, tuple) else next(
           (item for item in target if identity(item, field) == key), None)
+
       if match is None:
         target.append(copy.deepcopy(value))
         if isinstance(key, tuple):
@@ -76,33 +83,39 @@ def merge_value(target: Any, incoming: Any, field: str = "") -> None:
         merge_value(match, value, field)
 
 
-def load_document(path: pathlib.Path) -> Any:
+def load_document(path: pathlib.Path) -> typing.Any:
   document = yaml_codec().load(path.read_text(encoding="utf-8"))
-  if not isinstance(document, MutableMapping) or document.get("format") != "DDDF":
+  if not isinstance(document, collections.abc.MutableMapping) or document.get("format") != "DDDF":
     raise ValueError(f"{path}: expected DDDF format")
+
   if document.get("version") != 1 or document.get("language", "en") != "en":
     raise ValueError(f"{path}: expected DDDF version 1, language en")
-  if not isinstance(document.get("entries"), MutableSequence):
+
+  if not isinstance(document.get("entries"), collections.abc.MutableSequence):
     raise ValueError(f"{path}: expected entries list")
+
   return document
 
 
-def prepare_style(value: Any) -> None:
+def prepare_style(value: typing.Any) -> None:
   """Keep IPA quoted and CEFR immediately after its part of speech."""
-  if isinstance(value, MutableMapping):
+  if isinstance(value, collections.abc.MutableMapping):
     if "ipa" in value:
-      value["ipa"] = DoubleQuotedScalarString(value["ipa"])
-    if "cefr" in value and "part_of_speech" in value:
+      value["ipa"] = ruamel.yaml.scalarstring.DoubleQuotedScalarString(value["ipa"])
+
+    if "cefr" in value and "part_of_speech" in value and isinstance(value, ruamel.yaml.comments.CommentedMap):
       level = value.pop("cefr")
       value.insert(list(value).index("part_of_speech") + 1, "cefr", level)
+
     for child in value.values():
       prepare_style(child)
-  elif isinstance(value, MutableSequence):
+
+  elif isinstance(value, collections.abc.MutableSequence):
     for child in value:
       prepare_style(child)
 
 
-def render(document: Any) -> str:
+def render(document: typing.Any) -> str:
   prepare_style(document)
   stream = io.StringIO()
   yaml_codec().dump(document, stream)
@@ -110,72 +123,93 @@ def render(document: Any) -> str:
   result: list[str] = []
   previous = ""
   scalar_indent: int | None = None
+
   for line in lines:
     indent = len(line) - len(line.lstrip())
     if scalar_indent is not None:
       if not line.strip() or indent > scalar_indent:
         result.append(line)
         continue
+
       scalar_indent = None
+
     if not line.strip():
       if result and result[-1]:
         result.append("")
       continue
+
     previous_indent = len(previous) - len(previous.lstrip())
     entity = re.match(r"\s*- (headword|id|form|part_of_speech|text):", line)
     completed_block = previous_indent > indent and not line.lstrip().startswith("-")
+
     if result and result[-1] and not previous.rstrip().endswith(":") and (entity or completed_block):
       result.append("")
+
     result.append(line)
     previous = line
+
     if re.search(r": [|>][-+0-9]*\s*(?:#.*)?$", line):
       scalar_indent = indent
+
   return "\n".join(result) + "\n"
 
 
-def load_sources(paths: list[pathlib.Path]) -> Any:
+def load_sources(paths: list[pathlib.Path]) -> typing.Any:
   combined = yaml_codec().load("format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
   expanded_paths = []
+
   for path in paths:
     if glob.has_magic(str(path)):
       matches = [pathlib.Path(match) for match in glob.glob(str(path), recursive=True)]
       if not matches:
         raise ValueError(f"No DDDF YAML source files match: {path}")
+
       expanded_paths.extend(matches)
     else:
       expanded_paths.append(path)
+
   files = sorted({
       file
       for path in expanded_paths
       for file in (list(path.rglob("*.yaml")) + list(path.rglob("*.yml")) if path.is_dir() else [path])
   })
+
   if not files:
     raise ValueError("No DDDF YAML source files found")
+
   for path in files:
     document = load_document(path)
     expanded = []
+
     for entry in document["entries"]:
       for label in str(entry["headword"]).split(","):
         clone = copy.deepcopy(entry)
         clone["headword"] = label.strip()
+
         if not clone["headword"]:
           continue
+
         expanded.append(clone)
+
     document["entries"] = expanded
     merge_value(combined, document)
+
   return combined
 
 
-def merge_documents(target: Any, source: Any, letter: str) -> None:
+def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None:
   incoming = yaml_codec().load("entries: []\n")
+
   for key, value in source.items():
     if key != "entries":
       incoming[key] = copy.deepcopy(value)
+
   incoming["entries"] = [
       copy.deepcopy(entry) for entry in source["entries"] if normalize(entry["headword"])[0] == letter
   ]
   if not incoming["entries"]:
     return
+
   references = {normalize(entry["headword"]) for entry in target["entries"] if "ref" in entry}
   incoming["entries"] = [entry for entry in incoming["entries"] if normalize(entry["headword"]) not in references]
   existing = {normalize(entry["headword"]) for entry in target["entries"]}
@@ -195,12 +229,15 @@ def main() -> int:
   parser.add_argument("--entries", type=pathlib.Path, default=PATH_ENTRIES)
   parser.add_argument("--dry-run", action="store_true", help="Report changes without writing files")
   options = parser.parse_args()
+
   try:
     source = load_sources(options.sources or [PATH_SOURCES])
     pending = []
+
     for letter in sorted({normalize(entry["headword"])[0] for entry in source["entries"]}):
       if letter not in "abcdefghijklmnopqrstuvwxyz":
         raise ValueError(f"Unsupported headword initial: {letter!r}")
+
       path = options.entries / f"words.{letter}.yaml"
       original = load_document(path) if path.exists() else yaml_codec().load(
           "format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
@@ -208,10 +245,13 @@ def main() -> int:
       merge_documents(merged, source, letter)
       if merged != original:
         pending.append((path, render(merged)))
+
     if not options.dry_run:
       options.entries.mkdir(parents=True, exist_ok=True)
+
       for path, text in pending:
         path.write_text(text, encoding="utf-8", newline="\n")
+
     print(f"Files {'to update' if options.dry_run else 'updated'}: {len(pending)}")
     return 0
   except (ValueError, OSError) as error:

@@ -8,12 +8,13 @@ import tempfile
 import yaml
 
 import parser
+import data_sources.oxford.cefr
 
 
 class ParserTests(unittest.TestCase):
 
   def test_parse_entry_preserves_homograph_and_gloss(self) -> None:
-    self.assertEqual(parser.parse_entry("last1 (final) det.", "A1", 1), {
+    self.assertEqual(data_sources.oxford.cefr.parse_entry("last1 (final) det.", "A1", 1), {
         "headword": "last",
         "level": "A1",
         "pos": ["det."],
@@ -24,17 +25,18 @@ class ParserTests(unittest.TestCase):
 
   def test_parse_entry_rejects_missing_level(self) -> None:
     with self.assertRaises(ValueError):
-      parser.parse_entry("apple n.", None, 1)
+      data_sources.oxford.cefr.parse_entry("apple n.", None, 1)
 
   def test_source_merges_parts_levels_and_distinct_glosses(self) -> None:
     entries = [
-        parser.parse_entry("last1 (final) det., adv.", "B2", 1),
-        parser.parse_entry("last2 (previous) det.", "A1", 2),
-        parser.parse_entry("last1 (final) det.", "B1", 3),
-        parser.parse_entry("last1 (taking time) v.", "A2", 4),
-        parser.parse_entry("apple n.", "A1", 4),
+        data_sources.oxford.cefr.parse_entry("last1 (final) det., adv.", "B2", 1),
+        data_sources.oxford.cefr.parse_entry("last2 (previous) det.", "A1", 2),
+        data_sources.oxford.cefr.parse_entry("last1 (final) det.", "B1", 3),
+        data_sources.oxford.cefr.parse_entry("last1 (taking time) v.", "A2", 4),
+        data_sources.oxford.cefr.parse_entry("apple n.", "A1", 4),
     ]
     source = parser.build_source(entries)
+
     self.assertEqual({
         key: value
         for key, value in source.items() if key != "entries"
@@ -45,8 +47,10 @@ class ParserTests(unittest.TestCase):
         "sources": [parser.OXFORD_SOURCE]
     })
     last, apple = source["entries"]
+
     self.assertEqual(last["headword"], "last")
     determiner, adverb, verb = last["parts_of_speech"]
+
     self.assertEqual(
         determiner, {
             "part_of_speech":
@@ -80,14 +84,20 @@ class ParserTests(unittest.TestCase):
     self.assertEqual(entries[0]["page"], 1)
 
   def test_write_results_preserves_json_and_round_trips_yaml(self) -> None:
-    entries = [parser.parse_entry("yes (true: yes) exclam.", "A1", 1), parser.parse_entry("apple n.", "A1", 1)]
+    entries = [
+        data_sources.oxford.cefr.parse_entry("yes (true: yes) exclam.", "A1", 1),
+        data_sources.oxford.cefr.parse_entry("apple n.", "A1", 1)
+    ]
+
     with tempfile.TemporaryDirectory() as directory:
       path = pathlib.Path(directory) / "The_Oxford_3000_by_CEFR_level.pdf"
       parser.write_results(path, entries)
+
       self.assertEqual(
           path.with_suffix(".json").read_text(encoding="utf-8"),
           json.dumps(entries, ensure_ascii=False, indent=2) + "\n")
       text = path.with_suffix(".yaml").read_text(encoding="utf-8")
+
       self.assertEqual(yaml.safe_load(text), parser.build_source(entries, "oxford-3000"))
       self.assertIn("\n\nentries:\n  - headword:", text)
       self.assertIn("\n\n  - headword: apple", text)
@@ -98,7 +108,8 @@ class ParserTests(unittest.TestCase):
     self.assertEqual(parser.build_source([])["entries"], [])
 
   def test_vocabulary_membership_uses_actual_source_list(self) -> None:
-    entries = [parser.parse_entry("apple n.", "A1", 1)]
+    entries = [data_sources.oxford.cefr.parse_entry("apple n.", "A1", 1)]
+
     for filename, expected in (
         ("2026-12-02.The_Oxford_3000_by_CEFR_level.pdf", "oxford-3000"),
         ("2026-12-02.The_Oxford_5000_by_CEFR_level.pdf", "oxford-5000"),
@@ -108,10 +119,13 @@ class ParserTests(unittest.TestCase):
     ):
       with self.subTest(filename=filename):
         identifier = parser.vocabulary_list_for_path(pathlib.Path(filename))
+
         self.assertEqual(identifier, expected)
         source = parser.build_source(entries, identifier)
+
         self.assertEqual(source["entries"][0]["vocabulary_lists"], [expected])
         self.assertNotIn("vocabulary_lists", entries[0])
+
     with self.assertRaisesRegex(ValueError, "Unsupported Oxford vocabulary list"):
       parser.vocabulary_list_for_path(pathlib.Path("unknown.pdf"))
 
@@ -119,6 +133,7 @@ class ParserTests(unittest.TestCase):
     for path in sorted(pathlib.Path(__file__).parent.glob("*.The_Oxford_*_by_CEFR_level.pdf")):
       with self.subTest(pdf=path.name):
         expected = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
+
         self.assertEqual(parser.parse_pdf(path), expected)
 
 

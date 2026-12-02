@@ -1,7 +1,7 @@
 """Layout measurements shared by Oxford's academic and phrase PDF lists."""
 
-from collections.abc import Iterator
-from typing import Any
+import collections.abc
+import typing
 
 import pdfplumber.page
 
@@ -27,8 +27,10 @@ def body_page(page: pdfplumber.page.Page, top: float = 0, bottom: float | None =
       "size"] - BODY_FONT_SIZE) < FONT_SIZE_TOLERANCE)
 
 
-def column_lines(page: pdfplumber.page.Page, starts: tuple[float, ...]) -> Iterator[tuple[float, list[dict[str, Any]]]]:
+def column_lines(page: pdfplumber.page.Page,
+                 starts: tuple[float, ...]) -> collections.abc.Iterator[tuple[float, list[dict[str, typing.Any]]]]:
   edges = [start - COORDINATE_TOLERANCE for start in starts] + [page.width]
+
   for start, left, right in zip(starts, edges, edges[1:]):
     column = page.within_bbox((left, 0, right, page.height))
     yield start, column.extract_text_lines(x_tolerance=TEXT_TOLERANCE_POINTS)

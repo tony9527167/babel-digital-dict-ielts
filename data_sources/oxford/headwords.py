@@ -23,17 +23,21 @@ def expand_phrase_headwords(headword: str) -> list[str]:
     return []
 
   variants = [headword]
+
   for pattern, alternatives in PHRASE_ALTERNATIVES.items():
     replacements = []
+
     for variant in variants:
       if pattern in variant:
         replacements.extend(variant.replace(pattern, alternative) for alternative in alternatives)
       else:
         replacements.append(variant)
+
     variants = replacements
 
   pending = list(variants)
   expanded = []
+
   while pending:
     variant = pending.pop(0)
     optional = OPTIONAL_WORDING.search(variant)
@@ -51,4 +55,5 @@ def expand_phrase_headwords(headword: str) -> list[str]:
     variant = " ".join(variant.split())
     if variant and not EDITORIAL_MARKERS.search(variant) and variant not in expanded:
       expanded.append(variant)
+
   return expanded

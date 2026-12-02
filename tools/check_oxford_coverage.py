@@ -6,7 +6,7 @@ import json
 import pathlib
 import re
 import sys
-from dataclasses import dataclass, field
+import dataclasses
 
 import yaml
 
@@ -25,10 +25,10 @@ def normalize_headword(headword: str) -> str:
   return TRAILING_POS.sub("", headword).casefold()
 
 
-@dataclass
+@dataclasses.dataclass
 class Vocabulary:
-  words: list[set[str]] = field(default_factory=list)
-  headwords: set[str] = field(default_factory=set)
+  words: list[set[str]] = dataclasses.field(default_factory=list)
+  headwords: set[str] = dataclasses.field(default_factory=set)
 
   def summary(self, other: "Vocabulary") -> dict[str, int]:
     return {
@@ -45,13 +45,16 @@ def load_dictionary_vocabulary(directory: pathlib.Path) -> Vocabulary:
     raise ValueError(f"No words.*.yaml files found in {directory}")
 
   vocabulary = Vocabulary()
+
   for path in paths:
     document = yaml.safe_load(path.read_text(encoding="utf-8"))
+
     for entry in document["entries"]:
       headword = normalize_headword(entry["headword"])
       vocabulary.headwords.add(headword)
       if "ref" not in entry:
         vocabulary.words.append({headword})
+
   return vocabulary
 
 
@@ -70,6 +73,7 @@ def check_coverage(entries_directory: pathlib.Path, oxford_directory: pathlib.Pa
 
   sources = []
   oxford = Vocabulary()
+
   for path in paths:
     vocabulary = load_oxford_vocabulary(path)
     headwords = vocabulary.headwords
@@ -82,6 +86,7 @@ def check_coverage(entries_directory: pathlib.Path, oxford_directory: pathlib.Pa
         "found": len(headwords & dictionary.headwords),
         "missing": sorted(headwords - dictionary.headwords),
     })
+
   return {
       "dictionary": dictionary.summary(oxford),
       "oxford": oxford.summary(dictionary),
@@ -102,6 +107,7 @@ def main() -> None:
   arguments.add_argument("--json", action="store_true", help="Print the full report as JSON")
   arguments.add_argument("--verbose", action="store_true", help="Print headwords exclusive to either side")
   options = arguments.parse_args()
+
   try:
     report = check_coverage(options.entries, options.oxford)
   except (ValueError, OSError, KeyError, TypeError) as error:
@@ -112,10 +118,12 @@ def main() -> None:
     return
 
   print("")
+
   for name, key in [("YAML", "dictionary"), ("Oxford", "oxford")]:
     counts = report[key]
     print(f"{name}: {counts['words']} words, {counts['headwords']} headwords; "
           f"exclusive: {counts['exclusive_words']} words, {counts['exclusive_headwords']} headwords")
+
   print("Words: YAML full entries (excluding ref); Oxford source records (including duplicates).")
   print("Headwords: distinct normalised labels; Oxford comma-separated alternatives are split.")
   print("An exclusive word has no headword present in the other vocabulary. \n")
@@ -123,6 +131,7 @@ def main() -> None:
   for source in report["sources"]:
     print(f"{source['file']}: {source['words']} words, {source['total']} headwords, "
           f"{source['found']} found, {len(source['missing'])} missing")
+
   print(f"Overall: {report['total']} unique Oxford headwords, "
         f"{report['found']} found, {len(report['missing'])} missing")
 

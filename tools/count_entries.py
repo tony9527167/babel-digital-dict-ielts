@@ -13,9 +13,11 @@ def main() -> None:
 
   full_entries = 0
   references = 0
+
   for path in files:
     with path.open(encoding="utf-8") as source:
       document = yaml.safe_load(source)
+
     for entry in document["entries"]:
       if "ref" in entry:
         references += 1

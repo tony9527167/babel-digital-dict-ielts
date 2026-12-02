@@ -5,9 +5,9 @@ import io
 import pathlib
 import tempfile
 import unittest
-from unittest.mock import patch
+import unittest.mock
 
-from data_sources.oxford import fetch
+import data_sources.oxford.fetch
 
 PDF_CONTENT = b"%PDF-1.7\nexample content\n%%EOF\n"
 
@@ -18,11 +18,14 @@ class FetchTests(unittest.TestCase):
     with tempfile.TemporaryDirectory() as directory:
       output = pathlib.Path(directory)
       date = datetime.date(2026, 12, 2)
-      with patch("sys.argv", ["fetch.py", "--output", str(output), "--date",
-                              date.isoformat()]), patch.object(fetch,
-                                                               "fetch_pdfs") as pdfs, patch.object(fetch,
-                                                                                                   "fetch_awl") as awl:
-        self.assertEqual(fetch.main(), 0)
+
+      with unittest.mock.patch("sys.argv",
+                               ["fetch.py", "--output", str(output), "--date",
+                                date.isoformat()]), unittest.mock.patch.object(
+                                    data_sources.oxford.fetch, "fetch_pdfs") as pdfs, unittest.mock.patch.object(
+                                        data_sources.oxford.fetch, "fetch_awl") as awl:
+        self.assertEqual(data_sources.oxford.fetch.main(), 0)
+
       pdfs.assert_called_once_with(output, date)
       awl.assert_called_once_with(output, date)
 
@@ -36,24 +39,32 @@ class FetchTests(unittest.TestCase):
       output = pathlib.Path(directory)
       existing = output / "2026-12-02.OPAL_spoken-phrases.pdf"
       existing.write_bytes(b"previous PDF")
-      with patch.object(fetch.urllib.request, "urlopen",
-                        side_effect=lambda *args, **kwargs: self.response(PDF_CONTENT)) as opened:
-        fetch.fetch_pdfs(output, datetime.date(2026, 12, 2))
+
+      with unittest.mock.patch.object(data_sources.oxford.fetch.urllib.request,
+                                      "urlopen",
+                                      side_effect=lambda *args, **kwargs: self.response(PDF_CONTENT)) as opened:
+        data_sources.oxford.fetch.fetch_pdfs(output, datetime.date(2026, 12, 2))
+
       self.assertEqual(len(list(output.glob("*.pdf"))), 7)
       self.assertEqual(existing.read_bytes(), PDF_CONTENT)
       self.assertTrue((output / "2026-12-02.The_Oxford_3000_by_CEFR_level.pdf").exists())
       self.assertTrue((output / "2026-12-02.Oxford-Phrase-List.pdf").exists())
       self.assertEqual([call.args[0].full_url for call in opened.call_args_list],
-                       [fetch.URL_BASE + path for path in fetch.PDF_PATHS])
+                       [data_sources.oxford.fetch.URL_BASE + path for path in data_sources.oxford.fetch.PDF_PATHS])
 
   def test_invalid_or_incomplete_download_preserves_existing_file(self) -> None:
     for content, length in [(b"<html>Access denied</html>", None), (PDF_CONTENT, len(PDF_CONTENT) + 1)]:
       with self.subTest(content=content, length=length), tempfile.TemporaryDirectory() as directory:
         destination = pathlib.Path(directory) / "existing.pdf"
         destination.write_bytes(b"original")
-        with patch.object(fetch.urllib.request, "urlopen", return_value=self.response(content, length)):
+
+        with unittest.mock.patch.object(data_sources.oxford.fetch.urllib.request,
+                                        "urlopen",
+                                        return_value=self.response(content, length)):
           with self.assertRaises(ValueError):
-            fetch.download_pdf(fetch.URL_BASE + fetch.PDF_PATHS[0], destination)
+            data_sources.oxford.fetch.download_pdf(
+                data_sources.oxford.fetch.URL_BASE + data_sources.oxford.fetch.PDF_PATHS[0], destination)
+
         self.assertEqual(destination.read_bytes(), b"original")
         self.assertEqual(list(pathlib.Path(directory).iterdir()), [destination])
 
@@ -61,9 +72,14 @@ class FetchTests(unittest.TestCase):
     with tempfile.TemporaryDirectory() as directory:
       destination = pathlib.Path(directory) / "existing.pdf"
       destination.write_bytes(b"original")
-      with patch.object(fetch.urllib.request, "urlopen", side_effect=fetch.urllib.error.URLError("connection failed")):
-        with self.assertRaises(fetch.urllib.error.URLError):
-          fetch.download_pdf(fetch.URL_BASE + fetch.PDF_PATHS[0], destination)
+
+      with unittest.mock.patch.object(data_sources.oxford.fetch.urllib.request,
+                                      "urlopen",
+                                      side_effect=data_sources.oxford.fetch.urllib.error.URLError("connection failed")):
+        with self.assertRaises(data_sources.oxford.fetch.urllib.error.URLError):
+          data_sources.oxford.fetch.download_pdf(
+              data_sources.oxford.fetch.URL_BASE + data_sources.oxford.fetch.PDF_PATHS[0], destination)
+
       self.assertEqual(destination.read_bytes(), b"original")
 
 
