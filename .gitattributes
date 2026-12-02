@@ -1,7 +1,6 @@
 /build export-ignore
 /build/** -diff linguist-generated=true
 *.pdf -diff linguist-generated=true
-*.yaml -diff linguist-generated=true
 *.yml -diff linguist-generated=true
 *.json -diff linguist-generated=true
 # Preserve downloaded HTML and recorded fixtures exactly as received.

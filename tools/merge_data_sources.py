@@ -161,7 +161,7 @@ def render(document: typing.Any) -> str:
     if result and result[-1] and not previous.rstrip().endswith(":") and (entity or completed_block):
       result.append("")
 
-    result.append(line)
+    result.append(line.rstrip())
     previous = line
 
     if re.search(r": [|>][-+0-9]*\s*(?:#.*)?$", line):

@@ -315,6 +315,36 @@ Show the headword and, when available, a first-sense preview in results; show al
 in details, with scrolling or paging for long entries. Runtime encoding, index
 layout and storage paths remain to be defined.
 
+### Parts of speech
+
+`tools/dddf_pos.py` defines the canonical DDDF abbreviations and full names.
+Code references named constants such as `POS_NOUN = "n."` when mapping source labels.
+Store the full name in `part_of_speech`; abbreviations are labels for display and conversion.
+Each source maps its own labels to these canonical abbreviations before resolving the full name.
+For example, ECDICT `a`, `adj` and `s` map to `adj.`; `num` maps to `num.` (`number`).
+Unrecognised source labels must not be written as DDDF parts of speech.
+
+| Abbreviation   | Full name            |
+| -------------- | -------------------- |
+| `n.`           | `noun`               |
+| `v.`           | `verb`               |
+| `adj.`         | `adjective`          |
+| `adv.`         | `adverb`             |
+| `prep.`        | `preposition`        |
+| `conj.`        | `conjunction`        |
+| `pron.`        | `pronoun`            |
+| `det.`         | `determiner`         |
+| `num.`         | `number`             |
+| `exclam.`      | `exclamation`        |
+| `art.`         | `article`            |
+| `modal v.`     | `modal verb`         |
+| `auxiliary v.` | `auxiliary verb`     |
+| `indef. art.`  | `indefinite article` |
+| `def. art.`    | `definite article`   |
+| `phrasal v.`   | `phrasal verb`       |
+| `linking v.`   | `linking verb`       |
+| `inf. marker`  | `infinitive marker`  |
+
 ## Compact format v1
 
 Compact files use the `.dddc` extension.
