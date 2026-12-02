@@ -17,6 +17,7 @@ def main() -> None:
   for path in files:
     with path.open(encoding="utf-8") as source:
       document = yaml.safe_load(source)
+      print(f"Processing {path.name}...")
 
     for entry in document["entries"]:
       if "ref" in entry:
