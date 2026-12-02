@@ -22,7 +22,9 @@ python data_sources/oxford/fetch.py
 python data_sources/oxford/parser.py
 ```
 
-The parser writes JSON and DDDF YAML beside the PDFs. See the
+The parser writes JSON and DDDF YAML beside downloaded PDFs and AWL HTML,
+marking actual list
+membership with `vocabulary_lists`. See the
 [Oxford guide](../data_sources/oxford/README.md) for import details.
 
 ## 3. Merge entries

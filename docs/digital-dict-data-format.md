@@ -173,6 +173,7 @@ Omit fields with no content instead of writing empty values or `null`.
 | `translations`                   | At document level, available languages; inside a sense or example, translated text keyed by language, such as `zh-CN`.                   |
 | `sources`, `source_ids`          | Source declarations and provenance ID lists on entries or senses. A sense uses `default` when declared unless overridden.                |
 | `headword`, `ipa`, `topics`      | Unique word or phrase, pronunciation and topic tags. Use UK spelling for full entries.                                                   |
+| `vocabulary_lists` | Optional, unique vocabulary-list identifiers for this entry, such as `oxford-3000` and `oxford-opal`. |
 | `ref`                            | Target headword for a spelling-only reference entry; omit all fields except `headword` and `ref`.                                        |
 | `word_forms`                     | Inflections, identified by `form`, `kind` and `part_of_speech`; alternatives such as `dreamed` and `dreamt` use separate items.          |
 | `parts_of_speech`, `senses`      | Optional meanings grouped by full part-of-speech names, such as `noun` and `verb`. When present, each group contains at least one sense. |
@@ -205,6 +206,33 @@ existing senses. When combining source lists for the same entity, retain unique
 IDs from both lists.
 A source's `license` records its stated licence or proprietary status; an
 attribution declaration does not itself grant permission to reuse the content.
+
+### Vocabulary-list membership
+
+Use entry-level `vocabulary_lists` for list membership, independently of source
+attribution (`source_ids`), subject matter (`topics`) and part-of-speech CEFR levels.
+Omit it when membership is unknown. Use a non-empty list of unique, stable,
+lowercase identifiers separated by hyphens; no document-level registry is required.
+
+```yaml
+entries:
+  - headword: example
+    source_ids: [oxford]
+    vocabulary_lists: [oxford-3000, oxford-5000]
+```
+
+This illustrates the structure, not verified membership. Current Oxford exports
+use `oxford-3000`, `oxford-5000`, `oxford-opal`, `oxford-phrase-list` and
+`oxford-awl`.
+Other lists can use identifiers such as `cet4`, `cet6`, `gre` and `ielts`.
+
+Mark only actual source-list membership; do not infer membership from CEFR levels
+or another list. Merge memberships by union, retaining first-seen order. List
+membership does not attribute definitions: keep sense provenance in `source_ids`.
+OPAL subdivisions, AWL sublists and word families stay in source JSON for now.
+Spelling references still contain only `headword` and `ref`; their displayed
+content comes from the target, without implying identical list membership.
+Compact entries preserve `vocabulary_lists` with the other source fields.
 
 ### Headword text and source notation
 

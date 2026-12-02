@@ -4,3 +4,6 @@
 *.yaml -diff linguist-generated=true
 *.yml -diff linguist-generated=true
 *.json -diff linguist-generated=true
+# Preserve downloaded HTML and recorded fixtures exactly as received.
+data_sources/oxford/*.html -text !eol -whitespace
+tests/fixtures/oxford-awl.html -text !eol -whitespace

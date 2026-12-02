@@ -1,4 +1,4 @@
-"""Download Oxford vocabulary PDFs beside this script, replacing same-day files."""
+"""Download Oxford vocabulary PDFs and Academic Word List HTML pages."""
 
 import argparse
 import datetime
@@ -8,6 +8,11 @@ import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
+
+if not __package__:
+  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
+
+from data_sources.oxford.awl import AWL_SUBLIST_COUNT, AWL_URL, navigation_pages, read_page
 
 URL_BASE = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/"
 PDF_PATHS = (
@@ -24,17 +29,18 @@ DOWNLOAD_TIMEOUT_SECONDS = 60
 SHANGHAI_TIMEZONE = datetime.timezone(datetime.timedelta(hours=8))
 
 
-def download_pdf(url: str, destination: pathlib.Path) -> None:
-  """Replace the destination only after a complete PDF download succeeds."""
+def download_content(url: str) -> bytes:
   request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/pdf"})
   with urllib.request.urlopen(request, timeout=DOWNLOAD_TIMEOUT_SECONDS) as response:
     content = response.read()
     expected_size = response.headers.get("Content-Length")
   if expected_size is not None and len(content) != int(expected_size):
     raise ValueError(f"{url}: incomplete download")
-  if not content.startswith(b"%PDF-"):
-    raise ValueError(f"{url}: response is not a PDF")
+  return content
 
+
+def replace_download(content: bytes, destination: pathlib.Path) -> None:
+  """Replace an existing snapshot only after validation succeeds."""
   temporary_path: pathlib.Path | None = None
   try:
     with tempfile.NamedTemporaryFile(dir=destination.parent, suffix=".tmp", delete=False) as temporary:
@@ -44,6 +50,33 @@ def download_pdf(url: str, destination: pathlib.Path) -> None:
   finally:
     if temporary_path is not None:
       temporary_path.unlink(missing_ok=True)
+
+
+def download_pdf(url: str, destination: pathlib.Path) -> None:
+  content = download_content(url)
+  if not content.startswith(b"%PDF-"):
+    raise ValueError(f"{url}: response is not a PDF")
+  replace_download(content, destination)
+
+
+def fetch_awl(directory: pathlib.Path, date: datetime.date) -> None:
+  directory.mkdir(parents=True, exist_ok=True)
+  pending = [(AWL_URL, 1, 1)]
+  visited = set()
+  while pending:
+    url, sublist, page_number = pending.pop(0)
+    identity = (sublist, page_number)
+    if identity in visited:
+      continue
+    content = download_content(url)
+    page = read_page(content.decode("utf-8"))
+    destination = directory / f"{date.isoformat()}.Oxford-AWL-sublist{sublist:02}-page{page_number:02}.html"
+    replace_download(content, destination)
+    print(f"Downloaded {destination.name}")
+    visited.add(identity)
+    pending.extend(navigation_pages(page))
+  if {sublist for sublist, _ in visited} != set(range(1, AWL_SUBLIST_COUNT + 1)):
+    raise ValueError("Incomplete Academic Word List download: expected all sublists")
 
 
 def fetch_pdfs(directory: pathlib.Path, date: datetime.date) -> None:
@@ -65,6 +98,7 @@ def main() -> int:
   options = parser.parse_args()
   try:
     fetch_pdfs(options.output, options.date)
+    fetch_awl(options.output, options.date)
   except (OSError, ValueError, urllib.error.URLError) as error:
     print(f"Download failed: {error}", file=sys.stderr)
     return 1

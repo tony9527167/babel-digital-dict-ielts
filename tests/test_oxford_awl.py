@@ -1,0 +1,86 @@
+"""Regression tests for saved Oxford Academic Word List pages."""
+
+import datetime
+import io
+import pathlib
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import yaml
+
+from data_sources.oxford import awl, fetch, parser
+
+FIXTURE = pathlib.Path(__file__).parent / "fixtures" / "oxford-awl.html"
+
+
+class AcademicWordListTests(unittest.TestCase):
+
+  def test_bound_forms_stay_in_json_without_blocking_letter_files(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      path = pathlib.Path(directory) / "2026-12-02.Oxford-AWL-sublist04-page01.html"
+      path.write_text('''<ul class="wordlist-oxford3000">
+<li><a href="/definition/american_english/dimensional">-dimensional</a></li>
+<li><a href="/definition/american_english/dimension">dimension</a></li></ul>''',
+                      encoding="utf-8")
+      entries = awl.parse_awl(path)
+      self.assertEqual(entries[0]["headword"], "-dimensional")
+      source = parser.build_source(entries, "oxford-awl")
+      self.assertEqual([entry["headword"] for entry in source["entries"]], ["dimension"])
+
+  def test_real_page_preserves_labels_sublist_and_export_membership(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      path = pathlib.Path(directory) / "2026-12-02.Oxford-AWL-sublist01-page01.html"
+      path.write_bytes(FIXTURE.read_bytes())
+      entries = awl.parse_awl(path)
+      self.assertEqual(len(entries), 99)
+      words = {entry["headword"] for entry in entries}
+      self.assertTrue({"analyse", "analyze", "analytically", "ID"} <= words)
+      self.assertTrue(all(entry["sublist"] == 1 and entry["page"] == 1 for entry in entries))
+      parser.write_results(path, entries)
+      document = yaml.safe_load(path.with_suffix(".yaml").read_text(encoding="utf-8"))
+      for entry in document["entries"]:
+        self.assertEqual(set(entry), {"headword", "source_ids", "vocabulary_lists"})
+        self.assertEqual(entry["vocabulary_lists"], ["oxford-awl"])
+      with patch.object(parser, "PATH_PDFS",
+                        pathlib.Path(directory)), patch("sys.argv", ["parser.py"]), patch("sys.stdout",
+                                                                                          new_callable=io.StringIO):
+        self.assertEqual(parser.main(), 0)
+
+  def test_navigation_excludes_external_and_definition_links(self) -> None:
+    page = awl.read_page(FIXTURE.read_text(encoding="utf-8"))
+    page.links.extend([
+        "https://example.com/wordlist/american_english/academic/sublist02/", awl.AWL_URL + "sublist11/",
+        awl.AWL_URL + "sublist02/?page=0"
+    ])
+    pages = awl.navigation_pages(page)
+    self.assertEqual({sublist for _, sublist, _ in pages}, set(range(1, 11)))
+    self.assertIn((awl.AWL_URL + "sublist01/?page=3", 1, 3), pages)
+    self.assertTrue(all(url.startswith(awl.AWL_URL) for url, _, _ in pages))
+
+  def test_fetch_visits_pages_once_and_keeps_existing_file_on_invalid_html(self) -> None:
+    text = FIXTURE.read_text(encoding="utf-8")
+    with tempfile.TemporaryDirectory() as directory:
+      output = pathlib.Path(directory)
+      links = [(awl.AWL_URL + f"sublist{sublist:02}/", sublist, 1) for sublist in range(1, 11)]
+      links.extend([(awl.AWL_URL + "sublist01/?page=2", 1, 2)] * 2)
+      with patch.object(fetch, "download_content",
+                        return_value=text.encode("utf-8")) as downloaded, patch.object(fetch,
+                                                                                       "navigation_pages",
+                                                                                       return_value=links):
+        fetch.fetch_awl(output, datetime.date(2026, 12, 2))
+      self.assertEqual(downloaded.call_count, 11)
+      self.assertEqual(len(list(output.glob("*.html"))), 11)
+      first = output / "2026-12-02.Oxford-AWL-sublist01-page01.html"
+      before = first.read_bytes()
+      with patch.object(fetch, "download_content", return_value=b"<html>Access denied</html>"):
+        with self.assertRaisesRegex(ValueError, "No Academic Word List entries"):
+          fetch.fetch_awl(output, datetime.date(2026, 12, 2))
+      self.assertEqual(first.read_bytes(), before)
+
+  def test_rejects_empty_pages_and_invalid_filenames(self) -> None:
+    with self.assertRaises(ValueError):
+      awl.read_page("<html><a href='/definition/american_english/apple'>apple</a></html>")
+    for filename in ["unknown.html", "Oxford-AWL-sublist11-page01.html"]:
+      with self.subTest(filename=filename), self.assertRaises(ValueError):
+        awl.parse_awl(pathlib.Path(filename))

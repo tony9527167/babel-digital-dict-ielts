@@ -14,6 +14,18 @@ PDF_CONTENT = b"%PDF-1.7\nexample content\n%%EOF\n"
 
 class FetchTests(unittest.TestCase):
 
+  def test_cli_fetches_all_pdf_and_awl_lists(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      output = pathlib.Path(directory)
+      date = datetime.date(2026, 12, 2)
+      with patch("sys.argv", ["fetch.py", "--output", str(output), "--date",
+                              date.isoformat()]), patch.object(fetch,
+                                                               "fetch_pdfs") as pdfs, patch.object(fetch,
+                                                                                                   "fetch_awl") as awl:
+        self.assertEqual(fetch.main(), 0)
+      pdfs.assert_called_once_with(output, date)
+      awl.assert_called_once_with(output, date)
+
   def response(self, content: bytes, length: int | None = None) -> io.BytesIO:
     response = io.BytesIO(content)
     response.headers = {"Content-Length": str(len(content) if length is None else length)}

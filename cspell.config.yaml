@@ -18,6 +18,8 @@ ignorePaths:
   - dictionaries/**
   - third_party/**
   - entries/**.yaml
+  - tests/fixtures/oxford-awl.html
+  - data_sources/oxford/*.html
   - data_sources/oxford/*.json
   - data_sources/oxford/*.yaml
 

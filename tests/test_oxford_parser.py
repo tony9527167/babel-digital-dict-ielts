@@ -118,8 +118,10 @@ class OxfordParserTests(unittest.TestCase):
     self.assertEqual(words["important for sb/sth"]["illustrations"], ["It is important for sb/sth to do sth"])
     self.assertEqual(len(words["go off"]["illustrations"]), 4)
     for stem in ["Oxford-Phrase-List", "OPAL_spoken-phrases", "OPAL_written-phrases"]:
-      self.assertTrue(
-          all(set(entry) == {"headword", "source_ids"} for entry in parser.build_source(self.records[stem])["entries"]))
+      identifier = parser.vocabulary_list_for_path(pathlib.Path(stem + ".pdf"))
+      for entry in parser.build_source(self.records[stem], identifier)["entries"]:
+        self.assertEqual(set(entry), {"headword", "source_ids", "vocabulary_lists"})
+        self.assertEqual(entry["vocabulary_lists"], [identifier])
 
   def test_generated_phrase_headwords_have_no_editorial_markers(self) -> None:
     for stem in ["Oxford-Phrase-List", "OPAL_spoken-phrases", "OPAL_written-phrases"]:
@@ -144,7 +146,7 @@ class OxfordParserTests(unittest.TestCase):
         self.assertEqual(parser.main(), 0)
       self.assertTrue(pdf.with_suffix(".json").exists())
       self.assertEqual(yaml.safe_load(pdf.with_suffix(".yaml").read_text(encoding="utf-8")),
-                       parser.build_source(self.records["OPAL_spoken-phrases"]))
+                       parser.build_source(self.records["OPAL_spoken-phrases"], "oxford-opal"))
 
   def test_rejects_unsupported_pdf_names(self) -> None:
     with self.assertRaisesRegex(ValueError, "Unsupported Oxford PDF"):

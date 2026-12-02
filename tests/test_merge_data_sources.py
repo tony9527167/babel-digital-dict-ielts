@@ -6,12 +6,45 @@ import sys
 import tempfile
 import unittest
 
+import msgpack
+
+from tools.dddf_convert import encode_entries
 from tools.merge_data_sources import load_sources, merge_documents, render, yaml_codec
 
 HEADER = 'format: DDDF\nversion: 1\nlanguage: en\nentries:\n'
 
 
 class MergeTests(unittest.TestCase):
+
+  def test_vocabulary_lists_merge_as_unique_memberships_and_survive_encoding(self) -> None:
+    codec = yaml_codec()
+    target = codec.load(HEADER + '''  - headword: apple
+    vocabulary_lists: [ielts, oxford-3000]
+
+  - headword: alternate
+    ref: alternative
+''')
+    source = codec.load(HEADER + '''  - headword: apple
+    source_ids: [oxford]
+    vocabulary_lists: [oxford-3000, oxford-5000]
+
+  - headword: as a result
+    vocabulary_lists: [oxford-opal, oxford-phrase-list]
+
+  - headword: alternate
+    vocabulary_lists: [oxford-3000]
+''')
+    merge_documents(target, source, 'a')
+    entries = {entry['headword']: entry for entry in target['entries']}
+    self.assertEqual(entries['apple']['vocabulary_lists'], ['ielts', 'oxford-3000', 'oxford-5000'])
+    self.assertEqual(entries['apple']['source_ids'], ['oxford'])
+    self.assertEqual(entries['alternate'], {'headword': 'alternate', 'ref': 'alternative'})
+    self.assertNotIn('parts_of_speech', entries['as a result'])
+    encoded = encode_entries([entries['apple'], entries['as a result']])
+    self.assertEqual(msgpack.unpackb(encoded[0], raw=False)['vocabulary_lists'], entries['apple']['vocabulary_lists'])
+    once = render(target)
+    merge_documents(target, source, 'a')
+    self.assertEqual(render(target), once)
 
   def test_cli_pattern_updates_existing_and_creates_missing_letter(self) -> None:
     with tempfile.TemporaryDirectory() as directory:

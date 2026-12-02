@@ -82,13 +82,13 @@ class ParserTests(unittest.TestCase):
   def test_write_results_preserves_json_and_round_trips_yaml(self) -> None:
     entries = [parser.parse_entry("yes (true: yes) exclam.", "A1", 1), parser.parse_entry("apple n.", "A1", 1)]
     with tempfile.TemporaryDirectory() as directory:
-      path = pathlib.Path(directory) / "vocabulary.pdf"
+      path = pathlib.Path(directory) / "The_Oxford_3000_by_CEFR_level.pdf"
       parser.write_results(path, entries)
       self.assertEqual(
           path.with_suffix(".json").read_text(encoding="utf-8"),
           json.dumps(entries, ensure_ascii=False, indent=2) + "\n")
       text = path.with_suffix(".yaml").read_text(encoding="utf-8")
-      self.assertEqual(yaml.safe_load(text), parser.build_source(entries))
+      self.assertEqual(yaml.safe_load(text), parser.build_source(entries, "oxford-3000"))
       self.assertIn("\n\nentries:\n  - headword:", text)
       self.assertIn("\n\n  - headword: apple", text)
       self.assertNotIn("parts_of_speech:\n\n", text)
@@ -96,6 +96,24 @@ class ParserTests(unittest.TestCase):
 
   def test_empty_source(self) -> None:
     self.assertEqual(parser.build_source([])["entries"], [])
+
+  def test_vocabulary_membership_uses_actual_source_list(self) -> None:
+    entries = [parser.parse_entry("apple n.", "A1", 1)]
+    for filename, expected in (
+        ("2026-12-02.The_Oxford_3000_by_CEFR_level.pdf", "oxford-3000"),
+        ("2026-12-02.The_Oxford_5000_by_CEFR_level.pdf", "oxford-5000"),
+        ("2026-12-02.OPAL_written-single-words.pdf", "oxford-opal"),
+        ("2026-12-02.OPAL_spoken-phrases.pdf", "oxford-opal"),
+        ("2026-12-02.Oxford-Phrase-List.pdf", "oxford-phrase-list"),
+    ):
+      with self.subTest(filename=filename):
+        identifier = parser.vocabulary_list_for_path(pathlib.Path(filename))
+        self.assertEqual(identifier, expected)
+        source = parser.build_source(entries, identifier)
+        self.assertEqual(source["entries"][0]["vocabulary_lists"], [expected])
+        self.assertNotIn("vocabulary_lists", entries[0])
+    with self.assertRaisesRegex(ValueError, "Unsupported Oxford vocabulary list"):
+      parser.vocabulary_list_for_path(pathlib.Path("unknown.pdf"))
 
   def test_pdf_output_matches_saved_entries(self) -> None:
     for path in sorted(pathlib.Path(__file__).parent.glob("*.The_Oxford_*_by_CEFR_level.pdf")):

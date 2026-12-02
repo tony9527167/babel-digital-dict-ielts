@@ -1,5 +1,5 @@
 # cSpell:ignore indentless
-"""Parse all Oxford vocabulary PDFs downloaded by fetch.py into JSON and DDDF YAML."""
+"""Parse downloaded Oxford vocabulary PDFs and AWL HTML into JSON and DDDF YAML."""
 
 import argparse
 import collections
@@ -19,6 +19,7 @@ from data_sources.oxford.academic import parse_academic_phrases, parse_academic_
 from data_sources.oxford.phrases import parse_phrase_list
 from data_sources.oxford.headwords import expand_phrase_headwords
 from data_sources.oxford.vocabulary import CEFR_LEVELS, POS_NAMES
+from data_sources.oxford.awl import parse_awl
 
 PATH_PDFS = pathlib.Path(__file__).resolve().parent
 OXFORD_SOURCE = {
@@ -52,10 +53,26 @@ class SourceDumper(yaml.SafeDumper):
     return super().increase_indent(flow, False)
 
 
-def build_source(entries: list[Entry]) -> dict[str, typing.Any]:
+def vocabulary_list_for_path(path: pathlib.Path) -> str:
+  """Identify the actual imported list without inferring overlapping membership."""
+  for marker, identifier in (
+      ("The_Oxford_3000_", "oxford-3000"),
+      ("The_Oxford_5000_", "oxford-5000"),
+      ("OPAL_", "oxford-opal"),
+      ("Oxford-Phrase-List", "oxford-phrase-list"),
+      ("Oxford-AWL-", "oxford-awl"),
+  ):
+    if marker in path.name:
+      return identifier
+  raise ValueError(f"Unsupported Oxford vocabulary list filename: {path.name}")
+
+
+def build_source(entries: list[Entry], vocabulary_list: str | None = None) -> dict[str, typing.Any]:
   """Merge source records into DDDF entries without inventing missing content."""
   words: dict[str, dict[str, typing.Any]] = {}
   for entry in entries:
+    if vocabulary_list == "oxford-awl" and entry["headword"].startswith("-"):
+      continue
     if not entry["pos"]:
       for headword in expand_phrase_headwords(entry["headword"]):
         words.setdefault(headword, {"headword": headword, "source_ids": [OXFORD_SOURCE["id"]]})
@@ -80,6 +97,8 @@ def build_source(entries: list[Entry]) -> dict[str, typing.Any]:
           senses.append({"definition": entry["gloss"], "source_ids": [OXFORD_SOURCE["id"]]})
 
   for word in words.values():
+    if vocabulary_list is not None:
+      word["vocabulary_lists"] = [vocabulary_list]
     sense_number = 0
     for source_part in word.get("parts_of_speech", []):
       for sense in source_part.get("senses", []):
@@ -99,17 +118,19 @@ def render_source(document: dict[str, typing.Any]) -> str:
   text = yaml.dump(document, Dumper=SourceDumper, allow_unicode=True, sort_keys=False, width=120)
   lines: list[str] = []
   for line in text.splitlines():
-    if lines and (line in ("sources:", "entries:") or (line.lstrip().startswith("- ") and not lines[-1].endswith(":"))):
+    entity = line.lstrip().startswith(("- headword:", "- id:", "- part_of_speech:", "- definition:"))
+    if lines and (line in ("sources:", "entries:") or (entity and not lines[-1].endswith(":"))):
       lines.append("")
     lines.append(line)
   return "\n".join(lines) + "\n"
 
 
 def write_results(path: pathlib.Path, entries: list[Entry]) -> None:
+  document = build_source(entries, vocabulary_list_for_path(path))
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                                        encoding="utf-8",
                                        newline="\n")
-  path.with_suffix(".yaml").write_text(render_source(build_source(entries)), encoding="utf-8", newline="\n")
+  path.with_suffix(".yaml").write_text(render_source(document), encoding="utf-8", newline="\n")
 
 
 def main() -> int:
@@ -117,19 +138,23 @@ def main() -> int:
   arguments.add_argument("paths",
                          nargs="*",
                          type=pathlib.Path,
-                         help="PDF files or directories (default: this directory)")
+                         help="PDF/HTML files or directories (default: this directory)")
   options = arguments.parse_args()
-  paths = sorted(
-      {pdf
-       for path in options.paths or [PATH_PDFS]
-       for pdf in (path.glob("*.pdf") if path.is_dir() else [path])})
+  paths = sorted({
+      pdf
+      for path in options.paths or [PATH_PDFS]
+      for pdf in (list(path.glob("*.pdf")) + list(path.glob("*.Oxford-AWL-*.html")) if path.is_dir() else [path])
+  })
   if not paths:
-    arguments.error("No PDF files found")
+    arguments.error("No Oxford PDF or AWL HTML files found")
   try:
     for path in paths:
-      if path.suffix.lower() != ".pdf":
-        raise ValueError(f"Input file must be a PDF: {path}")
-      entries = parse_pdf(path)
+      if path.suffix.lower() == ".html":
+        entries = parse_awl(path)
+      elif path.suffix.lower() == ".pdf":
+        entries = parse_pdf(path)
+      else:
+        raise ValueError(f"Input file must be a PDF or AWL HTML: {path}")
       if not entries:
         raise ValueError(f"No entries found in {path}")
       write_results(path, entries)

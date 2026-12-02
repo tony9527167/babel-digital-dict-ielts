@@ -26,7 +26,8 @@ By default, all source YAML is read recursively, including older dated versions.
 Pass specific source files or directories as positional arguments to limit imports.
 
 The merger adds missing content, keeps existing scalar values and references,
-and selects the earliest CEFR level. Repeated runs leave unchanged files alone.
+unions `vocabulary_lists`, and selects the earliest CEFR level. Repeated runs leave
+unchanged files alone.
 Apply upstream corrections and deletions manually in `entries/`.
 
 ## 3. Complete entries
