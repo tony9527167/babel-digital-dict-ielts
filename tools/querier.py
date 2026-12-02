@@ -9,16 +9,21 @@ import typing
 
 import msgpack
 
+if not __package__:
+  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+
+import tools.dddf_pos
+
 HEADER = struct.Struct("<4s9I")
 SEARCH_RECORD = struct.Struct("<3I")
 ENTRY_RECORD = struct.Struct("<2I")
 PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent.parent / "build" / "ielts.dddc"
 POS_ABBREVIATIONS = {
-    "adjective": "adj",
-    "adverb": "adv",
-    "noun": "n",
-    "preposition": "prep",
-    "verb": "v",
+    "adjective": tools.dddf_pos.POS_ADJECTIVE,
+    "adverb": tools.dddf_pos.POS_ADVERB,
+    "noun": tools.dddf_pos.POS_NOUN,
+    "preposition": tools.dddf_pos.POS_PREPOSITION,
+    "verb": tools.dddf_pos.POS_VERB,
 }
 
 
@@ -103,7 +108,7 @@ def print_entry(entry: dict[str, typing.Any], detailed: bool) -> None:
       break
 
     pos = POS_ABBREVIATIONS.get(pos, pos)
-    print(f"  {pos}. {sense['definition']}")
+    print(f"  {pos} {sense['definition']}")
     if not detailed:
       continue
 
@@ -117,6 +122,8 @@ def print_entry(entry: dict[str, typing.Any], detailed: bool) -> None:
       translation = example.get("translations", {}).get("zh-CN")
       if translation:
         print(f"{indent}{translation} ")
+
+    print("")
 
 
 def main() -> int:
@@ -137,7 +144,6 @@ def main() -> int:
     for entry_id in entry_ids:
       print_entry(dictionary.entry(entry_id), detailed)
 
-    print("")
   except (OSError, ValueError, KeyError, TypeError, msgpack.UnpackException) as error:
     print(f"Error: {error}", file=sys.stderr)
     return 1
