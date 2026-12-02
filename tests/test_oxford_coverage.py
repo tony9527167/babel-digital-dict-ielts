@@ -5,7 +5,7 @@ import pathlib
 import tempfile
 import unittest
 
-from check_oxford_coverage import check_coverage
+from tools.check_oxford_coverage import check_coverage
 
 
 class CoverageTests(unittest.TestCase):
@@ -63,6 +63,18 @@ class CoverageTests(unittest.TestCase):
 
     for key in ("dictionary", "oxford"):
       self.assertEqual(report[key], {"words": 0, "headwords": 0, "exclusive_words": 0, "exclusive_headwords": 0})
+
+  def test_matching_ignores_marks_and_trailing_parts_of_speech(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      root = pathlib.Path(directory)
+      (root / "words.a.yaml").write_text(
+          "entries:\n  - headword: Wi-Fi\n  - headword: per cent\n  - headword: \"o'clock\"\n", encoding="utf-8")
+      words = [{"headword": "wi-fi\u2122"}, {"headword": "per cent noun.,"}, {"headword": "o\u2019clock"}]
+      (root / "first.json").write_text(json.dumps(words), encoding="utf-8")
+
+      report = check_coverage(root, root)
+
+    self.assertEqual(report["missing"], [])
 
   def test_rejects_missing_dictionary_files(self) -> None:
     with tempfile.TemporaryDirectory() as directory:

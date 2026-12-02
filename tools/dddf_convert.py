@@ -22,7 +22,7 @@ ENTRY_RECORD = struct.Struct("<2I")  # 8 bytes total
 
 DEFAULT_LANGUAGE = "en"
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent
+PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_SOURCE_DEFAULT = os.path.join(PATH_BASE, "entries")
 
 MAX_FILE_SIZE_IN_BYTES = 2**32 - 1  # uint32 max value, 4 GB

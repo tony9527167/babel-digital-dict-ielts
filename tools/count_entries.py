@@ -3,7 +3,7 @@
 import pathlib
 import yaml
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent / "entries"
+PATH_BASE = pathlib.Path(__file__).resolve().parent.parent / "entries"
 
 
 def main() -> None:

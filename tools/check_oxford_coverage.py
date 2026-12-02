@@ -4,16 +4,25 @@
 import argparse
 import json
 import pathlib
+import re
 import sys
 from dataclasses import dataclass, field
 
 import yaml
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent
+PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
+
+# The Oxford PDFs print trade marks and typographic apostrophes that entries spell plainly.
+TRADE_MARKS = str.maketrans("", "", "\u2122\u00ae")
+# A part of speech sometimes survives in the headword, as in "per cent noun.,".
+TRAILING_POS = re.compile(r"\s+(?:indefinite article|definite article|infinitive marker|auxiliary v|modal v|"
+                          r"phrasal v|noun|adjective|adverb|verb|preposition|pronoun|conjunction|determiner|"
+                          r"number|exclam|pron|prep|conj|adj|adv|det|n|v)\.$")
 
 
 def normalize_headword(headword: str) -> str:
-  return " ".join(headword.casefold().split())
+  headword = " ".join(headword.replace("\u2019", "'").translate(TRADE_MARKS).split())
+  return TRAILING_POS.sub("", headword).casefold()
 
 
 @dataclass

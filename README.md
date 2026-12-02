@@ -6,13 +6,13 @@ Definitions, parts of speech, translations, and other dictionary content are dra
 
 ## Dictionary statistics
 
-Contains 3,651 full entries and 50 spelling references (3,701 headwords total) across 26 YAML files.
+Contains 6,386 full entries and 50 spelling references (6,436 headwords total) across 26 YAML files.
 
 To recount these statistics, install PyYAML and run:
 
 ```sh
 python3 -m pip install -r requirements.txt
-python3 count_entries.py
+python3 tools/count_entries.py
 ```
 
 ## Oxford vocabulary coverage
@@ -20,11 +20,32 @@ python3 count_entries.py
 Compare all Oxford JSON lists with dictionary headwords, including spelling references:
 
 ```sh
-python3 check_oxford_coverage.py
-python3 check_oxford_coverage.py --json > build/oxford-coverage.json
+python3 tools/check_oxford_coverage.py
+python3 tools/check_oxford_coverage.py --json > build/oxford-coverage.json
 ```
 
-Create `build/` before using the second command. The report shows total and exclusive word and headword counts for YAML and Oxford, plus coverage per Oxford source. YAML words are full entries excluding `ref` entries; Oxford words are source records, including duplicates across and within files. Headwords are distinct labels, including YAML spelling references and splitting Oxford labels such as `a, an`. A word is exclusive when none of its headwords occurs in the other vocabulary; an unmatched alternative can therefore be an exclusive headword without making its Oxford record exclusive. Matching ignores case and repeated whitespace; inflections and meanings are not checked. Use `--verbose` to list headwords exclusive to either side, and `--entries` and `--oxford` to override the input directories. Missing vocabulary is reported without failing the command; invalid inputs fail.
+Create `build/` before using the second command. The report shows total and exclusive word and headword counts for YAML and Oxford, plus coverage per Oxford source. YAML words are full entries excluding `ref` entries; Oxford words are source records, including duplicates across and within files. Headwords are distinct labels, including YAML spelling references and splitting Oxford labels such as `a, an`. A word is exclusive when none of its headwords occurs in the other vocabulary; an unmatched alternative can therefore be an exclusive headword without making its Oxford record exclusive. Matching ignores case and repeated whitespace, and also ignores trade marks, typographic apostrophes, and a part of speech left in an Oxford headword. Inflections and meanings are not checked. Use `--verbose` to list headwords exclusive to either side, and `--entries` and `--oxford` to override the input directories. Missing vocabulary is reported without failing the command; invalid inputs fail.
+
+## CEFR levels
+
+Entries covered by the Oxford lists record the level on the part of speech it describes:
+
+```yaml
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: B1
+```
+
+Oxford publishes a level for each headword and part of speech, so a word can carry several levels; `address` is A1 as a noun and B2 as a verb. Where homographs repeat a part of speech, the earliest level is kept.
+
+Words the dictionary did not have were added from the Oxford lists with a headword, parts of speech, and levels only; definitions, translations, and examples still need to follow. To merge DDDF YAML data sources into `entries/`:
+
+```sh
+python3 tools/merge_data_sources.py --dry-run
+python3 tools/merge_data_sources.py
+```
+
+Pass DDDF YAML files or directories as positional arguments; the default is `data_sources/` recursively. Missing fields and related entities are merged, existing scalar values win, and CEFR uses the earliest level. Reference entries remain unchanged. Repeated runs are idempotent and unchanged files are not written. The merger uses `ruamel.yaml` to retain comments, quotes, indentation, and block spacing.
 
 Run the regression tests from the repository root:
 
@@ -47,7 +68,7 @@ python3 -m unittest discover -s tests
 From the repository root, install the dependencies and convert the DDDF YAML source in `entries/` to Compact v1:
 
 ```sh
-python3 dddf_convert.py --src entries --output build/ielts.dddc
+python3 tools/dddf_convert.py --src entries --output build/ielts.dddc
 ```
 
 The converter creates the output directory automatically. Omit `--src` to use the repository's `entries/` directory by default.
@@ -57,8 +78,8 @@ The converter creates the output directory automatically. Omit `--src` to use th
 Query `build/ielts.dddc` with an exact word or prefix:
 
 ```sh
-python3 querier.py abandon
-python3 querier.py aba
+python3 tools/querier.py abandon
+python3 tools/querier.py aba
 ```
 
 Exact matches show IPA, all definitions, examples, and available Simplified Chinese translations. Prefix matches show up to three definitions per headword. Searches ignore case and include spelling references and word forms; repeated matches for the same entry appear once.

@@ -12,7 +12,7 @@ import msgpack
 HEADER = struct.Struct("<4s9I")
 SEARCH_RECORD = struct.Struct("<3I")
 ENTRY_RECORD = struct.Struct("<2I")
-PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent / "build" / "ielts.dddc"
+PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent.parent / "build" / "ielts.dddc"
 POS_ABBREVIATIONS = {
     "adjective": "adj",
     "adverb": "adv",
