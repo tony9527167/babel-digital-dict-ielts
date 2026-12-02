@@ -9,12 +9,18 @@ import io
 import pathlib
 import re
 import sys
+import time
 import collections.abc
 import typing
 
 import ruamel.yaml
 import ruamel.yaml.comments
 import ruamel.yaml.scalarstring
+
+if not __package__:
+  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+
+import data_sources.metadata
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_ENTRIES = PATH_BASE / "entries"
@@ -116,6 +122,7 @@ def prepare_style(value: typing.Any) -> None:
 
 
 def render(document: typing.Any) -> str:
+  data_sources.metadata.prepare_sources(document)
   prepare_style(document)
   stream = io.StringIO()
   yaml_codec().dump(document, stream)
@@ -154,7 +161,7 @@ def render(document: typing.Any) -> str:
   return "\n".join(result) + "\n"
 
 
-def load_sources(paths: list[pathlib.Path]) -> typing.Any:
+def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typing.Any:
   combined = yaml_codec().load("format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
   expanded_paths = []
   print("Finding source YAML files...", file=sys.stderr, flush=True)
@@ -190,7 +197,7 @@ def load_sources(paths: list[pathlib.Path]) -> typing.Any:
         clone = copy.deepcopy(entry)
         clone["headword"] = label.strip()
 
-        if not clone["headword"]:
+        if not clone["headword"] or (not with_phrases and len(clone["headword"].split()) > 1):
           continue
 
         expanded.append(clone)
@@ -214,6 +221,7 @@ def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None
       copy.deepcopy(entry) for entry in source["entries"] if normalize(entry["headword"])[0] == letter
   ]
   if not incoming["entries"]:
+    data_sources.metadata.prepare_sources(target)
     return
 
   references = {normalize(entry["headword"]) for entry in target["entries"] if "ref" in entry}
@@ -223,7 +231,24 @@ def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None
       entry for entry in incoming["entries"] if "ref" not in entry or normalize(entry["headword"]) not in existing
   ]
   merge_value(target, incoming)
+  data_sources.metadata.prepare_sources(target)
   target["entries"].sort(key=lambda entry: normalize(entry["headword"]))
+
+
+def prepare_letter(path: pathlib.Path, source: typing.Any, letter: str) -> str | None:
+  original = load_document(path) if path.exists() else yaml_codec().load(
+      "format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
+  print(f"  Merging entries for {letter}...", file=sys.stderr, flush=True)
+  merged = copy.deepcopy(original)
+  merge_documents(merged, source, letter)
+  if merged == original:
+    print("  Unchanged.", file=sys.stderr, flush=True)
+    return None
+
+  print("  Rendering updated YAML...", file=sys.stderr, flush=True)
+  text = render(merged)
+  print("  Update prepared.", file=sys.stderr, flush=True)
+  return text
 
 
 def main() -> int:
@@ -234,11 +259,13 @@ def main() -> int:
                       help="DDDF YAML files, glob patterns or directories (recursive)")
   parser.add_argument("--entries", type=pathlib.Path, default=PATH_ENTRIES)
   parser.add_argument("--dry-run", action="store_true", help="Report changes without writing files")
+  parser.add_argument("--with-phrases", action="store_true", help="Merge both words and phrases (default: words only)")
   options = parser.parse_args()
 
   try:
-    source = load_sources(options.sources or [PATH_SOURCES])
+    source = load_sources(options.sources or [PATH_SOURCES], with_phrases=options.with_phrases)
     pending = []
+    elapsed_seconds: dict[pathlib.Path, float] = {}
     letters = sorted({normalize(entry["headword"])[0] for entry in source["entries"]})
     print(f"Processing {len(letters)} letter files (dry run: {options.dry_run}).", file=sys.stderr, flush=True)
 
@@ -248,24 +275,27 @@ def main() -> int:
 
       path = options.entries / f"words.{letter}.yaml"
       print(f"Letter [{index}/{len(letters)}] Loading {path}", file=sys.stderr, flush=True)
-      original = load_document(path) if path.exists() else yaml_codec().load(
-          "format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
-      print(f"  Merging entries for {letter}...", file=sys.stderr, flush=True)
-      merged = copy.deepcopy(original)
-      merge_documents(merged, source, letter)
-      if merged != original:
-        print("  Rendering updated YAML...", file=sys.stderr, flush=True)
-        pending.append((path, render(merged)))
-        print("  Update prepared.", file=sys.stderr, flush=True)
-      else:
-        print("  Unchanged.", file=sys.stderr, flush=True)
+      started = time.perf_counter()
+      text = prepare_letter(path, source, letter)
+      if text is not None:
+        pending.append((path, text))
+      elapsed_seconds[path] = time.perf_counter() - started
+      print(f"  {path.name}: processing took {elapsed_seconds[path]:.3f} seconds.", file=sys.stderr, flush=True)
 
     if not options.dry_run:
       options.entries.mkdir(parents=True, exist_ok=True)
 
       for index, (path, text) in enumerate(pending, start=1):
         print(f"Writing [{index}/{len(pending)}] {path}", file=sys.stderr, flush=True)
+        started = time.perf_counter()
         path.write_text(text, encoding="utf-8", newline="\n")
+        writing_seconds = time.perf_counter() - started
+        elapsed_seconds[path] += writing_seconds
+        print(f"  {path.name}: writing took {writing_seconds:.3f} seconds.", file=sys.stderr, flush=True)
+
+    print("Per-file elapsed time (processing + writing):", flush=True)
+    for path, seconds in elapsed_seconds.items():
+      print(f"  {path.name}: {seconds:.3f} seconds", flush=True)
 
     print(f"Files {'to update' if options.dry_run else 'updated'}: {len(pending)}")
     return 0

@@ -118,9 +118,15 @@ class MergeTests(unittest.TestCase):
       before = existing.read_bytes()
       preview = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
 
-      self.assertIn("Files to update: 2", preview.stdout)
+      self.assertIn("Files to update: 1", preview.stdout)
+      self.assertIn("words.a.yaml: processing took", preview.stderr)
       self.assertEqual(existing.read_bytes(), before)
       self.assertFalse((entries / "words.b.yaml").exists())
+      words_only = subprocess.run(command, capture_output=True, text=True, check=True)
+
+      self.assertIn("words.a.yaml: writing took", words_only.stderr)
+      self.assertFalse((entries / "words.b.yaml").exists())
+      command.append("--with-phrases")
       subprocess.run(command, capture_output=True, text=True, check=True)
       apple = tools.merge_data_sources.yaml_codec().load(existing.read_text(encoding="utf-8"))["entries"]
 
@@ -134,6 +140,17 @@ class MergeTests(unittest.TestCase):
       again = subprocess.run(command, capture_output=True, text=True, check=True)
 
       self.assertIn("Files updated: 0", again.stdout)
+
+  def test_default_filters_phrases_after_expanding_alternatives(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      path = pathlib.Path(directory) / "source.yaml"
+      path.write_text(HEADER + "  - headword: apple, as a result\n  - headword: well-being\n", encoding="utf-8")
+
+      words = tools.merge_data_sources.load_sources([path])
+      combined = tools.merge_data_sources.load_sources([path], with_phrases=True)
+
+      self.assertEqual([entry["headword"] for entry in words["entries"]], ["apple", "well-being"])
+      self.assertEqual([entry["headword"] for entry in combined["entries"]], ["apple", "as a result", "well-being"])
 
   def test_rejects_unmatched_source_pattern(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
@@ -151,6 +168,8 @@ class MergeTests(unittest.TestCase):
       dry = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
 
       self.assertIn("Files to update: 1", dry.stdout)
+      self.assertIn("Per-file elapsed time (processing + writing):", dry.stdout)
+      self.assertRegex(dry.stdout, r"words\.a\.yaml: \d+\.\d{3} seconds")
       self.assertIn("Source [1/1] Loading", dry.stderr)
       self.assertIn("Merging 1 source entries", dry.stderr)
       self.assertIn("Letter [1/1] Loading", dry.stderr)
@@ -165,6 +184,7 @@ class MergeTests(unittest.TestCase):
       again = subprocess.run(command, capture_output=True, text=True, check=True)
 
       self.assertIn("Files updated: 0", again.stdout)
+      self.assertRegex(again.stdout, r"words\.a\.yaml: \d+\.\d{3} seconds")
       self.assertIn("Unchanged.", again.stderr)
       self.assertEqual(output.read_bytes(), original)
       self.assertNotIn(b"\r", original)

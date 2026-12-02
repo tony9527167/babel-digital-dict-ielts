@@ -14,6 +14,7 @@ import yaml
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
+import data_sources.metadata
 import data_sources.oxford.cefr
 import data_sources.oxford.academic
 import data_sources.oxford.phrases
@@ -22,13 +23,7 @@ import data_sources.oxford.vocabulary
 import data_sources.oxford.awl
 
 PATH_PDFS = pathlib.Path(__file__).resolve().parent
-OXFORD_SOURCE = {
-    "id": "oxford",
-    "name": "Oxford Learner's Dictionary",
-    "url": "https://www.oxfordlearnersdictionaries.com/wordlists/",
-    "license": "Proprietary",
-    "attribution": "(c) Oxford University Press",
-}
+OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
 
 
 def parse_pdf(path: str | pathlib.Path) -> list[data_sources.oxford.cefr.Entry]:
