@@ -19,6 +19,7 @@ ignorePaths:
   - third_party/**
   - entries/**.yaml
   - data_sources/oxford/*.json
+  - data_sources/oxford/*.yaml
 
 overrides:
   - filename: "entries/*.yaml"

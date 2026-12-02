@@ -1,6 +1,5 @@
 """This script parses The Oxford 3000 and The Oxford 5000 PDF files."""
 import json
-import os
 import pathlib
 import re
 import sys
@@ -9,6 +8,12 @@ import typing
 
 import pdfplumber
 import pdfplumber.pdf
+import yaml
+
+if __package__:
+  from .vocabulary import CEFR_LEVELS, POS_NAMES
+else:
+  from vocabulary import CEFR_LEVELS, POS_NAMES
 
 
 class Entry(typing.TypedDict):
@@ -20,11 +25,8 @@ class Entry(typing.TypedDict):
   page: int
 
 
-PATH_BASE = pathlib.Path(__file__).parent
+LEVELS = set(CEFR_LEVELS)
 
-LEVELS = {"A1", "A2", "B1", "B2", "C1"}
-
-# cspell:ignore exclam
 POS = (r"(?:indefinite article|definite article|infinitive marker|auxiliary v\.|modal v\.|"
        r"phrasal v\.|number|exclam\.|pron\.|prep\.|conj\.|"
        r"adj\.|adv\.|det\.|n\.|v\.)")
@@ -118,28 +120,77 @@ def parse_pdf(path: str | pathlib.Path) -> list[Entry]:
   return entries
 
 
-if __name__ == "__main__":
+class SourceDumper(yaml.SafeDumper):
+  """Indent sequence items to match the repository's DDDF source files."""
+
+  # cSpell:ignore indentless
+  def increase_indent(self, flow: bool = False, indentless: bool = False) -> None:
+    return super().increase_indent(flow, False)
+
+
+def build_source(entries: list[Entry]) -> dict[str, typing.Any]:
+  """Merge source records into DDDF entries without inventing missing content."""
+  words: dict[str, dict[str, typing.Any]] = {}
+  for entry in entries:
+    word = words.setdefault(entry["headword"], {"headword": entry["headword"], "parts_of_speech": []})
+    parts = word["parts_of_speech"]
+    for abbreviation in entry["pos"]:
+      name = POS_NAMES[abbreviation]
+      part: dict[str, typing.Any] | None = next((part for part in parts if part["part_of_speech"] == name), None)
+      if part is None:
+        part = {"part_of_speech": name, "cefr": entry["level"]}
+        parts.append(part)
+      elif CEFR_LEVELS.index(entry["level"]) < CEFR_LEVELS.index(part["cefr"]):
+        part["cefr"] = entry["level"]
+
+      if entry["gloss"]:
+        senses = part.setdefault("senses", [])
+        if not any(sense["definition"] == entry["gloss"] for sense in senses):
+          senses.append({"definition": entry["gloss"]})
+
+  for word in words.values():
+    sense_number = 0
+    for source_part in word["parts_of_speech"]:
+      for sense in source_part.get("senses", []):
+        sense_number += 1
+        sense["id"] = f"{word['headword']}.{sense_number}"
+
+  return {"format": "DDDF", "version": 1, "language": "en", "entries": list(words.values())}
+
+
+def render_source(document: dict[str, typing.Any]) -> str:
+  text = yaml.dump(document, Dumper=SourceDumper, allow_unicode=True, sort_keys=False, width=120)
+  lines: list[str] = []
+  for line in text.splitlines():
+    if lines and (line == "entries:" or (line.lstrip().startswith("- ") and not lines[-1].endswith(":"))):
+      lines.append("")
+    lines.append(line)
+  return "\n".join(lines) + "\n"
+
+
+def write_results(path: pathlib.Path, entries: list[Entry]) -> None:
+  path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
+                                       encoding="utf-8",
+                                       newline="\n")
+  path.with_suffix(".yaml").write_text(render_source(build_source(entries)), encoding="utf-8", newline="\n")
+
+
+def main() -> None:
   if len(sys.argv) != 2:
     print("Usage: python parser.py <pdf_file>")
     sys.exit(1)
 
-  path_src = sys.argv[1]
-  prefix, ext = os.path.splitext(path_src)
-  if ext != '.pdf':
+  path = pathlib.Path(sys.argv[1])
+  if path.suffix != ".pdf":
     print("Error: Input file must be a PDF")
     sys.exit(1)
 
-  entries = parse_pdf(path_src)
-
-  PATH_SAVE_TO = pathlib.Path(f"{prefix}.json")
-
-  PATH_SAVE_TO.write_text(
-      json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
-      encoding="utf-8",
-  )
-
+  entries = parse_pdf(path)
+  write_results(path, entries)
   print(f"{len(entries)} rows")
   print(dict(collections.Counter(entry["level"] for entry in entries)))
+  print(f"unique words: {len(set(entry['headword'] for entry in entries))}")
 
-  word_uniq = len(set(entry["headword"] for entry in entries))
-  print(f"unique words: {word_uniq}")
+
+if __name__ == "__main__":
+  main()

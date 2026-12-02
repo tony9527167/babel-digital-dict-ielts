@@ -17,3 +17,4 @@
 - Use one blank line between completed blocks (for example, between `translations` and `sources`) and between entities (sources, entries, word forms, parts of speech, senses, and examples).
 - Use UK spellings for full entries. Equivalent US spellings contain only `headword` and `ref`; keep distinct UK meanings separate and preserve searchable inflections.
 - Give each sense in the IELTS dictionary at least one natural example matching its meaning and part of speech. Keep all `ipa` values double-quoted.
+- Record the Oxford (CEFR) level under the part of speech it describes, as `cefr` directly below `part_of_speech`; use the earliest level when homographs repeat a part of speech.
