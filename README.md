@@ -15,6 +15,24 @@ python3 -m pip install -r requirements.txt
 python3 count_entries.py
 ```
 
+## Oxford vocabulary coverage
+
+Compare all Oxford JSON lists with dictionary headwords, including spelling references:
+
+```sh
+python3 check_oxford_coverage.py
+python3 check_oxford_coverage.py --json > build/oxford-coverage.json
+```
+
+Create `build/` before using the second command. The report shows total and exclusive word and headword counts for YAML and Oxford, plus coverage per Oxford source. YAML words are full entries excluding `ref` entries; Oxford words are source records, including duplicates across and within files. Headwords are distinct labels, including YAML spelling references and splitting Oxford labels such as `a, an`. A word is exclusive when none of its headwords occurs in the other vocabulary; an unmatched alternative can therefore be an exclusive headword without making its Oxford record exclusive. Matching ignores case and repeated whitespace; inflections and meanings are not checked. Use `--verbose` to list headwords exclusive to either side, and `--entries` and `--oxford` to override the input directories. Missing vocabulary is reported without failing the command; invalid inputs fail.
+
+Run the regression tests from the repository root:
+
+```sh
+python3 data_sources/oxford/test_parser.py
+python3 -m unittest discover -s tests
+```
+
 ## Build source format from scratch
 
 1. Analyze all Cambridge English IELTS material in books 4–21.
@@ -58,7 +76,7 @@ CSpell checks the Python scripts, documentation, and dictionary YAML, including 
 
 `npm install` also installs Husky's pre-commit hook, which runs the spelling check and checks staged changes for whitespace errors.
 
-GitHub Actions runs the spelling check and builds `ielts.dddc` on pushes, pull requests, and manual runs. Download the `ielts-dddc` artifact from the workflow run. The build runs independently of the spelling check.
+GitHub Actions runs the spelling check, Oxford parser and coverage regression tests, and builds `ielts.dddc` on pushes, pull requests, and manual runs. Download the `ielts-dddc` artifact from the workflow run. The build runs independently of the spelling check and requires the tests to pass.
 
 ## LICENSE
 

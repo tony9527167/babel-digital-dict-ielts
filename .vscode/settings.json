@@ -1,5 +1,8 @@
 {
-  "yapf.interpreter": ["/opt/homebrew/bin/python3.14"],  
+  "yapf.interpreter": [
+    // "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    // "/opt/homebrew/bin/python3.14",
+  ],  
   "files.encoding": "utf8",
   "files.eol": "\n",
   "[python]": {
