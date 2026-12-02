@@ -13,6 +13,52 @@ HEADER = 'format: DDDF\nversion: 1\nlanguage: en\nentries:\n'
 
 class MergeTests(unittest.TestCase):
 
+  def test_cli_pattern_updates_existing_and_creates_missing_letter(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      root = pathlib.Path(directory)
+      sources = root / "data_sources" / "oxford"
+      sources.mkdir(parents=True)
+      minimal_header = 'format: DDDF\nversion: 1\nentries:\n'
+      (sources / "3000.yaml").write_text(minimal_header + '''  - headword: apple
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: A1
+''',
+                                         encoding="utf-8")
+      (sources / "5000.yaml").write_text(minimal_header + '''  - headword: apple
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: B1
+
+  - headword: by the way
+''',
+                                         encoding="utf-8")
+      entries = root / "entries"
+      entries.mkdir()
+      existing = entries / "words.a.yaml"
+      existing.write_text(HEADER + '  - headword: apple\n    ipa: "fruit"\n', encoding="utf-8")
+      script = pathlib.Path(__file__).resolve().parents[1] / "tools" / "merge_data_sources.py"
+      command = [sys.executable, str(script), str(sources / "*.yaml"), "--entries", str(entries)]
+      before = existing.read_bytes()
+      preview = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
+      self.assertIn("Files to update: 2", preview.stdout)
+      self.assertEqual(existing.read_bytes(), before)
+      self.assertFalse((entries / "words.b.yaml").exists())
+      subprocess.run(command, capture_output=True, text=True, check=True)
+      apple = yaml_codec().load(existing.read_text(encoding="utf-8"))["entries"]
+      self.assertEqual(len(apple), 1)
+      self.assertEqual(apple[0]["ipa"], "fruit")
+      self.assertEqual(apple[0]["parts_of_speech"][0]["cefr"], "A1")
+      phrases = yaml_codec().load((entries / "words.b.yaml").read_text(encoding="utf-8"))["entries"]
+      self.assertEqual(phrases, [{"headword": "by the way"}])
+      again = subprocess.run(command, capture_output=True, text=True, check=True)
+      self.assertIn("Files updated: 0", again.stdout)
+
+  def test_rejects_unmatched_source_pattern(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      with self.assertRaisesRegex(ValueError, "No DDDF YAML source files match"):
+        load_sources([pathlib.Path(directory) / "*.yaml"])
+
   def test_cli_dry_run_write_and_idempotence(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
       root = pathlib.Path(directory)

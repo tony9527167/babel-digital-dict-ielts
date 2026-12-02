@@ -3,6 +3,7 @@
 
 import argparse
 import copy
+import glob
 import io
 import pathlib
 import re
@@ -79,7 +80,7 @@ def load_document(path: pathlib.Path) -> Any:
   document = yaml_codec().load(path.read_text(encoding="utf-8"))
   if not isinstance(document, MutableMapping) or document.get("format") != "DDDF":
     raise ValueError(f"{path}: expected DDDF format")
-  if document.get("version") != 1 or document.get("language") != "en":
+  if document.get("version") != 1 or document.get("language", "en") != "en":
     raise ValueError(f"{path}: expected DDDF version 1, language en")
   if not isinstance(document.get("entries"), MutableSequence):
     raise ValueError(f"{path}: expected entries list")
@@ -134,9 +135,18 @@ def render(document: Any) -> str:
 
 def load_sources(paths: list[pathlib.Path]) -> Any:
   combined = yaml_codec().load("format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
+  expanded_paths = []
+  for path in paths:
+    if glob.has_magic(str(path)):
+      matches = [pathlib.Path(match) for match in glob.glob(str(path), recursive=True)]
+      if not matches:
+        raise ValueError(f"No DDDF YAML source files match: {path}")
+      expanded_paths.extend(matches)
+    else:
+      expanded_paths.append(path)
   files = sorted({
       file
-      for path in paths
+      for path in expanded_paths
       for file in (list(path.rglob("*.yaml")) + list(path.rglob("*.yml")) if path.is_dir() else [path])
   })
   if not files:
@@ -178,7 +188,10 @@ def merge_documents(target: Any, source: Any, letter: str) -> None:
 
 def main() -> int:
   parser = argparse.ArgumentParser(description=__doc__)
-  parser.add_argument("sources", nargs="*", type=pathlib.Path, help="DDDF YAML files or directories (recursive)")
+  parser.add_argument("sources",
+                      nargs="*",
+                      type=pathlib.Path,
+                      help="DDDF YAML files, glob patterns or directories (recursive)")
   parser.add_argument("--entries", type=pathlib.Path, default=PATH_ENTRIES)
   parser.add_argument("--dry-run", action="store_true", help="Report changes without writing files")
   options = parser.parse_args()
