@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import unittest.mock
 
 import msgpack
 import ruamel.yaml.comments
@@ -16,6 +17,20 @@ HEADER = 'format: DDDF\nversion: 1\nlanguage: en\nentries:\n'
 
 
 class MergeTests(unittest.TestCase):
+
+  def test_source_progress_is_flushed_before_loading(self) -> None:
+    source = pathlib.Path("example.yaml")
+
+    def fail_load(path: pathlib.Path) -> None:
+      self.assertEqual(path, source)
+      output.assert_any_call("Source [1/1] Loading example.yaml", file=sys.stderr, flush=True)
+      raise ValueError("Stopped after progress output")
+
+    with unittest.mock.patch("builtins.print") as output, unittest.mock.patch.object(tools.merge_data_sources,
+                                                                                     "load_document",
+                                                                                     side_effect=fail_load):
+      with self.assertRaisesRegex(ValueError, "Stopped after progress output"):
+        tools.merge_data_sources.load_sources([source])
 
   def test_inserts_missing_level_after_part_of_speech_in_yaml_mapping(self) -> None:
     target = tools.merge_data_sources.yaml_codec().load("part_of_speech: noun\nsenses: []\n")
@@ -136,13 +151,21 @@ class MergeTests(unittest.TestCase):
       dry = subprocess.run(command + ["--dry-run"], capture_output=True, text=True, check=True)
 
       self.assertIn("Files to update: 1", dry.stdout)
+      self.assertIn("Source [1/1] Loading", dry.stderr)
+      self.assertIn("Merging 1 source entries", dry.stderr)
+      self.assertIn("Letter [1/1] Loading", dry.stderr)
+      self.assertIn("Rendering updated YAML", dry.stderr)
+      self.assertNotIn("Writing [", dry.stderr)
       self.assertFalse(entries.exists())
-      subprocess.run(command, capture_output=True, text=True, check=True)
+      written = subprocess.run(command, capture_output=True, text=True, check=True)
+
+      self.assertIn("Writing [1/1]", written.stderr)
       output = entries / "words.a.yaml"
       original = output.read_bytes()
       again = subprocess.run(command, capture_output=True, text=True, check=True)
 
       self.assertIn("Files updated: 0", again.stdout)
+      self.assertIn("Unchanged.", again.stderr)
       self.assertEqual(output.read_bytes(), original)
       self.assertNotIn(b"\r", original)
 

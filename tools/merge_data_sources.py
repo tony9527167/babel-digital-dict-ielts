@@ -157,6 +157,7 @@ def render(document: typing.Any) -> str:
 def load_sources(paths: list[pathlib.Path]) -> typing.Any:
   combined = yaml_codec().load("format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
   expanded_paths = []
+  print("Finding source YAML files...", file=sys.stderr, flush=True)
 
   for path in paths:
     if glob.has_magic(str(path)):
@@ -177,7 +178,10 @@ def load_sources(paths: list[pathlib.Path]) -> typing.Any:
   if not files:
     raise ValueError("No DDDF YAML source files found")
 
-  for path in files:
+  print(f"Found {len(files)} source files.", file=sys.stderr, flush=True)
+
+  for index, path in enumerate(files, start=1):
+    print(f"Source [{index}/{len(files)}] Loading {path}", file=sys.stderr, flush=True)
     document = load_document(path)
     expanded = []
 
@@ -192,7 +196,9 @@ def load_sources(paths: list[pathlib.Path]) -> typing.Any:
         expanded.append(clone)
 
     document["entries"] = expanded
+    print(f"  Merging {len(expanded)} source entries...", file=sys.stderr, flush=True)
     merge_value(combined, document)
+    print(f"  Combined entries: {len(combined['entries'])}", file=sys.stderr, flush=True)
 
   return combined
 
@@ -233,23 +239,32 @@ def main() -> int:
   try:
     source = load_sources(options.sources or [PATH_SOURCES])
     pending = []
+    letters = sorted({normalize(entry["headword"])[0] for entry in source["entries"]})
+    print(f"Processing {len(letters)} letter files (dry run: {options.dry_run}).", file=sys.stderr, flush=True)
 
-    for letter in sorted({normalize(entry["headword"])[0] for entry in source["entries"]}):
+    for index, letter in enumerate(letters, start=1):
       if letter not in "abcdefghijklmnopqrstuvwxyz":
         raise ValueError(f"Unsupported headword initial: {letter!r}")
 
       path = options.entries / f"words.{letter}.yaml"
+      print(f"Letter [{index}/{len(letters)}] Loading {path}", file=sys.stderr, flush=True)
       original = load_document(path) if path.exists() else yaml_codec().load(
           "format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
+      print(f"  Merging entries for {letter}...", file=sys.stderr, flush=True)
       merged = copy.deepcopy(original)
       merge_documents(merged, source, letter)
       if merged != original:
+        print("  Rendering updated YAML...", file=sys.stderr, flush=True)
         pending.append((path, render(merged)))
+        print("  Update prepared.", file=sys.stderr, flush=True)
+      else:
+        print("  Unchanged.", file=sys.stderr, flush=True)
 
     if not options.dry_run:
       options.entries.mkdir(parents=True, exist_ok=True)
 
-      for path, text in pending:
+      for index, (path, text) in enumerate(pending, start=1):
+        print(f"Writing [{index}/{len(pending)}] {path}", file=sys.stderr, flush=True)
         path.write_text(text, encoding="utf-8", newline="\n")
 
     print(f"Files {'to update' if options.dry_run else 'updated'}: {len(pending)}")
