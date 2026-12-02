@@ -19,5 +19,6 @@ POS_NAMES = {
     "indefinite article": "indefinite article",
     "definite article": "definite article",
     "phrasal v.": "phrasal verb",
+    "linking v.": "linking verb",
     "infinitive marker": "infinitive marker",
 }

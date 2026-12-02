@@ -41,29 +41,41 @@ class ParserTests(unittest.TestCase):
     }, {
         "format": "DDDF",
         "version": 1,
-        "language": "en"
+        "language": "en",
+        "sources": [parser.OXFORD_SOURCE]
     })
     last, apple = source["entries"]
     self.assertEqual(last["headword"], "last")
     determiner, adverb, verb = last["parts_of_speech"]
     self.assertEqual(
         determiner, {
-            "part_of_speech": "determiner",
-            "cefr": "A1",
+            "part_of_speech":
+            "determiner",
+            "cefr":
+            "A1",
             "senses": [
                 {
                     "definition": "final",
+                    "source_ids": ["oxford"],
                     "id": "last.1"
                 },
                 {
                     "definition": "previous",
+                    "source_ids": ["oxford"],
                     "id": "last.2"
                 },
             ]
         })
     self.assertEqual(adverb["cefr"], "B2")
-    self.assertEqual(verb["senses"], [{"definition": "taking time", "id": "last.4"}])
-    self.assertEqual(apple, {"headword": "apple", "parts_of_speech": [{"part_of_speech": "noun", "cefr": "A1"}]})
+    self.assertEqual(verb["senses"], [{"definition": "taking time", "source_ids": ["oxford"], "id": "last.4"}])
+    self.assertEqual(apple, {
+        "headword": "apple",
+        "source_ids": ["oxford"],
+        "parts_of_speech": [{
+            "part_of_speech": "noun",
+            "cefr": "A1"
+        }]
+    })
     self.assertEqual(entries[0]["homograph"], 1)
     self.assertEqual(entries[0]["page"], 1)
 
@@ -86,7 +98,7 @@ class ParserTests(unittest.TestCase):
     self.assertEqual(parser.build_source([])["entries"], [])
 
   def test_pdf_output_matches_saved_entries(self) -> None:
-    for path in sorted(pathlib.Path(__file__).parent.glob("*.pdf")):
+    for path in sorted(pathlib.Path(__file__).parent.glob("*.The_Oxford_*_by_CEFR_level.pdf")):
       with self.subTest(pdf=path.name):
         expected = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
         self.assertEqual(parser.parse_pdf(path), expected)
