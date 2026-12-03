@@ -1,0 +1,6178 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: dad
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: daily
+    topics:
+      - Culture
+      - TV, radio and news
+      - Time and space
+      - Time
+
+    ipa: "'deili"
+    word_forms:
+      - form: dailies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: dairy
+    topics:
+      - Food and drink
+      - Food
+      - The natural world
+      - Farming
+
+    ipa: "'dєәri"
+    word_forms:
+      - form: dairies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: dam
+    topics:
+      - Homes and buildings
+      - Buildings
+      - The natural world
+      - Geography
+      - The environment
+
+    ipa: "dæm"
+    word_forms:
+      - form: dams
+        kind: plural
+        part_of_speech: noun
+
+      - form: dammed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: damming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dammed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dams
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: damage
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+
+    ipa: "'dæmidʒ"
+    word_forms:
+      - form: damages
+        kind: plural
+        part_of_speech: noun
+
+      - form: damaged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: damaging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: damaged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: damages
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: damaging
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: dance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Music
+      - Leisure
+      - Hobbies
+
+  - headword: dancer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Hobbies
+      - Work and business
+      - Jobs
+
+  - headword: dancing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Hobbies
+
+  - headword: danger
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Danger
+      - Politics and society
+      - War and conflict
+
+  - headword: dangerous
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Danger
+      - Politics and society
+      - War and conflict
+      - Work and business
+      - Working life
+
+  - headword: dare
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - Notions
+      - Danger
+      - People
+      - Personal qualities
+
+  - headword: dark
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - The natural world
+      - Weather
+
+  - headword: darkness
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+  - headword: data
+    topics:
+      - Science and technology
+      - Computers
+      - Scientific research
+
+    ipa: "'deitә"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: database
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: date
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Food
+      - People
+      - Family and relationships
+      - Time and space
+      - History
+      - Time
+
+  - headword: daughter
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: dawn
+    topics:
+      - Time and space
+      - Time
+
+    ipa: "dɒ:n"
+    word_forms:
+      - form: dawned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dawns
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: dawned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dawning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dawns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: day
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - History
+      - Time
+
+  - headword: dead
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: deadline
+    topics: []
+    ipa: "'dedlain"
+    word_forms:
+      - form: deadlines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: deadly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Danger
+
+  - headword: deal
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Leisure
+      - Games and toys
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+      - Work and business
+      - Business
+
+    ipa: "di:l"
+    word_forms:
+      - form: deals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dealer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Games and toys
+      - Politics and society
+      - Crime and punishment
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: dear
+    topics:
+      - People
+      - Personal qualities
+      - Work and business
+      - Money
+
+    ipa: "'diә"
+    word_forms:
+      - form: dearest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: dearer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: exclamation
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: death
+    topics:
+      - People
+      - Life stages
+
+    ipa: "deθ"
+    word_forms:
+      - form: deaths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: debate
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Politics
+
+    ipa: "di'beit"
+    word_forms:
+      - form: debates
+        kind: plural
+        part_of_speech: noun
+
+      - form: debated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: debating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: debated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: debates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: debris
+    topics: []
+    ipa: "'deibri:"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: debt
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+    ipa: "det"
+    word_forms:
+      - form: debts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: debut
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: decade
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: December
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: decent
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'di:sәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: decide
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "di'said"
+    word_forms:
+      - form: decided
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: decided
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deciding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: decides
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: decision
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: decision-making
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: decisive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: deck
+    topics:
+      - Culture
+      - Music
+      - Homes and buildings
+      - Gardens
+      - Science and technology
+      - Computers
+      - Travel
+      - Transport by bus and train
+      - Transport by water
+
+    ipa: "dek"
+    word_forms:
+      - form: decks
+        kind: plural
+        part_of_speech: noun
+
+      - form: decked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: decked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: decking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: decks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: declaration
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: declare
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Money
+
+    ipa: "di'klєә"
+    word_forms:
+      - form: declared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: declared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: declaring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: declares
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: decline
+    topics:
+      - Communication
+      - Language
+      - Notions
+      - Change, cause and effect
+      - Work and business
+      - Money
+
+    ipa: "di'klain"
+    word_forms:
+      - form: declined
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: declined
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: declining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: declines
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: declines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: decorate
+    topics:
+      - Culture
+      - Art
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "'dekәreit"
+    word_forms:
+      - form: decorated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: decorated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: decorating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: decorates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: decoration
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Politics and society
+      - Religion and festivals
+
+  - headword: decrease
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Work and business
+      - Money
+
+    ipa: "'di:kri:s"
+    word_forms:
+      - form: decreased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: decreases
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: decreased
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: decreasing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: decreases
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: decrease.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dedicated
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: dedication
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: deed
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Politics and society
+      - Law and justice
+
+    ipa: "di:d"
+    word_forms:
+      - form: deeds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: deem
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "di:m"
+    word_forms:
+      - form: deemed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deems
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: deemed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: deeming
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: deep
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Functions
+      - Opinion and argument
+
+  - headword: deeply
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: default
+    topics:
+      - Functions
+      - Permission and obligation
+      - Preferences and decisions
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Computers
+
+    ipa: "di'fɒ:lt"
+    word_forms:
+      - form: defaults
+        kind: plural
+        part_of_speech: noun
+
+      - form: defaulted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: defaulted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: defaulting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: defaults
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: defeat
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "di'fi:t"
+    word_forms:
+      - form: defeats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: defect
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: defence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Law and justice
+      - War and conflict
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: defend
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Law and justice
+      - War and conflict
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "di'fend"
+    word_forms:
+      - form: defending
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: defended
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: defended
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: defends
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: defender
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: defensive
+    topics: []
+    ipa: "di'fensiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: deficiency
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: deficit
+    topics:
+      - Work and business
+      - Business
+
+    ipa: "'defisit"
+    word_forms:
+      - form: deficits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: define
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: definite
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B2
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: definitely
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: definition
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: defy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: degree
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "di'gri:"
+    word_forms:
+      - form: degrees
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: delay
+    topics: []
+    ipa: "di'lei"
+    word_forms:
+      - form: delayed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: delays
+        kind: plural
+        part_of_speech: noun
+
+      - form: delayed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: delaying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: delays
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: delegate
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "'deligeit"
+    word_forms:
+      - form: delegates
+        kind: plural
+        part_of_speech: noun
+
+      - form: delegated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: delegating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: delegates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: delegated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: delegation
+    topics: []
+    ipa: ".deli'geiʃәn"
+    word_forms:
+      - form: delegations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: delete
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Science and technology
+      - Computers
+
+    ipa: "di'li:t"
+    word_forms:
+      - form: deleted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deleting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: deletes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: deleted
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: deliberate
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "di'libәrәt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: deliberately
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: delicate
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "'delikәt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: delicious
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "di'liʃәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: delicious.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: delight
+    topics: []
+    ipa: "di'lait"
+    word_forms:
+      - form: delights
+        kind: plural
+        part_of_speech: noun
+
+      - form: delighted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: delighting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: delighted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: delights
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: delighted
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: deliver
+    topics:
+      - Leisure
+      - Shopping
+      - People
+      - Life stages
+
+    ipa: "di'livә"
+    word_forms:
+      - form: delivered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: delivering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: delivered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: delivers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: delivery
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - People
+      - Life stages
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: demand
+    topics: []
+    ipa: "di'mɑ:nd"
+    word_forms:
+      - form: demands
+        kind: plural
+        part_of_speech: noun
+
+      - form: demanded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: demanding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: demanded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: demands
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: democracy
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "di'mɒkrәsi"
+    word_forms:
+      - form: democracies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: democratic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: demon
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: demonstrate
+    topics:
+      - Politics and society
+      - Social issues
+
+    ipa: "'demәnstreit"
+    word_forms:
+      - form: demonstrated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: demonstrates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: demonstrated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: demonstrating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: demonstration
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: denial
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: denounce
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: dense
+    topics: []
+    ipa: "dens"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: density
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'densiti"
+    word_forms:
+      - form: densities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: dentist
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+      - Work and business
+      - Jobs
+
+  - headword: deny
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: depart
+    topics: []
+    ipa: "di'pɑ:t"
+    word_forms:
+      - form: departing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: departed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: departed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: departs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: department
+    topics:
+      - Leisure
+      - Shopping
+      - People
+      - Education
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+      - Working life
+
+    ipa: "di'pɑ:tmәnt"
+    word_forms:
+      - form: departments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: departure
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by air
+      - Transport by bus and train
+
+  - headword: depend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dependence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Health
+      - Health problems
+      - Politics and society
+      - Social issues
+
+  - headword: dependent
+    topics:
+      - Health
+      - Health problems
+      - Politics and society
+      - Social issues
+
+    ipa: "di'pendәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: depict
+    topics:
+      - Culture
+      - Art
+      - Literature and writing
+
+    ipa: "di'pikt"
+    word_forms:
+      - form: depicting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: depicted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: depicts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: depicted
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: deploy
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "di'plɒi"
+    word_forms:
+      - form: deployed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deploying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: deployed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: deploys
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: deployment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: deposit
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Politics and society
+      - Politics
+      - The natural world
+      - Geography
+      - Work and business
+      - Money
+
+    ipa: "di'pɒzit"
+    word_forms:
+      - form: deposits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: depressed
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Mental health
+      - People
+      - Feelings
+      - Work and business
+      - Money
+
+  - headword: depressing
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: depression
+    topics:
+      - Health
+      - Mental health
+      - People
+      - Feelings
+      - Politics and society
+      - Social issues
+      - The natural world
+      - Weather
+      - Work and business
+      - Money
+
+    ipa: "di'preʃәn"
+    word_forms:
+      - form: depressions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: deprive
+    topics: []
+    ipa: "di'praiv"
+    word_forms:
+      - form: deprived
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: depriving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: deprived
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: deprives
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: depth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+      - Science and technology
+      - Maths and measurement
+
+  - headword: deputy
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Law and justice
+      - Politics
+      - Work and business
+      - Business
+
+    ipa: "'depjuti"
+    word_forms:
+      - form: deputies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: derive
+    topics: []
+    ipa: "di'raiv"
+    word_forms:
+      - form: derived
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: derives
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: deriving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: derived
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: descend
+    topics: []
+    ipa: "di'send"
+    word_forms:
+      - form: descended
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: descended
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: descending
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: descends
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: descent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+      - Time and space
+      - History
+      - Travel
+      - Transport by air
+
+  - headword: describe
+    topics: []
+    ipa: "di'skraib"
+    word_forms:
+      - form: described
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: described
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: describes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: describing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: description
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: desert
+    topics:
+      - Politics and society
+      - War and conflict
+      - The natural world
+      - Geography
+
+    ipa: "'dezәt. di'sә:t"
+    word_forms:
+      - form: deserted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deserts
+        kind: plural
+        part_of_speech: noun
+
+      - form: deserted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: deserting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: deserts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: deserve
+    topics: []
+    ipa: "di'zә:v"
+    word_forms:
+      - form: deserves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: deserved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: deserved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deserving
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: design
+    topics:
+      - Culture
+      - Art
+      - Homes and buildings
+      - Buildings
+
+    ipa: "di'zain"
+    word_forms:
+      - form: designs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: designate
+    topics: []
+    ipa: "'dezigneit"
+    word_forms:
+      - form: designated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: designated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: designating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: designates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: designer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: B1
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Work and business
+      - Jobs
+
+  - headword: desirable
+    topics: []
+    ipa: "di'zairәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: desire
+    topics:
+      - People
+      - Feelings
+
+    ipa: "di'zaiә"
+    word_forms:
+      - form: desires
+        kind: plural
+        part_of_speech: noun
+
+      - form: desired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: desired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: desires
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: desiring
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: desk
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - People
+      - Education
+      - Travel
+      - Holidays
+      - Work and business
+      - Working life
+
+  - headword: desktop
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: desperate
+    topics:
+      - Notions
+      - Danger
+      - Difficulty and failure
+      - People
+      - Feelings
+
+    ipa: "'despәrәt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: desperately
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: despite
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: noun
+
+  - headword: dessert
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Food
+
+  - headword: destination
+    topics:
+      - Travel
+      - Holidays
+
+    ipa: ".desti'neiʃәn"
+    word_forms:
+      - form: destinations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: destroy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: destruction
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: destructive
+    topics: []
+    ipa: "di'strʌktiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: detail
+    topics:
+      - Culture
+      - Art
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'di:teil"
+    word_forms:
+      - form: details
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: detailed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: detain
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+
+  - headword: detect
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "di'tekt"
+    word_forms:
+      - form: detected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: detecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: detected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: detects
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: detection
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: detective
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+      - Work and business
+      - Jobs
+
+  - headword: detention
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Crime and punishment
+
+  - headword: deteriorate
+    topics:
+      - Notions
+      - Change, cause and effect
+
+    ipa: "di'tiәriәreit"
+    word_forms:
+      - form: deteriorated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: deteriorated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: deteriorates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: deteriorating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: determination
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: determine
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "di'tә:min"
+    word_forms:
+      - form: determined
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: determining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: determines
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: determined
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: determined
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: devastate
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'devәsteit"
+    word_forms:
+      - form: devastated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: devastated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: devastating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: devastates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: devastating
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: develop
+    topics:
+      - Health
+      - Health problems
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Scientific research
+
+    ipa: "di'velәp"
+    word_forms:
+      - form: developed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: developing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: developed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: develops
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: development
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Scientific research
+      - Work and business
+      - Money
+
+  - headword: device
+    topics:
+      - Science and technology
+      - Engineering
+
+    ipa: "di'vais"
+    word_forms:
+      - form: devices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: devil
+    topics: []
+    ipa: "'devәl"
+    word_forms:
+      - form: devils
+        kind: plural
+        part_of_speech: noun
+
+      - form: devilled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: devilled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: devilling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: devils
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: devise
+    topics: []
+    ipa: "di'vaiz"
+    word_forms:
+      - form: devised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: devising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: devised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: devises
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: devote
+    topics: []
+    ipa: "di'vәut"
+    word_forms:
+      - form: devoted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: devoted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: devoting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: devotes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: diabetes
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "daiә'bi:ti:z"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: diagnose
+    topics:
+      - Health
+      - Healthcare
+
+    ipa: "'daiәgnәuz"
+    word_forms:
+      - form: diagnosed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: diagnosed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: diagnosing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: diagnoses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: diagnosis
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: diagram
+    topics: []
+    ipa: "'daiәɡræm"
+    word_forms:
+      - form: diagrams
+        kind: plural
+        part_of_speech: noun
+
+      - form: diagrammed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: diagramming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: diagrammed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: diagrams
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dialogue
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Politics
+
+  - headword: diamond
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Colours and Shapes
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "'daiәmәnd"
+    word_forms:
+      - form: diamonds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: diary
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "'daiәri"
+    word_forms:
+      - form: diaries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: dictate
+    topics:
+      - Culture
+      - Literature and writing
+      - Functions
+      - Permission and obligation
+
+    ipa: "'dikteit"
+    word_forms:
+      - form: dictated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dictates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: dictated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dictates
+        kind: plural
+        part_of_speech: noun
+
+      - form: dictating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: dictionary
+    topics:
+      - People
+      - Education
+
+    ipa: "'dikʃәnәri"
+    word_forms:
+      - form: dictionaries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: die
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: diet
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "'daiәt"
+    word_forms:
+      - form: diets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    source_ids:
+      - oxford
+
+  - headword: differ
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "'difә"
+    word_forms:
+      - form: differs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: differed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: differing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: differed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: difference
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: different
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: differentiate
+    topics: []
+    ipa: ".difә'renʃieit"
+    word_forms:
+      - form: differentiated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: differentiated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: differentiates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: differentiating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: differentiate.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: differently
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: difficult
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - People
+      - Personal qualities
+
+  - headword: difficulty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: dig
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Time and space
+      - History
+
+  - headword: digital
+    topics:
+      - Culture
+      - TV, radio and news
+      - Science and technology
+      - Computers
+
+    ipa: "'didʒitәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dignity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: dilemma
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "di'lemә"
+    word_forms:
+      - form: dilemmas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: dimension
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "dai'menʃәn"
+    word_forms:
+      - form: dimensions
+        kind: plural
+        part_of_speech: noun
+
+      - form: dimensioned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dimensioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dimensioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dimensions
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: diminish
+    topics: []
+    ipa: "di'miniʃ"
+    word_forms:
+      - form: diminished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: diminishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: diminishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: diminished
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: diminish.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: dinner
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: dip
+    topics:
+      - Food and drink
+      - Food
+      - Notions
+      - Change, cause and effect
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Money
+
+    ipa: "dip"
+    word_forms:
+      - form: dips
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: diplomat
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Jobs
+
+    ipa: "'diplәmæt"
+    word_forms:
+      - form: diplomats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: diplomatic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C1
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: direct
+    topics:
+      - Culture
+      - Film and theatre
+
+    ipa: "di'rekt"
+    word_forms:
+      - form: directed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: directing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: directed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: directs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: direction
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: directly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: director
+    topics:
+      - Culture
+      - Film and theatre
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "di'rektә"
+    word_forms:
+      - form: directors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: dirt
+    topics: []
+    ipa: "dә:t"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: dirty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: disability
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Disability
+
+  - headword: disabled
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Disability
+
+  - headword: disadvantage
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: disagree
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: ".disә'gri:"
+    word_forms:
+      - form: disagreed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: disagrees
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: disagreeing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: disagreed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: disagreement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: disappear
+    topics: []
+    ipa: ".disә'piә"
+    word_forms:
+      - form: disappeared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: disappeared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: disappears
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: disappearing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: disappoint
+    topics:
+      - People
+      - Feelings
+
+    ipa: ".disә'pɒint"
+    word_forms:
+      - form: disappointed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: disappointed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: disappoints
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: disappointing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: disappointed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: disappointing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - People
+      - Feelings
+
+  - headword: disappointment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: disaster
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "di'zɑ:stә"
+    word_forms:
+      - form: disasters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: disastrous
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: discard
+    topics: []
+    ipa: "dis'kɑ:d"
+    word_forms:
+      - form: discarded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: discarded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: discarding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: discards
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: discards
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: discharge
+    topics:
+      - Health
+      - Healthcare
+      - Politics and society
+      - Law and justice
+
+    ipa: "dis'tʃɑ:dʒ"
+    word_forms:
+      - form: discharged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: discharges
+        kind: plural
+        part_of_speech: noun
+
+      - form: discharging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: discharges
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: discharged
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: discharge.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: discipline
+    topics:
+      - People
+      - Education
+      - Life stages
+      - Work and business
+      - Working life
+
+    ipa: "'disiplin"
+    word_forms:
+      - form: disciplines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: disclose
+    topics: []
+    ipa: "dis'klәuz"
+    word_forms:
+      - form: disclosed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: disclosing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: disclosed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: discloses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: disclosure
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: discount
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "'diskaunt"
+    word_forms:
+      - form: discounts
+        kind: plural
+        part_of_speech: noun
+
+      - form: discounted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: discounting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: discounted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: discounts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: discourage
+    topics: []
+    ipa: "dis'kʌridʒ"
+    word_forms:
+      - form: discouraged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: discouraged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: discouraging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: discourages
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: discourse
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: discover
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "dis'kʌvә"
+    word_forms:
+      - form: discovered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: discovered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: discovering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: discovers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: discovery
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Scientific research
+
+  - headword: discretion
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: discrimination
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Working life
+
+    ipa: "dis.krimi'neiʃәn"
+    word_forms:
+      - form: discriminations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: discuss
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Opinion and argument
+
+  - headword: discussion
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Opinion and argument
+
+    ipa: "dis'kʌʃәn"
+    word_forms:
+      - form: discussions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: disease
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "di'zi:z"
+    word_forms:
+      - form: diseases
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: dish
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "diʃ"
+    word_forms:
+      - form: dishes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: dishonest
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: dislike
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: dismiss
+    topics:
+      - Politics and society
+      - Social issues
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "dis'mis"
+    word_forms:
+      - form: dismissed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dismissed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dismissing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dismisses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: dismissal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: disorder
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Health
+      - Health problems
+
+  - headword: displace
+    topics:
+      - Politics and society
+      - Social issues
+
+    ipa: "dis'pleis"
+    word_forms:
+      - form: displaced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: displacing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: displaced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: displaces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: display
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - Science and technology
+      - Computers
+
+  - headword: disposal
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - The environment
+
+  - headword: dispose
+    topics: []
+    ipa: "dis'pәuz"
+    word_forms:
+      - form: disposing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: disposed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: disposed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: disposes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: dispute
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "dis'pju:t"
+    word_forms:
+      - form: disputes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: disrupt
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: disruption
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: dissolve
+    topics:
+      - Functions
+      - Discussion and agreement
+      - People
+      - Family and relationships
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "di'zɒlv"
+    word_forms:
+      - form: dissolved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dissolves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: dissolved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dissolving
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: distance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: distant
+    topics:
+      - People
+      - Family and relationships
+
+    ipa: "'distәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: distinct
+    topics: []
+    ipa: "dis'tiŋkt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: distinction
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: distinctive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: distinguish
+    topics:
+      - Notions
+      - Success
+
+    ipa: "dis'tiŋgwiʃ"
+    word_forms:
+      - form: distinguished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: distinguishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: distinguishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: distinguished
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: distract
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: distress
+    topics:
+      - Notions
+      - Danger
+      - People
+      - Feelings
+      - Politics and society
+      - Social issues
+      - Travel
+      - Transport by air
+      - Transport by water
+
+    ipa: "di'stres"
+    word_forms:
+      - form: distresses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: distribute
+    topics: []
+    ipa: "di'stribju:t"
+    word_forms:
+      - form: distributed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: distributing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: distributes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: distributed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: distribution
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: district
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - The natural world
+      - Geography
+
+  - headword: disturb
+    topics: []
+    ipa: "dis'tә:b"
+    word_forms:
+      - form: disturbed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: disturbing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: disturbed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: disturbs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: disturbing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: dive
+    topics:
+      - Animals
+      - Birds
+      - Leisure
+      - Hobbies
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: water sports'
+      - Travel
+      - Transport by air
+      - Work and business
+      - Money
+
+    ipa: "daiv"
+    word_forms:
+      - form: dived
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: diving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dives
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: dives
+        kind: plural
+        part_of_speech: noun
+
+      - form: dived
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: diverse
+    topics: []
+    ipa: "dai'vә:s"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: diversity
+    topics:
+      - Politics and society
+      - People in society
+      - The natural world
+      - The environment
+
+    ipa: "dai'vә:siti"
+    word_forms:
+      - form: diversities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: divert
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: divide
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Biology
+      - Maths and measurement
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "di'vaid"
+    word_forms:
+      - form: divided
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dividing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: divided
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: divides
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: divides
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dividend
+    topics:
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "'dividend"
+    word_forms:
+      - form: dividends
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: division
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Biology
+      - Maths and measurement
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: divorce
+    topics:
+      - People
+      - Family and relationships
+      - Politics and society
+      - Law and justice
+
+    ipa: "di'vɒ:s"
+    word_forms:
+      - form: divorced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: divorced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: divorces
+        kind: plural
+        part_of_speech: noun
+
+      - form: divorcing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: divorces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: divorced
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: do
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: auxiliary verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: doctor
+    topics:
+      - Health
+      - Healthcare
+      - People
+      - Education
+      - Work and business
+      - Jobs
+
+    ipa: "'dɒktә"
+    word_forms:
+      - form: doctors
+        kind: plural
+        part_of_speech: noun
+
+      - form: doctoring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: doctored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: doctors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: doctored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: doctrine
+    topics: []
+    ipa: "'dɒktrin"
+    word_forms:
+      - form: doctrines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: document
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Science and technology
+      - Computers
+
+  - headword: documentary
+    topics:
+      - Culture
+      - TV, radio and news
+
+    ipa: ".dɒkju'mentәri"
+    word_forms:
+      - form: documentaries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: documentation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: dog
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Animals
+      - Notions
+      - Difficulty and failure
+
+  - headword: dollar
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: domain
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "dәu'mein"
+    word_forms:
+      - form: domains
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: domestic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Politics and society
+      - Politics
+      - Travel
+      - Transport by air
+
+  - headword: dominance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: dominant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Science and technology
+      - Biology
+
+  - headword: dominate
+    topics: []
+    ipa: "'dɒmineit"
+    word_forms:
+      - form: dominated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dominated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dominates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: dominating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: donate
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+    ipa: "'dәuneit"
+    word_forms:
+      - form: donated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: donated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: donating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: donates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: donation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: donor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: door
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: dose
+    topics:
+      - Health
+      - Healthcare
+
+    ipa: "dәus"
+    word_forms:
+      - form: doses
+        kind: plural
+        part_of_speech: noun
+
+      - form: dosed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dosing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dosed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: doses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: dot
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Music
+
+    ipa: "dɒt"
+    word_forms:
+      - form: dots
+        kind: plural
+        part_of_speech: noun
+
+      - form: dotted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dotted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dotting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dots
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: double
+    topics:
+      - Culture
+      - Film and theatre
+      - Science and technology
+      - Maths and measurement
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Holidays
+
+    ipa: "'dʌbl"
+    word_forms:
+      - form: doubles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: double.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: B1
+
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: verb
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: doubt
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+    ipa: "daut"
+    word_forms:
+      - form: doubts
+        kind: plural
+        part_of_speech: noun
+
+      - form: doubted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: doubted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: doubting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: doubts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: down
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: preposition
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+        cefr: C2
+
+      - part_of_speech: adjective
+        cefr: B2
+
+    topics:
+      - Animals
+      - Birds
+      - Appearance
+      - People
+      - Feelings
+      - Science and technology
+      - Computers
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: download
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - Science and technology
+      - Computers
+
+  - headword: downstairs
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: A1
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+
+  - headword: downtown
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Leisure
+      - Shopping
+      - Work and business
+      - Business
+
+    ipa: "'daun'taun"
+    word_forms:
+      - form: downtowner
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: downwards
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: dozen
+    topics: []
+    ipa: "'dʌzn"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: determiner
+
+    source_ids:
+      - oxford
+
+  - headword: draft
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - Literature and writing
+      - Politics and society
+      - Law and justice
+      - Social issues
+      - War and conflict
+      - Work and business
+      - Business
+
+    ipa: "dræft. drɑ:ft"
+    word_forms:
+      - form: drafts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: drag
+    topics:
+      - People
+      - Feelings
+      - Science and technology
+      - Computers
+
+    ipa: "dræg"
+    word_forms:
+      - form: dragged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dragging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dragged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: drags
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: drags
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: drag.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: drain
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+
+    ipa: "drein"
+    word_forms:
+      - form: drains
+        kind: plural
+        part_of_speech: noun
+
+      - form: drained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: draining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: drained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: drains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: drain.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: drama
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+      - Leisure
+      - Hobbies
+      - People
+      - Education
+
+    ipa: "'drɑ:mә"
+    word_forms:
+      - form: dramas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: dramatic
+    topics:
+      - Culture
+      - Film and theatre
+      - Notions
+      - Success
+
+    ipa: "drә'mætik"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: dramatically
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: draw
+    topics:
+      - Culture
+      - Art
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Money
+
+    ipa: "drɒ:"
+    word_forms:
+      - form: drawn
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: drew
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: drawing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: draws
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: draws
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: draw.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: drawing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+      - Leisure
+      - Hobbies
+
+  - headword: dream
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: dress
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Health
+      - Healthcare
+
+    ipa: "dres"
+    word_forms:
+      - form: dressed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dresses
+        kind: plural
+        part_of_speech: noun
+
+      - form: dressing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dressed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dresses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: dressed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: drift
+    topics:
+      - The natural world
+      - Weather
+      - Travel
+      - Transport by water
+
+    ipa: "drift"
+    word_forms:
+      - form: drifted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: drifting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: drifted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: drifts
+        kind: plural
+        part_of_speech: noun
+
+      - form: drifts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: drift.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: drink
+    topics:
+      - Food and drink
+      - Drinks
+      - Politics and society
+      - Social issues
+
+    ipa: "driŋk"
+    word_forms:
+      - form: drinks
+        kind: plural
+        part_of_speech: noun
+
+      - form: drinking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: drank
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: drunk
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: drinks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: drive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Notions
+      - Success
+      - People
+      - Personal qualities
+      - Science and technology
+      - Computers
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by car or lorry
+
+  - headword: driver
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Jobs
+
+  - headword: driving
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: drone
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Leisure
+      - Hobbies
+      - People
+      - Personal qualities
+      - Politics and society
+      - War and conflict
+      - Travel
+      - Transport by air
+
+  - headword: drop
+    topics:
+      - Food and drink
+      - Food
+      - Notions
+      - Change, cause and effect
+      - People
+      - Education
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Money
+
+    ipa: "drɒp"
+    word_forms:
+      - form: drops
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: drought
+    topics:
+      - The natural world
+      - The environment
+      - Weather
+
+    ipa: "draut"
+    word_forms:
+      - form: droughts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: drown
+    topics: []
+    ipa: "draun"
+    word_forms:
+      - form: drowned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: drowned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: drowning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: drowns
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: drug
+    topics:
+      - Health
+      - Healthcare
+      - Politics and society
+      - Social issues
+
+    ipa: "drʌg"
+    word_forms:
+      - form: drugs
+        kind: plural
+        part_of_speech: noun
+
+      - form: drugged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: drugged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: drugging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: drugs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: drum
+    topics:
+      - Culture
+      - Music
+
+    ipa: "drʌm"
+    word_forms:
+      - form: drums
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: drunk
+    topics:
+      - Politics and society
+      - Social issues
+
+    ipa: "drʌŋk"
+    word_forms:
+      - form: drunks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: B2
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: dry
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Feelings
+      - The natural world
+      - Geography
+
+  - headword: dual
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: dub
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+      - TV, radio and news
+
+  - headword: due
+    topics:
+      - Functions
+      - Permission and obligation
+      - Notions
+      - Change, cause and effect
+      - Work and business
+      - Money
+
+    ipa: "dju:"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dull
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - People
+      - Feelings
+      - The natural world
+      - Weather
+
+  - headword: dump
+    topics:
+      - People
+      - Family and relationships
+      - The natural world
+      - The environment
+
+    ipa: "dʌmp"
+    word_forms:
+      - form: dumped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dumped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dumping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dumps
+        kind: plural
+        part_of_speech: noun
+
+      - form: dumps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: duo
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+
+  - headword: duration
+    topics: []
+    ipa: "dju'reiʃәn"
+    word_forms:
+      - form: durations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: during
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: dust
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "dʌst"
+    word_forms:
+      - form: dusting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: dusted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: dusted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: dusts
+        kind: plural
+        part_of_speech: noun
+
+      - form: dusts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: duty
+    topics:
+      - People
+      - Personal qualities
+      - Work and business
+      - Jobs
+      - Money
+
+    ipa: "'dju:ti"
+    word_forms:
+      - form: duties
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: dynamic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Culture
+      - Music
+      - Notions
+      - Success
+      - People
+      - Personal qualities
+      - Science and technology
+      - Physics and chemistry

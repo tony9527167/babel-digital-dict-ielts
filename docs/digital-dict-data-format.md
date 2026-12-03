@@ -321,7 +321,7 @@ layout and storage paths remain to be defined.
 Code references named constants such as `POS_NOUN = "n."` when mapping source labels.
 Store the full name in `part_of_speech`; abbreviations are labels for display and conversion.
 Each source maps its own labels to these canonical abbreviations before resolving the full name.
-For example, ECDICT `a`, `adj` and `s` map to `adj.`; `num` maps to `num.` (`number`).
+For example, Oxford `adj.` maps to `adj.` (`adjective`).
 Unrecognised source labels must not be written as DDDF parts of speech.
 
 | Abbreviation   | Full name            |

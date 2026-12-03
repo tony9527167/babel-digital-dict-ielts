@@ -1,0 +1,6420 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+  - id: doubao
+    name: Doubao generated content
+    license: Public Domain
+
+entries:
+  - headword: a
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: indefinite article
+
+      - part_of_speech: noun
+
+  - headword: abandon
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "ә'bændәn"
+    word_forms:
+      - form: abandoned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: abandoned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: abandoning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: abandons
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: ability
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: able
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: abolish
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: abortion
+    topics:
+      - Health
+      - Healthcare
+      - People
+      - Life stages
+
+    ipa: "ә'bɒ:ʃәn"
+    word_forms:
+      - form: abortions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: about
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: above
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: preposition
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: abroad
+    topics:
+      - Travel
+      - Holidays
+
+    ipa: "ә'brɒ:d"
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: absence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: absent
+    topics: []
+    ipa: "'æbsәnt"
+    word_forms:
+      - form: absented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: absenting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: absented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: absents
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: absolute
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: absolutely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: absorb
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "әb'sɒ:b"
+    word_forms:
+      - form: absorbed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: absorbed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: absorbs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: absorbing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: abstract
+    topics:
+      - Culture
+      - Art
+
+    ipa: "'æbstrækt"
+    word_forms:
+      - form: abstracted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: abstracting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: abstracts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: abstracted
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+        senses:
+          - definition: a general idea rather than a real thing or event
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 抽象概念
+
+            examples:
+              - text: The discussion stayed at the level of the abstract.
+                translations:
+                  zh-CN: 讨论始终停留在抽象层面。
+
+    source_ids:
+      - oxford
+
+  - headword: absurd
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: abundance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: abuse
+    topics:
+      - People
+      - Feelings
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "ә'bju:s.ә'bju:z"
+    word_forms:
+      - form: abused
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: abuses
+        kind: plural
+        part_of_speech: noun
+
+      - form: abusing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: abuses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: abused
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: academic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+      - Personal qualities
+      - Work and business
+      - Jobs
+
+  - headword: academy
+    topics:
+      - People
+      - Education
+
+    ipa: "ә'kædәmi"
+    word_forms:
+      - form: academies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: accelerate
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Physics and chemistry
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "әk'selәreit"
+    word_forms:
+      - form: accelerated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: accelerated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: accelerating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: accelerates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: accent
+    topics:
+      - Communication
+      - Language
+
+    ipa: "'æksәnt"
+    word_forms:
+      - form: accents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: accept
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Business
+
+  - headword: acceptable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Permission and obligation
+
+  - headword: acceptance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Social issues
+
+  - headword: access
+    topics:
+      - Health
+      - Disability
+      - Science and technology
+      - Computers
+
+    ipa: "'ækses"
+    word_forms:
+      - form: accesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: accessible
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: accessory
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Leisure
+      - Shopping
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "әk'sesәri"
+    word_forms:
+      - form: accessories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: accident
+    topics:
+      - Health
+      - Health problems
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'æksidәnt"
+    word_forms:
+      - form: accidents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: accidentally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: accommodate
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Discussion and agreement
+
+  - headword: accommodation
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Homes and buildings
+      - Houses and homes
+      - Science and technology
+      - Biology
+      - Travel
+      - Holidays
+
+    ipa: "ә.kɒmә'deiʃәn"
+    word_forms:
+      - form: accommodations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: accompany
+    topics: []
+    ipa: "ә'kʌmpәni"
+    word_forms:
+      - form: accompanied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: accompanied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: accompanying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: accompanies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: accomplish
+    topics:
+      - Notions
+      - Success
+
+    ipa: "ә'kʌmpliʃ"
+    word_forms:
+      - form: accomplished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: accomplished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: accomplishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: accomplishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: accomplishment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: accordance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: accordingly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: account
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Functions
+      - Opinion and argument
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+    ipa: "ә'kaunt"
+    word_forms:
+      - form: accounts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: accountability
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: accountable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: accountant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+      - Money
+
+  - headword: accumulate
+    topics:
+      - Notions
+      - Change, cause and effect
+
+    ipa: "ә'kju:mjuleit"
+    word_forms:
+      - form: accumulated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: accumulating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: accumulates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: accumulated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: accumulation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: accuracy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: accurate
+    topics: []
+    ipa: "'ækjurәt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: accurately
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: accusation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: accuse
+    topics: []
+    ipa: "ә'kju:z"
+    word_forms:
+      - form: accused
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: accused
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: accusing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: accuses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: accused
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: achieve
+    topics:
+      - Notions
+      - Success
+      - Work and business
+      - Working life
+
+    ipa: "ә'tʃi:v"
+    word_forms:
+      - form: achieved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: achieving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: achieved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: achieves
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: achievement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Leisure
+      - Games and toys
+      - Notions
+      - Success
+
+  - headword: acid
+    topics:
+      - People
+      - Personal qualities
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'æsid"
+    word_forms:
+      - form: acids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: acknowledge
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: acquire
+    topics: []
+    ipa: "ә'kwaiә"
+    word_forms:
+      - form: acquired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: acquired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: acquiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: acquires
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: acquisition
+    topics:
+      - Work and business
+      - Business
+
+    ipa: ".ækwi'ziʃәn"
+    word_forms:
+      - form: acquisitions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: acre
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - The natural world
+      - Farming
+
+  - headword: across
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+  - headword: act
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+      - People
+      - Education
+      - Politics and society
+      - Law and justice
+      - Politics
+
+    ipa: "ækt"
+    word_forms:
+      - form: acts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: action
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Politics and society
+      - Law and justice
+      - War and conflict
+      - Science and technology
+      - Engineering
+      - Time and space
+      - History
+
+  - headword: activate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Science and technology
+      - Engineering
+      - Physics and chemistry
+
+  - headword: activation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Engineering
+      - Physics and chemistry
+
+  - headword: active
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Communication
+      - Language
+      - People
+      - Personal qualities
+
+  - headword: activist
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - definition: a person who works hard to change society, often by joining campaigns
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 积极推动社会改变的人；活动人士
+
+            examples:
+              - text: She became an activist after the library in her town closed.
+                translations:
+                  zh-CN: 镇上的图书馆关闭后，她成了一名活动人士。
+
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: activity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Leisure
+      - Hobbies
+
+  - headword: actor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Work and business
+      - Jobs
+
+  - headword: actress
+    topics:
+      - Culture
+      - Film and theatre
+      - Work and business
+      - Jobs
+
+    ipa: "'æktris"
+    word_forms:
+      - form: actresses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: actual
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: actually
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: acute
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "ә'kju:t"
+    word_forms:
+      - form: acutest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: ad
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Time and space
+      - History
+      - Time
+      - Work and business
+      - Business
+
+  - headword: adapt
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - TV, radio and news
+      - Notions
+      - Success
+
+    ipa: "ә'dæpt"
+    word_forms:
+      - form: adapted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: adapting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: adapted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: adapts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: adaptation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: add
+    topics:
+      - Health
+      - Mental health
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "æd"
+    word_forms:
+      - form: added
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: added
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: adding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: adds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: addiction
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Health problems
+      - Politics and society
+      - Social issues
+
+  - headword: addition
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: additional
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: additionally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: address
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: adequate
+    topics: []
+    ipa: "'ædikwәt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: adhere
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: adjacent
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "ә'dʒeisәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: adjust
+    topics: []
+    ipa: "ә'dʒʌst"
+    word_forms:
+      - form: adjusted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: adjusting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: adjusted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: adjusts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: adjustment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: administer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: administration
+    topics:
+      - Health
+      - Healthcare
+      - Work and business
+      - Business
+
+    ipa: "әd.mini'streiʃәn"
+    word_forms:
+      - form: administrations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: administrative
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: administrator
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: admire
+    topics: []
+    ipa: "әd'maiә"
+    word_forms:
+      - form: admired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: admired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: admiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: admires
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: admission
+    topics:
+      - Health
+      - Healthcare
+      - People
+      - Education
+      - Work and business
+      - Money
+
+    ipa: "әd'miʃәn"
+    word_forms:
+      - form: admissions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: admit
+    topics:
+      - Health
+      - Healthcare
+      - People
+      - Education
+
+    ipa: "әd'mit"
+    word_forms:
+      - form: admitted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: admitted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: admits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: admitting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: adolescent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: B2
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: adopt
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+      - Politics and society
+      - Law and justice
+
+    ipa: "ә'dɒpt"
+    word_forms:
+      - form: adopted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: adopted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: adopting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: adopts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: adoption
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Preferences and decisions
+      - People
+      - Life stages
+      - Politics and society
+      - Law and justice
+
+  - headword: adult
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: advance
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Notions
+      - Change, cause and effect
+      - Success
+      - Politics and society
+      - War and conflict
+
+    ipa: "әd'vɑ:ns"
+    word_forms:
+      - form: advances
+        kind: plural
+        part_of_speech: noun
+
+      - form: advanced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: advanced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: advancing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: advances
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: advanced
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Communication
+      - Language
+
+  - headword: advantage
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Success
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: adventure
+    topics:
+      - Notions
+      - Danger
+      - Travel
+      - Holidays
+
+    ipa: "әd'ventʃә"
+    word_forms:
+      - form: adventures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: adverse
+    topics: []
+    ipa: "'ædvә:s"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: advertise
+    topics:
+      - Culture
+      - TV, radio and news
+      - Work and business
+      - Business
+
+    ipa: "'ædvәtaiz"
+    word_forms:
+      - form: advertised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: advertised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: advertising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: advertises
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: advertisement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Work and business
+      - Business
+
+  - headword: advertising
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: advice
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Suggestions and advice
+
+  - headword: advise
+    topics:
+      - Functions
+      - Opinion and argument
+      - Suggestions and advice
+
+    ipa: "әd'vaiz"
+    word_forms:
+      - form: advised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: advised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: advising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: advises
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: advise.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+    source_ids:
+      - oxford
+
+  - headword: advocate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: to speak publicly in support of a plan, idea or group of people
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 公开支持；拥护
+
+            examples:
+              - text: The charity advocates cleaner air in city centres.
+                translations:
+                  zh-CN: 这家慈善机构呼吁让市中心空气更清洁。
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Law and justice
+
+  - headword: aesthetic
+    topics: []
+    ipa: "i:s'θetik"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: affair
+    topics:
+      - People
+      - Family and relationships
+      - Politics and society
+      - Politics
+
+    ipa: "ә'fєә"
+    word_forms:
+      - form: affairs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: affect
+    topics: []
+    ipa: "ә'fekt"
+    word_forms:
+      - form: affected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: affecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: affects
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: affected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: affects
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: affection
+    topics:
+      - People
+      - Feelings
+      - Personal qualities
+
+    ipa: "ә'fekʃәn"
+    word_forms:
+      - form: affections
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: afford
+    topics:
+      - Leisure
+      - Shopping
+
+    ipa: "ә'fɒ:d"
+    word_forms:
+      - form: afforded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: affords
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: afforded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: affording
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: affordable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: afraid
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Danger
+      - People
+      - Feelings
+
+  - headword: after
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: conjunction
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: aftermath
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: afternoon
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: afterwards
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: again
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: against
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: age
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Time and space
+      - History
+      - Time
+
+  - headword: aged
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: agency
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+
+  - headword: agenda
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Work and business
+      - Working life
+
+  - headword: agent
+    topics:
+      - Culture
+      - Film and theatre
+      - Science and technology
+      - Computers
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "'eidʒәnt"
+    word_forms:
+      - form: agents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: aggression
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: aggressive
+    topics:
+      - Health
+      - Health problems
+      - Healthcare
+      - Notions
+      - Success
+      - People
+      - Feelings
+
+    ipa: "ә'gresiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: ago
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: agree
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Communication
+      - Language
+      - Functions
+      - Discussion and agreement
+      - Opinion and argument
+
+  - headword: agreement
+    topics:
+      - Communication
+      - Language
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Law and justice
+      - War and conflict
+      - Work and business
+      - Business
+
+    ipa: "ә'gri:mәnt"
+    word_forms:
+      - form: agreements
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: agricultural
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - The natural world
+      - Farming
+
+  - headword: agriculture
+    topics:
+      - The natural world
+      - Farming
+
+    ipa: "'ægrikʌltʃә"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: ah
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Time and space
+      - Time
+
+  - headword: ahead
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: AI
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: aid
+    topics:
+      - Politics and society
+      - Social issues
+      - The natural world
+      - The environment
+      - Work and business
+      - Money
+
+    ipa: "eid"
+    word_forms:
+      - form: aids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: aide
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Jobs
+
+  - headword: aim
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: air
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Culture
+      - Music
+      - TV, radio and news
+      - Functions
+      - Opinion and argument
+      - The natural world
+      - The environment
+      - Weather
+
+  - headword: aircraft
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by air
+
+  - headword: airline
+    topics:
+      - Travel
+      - Transport by air
+
+    ipa: "'єәlain"
+    word_forms:
+      - form: airlines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: airport
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by air
+
+  - headword: alarm
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Notions
+      - Danger
+      - People
+      - Feelings
+
+    ipa: "ә'lɑ:m"
+    word_forms:
+      - form: alarms
+        kind: plural
+        part_of_speech: noun
+
+      - form: alarmed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: alarmed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: alarming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: alarms
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: albeit
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: conjunction
+
+  - headword: album
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+
+  - headword: alcohol
+    topics:
+      - Food and drink
+      - Drinks
+      - Politics and society
+      - Social issues
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'ælkәhɒl"
+    word_forms:
+      - form: alcohols
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: alcoholic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - Food and drink
+      - Drinks
+      - Health
+      - Health problems
+      - Politics and society
+      - Social issues
+
+  - headword: alert
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - definition: to tell someone about a danger or problem so that they can act
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 提醒；使警觉
+
+            examples:
+              - text: A neighbour alerted the family to the smoke.
+                translations:
+                  zh-CN: 一位邻居提醒这家人有烟。
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Notions
+      - Danger
+      - Politics and society
+      - War and conflict
+      - Science and technology
+      - Computers
+
+  - headword: algorithm
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: alien
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Social issues
+      - Time and space
+      - Space
+
+    ipa: "'eiljәn"
+    word_forms:
+      - form: aliening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: aliened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: aliens
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: aliened
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        senses:
+          - definition: a creature from another planet
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 外星人
+
+            examples:
+              - text: The film is about an alien who lands in a Welsh village.
+                translations:
+                  zh-CN: 这部电影讲的是一个外星人降落在威尔士村庄的故事。
+
+    source_ids:
+      - oxford
+
+  - headword: align
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: alignment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: alike
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: alive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: all
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: all-time
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: allegation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: allege
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: allegedly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: alliance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Politics
+
+  - headword: allocate
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: allocation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: allow
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Permission and obligation
+
+    ipa: "ә'lau"
+    word_forms:
+      - form: allowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: allowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: allows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: allowed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: allowance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: ally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - People
+      - Family and relationships
+      - Politics and society
+      - People in society
+      - Politics
+      - Social issues
+
+  - headword: almost
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: alone
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: along
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+  - headword: alongside
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+        senses:
+          - definition: next to or together with someone or something
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 在……旁边；与……一起
+
+            examples:
+              - text: The path runs alongside the canal.
+                translations:
+                  zh-CN: 这条小路沿着运河延伸。
+
+      - part_of_speech: adverb
+
+  - headword: already
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: also
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: alter
+    topics: []
+    ipa: "'ɒ:ltә"
+    word_forms:
+      - form: altered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: altering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: alters
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: altered
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: alternative
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: although
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: conjunction
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: altogether
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: aluminium
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: always
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Suggestions and advice
+
+  - headword: amateur
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: amazed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: amazing
+    topics: []
+    ipa: "ә'meiziŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: ambassador
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Jobs
+
+    ipa: "æm'bæsәdә"
+    word_forms:
+      - form: ambassadors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: ambition
+    topics:
+      - Notions
+      - Success
+
+    ipa: "æm'biʃәn"
+    word_forms:
+      - form: ambitions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: ambitious
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Success
+      - People
+      - Personal qualities
+
+  - headword: ambulance
+    topics:
+      - Health
+      - Healthcare
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'æmbjulәns"
+    word_forms:
+      - form: ambulances
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: amend
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: amendment
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: amid
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+  - headword: among
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: amount
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: amusing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: an
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: indefinite article
+
+      - part_of_speech: noun
+
+  - headword: analogy
+    topics:
+      - Communication
+      - Language
+
+    ipa: "ә'nælәdʒi"
+    word_forms:
+      - form: analogies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: analyse
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "'ænәlaiz"
+    word_forms:
+      - form: analysed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: analysing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: analysed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: analyses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: analyzed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: analyzing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: analyzed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: analyzes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: analysis
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Scientific research
+
+  - headword: analyst
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: analytics
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: ancestor
+    topics:
+      - People
+      - Family and relationships
+      - Time and space
+      - History
+
+    ipa: "'ænsestә"
+    word_forms:
+      - form: ancestors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: anchor
+    topics:
+      - Culture
+      - TV, radio and news
+      - Travel
+      - Transport by water
+
+    ipa: "'æŋkә"
+    word_forms:
+      - form: anchors
+        kind: plural
+        part_of_speech: noun
+
+      - form: anchoring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: anchors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: anchored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: anchored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: ancient
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Time and space
+      - History
+
+  - headword: and
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: conjunction
+
+  - headword: angel
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Personal qualities
+      - Politics and society
+      - Religion and festivals
+      - Work and business
+      - Business
+
+  - headword: anger
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'æŋgә"
+    word_forms:
+      - form: angered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: angered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: angers
+        kind: plural
+        part_of_speech: noun
+
+      - form: angers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: angering
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: angle
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'æŋgl"
+    word_forms:
+      - form: angles
+        kind: plural
+        part_of_speech: noun
+
+      - form: angled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: angling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: angled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: angles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: angry
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: animal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Animals
+
+  - headword: animation
+    topics:
+      - Culture
+      - Film and theatre
+      - Science and technology
+      - Computers
+
+    ipa: ".æni'meiʃәn"
+    word_forms:
+      - form: animations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: ankle
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "'æŋkl"
+    word_forms:
+      - form: ankles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: anniversary
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "æni'vә:sәri"
+    word_forms:
+      - form: anniversaries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: announce
+    topics:
+      - Culture
+      - TV, radio and news
+
+    ipa: "ә'nauns"
+    word_forms:
+      - form: announced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: announced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: announcing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: announces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: announcement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: annoy
+    topics:
+      - People
+      - Feelings
+
+    ipa: "ә'nɒi"
+    word_forms:
+      - form: annoyed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: annoys
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: annoyed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: annoying
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: annoyed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: annoying
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+      - Personal qualities
+
+  - headword: annual
+    topics:
+      - The natural world
+      - Plants and trees
+      - Time and space
+      - Time
+      - Work and business
+      - Money
+
+    ipa: "'ænjuәl"
+    word_forms:
+      - form: annuals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: annually
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: anonymous
+    topics: []
+    ipa: "ә'nɒnimәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: another
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adjective
+
+  - headword: answer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+
+  - headword: anticipate
+    topics: []
+    ipa: "æn'tisipeit"
+    word_forms:
+      - form: anticipated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: anticipating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: anticipated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: anticipates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: anxiety
+    topics:
+      - Health
+      - Mental health
+      - People
+      - Feelings
+
+    ipa: "æŋ'zaiәti"
+    word_forms:
+      - form: anxieties
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: anxious
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: any
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: anybody
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: anyone
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: anything
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+  - headword: anyway
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: anywhere
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: pronoun
+
+  - headword: apart
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: apartment
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Travel
+      - Holidays
+
+    ipa: "ә'pɑ:tmәnt"
+    word_forms:
+      - form: apartments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: apologise
+    topics: []
+    ipa: "ә'pɔlәdʒaiz"
+    word_forms:
+      - form: apologised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: apologising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: apologised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: apologises
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: apologized
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: apologizing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: apologizes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: apologized
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: apologize
+    ref: apologise
+
+  - headword: apology
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "ә'pɒlәdʒi"
+    word_forms:
+      - form: apologies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: app
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: apparent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: apparently
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: appeal
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Preferences and decisions
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+      - Social issues
+      - Work and business
+      - Money
+
+    ipa: "ә'pi:l"
+    word_forms:
+      - form: appeals
+        kind: plural
+        part_of_speech: noun
+
+      - form: appealed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: appealing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: appealed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: appeals
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: appealing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: appear
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+
+  - headword: appearance
+    topics:
+      - Appearance
+
+    ipa: "ә'piәrәns"
+    word_forms:
+      - form: appearances
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: appetite
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "'æpitait"
+    word_forms:
+      - form: appetites
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: applaud
+    topics: []
+    ipa: "ә'plɒ:d"
+    word_forms:
+      - form: applauded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: applauded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: applauding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: applauds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: apple
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Food
+
+  - headword: applicable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: applicant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+
+  - headword: application
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Permission and obligation
+      - People
+      - Education
+      - Science and technology
+      - Computers
+      - Work and business
+      - Working life
+
+  - headword: apply
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "ә'plai"
+    word_forms:
+      - form: applied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: applies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: applying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: applied
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: appoint
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Working life
+
+  - headword: appointment
+    topics:
+      - Health
+      - Healthcare
+      - Work and business
+      - Working life
+
+    ipa: "ә'pɒintmәnt"
+    word_forms:
+      - form: appointments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: appreciate
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Work and business
+      - Money
+
+    ipa: "ә'pri:ʃieit"
+    word_forms:
+      - form: appreciated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: appreciated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: appreciating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: appreciates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: appreciation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: approach
+    topics:
+      - Travel
+      - Transport by air
+      - Transport by car or lorry
+      - Work and business
+      - Business
+
+    ipa: "ә'prәutʃ"
+    word_forms:
+      - form: approaches
+        kind: plural
+        part_of_speech: noun
+
+      - form: approached
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: approaching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: approached
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: approaches
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: approach.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: appropriate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: approval
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Feelings
+
+  - headword: approve
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: approximately
+    topics: []
+    ipa: "ә'prɒksimәtli"
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: April
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: architect
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Science and technology
+      - Computers
+      - Work and business
+      - Jobs
+
+  - headword: architectural
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Homes and buildings
+      - Buildings
+
+  - headword: architecture
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Computers
+
+    ipa: "'ɑ:kitektʃә"
+    word_forms:
+      - form: architectures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: archive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Science and technology
+      - Computers
+      - Time and space
+      - History
+
+  - headword: area
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - Sport
+      - 'Sports: ball and racket sports'
+      - The natural world
+      - Geography
+
+  - headword: arena
+    topics:
+      - Politics and society
+      - Politics
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "ә'ri:nә"
+    word_forms:
+      - form: arenas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: arguably
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: argue
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Opinion and argument
+      - People
+      - Feelings
+
+  - headword: argument
+    topics:
+      - Communication
+      - Language
+      - Functions
+      - Opinion and argument
+      - People
+      - Feelings
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'ɑ:gjumәnt"
+    word_forms:
+      - form: arguments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: arise
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Politics and society
+      - Social issues
+
+  - headword: arm
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Animals
+      - Appearance
+      - Body
+      - Politics and society
+      - War and conflict
+      - Science and technology
+      - Engineering
+
+  - headword: armed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: arms
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: army
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: around
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+  - headword: arrange
+    topics: []
+    ipa: "ә'reindʒ"
+    word_forms:
+      - form: arranged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: arranging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: arranged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: arranges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: arrangement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Music
+      - Functions
+      - Discussion and agreement
+
+  - headword: array
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+      - Maths and measurement
+
+  - headword: arrest
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "ә'rest"
+    word_forms:
+      - form: arrests
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: arrival
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by air
+
+  - headword: arrive
+    topics: []
+    ipa: "ә'raiv"
+    word_forms:
+      - form: arrived
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: arrived
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: arriving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: arrives
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: arrow
+    topics:
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: other sports'
+      - Time and space
+      - History
+
+    ipa: "'ærәu"
+    word_forms:
+      - form: arrows
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: art
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+      - Leisure
+      - Hobbies
+      - People
+      - Education
+
+  - headword: article
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - TV, radio and news
+      - Leisure
+      - Shopping
+      - Politics and society
+      - Law and justice
+
+    ipa: "'ɑ:tikl"
+    word_forms:
+      - form: articles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: articulate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: C1
+
+    topics:
+      - Communication
+      - Language
+      - People
+      - Personal qualities
+
+  - headword: artificial
+    topics: []
+    ipa: ".ɑ:ti'fiʃәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: artist
+    topics:
+      - Culture
+      - Art
+      - Music
+      - Work and business
+      - Jobs
+
+    ipa: "'ɑ:tist"
+    word_forms:
+      - form: artists
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: artistic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Culture
+      - Art
+      - People
+      - Personal qualities
+
+  - headword: artwork
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+
+  - headword: as
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+      - part_of_speech: conjunction
+
+      - part_of_speech: noun
+
+  - headword: ash
+    topics:
+      - People
+      - Life stages
+      - The natural world
+      - Plants and trees
+
+    ipa: "æʃ"
+    word_forms:
+      - form: ashes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: ashamed
+    topics:
+      - People
+      - Feelings
+
+    ipa: "ә'ʃeimd"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: aside
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: ask
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: asleep
+    topics: []
+    ipa: "ә'sli:p"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: aspect
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "'æspekt"
+    word_forms:
+      - form: aspects
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: aspiration
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: aspire
+    topics:
+      - Notions
+      - Success
+
+    ipa: "ә'spaiә"
+    word_forms:
+      - form: aspired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: aspiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: aspires
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: aspired
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: assassination
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: assault
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "ә'sɒ:t"
+    word_forms:
+      - form: assaults
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: to attack someone violently
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 袭击；殴打
+
+            examples:
+              - text: He was assaulted outside the station.
+                translations:
+                  zh-CN: 他在车站外遭到袭击。
+
+    source_ids:
+      - oxford
+
+  - headword: assemble
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Work and business
+      - Business
+
+    ipa: "ә'sembl"
+    word_forms:
+      - form: assembled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: assembling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: assembled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: assembles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: assembly
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+
+  - headword: assert
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "ә'sә:t"
+    word_forms:
+      - form: asserted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: asserting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: asserts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: asserted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: assertion
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: assess
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Education
+
+    ipa: "ә'ses"
+    word_forms:
+      - form: assessed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: assessing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: assesses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: assessed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: assess.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: assessment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Education
+
+  - headword: asset
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+      - Work and business
+      - Money
+
+  - headword: assign
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "ә'sain"
+    word_forms:
+      - form: assigned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: assigning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: assigns
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: assigned
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: assignment
+    topics:
+      - People
+      - Education
+
+    ipa: "ә'sainmәnt"
+    word_forms:
+      - form: assignments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: assist
+    topics:
+      - Politics and society
+      - Social issues
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "ә'sist"
+    word_forms:
+      - form: assisted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: assisting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: assisted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: assists
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: assistance
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: assistant
+    topics:
+      - Leisure
+      - Shopping
+      - People
+      - Education
+      - Work and business
+      - Jobs
+
+    ipa: "ә'sistәnt"
+    word_forms:
+      - form: assistants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: associate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Work and business
+      - Business
+
+  - headword: associated
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: association
+    topics: []
+    ipa: "ә.sәuʃә'eiʃәn"
+    word_forms:
+      - form: associations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: assume
+    topics: []
+    ipa: "ә'sju:m"
+    word_forms:
+      - form: assumed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: assuming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: assumed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: assumes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: assumption
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: assurance
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: assure
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+    ipa: "ә'ʃuә"
+    word_forms:
+      - form: assured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: assured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: assures
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: assuring
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: astonishing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: asylum
+    topics:
+      - Politics and society
+      - Social issues
+
+    ipa: "ә'sailәm"
+    word_forms:
+      - form: asylums
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: at
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: athlete
+    topics:
+      - Health
+      - Health and Fitness
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'æθli:t"
+    word_forms:
+      - form: athletes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: atmosphere
+    topics:
+      - The natural world
+      - Weather
+      - Time and space
+      - Space
+
+    ipa: "'ætmәsfiә"
+    word_forms:
+      - form: atmospheres
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: attach
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "ә'tætʃ"
+    word_forms:
+      - form: attached
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: attaching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: attaches
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: attached
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: attachment
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: attack
+    topics:
+      - Health
+      - Health problems
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "ә'tæk"
+    word_forms:
+      - form: attacks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: attain
+    topics:
+      - Notions
+      - Success
+
+    ipa: "ә'tein"
+    word_forms:
+      - form: attained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: attaining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: attained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: attains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: attempt
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "ә'tempt"
+    word_forms:
+      - form: attempts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: attend
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Working life
+
+    ipa: "ә'tend"
+    word_forms:
+      - form: attending
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: attended
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: attended
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: attends
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: attendance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Working life
+
+  - headword: attention
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: exclamation
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: attitude
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Personal qualities
+
+    ipa: "'ætitju:d"
+    word_forms:
+      - form: attitudes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: attorney
+    topics:
+      - Politics and society
+      - Law and justice
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "ә'tә:ni"
+    word_forms:
+      - form: attorneys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: attract
+    topics: []
+    ipa: "ә'trækt"
+    word_forms:
+      - form: attracted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: attracted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: attracts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: attracting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: attraction
+    topics:
+      - People
+      - Feelings
+
+    ipa: "ә'trækʃәn"
+    word_forms:
+      - form: attractions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: attractive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+
+  - headword: attribute
+    topics: []
+    ipa: "ә'tribju:t"
+    word_forms:
+      - form: attributed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: attributes
+        kind: plural
+        part_of_speech: noun
+
+      - form: attributed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: attributes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: attributing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: attribute.1
+            source_ids:
+              - chatgpt-6_1-sol
+              - doubao
+
+            examples:
+              - text: They attribute success to teamwork.
+                translations:
+                  zh-CN: 他们把成功归因于团队合作。
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: auction
+    topics:
+      - Culture
+      - Art
+      - Work and business
+      - Money
+
+    ipa: "'ɒ:kʃәn"
+    word_forms:
+      - form: auctions
+        kind: plural
+        part_of_speech: noun
+
+      - form: auctioned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: auctioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: auctioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: auctions
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: audience
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+
+  - headword: audio
+    topics: []
+    ipa: "'ɒ:diou"
+    word_forms:
+      - form: audios
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: audit
+    topics:
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "'ɒ:dit"
+    word_forms:
+      - form: audits
+        kind: plural
+        part_of_speech: noun
+
+      - form: auditing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: audited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: audited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: audits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: August
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: aunt
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: authentic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: author
+    topics:
+      - Culture
+      - Literature and writing
+
+    ipa: "'ɒ:θә"
+    word_forms:
+      - form: authors
+        kind: plural
+        part_of_speech: noun
+
+      - form: authoring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: authored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: authors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: authored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: author.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: authority
+    topics:
+      - Politics and society
+      - Law and justice
+
+    ipa: "ɒ:'θɒriti"
+    word_forms:
+      - form: authorities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: authorize
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: auto
+    topics: []
+    ipa: "'ɒ:tәu"
+    word_forms:
+      - form: autos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: automatic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+        senses:
+          - definition: a car that changes gear by itself
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 自动挡汽车
+
+            examples:
+              - text: She passed her test in an automatic.
+                translations:
+                  zh-CN: 她用自动挡汽车通过了驾照考试。
+
+    topics:
+      - Politics and society
+      - War and conflict
+      - Travel
+      - Transport by car or lorry
+
+  - headword: automatically
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: autonomy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: autumn
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: availability
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: available
+    topics: []
+    ipa: "ә'veilәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: average
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: avoid
+    topics: []
+    ipa: "ә'vɒid"
+    word_forms:
+      - form: avoided
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: avoiding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: avoided
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: avoids
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: await
+    topics: []
+    ipa: "ә'weit"
+    word_forms:
+      - form: awaiting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: awaits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: awaited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: awaited
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: award
+    topics:
+      - Functions
+      - Preferences and decisions
+      - People
+      - Education
+      - Work and business
+      - Money
+
+    ipa: "ә'wɒ:d"
+    word_forms:
+      - form: awarded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: awards
+        kind: plural
+        part_of_speech: noun
+
+      - form: awarded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: awarding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: awards
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: aware
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: awareness
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: away
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+        cefr: B2
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: awful
+    topics:
+      - The natural world
+      - Weather
+
+    ipa: "'ɒ:ful"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: awkward
+    topics:
+      - Appearance
+      - People
+      - Feelings
+
+    ipa: "'ɒ:kwәd"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford

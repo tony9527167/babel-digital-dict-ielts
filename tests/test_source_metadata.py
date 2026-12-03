@@ -18,7 +18,7 @@ class SourceMetadataTests(unittest.TestCase):
                 "name": "First custom source"
             },
             {
-                "id": "ecdict"
+                "id": "doubao"
             },
             {
                 "id": "chatgpt-6_1-sol"
@@ -39,7 +39,7 @@ class SourceMetadataTests(unittest.TestCase):
     data_sources.metadata.prepare_sources(document)
 
     self.assertEqual([source["id"] for source in document["sources"]],
-                     ["default", "oxford", "chatgpt-6_1-sol", "ecdict", "extra", "other"])
+                     ["default", "oxford", "chatgpt-6_1-sol", "doubao", "extra", "other"])
     self.assertEqual(document["sources"][1]["name"], "Custom Oxford name")
     self.assertEqual(document["sources"][1]["license"], "Proprietary")
     self.assertNotIn("license", document["sources"][-1])
@@ -60,20 +60,20 @@ class SourceMetadataTests(unittest.TestCase):
   def test_render_sorts_sources_without_changing_entry_references(self) -> None:
     document = {
         "sources": [{
-            "id": "ecdict"
+            "id": "doubao"
         }, {
             "id": "chatgpt-6_1-sol"
         }],
         "entries": [{
             "headword": "apple",
-            "source_ids": ["ecdict", "chatgpt-6_1-sol"]
+            "source_ids": ["doubao", "chatgpt-6_1-sol"]
         }]
     }
     entries = copy.deepcopy(document["entries"])
 
     rendered = tools.merge_data_sources.render(document)
 
-    self.assertLess(rendered.index("id: chatgpt-6_1-sol"), rendered.index("id: ecdict"))
+    self.assertLess(rendered.index("id: chatgpt-6_1-sol"), rendered.index("id: doubao"))
     self.assertEqual(document["entries"], entries)
 
 

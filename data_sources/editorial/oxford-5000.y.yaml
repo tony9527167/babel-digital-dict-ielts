@@ -1,0 +1,279 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: yard
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Science and technology
+      - Maths and measurement
+      - Travel
+      - Transport by water
+
+  - headword: yeah
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: year
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Time and space
+      - Time
+
+  - headword: yell
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: yellow
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+    ipa: "'jelәu"
+    word_forms:
+      - form: yellows
+        kind: plural
+        part_of_speech: noun
+
+      - form: yellower
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: yellowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: yellowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: yellows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: yellowed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: "yes"
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: noun
+        cefr: A2
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: yesterday
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: yet
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: conjunction
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: yield
+    topics:
+      - Functions
+      - Discussion and agreement
+      - The natural world
+      - Farming
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "ji:ld"
+    word_forms:
+      - form: yields
+        kind: plural
+        part_of_speech: noun
+
+      - form: yields
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: yielded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: yielded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: yielding
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: you
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: young
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+
+  - headword: youngster
+    topics:
+      - People
+      - Life stages
+
+    ipa: "'jʌŋstә"
+    word_forms:
+      - form: youngsters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: your
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+  - headword: yours
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: yourself
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: youth
+    topics:
+      - People
+      - Life stages
+
+    ipa: "ju:θ"
+    word_forms:
+      - form: youths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford

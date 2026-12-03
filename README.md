@@ -12,6 +12,5 @@ output in `build/`.
 
 ## Licence
 
-Project: [MIT](LICENSE). Content sources: [ECDICT](https://github.com/skywind3000/ECDICT)
-(MIT), ChatGPT (recorded as public domain), and
+Project: [MIT](LICENSE). Content sources: ChatGPT (recorded as public domain), and
 [Oxford](data_sources/oxford/README.md) (proprietary). Source licences still apply.

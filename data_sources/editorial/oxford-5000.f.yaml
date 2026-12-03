@@ -1,0 +1,4700 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: fabric
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Homes and buildings
+      - Buildings
+      - Leisure
+      - Shopping
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'fæbrik"
+    word_forms:
+      - form: fabrics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fabulous
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: face
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Body
+      - Homes and buildings
+      - Buildings
+
+  - headword: facilitate
+    topics: []
+    ipa: "fә'siliteit"
+    word_forms:
+      - form: facilitated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: facilitates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: facilitating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: facilitated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: facility
+    topics: []
+    ipa: "fә'siliti"
+    word_forms:
+      - form: facilities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: fact
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Scientific research
+
+  - headword: faction
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - War and conflict
+
+  - headword: factor
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'fæktә"
+    word_forms:
+      - form: factors
+        kind: plural
+        part_of_speech: noun
+
+      - form: factoring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: factored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: factors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: factored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: factory
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Work and business
+      - Business
+
+  - headword: faculty
+    topics:
+      - People
+      - Education
+
+    ipa: "'fækәlti"
+    word_forms:
+      - form: faculties
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fade
+    topics: []
+    ipa: "feid"
+    word_forms:
+      - form: fading
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: faded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: faded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fades
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fades
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fail
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - People
+      - Education
+      - Feelings
+      - Work and business
+      - Business
+
+  - headword: failure
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Work and business
+      - Business
+
+    ipa: "'feiljә"
+    word_forms:
+      - form: failures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fair
+    topics:
+      - Appearance
+      - The natural world
+      - Weather
+
+    ipa: "fєә"
+    word_forms:
+      - form: fairs
+        kind: plural
+        part_of_speech: noun
+
+      - form: fairer
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: fairest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: fairing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: faired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fairs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: faired
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fairly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fairness
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+
+  - headword: faith
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: fake
+    topics:
+      - Culture
+      - Art
+      - People
+      - Personal qualities
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "feik"
+    word_forms:
+      - form: fakes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B1
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: fall
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Difficulty and failure
+      - Politics and society
+      - War and conflict
+      - The natural world
+      - Weather
+      - Time and space
+      - Time
+      - Work and business
+      - Money
+
+  - headword: 'false'
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "fɒ:ls"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: fame
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: familiar
+    topics: []
+    ipa: "fә'miljә"
+    word_forms:
+      - form: familiars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: family
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Animals
+      - People
+      - Family and relationships
+      - Life stages
+
+  - headword: famous
+    topics: []
+    ipa: "'feimәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fan
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "fæn"
+    word_forms:
+      - form: fans
+        kind: plural
+        part_of_speech: noun
+
+      - form: fanning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fanned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fanned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fans
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fancy
+    topics:
+      - Notions
+      - Success
+      - People
+      - Family and relationships
+      - Feelings
+
+    ipa: "'fænsi"
+    word_forms:
+      - form: fancied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fancies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fancied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fancies
+        kind: plural
+        part_of_speech: noun
+
+      - form: fancying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fancier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fantastic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: fantasy
+    topics:
+      - Culture
+      - Literature and writing
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "'fæntәsi"
+    word_forms:
+      - form: fantasies
+        kind: plural
+        part_of_speech: noun
+
+      - form: fantasying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fantasied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fantasies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fantasied
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: far
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: fare
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Success
+      - Travel
+      - Transport by air
+      - Transport by bus and train
+      - Work and business
+      - Money
+
+    ipa: "fєә"
+    word_forms:
+      - form: fares
+        kind: plural
+        part_of_speech: noun
+
+      - form: fared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: faring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fares
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: farm
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - The natural world
+      - Farming
+
+  - headword: farmer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - Farming
+      - Work and business
+      - Jobs
+
+  - headword: farming
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - Farming
+
+  - headword: fascinating
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: fashion
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "'fæʃәn"
+    word_forms:
+      - form: fashioned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fashions
+        kind: plural
+        part_of_speech: noun
+
+      - form: fashioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fashioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fashions
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fashionable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+  - headword: fast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Politics and society
+      - Religion and festivals
+
+  - headword: fasten
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "'fɑ:sәn"
+    word_forms:
+      - form: fastened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fastened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fastening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fastens
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fat
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - Food and drink
+      - Cooking and eating
+      - Food
+
+  - headword: fatal
+    topics:
+      - Health
+      - Health problems
+      - Notions
+      - Difficulty and failure
+
+    ipa: "'feitәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: fate
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "feit"
+    word_forms:
+      - form: fates
+        kind: plural
+        part_of_speech: noun
+
+      - form: fated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: father
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+  - headword: fault
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+      - The natural world
+      - Geography
+
+    ipa: "fɒ:lt"
+    word_forms:
+      - form: faults
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: favour
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "'feivә"
+    word_forms:
+      - form: favoured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: favoured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: favours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: favouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: favours
+        kind: plural
+        part_of_speech: noun
+
+      - form: favors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: favourable
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Success
+      - The natural world
+      - Weather
+
+    ipa: "'feivәrәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: favourite
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: fear
+    topics:
+      - People
+      - Feelings
+
+    ipa: "fiә"
+    word_forms:
+      - form: fears
+        kind: plural
+        part_of_speech: noun
+
+      - form: feared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: feared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fears
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fearing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: feather
+    topics:
+      - Animals
+      - Birds
+
+    ipa: "'feðә"
+    word_forms:
+      - form: feathers
+        kind: plural
+        part_of_speech: noun
+
+      - form: feathered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: feathering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: feathered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: feathers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: feature
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+
+    ipa: "'fi:tʃә"
+    word_forms:
+      - form: features
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: February
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: federal
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "'fedәrәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: fee
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Money
+
+    ipa: "fi:"
+    word_forms:
+      - form: fees
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: feed
+    topics:
+      - Animals
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - TV, radio and news
+      - People
+      - Life stages
+      - The natural world
+      - Farming
+
+    ipa: "fi:d"
+    word_forms:
+      - form: fed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: feeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: feeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: feeds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: feedback
+    topics:
+      - Functions
+      - Suggestions and advice
+
+    ipa: "'fi:dbæk"
+    word_forms:
+      - form: feedbacks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: feel
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Feelings
+
+    ipa: "fi:l"
+    word_forms:
+      - form: felt
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: feeling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: felt
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: feels
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+      - part_of_speech: linking verb
+        cefr: A1
+
+    source_ids:
+      - oxford
+
+  - headword: feeling
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Feelings
+
+  - headword: fellow
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - People
+      - Education
+
+  - headword: female
+    topics:
+      - Politics and society
+      - People in society
+      - Science and technology
+      - Biology
+
+    ipa: "'fi:meil"
+    word_forms:
+      - form: females
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: feminist
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: fence
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Sport
+      - 'Sports: other sports'
+      - The natural world
+      - Farming
+
+    ipa: "fens"
+    word_forms:
+      - form: fences
+        kind: plural
+        part_of_speech: noun
+
+      - form: fenced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fenced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fencing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fences
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: festival
+    topics:
+      - Culture
+      - Music
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'festәvәl"
+    word_forms:
+      - form: festivals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: festive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: fever
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "'fi:vә"
+    word_forms:
+      - form: fevers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: few
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: adjective
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: fibre
+    topics:
+      - Appearance
+      - Body
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'faibә"
+    word_forms:
+      - form: fibres
+        kind: plural
+        part_of_speech: noun
+
+      - form: fibers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fiction
+    topics:
+      - Culture
+      - Literature and writing
+
+    ipa: "'fikʃәn"
+    word_forms:
+      - form: fictions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: field
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - Sport
+      - 'Sports: ball and racket sports'
+      - The natural world
+      - Farming
+
+    ipa: "fi:ld"
+    word_forms:
+      - form: fields
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fierce
+    topics:
+      - People
+      - Feelings
+
+    ipa: "fiәs"
+    word_forms:
+      - form: fiercest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: fiercer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: fifteen
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: fifth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: fifty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: fight
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Success
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: fighting
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Success
+
+  - headword: figure
+    topics:
+      - Appearance
+      - Culture
+      - Art
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'figә"
+    word_forms:
+      - form: figures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: file
+    topics:
+      - Science and technology
+      - Computers
+      - Work and business
+      - Working life
+
+    ipa: "fail"
+    word_forms:
+      - form: files
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fill
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+  - headword: film
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+
+    ipa: "film"
+    word_forms:
+      - form: films
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: film-maker
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: filter
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Science and technology
+      - Computers
+      - Scientific research
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'filtә"
+    word_forms:
+      - form: filters
+        kind: plural
+        part_of_speech: noun
+
+      - form: filtered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: filtering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: filters
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: filtered
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: final
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: finally
+    topics: []
+    ipa: "'fainәli"
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: finance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Business
+      - Money
+
+  - headword: financial
+    topics:
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "fai'nænʃәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: find
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Preferences and decisions
+      - Politics and society
+      - Law and justice
+
+  - headword: finding
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+      - Politics and society
+      - Law and justice
+      - Science and technology
+      - Scientific research
+
+  - headword: fine
+    topics:
+      - Health
+      - Health and Fitness
+      - Politics and society
+      - Crime and punishment
+      - The natural world
+      - Weather
+      - Work and business
+      - Money
+
+    ipa: "fain"
+    word_forms:
+      - form: finest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: fines
+        kind: plural
+        part_of_speech: noun
+
+      - form: finer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: fine.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: finger
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "'fiŋgә"
+    word_forms:
+      - form: fingers
+        kind: plural
+        part_of_speech: noun
+
+      - form: fingered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fingering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fingered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fingers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: finish
+    topics:
+      - Culture
+      - Art
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'finiʃ"
+    word_forms:
+      - form: finished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: finished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: finishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: finishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: finishes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: finish.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fire
+    topics:
+      - Culture
+      - Art
+      - People
+      - Feelings
+      - Politics and society
+      - Social issues
+      - War and conflict
+
+    ipa: "'faiә"
+    word_forms:
+      - form: fires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: firearm
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: firefighter
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Jobs
+
+  - headword: firework
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: firm
+    topics:
+      - Work and business
+      - Business
+
+    ipa: "fә:m"
+    word_forms:
+      - form: firms
+        kind: plural
+        part_of_speech: noun
+
+      - form: firmer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: firmly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: first
+    topics:
+      - Notions
+      - Success
+      - People
+      - Education
+
+    ipa: "fә:st"
+    parts_of_speech:
+      - part_of_speech: adverb
+        senses:
+          - id: first.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: determiner
+
+      - part_of_speech: number
+
+    source_ids:
+      - oxford
+
+  - headword: firstly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: fish
+    topics:
+      - Animals
+      - Fish and shellfish
+      - Food and drink
+      - Food
+      - Leisure
+      - Hobbies
+
+    ipa: "fiʃ"
+    word_forms:
+      - form: fishes
+        kind: plural
+        part_of_speech: noun
+
+      - form: fished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fishing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Hobbies
+
+  - headword: fit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B2
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Functions
+      - Opinion and argument
+      - Health
+      - Health and Fitness
+      - Health problems
+
+  - headword: fitness
+    topics:
+      - Health
+      - Health and Fitness
+
+    ipa: "'fitnis"
+    word_forms:
+      - form: fitnesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: five
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: fix
+    topics:
+      - Appearance
+
+    ipa: "fiks"
+    word_forms:
+      - form: fixed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fixing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fixed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fixes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fixes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fixed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: fixture
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: flag
+    topics: []
+    ipa: "flæg"
+    word_forms:
+      - form: flags
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: flame
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "fleim"
+    word_forms:
+      - form: flames
+        kind: plural
+        part_of_speech: noun
+
+      - form: flamed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: flaming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: flamed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: flames
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: flame.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: flash
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "flæʃ"
+    word_forms:
+      - form: flashes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: flat
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Colours and Shapes
+      - Culture
+      - Music
+      - Food and drink
+      - Drinks
+      - Functions
+      - Opinion and argument
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Business
+
+    ipa: "flæt"
+    word_forms:
+      - form: flats
+        kind: plural
+        part_of_speech: noun
+
+      - form: flatter
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: flat.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: flavour
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "'fleivә"
+    word_forms:
+      - form: flavours
+        kind: plural
+        part_of_speech: noun
+
+      - form: flavoured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: flavoured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: flavouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: flavours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: flavors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: flaw
+    topics: []
+    ipa: "flɒ:"
+    word_forms:
+      - form: flaws
+        kind: plural
+        part_of_speech: noun
+
+      - form: flawing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: flawed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: flaws
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: flawed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: flawed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: flee
+    topics:
+      - Notions
+      - Danger
+
+    ipa: "fli:"
+    word_forms:
+      - form: fled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fleeing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: flees
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fleet
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "fli:t"
+    word_forms:
+      - form: fleets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: flesh
+    topics:
+      - Appearance
+      - Body
+      - Food and drink
+      - Food
+
+    ipa: "'fleʃ"
+    word_forms:
+      - form: fleshed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fleshing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fleshes
+        kind: plural
+        part_of_speech: noun
+
+      - form: fleshed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fleshes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: flexibility
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: flexible
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'fleksәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: flight
+    topics:
+      - Animals
+      - Birds
+      - Notions
+      - Danger
+      - Travel
+      - Transport by air
+
+    ipa: "flait"
+    word_forms:
+      - form: flights
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: float
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Leisure
+      - Shopping
+      - Travel
+      - Transport by water
+      - Work and business
+      - Money
+
+    ipa: "flәut"
+    word_forms:
+      - form: floating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: floated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: floated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: floats
+        kind: plural
+        part_of_speech: noun
+
+      - form: floats
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: float.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: flood
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - The natural world
+      - Geography
+      - The environment
+      - Weather
+
+  - headword: floor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Feelings
+      - Travel
+      - Holidays
+      - Transport by car or lorry
+
+  - headword: flour
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "'flauә"
+    word_forms:
+      - form: flours
+        kind: plural
+        part_of_speech: noun
+
+      - form: floured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: flouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: flours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: floured
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: flourish
+    topics:
+      - Health
+      - Health and Fitness
+      - Notions
+      - Success
+      - People
+      - Feelings
+
+    ipa: "'flʌriʃ"
+    word_forms:
+      - form: flourished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: flourished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: flourishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: flourishes
+        kind: plural
+        part_of_speech: noun
+
+      - form: flourishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: flourish.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: flow
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - The natural world
+      - Geography
+
+  - headword: flower
+    topics:
+      - Notions
+      - Success
+      - The natural world
+      - Plants and trees
+
+    ipa: "'flauә"
+    word_forms:
+      - form: flowers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: flu
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "flu:"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fluid
+    topics: []
+    ipa: "'flu:id"
+    word_forms:
+      - form: fluids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: fly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Birds
+      - Insects, worms, etc.
+      - Appearance
+      - Clothes and Fashion
+      - Travel
+      - Transport by air
+
+  - headword: flying
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Animals
+      - Insects, worms, etc.
+
+  - headword: focus
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "'fәukәs"
+    word_forms:
+      - form: focused
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: focusing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: focuses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: focused
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: foci
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: focus.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fold
+    topics:
+      - The natural world
+      - Farming
+      - Work and business
+      - Business
+
+    ipa: "fәuld"
+    word_forms:
+      - form: folds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: folding
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: folk
+    topics:
+      - Culture
+      - Music
+
+    ipa: "fәuk"
+    word_forms:
+      - form: folks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: follow
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Functions
+      - Suggestions and advice
+      - Notions
+      - Change, cause and effect
+
+    ipa: "'fɒlәu"
+    word_forms:
+      - form: following
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: followed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: follows
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: followed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: follow-up
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: follower
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Politics and society
+      - Religion and festivals
+
+  - headword: following
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: preposition
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: fond
+    topics:
+      - People
+      - Feelings
+
+    ipa: "fɒnd"
+    word_forms:
+      - form: fonder
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: fondest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: food
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "fu:d"
+    word_forms:
+      - form: foods
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fool
+    topics:
+      - Food and drink
+      - Food
+      - People
+      - Personal qualities
+
+    ipa: "fu:l"
+    word_forms:
+      - form: fools
+        kind: plural
+        part_of_speech: noun
+
+      - form: fooled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fooling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fooled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fools
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        cefr: B1
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: foot
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - Culture
+      - Literature and writing
+      - Science and technology
+      - Maths and measurement
+
+  - headword: footage
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Science and technology
+      - Maths and measurement
+
+  - headword: football
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: footprint
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: for
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: conjunction
+
+      - part_of_speech: noun
+
+  - headword: forbid
+    topics:
+      - Functions
+      - Permission and obligation
+
+    ipa: "fә'bid"
+    word_forms:
+      - form: forbidden
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: forbade
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: forbids
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: forbidding
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: force
+    topics:
+      - Politics and society
+      - Law and justice
+      - War and conflict
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - Weather
+
+    ipa: "fɒ:s"
+    word_forms:
+      - form: forces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: forecast
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - The natural world
+      - Weather
+      - Work and business
+      - Business
+
+    ipa: "'fɒ:kɑ:st"
+    word_forms:
+      - form: forecasts
+        kind: plural
+        part_of_speech: noun
+
+      - form: forecasting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: forecasts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: forecast.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: foreign
+    topics:
+      - Politics and society
+      - Politics
+      - Travel
+      - Holidays
+
+    ipa: "'fɒ:rin"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: forest
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - Geography
+
+  - headword: forever
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: forge
+    topics:
+      - Notions
+      - Success
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "fɒ:dʒ"
+    word_forms:
+      - form: forged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: forging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: forged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: forges
+        kind: plural
+        part_of_speech: noun
+
+      - form: forges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: forget
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: forgive
+    topics: []
+    ipa: "fә'giv"
+    word_forms:
+      - form: forgiven
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: forgave
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: forgives
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: forgiving
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fork
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Homes and buildings
+      - Gardens
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "fɒ:k"
+    word_forms:
+      - form: forks
+        kind: plural
+        part_of_speech: noun
+
+      - form: forked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: forking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: forked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: forks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: form
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Communication
+      - Language
+      - Health
+      - Health and Fitness
+      - People
+      - Education
+
+  - headword: formal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Homes and buildings
+      - Buildings
+
+  - headword: format
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: formation
+    topics:
+      - The natural world
+      - Geography
+
+    ipa: "fɒ:'meiʃәn"
+    word_forms:
+      - form: formations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: former
+    topics:
+      - Time and space
+      - History
+
+    ipa: "'fɒ:mә"
+    word_forms:
+      - form: formers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: formerly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - History
+
+  - headword: formula
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - Scientific research
+
+    ipa: "'fɒ:mjulә"
+    word_forms:
+      - form: formulae
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: formulate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: forth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+  - headword: forthcoming
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: fortunate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: fortunately
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: fortune
+    topics:
+      - Work and business
+      - Money
+
+    ipa: "'fɒ:tʃәn"
+    word_forms:
+      - form: fortunes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: forty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: forum
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Functions
+      - Opinion and argument
+
+    ipa: "'fɒ:rәm"
+    word_forms:
+      - form: forums
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: forward
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C1
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - People
+      - Personal qualities
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by water
+
+  - headword: fossil
+    topics:
+      - Science and technology
+      - Biology
+
+    ipa: "'fɒsәl"
+    word_forms:
+      - form: fossils
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: foster
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+
+  - headword: found
+    topics:
+      - Time and space
+      - History
+
+    ipa: "faund"
+    word_forms:
+      - form: founded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: founded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: founding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: founds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: found.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: foundation
+    topics:
+      - Appearance
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - Social issues
+
+    ipa: "faun'deiʃәn"
+    word_forms:
+      - form: foundations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: founder
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Travel
+      - Transport by water
+
+  - headword: four
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: adjective
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: water sports'
+
+  - headword: fourteen
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: fourth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: fraction
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'frækʃәn"
+    word_forms:
+      - form: fractions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fragile
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "'frædʒail"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: fragment
+    topics: []
+    ipa: "'frægmәnt"
+    word_forms:
+      - form: fragments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: frame
+    topics:
+      - Culture
+      - Art
+      - Film and theatre
+      - Homes and buildings
+      - Buildings
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "freim"
+    word_forms:
+      - form: frames
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: framework
+    topics: []
+    ipa: "'freimwә:k"
+    word_forms:
+      - form: frameworks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: franchise
+    topics:
+      - Culture
+      - Film and theatre
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+
+    ipa: "'fræntʃaiz"
+    word_forms:
+      - form: franchises
+        kind: plural
+        part_of_speech: noun
+
+      - form: franchising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: franchised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: franchised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: franchises
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: frankly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: fraud
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "frɒ:d"
+    word_forms:
+      - form: frauds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: free
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+  - headword: freedom
+    topics: []
+    ipa: "'fri:dәm"
+    word_forms:
+      - form: freedoms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: freely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: freeze
+    topics:
+      - Culture
+      - Film and theatre
+      - Science and technology
+      - Computers
+      - The natural world
+      - Weather
+      - Work and business
+      - Money
+
+    ipa: "fri:z"
+    word_forms:
+      - form: frozen
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: froze
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: freezes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: freezing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: freezes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: freeze.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: frequency
+    topics:
+      - Culture
+      - TV, radio and news
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'fri:kwәnsi"
+    word_forms:
+      - form: frequencies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: frequent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: frequently
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fresh
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Personal qualities
+
+  - headword: Friday
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: fridge
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "fridʒ"
+    word_forms:
+      - form: fridges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: friend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - People
+      - Family and relationships
+      - Politics and society
+      - Social issues
+
+  - headword: friendly
+    topics:
+      - People
+      - Family and relationships
+      - Personal qualities
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "'frendli"
+    word_forms:
+      - form: friendlier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: friendlies
+        kind: plural
+        part_of_speech: noun
+
+      - form: friendliest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: friendship
+    topics:
+      - People
+      - Family and relationships
+
+    ipa: "'frendʃip"
+    word_forms:
+      - form: friendships
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: frighten
+    topics: []
+    ipa: "'fraitn"
+    word_forms:
+      - form: frightened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: frightened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: frightens
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: frightening
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: frightened
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: frightening
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: frog
+    topics:
+      - Animals
+
+    ipa: "frɒg"
+    word_forms:
+      - form: frogs
+        kind: plural
+        part_of_speech: noun
+
+      - form: frogged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: frogged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: frogging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: frogs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: from
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+  - headword: front
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Personal qualities
+      - Politics and society
+      - War and conflict
+      - The natural world
+      - Weather
+      - Travel
+      - Transport by car or lorry
+
+  - headword: frozen
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: fruit
+    topics:
+      - Food and drink
+      - Food
+      - The natural world
+      - Farming
+
+    ipa: "fru:t"
+    word_forms:
+      - form: fruits
+        kind: plural
+        part_of_speech: noun
+
+      - form: fruiting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fruited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fruits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fruited
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: frustrated
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - People
+      - Feelings
+
+  - headword: frustrating
+    topics: []
+    ipa: "frʌ'streitiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: frustration
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: fry
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "frai"
+    word_forms:
+      - form: fries
+        kind: plural
+        part_of_speech: noun
+
+      - form: frying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: fuel
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "'fjuәl"
+    word_forms:
+      - form: fuels
+        kind: plural
+        part_of_speech: noun
+
+      - form: fuelled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fuelled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fuelling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fuels
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: fulfil
+    topics:
+      - Notions
+      - Success
+      - People
+      - Feelings
+      - Work and business
+      - Business
+
+    ipa: "ful'fil"
+    word_forms:
+      - form: fulfilled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: fulfilling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: fulfils
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: fulfilled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: fulfills
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: full
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: full-time
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Work and business
+      - Jobs
+
+  - headword: fully
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fun
+    topics:
+      - Leisure
+      - Games and toys
+      - People
+      - Feelings
+
+    ipa: "fʌn"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: function
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Computers
+      - Maths and measurement
+
+  - headword: functional
+    topics: []
+    ipa: "'fʌŋkʃәnәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: fund
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "fʌnd"
+    word_forms:
+      - form: funds
+        kind: plural
+        part_of_speech: noun
+
+      - form: funded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: funding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: funded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: funds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: fundamental
+    topics: []
+    ipa: ".fʌndә'mentәl"
+    word_forms:
+      - form: fundamentals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: funding
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Business
+
+  - headword: fundraising
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: funeral
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'fju:nәrәl"
+    word_forms:
+      - form: funerals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: funny
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Health problems
+
+  - headword: fur
+    topics:
+      - Animals
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "fә:"
+    word_forms:
+      - form: furs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: furious
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'fjuәriәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: furniture
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Leisure
+      - Shopping
+
+  - headword: further
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: verb
+        cefr: C1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: furthermore
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: future
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Communication
+      - Language
+      - Notions
+      - Success
+      - Work and business
+      - Money

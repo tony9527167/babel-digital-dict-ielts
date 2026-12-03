@@ -1,0 +1,4659 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+  - id: doubao
+    name: Doubao generated content
+    license: Public Domain
+
+entries:
+  - headword: baby
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: back
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Body
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Business
+      - Money
+
+  - headword: backdrop
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: background
+    topics:
+      - Culture
+      - Art
+      - People
+      - Family and relationships
+      - Politics and society
+      - People in society
+
+    ipa: "'bækgraund"
+    word_forms:
+      - form: backgrounds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: backing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+      - Work and business
+      - Business
+      - Money
+
+  - headword: backup
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Computers
+
+    ipa: "'bækʌp"
+    word_forms:
+      - form: backups
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: backwards
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: bacteria
+    topics:
+      - Science and technology
+      - Biology
+
+    ipa: "bæk'tiәriә"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bad
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Health
+      - Health problems
+      - People
+      - Family and relationships
+      - Feelings
+      - Personal qualities
+      - The natural world
+      - Weather
+
+  - headword: badge
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "bædʒ"
+    word_forms:
+      - form: badges
+        kind: plural
+        part_of_speech: noun
+
+      - form: badging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: badged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: badged
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: badly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Difficulty and failure
+
+  - headword: bag
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Functions
+      - Preferences and decisions
+      - Leisure
+      - Shopping
+
+  - headword: bail
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Money
+
+  - headword: bake
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "beik"
+    word_forms:
+      - form: baking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: baked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: baked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bakes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: balance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: balanced
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: ball
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: ballet
+    topics:
+      - Culture
+      - Film and theatre
+
+    ipa: "'bælei"
+    word_forms:
+      - form: ballets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: balloon
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Leisure
+      - Games and toys
+      - Travel
+      - Transport by air
+
+  - headword: ballot
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: ban
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: banana
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Food
+
+  - headword: band
+    topics:
+      - Culture
+      - Music
+      - TV, radio and news
+      - People
+      - Family and relationships
+
+    ipa: "bænd"
+    word_forms:
+      - form: bands
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bang
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Health
+      - Health problems
+
+  - headword: bank
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - definition: money
+            source_ids:
+              - oxford
+
+            id: bank.1
+          - definition: river
+            source_ids:
+              - oxford
+
+            id: bank.2
+
+      - part_of_speech: verb
+        cefr: B2
+
+    topics:
+      - The natural world
+      - Geography
+      - Weather
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Money
+
+  - headword: banner
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Work and business
+      - Business
+
+    ipa: "'bænә"
+    word_forms:
+      - form: banners
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: bar
+    topics:
+      - Culture
+      - Music
+      - Food and drink
+      - Drinks
+      - Politics and society
+      - Law and justice
+
+    ipa: "bɑ:"
+    word_forms:
+      - form: bars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bare
+    topics: []
+    ipa: "bєә"
+    word_forms:
+      - form: bared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: barest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: baring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bares
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: barer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: barely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: bargain
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+  - headword: barrel
+    topics: []
+    ipa: "'bærәl"
+    word_forms:
+      - form: barrels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: barrier
+    topics: []
+    ipa: "'bæriә"
+    word_forms:
+      - form: barriers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: base
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Personal qualities
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: baseball
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: based
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: basement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+
+  - headword: basic
+    topics:
+      - Science and technology
+      - Computers
+
+    ipa: "'beisik"
+    word_forms:
+      - form: basics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: basically
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: basis
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: basket
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: basketball
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: bass
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Fish and shellfish
+      - Culture
+      - Music
+
+  - headword: bat
+    topics:
+      - Animals
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "bæt"
+    word_forms:
+      - form: bats
+        kind: plural
+        part_of_speech: noun
+
+      - form: batted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: batting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bats
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: batted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bath
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Time and space
+      - History
+
+    ipa: "bæθ.bɑ:θ"
+    word_forms:
+      - form: baths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bathroom
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: battery
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Engineering
+      - The natural world
+      - Farming
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'bætәri"
+    word_forms:
+      - form: batteries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: battle
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Difficulty and failure
+      - Success
+      - Politics and society
+      - War and conflict
+      - Time and space
+      - History
+
+    ipa: "'bætl"
+    word_forms:
+      - form: battles
+        kind: plural
+        part_of_speech: noun
+
+      - form: battling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: battled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: battled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: battles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: battlefield
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - History
+
+  - headword: bay
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C2
+        senses:
+          - definition: of a reddish-brown colour, used of horses
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: （马）红棕色的
+
+            examples:
+              - text: She rode a bay horse with a dark mane.
+                translations:
+                  zh-CN: 她骑着一匹鬃毛深色的红棕色马。
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Food and drink
+      - Food
+      - The natural world
+      - Geography
+
+  - headword: be
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: auxiliary verb
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: beach
+    topics:
+      - The natural world
+      - Geography
+      - Travel
+      - Holidays
+
+    ipa: "bi:tʃ"
+    word_forms:
+      - form: beaches
+        kind: plural
+        part_of_speech: noun
+
+      - form: beached
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: beached
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: beaching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: beaches
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: beam
+    topics:
+      - Appearance
+      - Culture
+      - TV, radio and news
+      - Homes and buildings
+      - Buildings
+      - People
+      - Feelings
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "bi:m"
+    word_forms:
+      - form: beams
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+        senses:
+          - definition: to smile brightly at someone
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 满面笑容；眉开眼笑
+
+            examples:
+              - text: She beamed at the news.
+                translations:
+                  zh-CN: 听到这个消息，她笑逐颜开。
+
+    source_ids:
+      - oxford
+
+  - headword: bean
+    topics:
+      - Food and drink
+      - Food
+      - The natural world
+      - Farming
+
+    ipa: "bi:n"
+    word_forms:
+      - form: beans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bear
+    topics:
+      - Animals
+
+    ipa: "bєә"
+    word_forms:
+      - form: born
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bearing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bore
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bears
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: bears
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: deal with
+            source_ids:
+              - oxford
+
+            id: bear.2
+
+    source_ids:
+      - oxford
+
+  - headword: beast
+    topics:
+      - Animals
+
+    ipa: "bi:st"
+    word_forms:
+      - form: beasts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: beat
+    topics:
+      - Culture
+      - Music
+      - Food and drink
+      - Cooking and eating
+      - Politics and society
+      - Law and justice
+
+    ipa: "bi:t"
+    word_forms:
+      - form: beaten
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: beating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: beats
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: beats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: beat.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: beautiful
+    topics:
+      - Appearance
+
+    ipa: "'bju:tiful"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: beauty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+
+  - headword: because
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: conjunction
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: become
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: linking verb
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: bed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - The natural world
+      - Geography
+
+  - headword: bedroom
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: bee
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Insects, worms, etc.
+
+  - headword: beef
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "bi:f"
+    word_forms:
+      - form: beefs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: beer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Drinks
+
+  - headword: before
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: conjunction
+
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: beg
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: begin
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: beginning
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: behalf
+    topics: []
+    ipa: "bi'hɑ:f"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: behave
+    topics: []
+    ipa: "bi'heiv"
+    word_forms:
+      - form: behaving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: behaved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: behaved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: behaves
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: behaviour
+    topics:
+      - Animals
+      - Science and technology
+      - Biology
+
+    ipa: "bi'heivjә"
+    word_forms:
+      - form: behaviours
+        kind: plural
+        part_of_speech: noun
+
+      - form: behaviors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: behind
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: being
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Biology
+
+  - headword: belief
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "bi'li:f"
+    word_forms:
+      - form: beliefs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: believe
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+      - Politics and society
+      - Religion and festivals
+
+  - headword: bell
+    topics:
+      - People
+      - Education
+
+    ipa: "bel"
+    word_forms:
+      - form: bells
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: belong
+    topics:
+      - People
+      - Feelings
+
+    ipa: "bi'lɒŋ"
+    word_forms:
+      - form: belonging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: belonged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: belongs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: belonged
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: beloved
+    topics: []
+    ipa: "bi'lʌvd"
+    word_forms:
+      - form: beloveds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: below
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: preposition
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: belt
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Science and technology
+      - Engineering
+      - The natural world
+      - Geography
+
+    ipa: "belt"
+    word_forms:
+      - form: belts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bench
+    topics:
+      - Homes and buildings
+      - Gardens
+      - People
+      - Family and relationships
+      - Politics and society
+      - Politics
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "bentʃ"
+    word_forms:
+      - form: benches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+        senses:
+          - definition: to keep a player out of a game, usually as a substitute
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 让（球员）坐替补席
+
+            examples:
+              - text: The manager benched him for the second half.
+                translations:
+                  zh-CN: 教练让他下半场坐替补席。
+
+    source_ids:
+      - oxford
+
+  - headword: benchmark
+    topics: []
+    word_forms:
+      - form: benchmarks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bend
+    topics:
+      - Health
+      - Health problems
+      - Science and technology
+      - Physics and chemistry
+      - Sport
+      - 'Sports: water sports'
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "bend"
+    word_forms:
+      - form: bent
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bending
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bent
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bends
+        kind: plural
+        part_of_speech: noun
+
+      - form: bends
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: bend.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: beneath
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+        senses:
+          - definition: in or to a lower position than something
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 在……下面
+
+            examples:
+              - text: The river flows beneath the bridge.
+                translations:
+                  zh-CN: 河水从桥下流过。
+
+      - part_of_speech: adverb
+
+  - headword: beneficial
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: beneficiary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: benefit
+    topics:
+      - Culture
+      - Film and theatre
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+    ipa: "'benifit"
+    word_forms:
+      - form: benefits
+        kind: plural
+        part_of_speech: noun
+
+      - form: benefited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: benefits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: benefited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: benefiting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: bent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: beside
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+        senses:
+          - definition: next to someone or something
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 在……旁边
+
+            examples:
+              - text: She sat beside the window.
+                translations:
+                  zh-CN: 她坐在窗边。
+
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+  - headword: besides
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+        senses:
+          - definition: in addition to someone or something
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 除……之外（还）
+
+            examples:
+              - text: Besides the violin, she plays the piano.
+                translations:
+                  zh-CN: 除了小提琴，她还会弹钢琴。
+
+      - part_of_speech: adverb
+
+  - headword: best
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: bet
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+      - Work and business
+      - Money
+
+    ipa: "bet"
+    word_forms:
+      - form: bets
+        kind: plural
+        part_of_speech: noun
+
+      - form: betting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bets
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: betray
+    topics: []
+    ipa: "bi'trei"
+    word_forms:
+      - form: betrayed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: betrayed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: betraying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: betrays
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: better
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Health
+      - Health problems
+
+  - headword: between
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: beyond
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: bias
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Social issues
+      - Science and technology
+      - Scientific research
+
+    ipa: "'baiәs"
+    word_forms:
+      - form: biased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: biased
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: biassing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: biases
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: bicycle
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    topics:
+      - Sport
+      - 'Sports: other sports'
+      - Travel
+      - Transport by car or lorry
+
+  - headword: bid
+    topics:
+      - Culture
+      - Art
+      - Leisure
+      - Shopping
+      - Notions
+      - Success
+      - Work and business
+      - Business
+
+    ipa: "bid"
+    word_forms:
+      - form: bids
+        kind: plural
+        part_of_speech: noun
+
+      - form: bidding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bade
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bids
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: big
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Success
+
+  - headword: bike
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    topics:
+      - Sport
+      - 'Sports: other sports'
+      - Travel
+      - Transport by car or lorry
+
+  - headword: bill
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Animals
+      - Birds
+      - Culture
+      - Film and theatre
+      - Food and drink
+      - Cooking and eating
+      - Leisure
+      - Shopping
+      - Politics and society
+      - Law and justice
+      - Politics
+      - Work and business
+      - Business
+
+  - headword: billion
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - Work and business
+      - Money
+
+    ipa: "'biljәn"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: number
+
+    source_ids:
+      - oxford
+
+  - headword: billionaire
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: bin
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: bind
+    topics: []
+    ipa: "baind"
+    word_forms:
+      - form: bound
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: binding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bound
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: binds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: biography
+    topics:
+      - Culture
+      - Literature and writing
+
+    ipa: "bai'ɒgrәfi"
+    word_forms:
+      - form: biographies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: biological
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Biology
+
+  - headword: biology
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Biology
+      - Scientific research
+
+    ipa: "bai'ɒlәdʒi"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bird
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Animals
+      - Birds
+
+  - headword: birth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: birthday
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: biscuit
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "'biskit"
+    word_forms:
+      - form: biscuits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bishop
+    topics:
+      - Leisure
+      - Games and toys
+      - Politics and society
+      - Religion and festivals
+      - Work and business
+      - Jobs
+
+    ipa: "'biʃәp"
+    word_forms:
+      - form: bishops
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: bite
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "bait"
+    word_forms:
+      - form: bites
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bitter
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Feelings
+
+    ipa: "'bitә"
+    word_forms:
+      - form: bitters
+        kind: plural
+        part_of_speech: noun
+
+      - form: bittering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bittered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bitters
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: bittered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bizarre
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: black
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Politics and society
+      - People in society
+
+  - headword: blade
+    topics:
+      - Science and technology
+      - Engineering
+      - The natural world
+      - Plants and trees
+      - Travel
+      - Transport by air
+
+    ipa: "bleid"
+    word_forms:
+      - form: blades
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: blame
+    topics: []
+    ipa: "bleim"
+    word_forms:
+      - form: blamed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blamed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blaming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blames
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: blanket
+    topics:
+      - The natural world
+      - Weather
+
+    ipa: "'blæŋkit"
+    word_forms:
+      - form: blankets
+        kind: plural
+        part_of_speech: noun
+
+      - form: blanketed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blanketed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blanketing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blankets
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: blast
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "blæst"
+    word_forms:
+      - form: blasted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blasting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blasted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blasts
+        kind: plural
+        part_of_speech: noun
+
+      - form: blasts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: blaze
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: bleed
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "bli:d"
+    word_forms:
+      - form: bleeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bleeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: bled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bled
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: blend
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "blend"
+    word_forms:
+      - form: blending
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blended
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blends
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: blends
+        kind: plural
+        part_of_speech: noun
+
+      - form: blended
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bless
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "bles"
+    word_forms:
+      - form: blessed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blessed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blessing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blesses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: blessing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: blind
+    topics:
+      - Health
+      - Disability
+      - Homes and buildings
+      - Houses and homes
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "blaind"
+    word_forms:
+      - form: blinds
+        kind: plural
+        part_of_speech: noun
+
+      - form: blinded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blinded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blinder
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: blinding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blinds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: blind.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: block
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Physics and chemistry
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "blɒk"
+    word_forms:
+      - form: blocks
+        kind: plural
+        part_of_speech: noun
+
+      - form: blocked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blocking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blocked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blocks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: block.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: blog
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: blonde
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+  - headword: blood
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Body
+      - People
+      - Family and relationships
+
+  - headword: blow
+    topics:
+      - Science and technology
+      - Engineering
+      - The natural world
+      - Weather
+      - Work and business
+      - Money
+
+    ipa: "blәu"
+    word_forms:
+      - form: blew
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: blown
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: blowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: blows
+        kind: plural
+        part_of_speech: noun
+
+      - form: blows
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: blue
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - People
+      - Feelings
+
+  - headword: board
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Leisure
+      - Games and toys
+      - People
+      - Education
+      - Travel
+      - Holidays
+      - Transport by air
+      - Transport by bus and train
+      - Transport by water
+      - Work and business
+      - Business
+
+  - headword: boast
+    topics:
+      - Notions
+      - Success
+      - People
+      - Personal qualities
+
+    ipa: "bәust"
+    word_forms:
+      - form: boasts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: boasted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: boasting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: boasted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: boasts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: boat
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Sport
+      - 'Sports: water sports'
+      - Travel
+      - Transport by water
+
+  - headword: body
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Appearance
+      - Body
+      - Clothes and Fashion
+      - Politics and society
+      - Crime and punishment
+      - Travel
+      - Transport by car or lorry
+
+  - headword: boil
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Feelings
+
+    ipa: "bɒil"
+    word_forms:
+      - form: boiling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: boiled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: boils
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: boiled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: boils
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bold
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: bolster
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+  - headword: bomb
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Money
+
+    ipa: "bɒm"
+    word_forms:
+      - form: bombs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bombing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: bond
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - People
+      - Family and relationships
+      - Politics and society
+      - Law and justice
+      - Science and technology
+      - Physics and chemistry
+      - Work and business
+      - Money
+
+    ipa: "bɒnd"
+    word_forms:
+      - form: bonds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: bone
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "bәun"
+    word_forms:
+      - form: bones
+        kind: plural
+        part_of_speech: noun
+
+      - form: boning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: boned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bones
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: boned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bonus
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+      - Working life
+
+  - headword: book
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Food and drink
+      - Cooking and eating
+      - Leisure
+      - Shopping
+      - People
+      - Education
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Holidays
+      - Transport by air
+      - Transport by bus and train
+      - Work and business
+      - Business
+
+  - headword: booking
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Holidays
+      - Transport by bus and train
+
+  - headword: boom
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+        senses:
+          - definition: to grow quickly in size or value
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 迅速发展；激增
+
+            examples:
+              - text: Sales boomed after the advert appeared.
+                translations:
+                  zh-CN: 广告刊出后销量激增。
+
+    topics:
+      - Notions
+      - Success
+      - Travel
+      - Transport by water
+      - Work and business
+      - Money
+
+  - headword: boost
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Success
+
+  - headword: boot
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Science and technology
+      - Computers
+
+    ipa: "bu:t"
+    word_forms:
+      - form: boots
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: border
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Politics and society
+      - Politics
+
+    ipa: "'bɒ:dә"
+    word_forms:
+      - form: borders
+        kind: plural
+        part_of_speech: noun
+
+      - form: bordering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bordered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bordered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: borders
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bored
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: boring
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Working life
+
+  - headword: born
+    topics:
+      - People
+      - Life stages
+
+    ipa: "bɒ:n"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: borrow
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Work and business
+      - Money
+
+  - headword: boss
+    topics:
+      - Leisure
+      - Games and toys
+      - People
+      - Personal qualities
+      - Politics and society
+      - People in society
+      - Work and business
+      - Business
+      - Jobs
+      - Working life
+
+    ipa: "bɒs"
+    word_forms:
+      - form: bosses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: both
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adjective
+
+  - headword: bother
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "'bɒðә"
+    word_forms:
+      - form: bothered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bothering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bothered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bothers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: bottle
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Life stages
+      - Personal qualities
+
+  - headword: bottom
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Body
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by water
+
+  - headword: bounce
+    topics:
+      - Appearance
+      - Communication
+      - Phones, email and the internet
+      - People
+      - Personal qualities
+
+    ipa: "bauns"
+    word_forms:
+      - form: bounced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bouncing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bounced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bounces
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: bounces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: bound
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+    ipa: "baund"
+    word_forms:
+      - form: bounded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bounding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bounds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: boundary
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "'baundri"
+    word_forms:
+      - form: boundaries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bout
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Health problems
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: bow
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Culture
+      - Music
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: other sports'
+      - Time and space
+      - History
+      - Travel
+      - Transport by water
+
+    ipa: "bәu.bau"
+    word_forms:
+      - form: bows
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: to bend your head or body forward as a greeting
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 鞠躬；弯腰
+
+            examples:
+              - text: He bowed politely to the guests.
+                translations:
+                  zh-CN: 他向客人礼貌地鞠了一躬。
+
+    source_ids:
+      - oxford
+
+  - headword: bowl
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "bәul"
+    word_forms:
+      - form: bowls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: box
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: other sports'
+
+  - headword: boy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: boyfriend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: brain
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "brein"
+    word_forms:
+      - form: brains
+        kind: plural
+        part_of_speech: noun
+
+      - form: braining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: brained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: brains
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: brained
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: brake
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "breik"
+    word_forms:
+      - form: brakes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: to make a vehicle slow down or stop
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 刹车
+
+            examples:
+              - text: She braked sharply at the crossing.
+                translations:
+                  zh-CN: 她在路口急刹车。
+
+    source_ids:
+      - oxford
+
+  - headword: branch
+    topics:
+      - People
+      - Family and relationships
+      - The natural world
+      - Geography
+      - Plants and trees
+      - Travel
+      - Transport by bus and train
+
+    ipa: "bræntʃ"
+    word_forms:
+      - form: branches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: brand
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - The natural world
+      - Farming
+      - Work and business
+      - Business
+
+  - headword: brave
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: breach
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: to make a hole in something, or to break a rule or agreement
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 突破；违反
+
+            examples:
+              - text: The sea breached the sea wall.
+                translations:
+                  zh-CN: 海水冲破了海堤。
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+
+  - headword: bread
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Food
+
+  - headword: break
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Health
+      - Health problems
+      - Notions
+      - Success
+      - People
+      - Feelings
+      - Life stages
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Engineering
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: other sports'
+      - The natural world
+      - Weather
+      - Travel
+      - Holidays
+      - Work and business
+      - Working life
+
+  - headword: breakdown
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Mental health
+      - Notions
+      - Difficulty and failure
+      - Science and technology
+      - Engineering
+      - Travel
+      - Transport by car or lorry
+
+  - headword: breakfast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: breakthrough
+    topics:
+      - Notions
+      - Success
+
+    ipa: "'breikθru:"
+    word_forms:
+      - form: breakthroughs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C2
+        senses:
+          - definition: used to describe something new that makes a big difference
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 突破性的
+
+            examples:
+              - text: The drug is a breakthrough treatment for the disease.
+                translations:
+                  zh-CN: 这种药是治疗该病的突破性疗法。
+
+    source_ids:
+      - oxford
+
+  - headword: breast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Birds
+      - Appearance
+      - Body
+      - Food and drink
+      - Food
+
+  - headword: breath
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+
+  - headword: breathe
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Body
+
+  - headword: breathing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Body
+
+  - headword: breed
+    topics:
+      - Animals
+      - Birds
+      - The natural world
+      - Farming
+
+    ipa: "bri:d"
+    word_forms:
+      - form: breeds
+        kind: plural
+        part_of_speech: noun
+
+      - form: bred
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bred
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: breeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: breeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: brick
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: bride
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: bridge
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - Homes and buildings
+      - Buildings
+      - Leisure
+      - Games and toys
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by water
+
+  - headword: brief
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Politics and society
+      - Law and justice
+
+  - headword: briefly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: bright
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Notions
+      - Success
+      - People
+      - Personal qualities
+
+  - headword: brilliant
+    topics:
+      - Notions
+      - Success
+      - People
+      - Personal qualities
+
+    ipa: "'briljәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: bring
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: broad
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Communication
+      - Language
+
+  - headword: broadband
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - definition: a fast way of connecting to the internet
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 宽带
+
+            examples:
+              - text: The village finally has fast broadband.
+                translations:
+                  zh-CN: 这个村子终于有了高速宽带。
+
+      - part_of_speech: adjective
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: broadcast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: broadcaster
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Work and business
+      - Jobs
+
+  - headword: broadly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: broken
+    topics:
+      - Health
+      - Health problems
+      - People
+      - Feelings
+
+    ipa: "'brәukәn"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: brother
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+      - Politics and society
+      - Religion and festivals
+
+  - headword: brown
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+    ipa: "braun"
+    word_forms:
+      - form: browns
+        kind: plural
+        part_of_speech: noun
+
+      - form: browned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: browner
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: browned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: browning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: browns
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: brown.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: browser
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "'brauzә"
+    word_forms:
+      - form: browsers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: brush
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Culture
+      - Art
+      - Homes and buildings
+      - Houses and homes
+      - The natural world
+      - Geography
+
+  - headword: brutal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: bubble
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Health
+      - Health and Fitness
+      - Work and business
+      - Money
+
+  - headword: buck
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Animals
+      - Work and business
+      - Money
+
+  - headword: buddy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: budget
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: B2
+
+      - part_of_speech: verb
+        cefr: B2
+
+    topics:
+      - Politics and society
+      - Politics
+      - Travel
+      - Holidays
+      - Work and business
+      - Money
+
+  - headword: buffer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by bus and train
+
+  - headword: bug
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+        senses:
+          - definition: to annoy someone
+            source_ids:
+              - doubao
+
+            translations:
+              zh-CN: 使烦恼；打扰
+
+            examples:
+              - text: Stop bugging me while I work.
+                translations:
+                  zh-CN: 我工作时别来烦我。
+
+    topics:
+      - Animals
+      - Insects, worms, etc.
+      - Health
+      - Health problems
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Computers
+
+  - headword: build
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "bild"
+    word_forms:
+      - form: built
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: building
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: built
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: builds
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: building
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+
+  - headword: bulk
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: bullet
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "'bulit"
+    word_forms:
+      - form: bullets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bunch
+    topics:
+      - Appearance
+      - The natural world
+      - Plants and trees
+
+    ipa: "bʌntʃ"
+    word_forms:
+      - form: bunches
+        kind: plural
+        part_of_speech: noun
+
+      - form: bunched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: bunching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bunched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: bunches
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: burden
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "'bә:dn"
+    word_forms:
+      - form: burdens
+        kind: plural
+        part_of_speech: noun
+
+      - form: burdened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: burdening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: burdened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: burdens
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: burial
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+  - headword: burn
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Health and Fitness
+      - Health problems
+      - Science and technology
+      - Computers
+      - The natural world
+      - Geography
+
+  - headword: burst
+    topics: []
+    ipa: "bә:st"
+    word_forms:
+      - form: bursting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: bursts
+        kind: plural
+        part_of_speech: noun
+
+      - form: bursts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: bury
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'beri"
+    word_forms:
+      - form: buried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: burying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: buried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: buries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: bus
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Science and technology
+      - Computers
+      - Travel
+      - Transport by bus and train
+      - Transport by car or lorry
+
+  - headword: bush
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - Plants and trees
+
+  - headword: business
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Business
+      - Working life
+
+  - headword: businessman
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: busy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: but
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: conjunction
+
+      - part_of_speech: preposition
+
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: butter
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "'bʌtә"
+    word_forms:
+      - form: buttered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: buttering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: buttered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: butters
+        kind: plural
+        part_of_speech: noun
+
+      - form: butters
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: button
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Science and technology
+      - Computers
+      - Engineering
+
+    ipa: "'bʌtәn"
+    word_forms:
+      - form: buttons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: buy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+  - headword: buzz
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Insects, worms, etc.
+      - People
+      - Feelings
+
+  - headword: by
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+  - headword: bye
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: noun

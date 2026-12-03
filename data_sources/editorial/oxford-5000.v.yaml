@@ -1,0 +1,1353 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: vacation
+    topics:
+      - People
+      - Education
+      - Travel
+      - Holidays
+
+    ipa: "vei'keiʃәn"
+    word_forms:
+      - form: vacations
+        kind: plural
+        part_of_speech: noun
+
+      - form: vacationing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vacationed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vacations
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vacationed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: vaccinate
+    topics:
+      - Health
+      - Healthcare
+
+    ipa: "'væksineit"
+    word_forms:
+      - form: vaccinated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vaccinated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vaccinating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vaccinates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: vaccination
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: vaccine
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: vacuum
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "''vækjuәm"
+    word_forms:
+      - form: vacuums
+        kind: plural
+        part_of_speech: noun
+
+      - form: vacuums
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vacuuming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vacuumed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vacuumed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: vague
+    topics: []
+    ipa: "veig"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: valid
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: valley
+    topics:
+      - The natural world
+      - Geography
+
+    ipa: "'væli"
+    word_forms:
+      - form: valleys
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: valuable
+    topics:
+      - Work and business
+      - Money
+
+    ipa: "'væljuәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: value
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Leisure
+      - Shopping
+      - Science and technology
+      - Maths and measurement
+      - Work and business
+      - Money
+
+  - headword: van
+    topics:
+      - Travel
+      - Transport by bus and train
+      - Transport by car or lorry
+
+    ipa: "væn"
+    word_forms:
+      - form: vans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: vanish
+    topics: []
+    ipa: "'væniʃ"
+    word_forms:
+      - form: vanished
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vanished
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vanishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: vanishing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: variable
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'vєәriәbl"
+    word_forms:
+      - form: variables
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: variation
+    topics:
+      - Culture
+      - Music
+
+    ipa: ".vєәri'eiʃәn"
+    word_forms:
+      - form: variations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: varied
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: variety
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+
+  - headword: various
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: vary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: vast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: vegan
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: vegetable
+    topics:
+      - Food and drink
+      - Food
+      - The natural world
+      - Farming
+
+    ipa: "'vedʒәtәbl"
+    word_forms:
+      - form: vegetables
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: vehicle
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'vi:ikl"
+    word_forms:
+      - form: vehicles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: vein
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+
+  - headword: vendor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: venture
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: venue
+    topics: []
+    ipa: "'venju:"
+    word_forms:
+      - form: venues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: verbal
+    topics:
+      - Communication
+      - Language
+
+    ipa: "'vә:bl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: verdict
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Preferences and decisions
+      - Politics and society
+      - Law and justice
+
+  - headword: verify
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "'verifai"
+    word_forms:
+      - form: verified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: verifying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: verified
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: verifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: verse
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Music
+      - Politics and society
+      - Religion and festivals
+
+  - headword: version
+    topics: []
+    ipa: "'vә:ʒәn"
+    word_forms:
+      - form: versions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: versus
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+        cefr: C1
+
+      - part_of_speech: conjunction
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: vertical
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'vә:tikl"
+    word_forms:
+      - form: verticals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: very
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: vessel
+    topics:
+      - Travel
+      - Transport by water
+
+    ipa: "'vesl"
+    word_forms:
+      - form: vessels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: veteran
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "'vetәrәn"
+    word_forms:
+      - form: veterans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: via
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: viable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: vibrant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+  - headword: vice
+    topics:
+      - People
+      - Personal qualities
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "vais"
+    word_forms:
+      - form: vices
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: vicious
+    topics: []
+    ipa: "'viʃәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: victim
+    topics:
+      - Health
+      - Health problems
+      - Politics and society
+      - Crime and punishment
+      - Social issues
+
+    ipa: "'viktim"
+    word_forms:
+      - form: victims
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: victory
+    topics:
+      - Notions
+      - Success
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'viktәri"
+    word_forms:
+      - form: victories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: video
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Science and technology
+      - Computers
+
+  - headword: view
+    topics:
+      - Culture
+      - Art
+      - TV, radio and news
+      - Functions
+      - Opinion and argument
+
+    ipa: "vju:"
+    word_forms:
+      - form: views
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: viewer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: viewpoint
+    topics:
+      - Culture
+      - Art
+
+    ipa: "'vju:pɒint"
+    word_forms:
+      - form: viewpoints
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: village
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - Geography
+
+  - headword: villager
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: villain
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - People
+      - Personal qualities
+
+  - headword: violate
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Politics and society
+      - Law and justice
+
+    ipa: "'vaiәleit"
+    word_forms:
+      - form: violated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: violating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: violated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: violates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: violation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Discussion and agreement
+
+  - headword: violence
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+
+    ipa: "'vaiәlәns"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: violent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: viral
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Health problems
+
+  - headword: virtual
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: virtue
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'vә:tju:"
+    word_forms:
+      - form: virtues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: virus
+    topics:
+      - Health
+      - Health problems
+      - Science and technology
+      - Biology
+      - Computers
+
+    ipa: "'vaiәrәs"
+    word_forms:
+      - form: viruses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: visa
+    topics:
+      - Politics and society
+      - Social issues
+      - Travel
+      - Holidays
+
+    ipa: "'vi:zә"
+    word_forms:
+      - form: visas
+        kind: plural
+        part_of_speech: noun
+
+      - form: visaing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: visaed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: visas
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: visaed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: visible
+    topics: []
+    ipa: "'vizәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: vision
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'viʒәn"
+    word_forms:
+      - form: visions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: visit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: visitor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Holidays
+
+  - headword: visual
+    topics: []
+    ipa: "'viʒuәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: vital
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: vitamin
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "'vaitәmin"
+    word_forms:
+      - form: vitamins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: vocal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Culture
+      - Music
+      - Functions
+      - Opinion and argument
+
+  - headword: voice
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Music
+      - Functions
+      - Opinion and argument
+
+  - headword: volume
+    topics:
+      - Culture
+      - Literature and writing
+      - Music
+      - TV, radio and news
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'vɒljum"
+    word_forms:
+      - form: volumes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: voluntary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Culture
+      - Music
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Jobs
+
+  - headword: volunteer
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Politics and society
+      - Social issues
+      - War and conflict
+
+    ipa: ".vɒlәn'tiә"
+    word_forms:
+      - form: volunteers
+        kind: plural
+        part_of_speech: noun
+
+      - form: volunteered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: volunteered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: volunteering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: volunteers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: vote
+    topics:
+      - Functions
+      - Preferences and decisions
+      - Suggestions and advice
+      - Politics and society
+      - Politics
+
+    ipa: "vәut"
+    word_forms:
+      - form: votes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: voting
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: vow
+    topics:
+      - People
+      - Life stages
+
+    ipa: "vau"
+    word_forms:
+      - form: vowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: vowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: vows
+        kind: plural
+        part_of_speech: noun
+
+      - form: vowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: vows
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: vulnerability
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: vulnerable
+    topics: []
+    ipa: "'vʌlnәrәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford

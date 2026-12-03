@@ -1,0 +1,3013 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: lab
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Scientific research
+
+    ipa: "læb"
+    word_forms:
+      - form: labs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: label
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "'leibl"
+    word_forms:
+      - form: labels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: laboratory
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Scientific research
+
+    ipa: "'læbrәtәri"
+    word_forms:
+      - form: laboratories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: labour
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+      - Working life
+
+    ipa: "'leibә"
+    word_forms:
+      - form: labours
+        kind: plural
+        part_of_speech: noun
+
+      - form: labouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: laboured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laboured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: labours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: labors
+        kind: plural
+        part_of_speech: noun
+
+      - form: laboring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: labored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: labors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: labored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: lack
+    topics: []
+    ipa: "læk"
+    word_forms:
+      - form: lacking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lacked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lacks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lacked
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: lack.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: lad
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: ladder
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+
+    ipa: "'lædә"
+    word_forms:
+      - form: ladders
+        kind: plural
+        part_of_speech: noun
+
+      - form: laddered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: laddered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laddering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ladders
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: lady
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - People in society
+
+  - headword: lake
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - Geography
+
+  - headword: lamp
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: land
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Success
+      - Time and space
+      - Space
+      - Travel
+      - Transport by air
+      - Transport by water
+
+  - headword: landing
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - Time and space
+      - Space
+      - Travel
+      - Transport by air
+
+    ipa: "'lændiŋ"
+    word_forms:
+      - form: landings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: landlord
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Work and business
+      - Jobs
+
+    ipa: "'lændlɒ:d"
+    word_forms:
+      - form: landlords
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: landmark
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "'lændmɑ:k"
+    word_forms:
+      - form: landmarks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: landscape
+    topics:
+      - Culture
+      - Art
+      - Science and technology
+      - Computers
+      - The natural world
+      - Geography
+
+    ipa: "'lændskeip"
+    word_forms:
+      - form: landscapes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lane
+    topics:
+      - Sport
+      - 'Sports: other sports'
+      - 'Sports: water sports'
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "lein"
+    word_forms:
+      - form: lanes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: language
+    topics:
+      - Communication
+      - Language
+      - Science and technology
+      - Computers
+
+    ipa: "'læŋgwidʒ"
+    word_forms:
+      - form: languages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: lap
+    topics:
+      - Appearance
+      - Body
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "læp"
+    word_forms:
+      - form: laps
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: laptop
+    topics:
+      - Science and technology
+      - Computers
+
+    word_forms:
+      - form: laptops
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: large
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: large-scale
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: largely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: laser
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: last
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+        senses:
+          - definition: final
+            source_ids:
+              - oxford
+
+            id: last.1
+
+      - part_of_speech: adverb
+        senses:
+          - definition: final
+            source_ids:
+              - oxford
+
+            id: last.2
+
+      - part_of_speech: noun
+        senses:
+          - definition: final
+            source_ids:
+              - oxford
+
+            id: last.3
+
+      - part_of_speech: verb
+        senses:
+          - definition: taking time
+            source_ids:
+              - oxford
+
+            id: last.4
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: late
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: lately
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: later
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: latest
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: latter
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: laugh
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+      - People
+      - Feelings
+
+  - headword: laughter
+    topics: []
+    ipa: "'lɑ:ftә"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: launch
+    topics:
+      - Time and space
+      - Space
+      - Travel
+      - Transport by water
+      - Work and business
+      - Business
+
+    ipa: "lɒ:ntʃ"
+    word_forms:
+      - form: launched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: launched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: launching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: launches
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: launches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: law
+    topics:
+      - Functions
+      - Permission and obligation
+      - People
+      - Education
+      - Politics and society
+      - Law and justice
+      - Politics
+      - Science and technology
+      - Scientific research
+
+    ipa: "lɒ:"
+    word_forms:
+      - form: laws
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: lawn
+    topics:
+      - Homes and buildings
+      - Gardens
+
+    ipa: "lɒ:n"
+    word_forms:
+      - form: lawns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lawsuit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: lawyer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Work and business
+      - Jobs
+
+  - headword: lay
+    topics:
+      - Animals
+      - Birds
+      - Fish and shellfish
+      - Insects, worms, etc.
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "lei"
+    word_forms:
+      - form: laid
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: laid
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: laying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lays
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: layer
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "'leiә"
+    word_forms:
+      - form: layers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: layout
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "'leiaut"
+    word_forms:
+      - form: layouts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lazy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: lead
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Physics and chemistry
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Business
+
+    ipa: "li:d. led"
+    word_forms:
+      - form: leads
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: leader
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - People in society
+      - Politics
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Business
+
+  - headword: leadership
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Personal qualities
+      - Politics and society
+      - People in society
+      - Politics
+
+  - headword: leading
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: leaf
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Literature and writing
+      - The natural world
+      - Plants and trees
+
+  - headword: league
+    topics:
+      - Politics and society
+      - Politics
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "li:g"
+    word_forms:
+      - form: leagues
+        kind: plural
+        part_of_speech: noun
+
+      - form: leaguing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leagued
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leagues
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leagued
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: leak
+    topics: []
+    ipa: "li:k"
+    word_forms:
+      - form: leaks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: lean
+    topics:
+      - Appearance
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "li:n"
+    word_forms:
+      - form: leaned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leaning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leans
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leaner
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: leaned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: leap
+    topics:
+      - Notions
+      - Change, cause and effect
+
+    ipa: "li:p"
+    word_forms:
+      - form: leapt
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leaping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leaps
+        kind: plural
+        part_of_speech: noun
+
+      - form: leaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leapt
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: learn
+    topics:
+      - People
+      - Education
+
+    ipa: "lә:n"
+    word_forms:
+      - form: learned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: learning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: learned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: learns
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: learning
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+
+  - headword: least
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: leather
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "'leðә"
+    word_forms:
+      - form: leathers
+        kind: plural
+        part_of_speech: noun
+
+      - form: leathering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: leathered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: leathers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: leathered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: leave
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Permission and obligation
+      - People
+      - Family and relationships
+      - Work and business
+      - Working life
+
+  - headword: lecture
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+
+  - headword: left
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: leg
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - Clothes and Fashion
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: legacy
+    topics: []
+    ipa: "'legәsi"
+    word_forms:
+      - form: legacies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: legal
+    topics:
+      - Functions
+      - Permission and obligation
+      - Politics and society
+      - Law and justice
+
+    ipa: "'li:gәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: legend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: legendary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: legislation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Politics
+
+  - headword: legislative
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Politics
+
+  - headword: legislature
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Politics
+
+  - headword: legitimate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Permission and obligation
+      - People
+      - Family and relationships
+      - Politics and society
+      - Law and justice
+
+  - headword: leisure
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Hobbies
+
+  - headword: lemon
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Food and drink
+      - Food
+
+    ipa: "'lemәn"
+    word_forms:
+      - form: lemons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: lend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Work and business
+      - Money
+
+  - headword: length
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - Sport
+      - 'Sports: other sports'
+      - 'Sports: water sports'
+
+    ipa: "leŋθ"
+    word_forms:
+      - form: lengths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lengthy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: lens
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "lenz"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lesbian
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - Politics and society
+      - People in society
+
+  - headword: less
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: lesser
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: lesson
+    topics:
+      - People
+      - Education
+
+    ipa: "'lesn"
+    word_forms:
+      - form: lessons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: let
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: lethal
+    topics: []
+    ipa: "'li:θәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: letter
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: level
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - Leisure
+      - Games and toys
+
+  - headword: levy
+    topics: []
+    ipa: "'levi"
+    word_forms:
+      - form: levied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: levies
+        kind: plural
+        part_of_speech: noun
+
+      - form: levying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: levied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: levies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: liable
+    topics:
+      - Politics and society
+      - Law and justice
+
+    ipa: "'laiәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: liberal
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "'libәrәl"
+    word_forms:
+      - form: liberals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: liberty
+    topics: []
+    ipa: "'libәli"
+    word_forms:
+      - form: liberties
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: library
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Education
+
+    ipa: "'laibrәri"
+    word_forms:
+      - form: libraries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: licence
+    topics: []
+    ipa: "'laisns"
+    word_forms:
+      - form: licences
+        kind: plural
+        part_of_speech: noun
+
+      - form: licenses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: license
+    topics: []
+    ipa: "'laisns"
+    word_forms:
+      - form: licensed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: licensed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: licensing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: licenses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lie
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - definition: tell a lie
+            source_ids:
+              - oxford
+
+            id: lie.1
+
+      - part_of_speech: noun
+        senses:
+          - definition: tell a lie
+            source_ids:
+              - oxford
+
+            id: lie.2
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: life
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: lifelong
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: lifestyle
+    topics: []
+    ipa: "'laifstail"
+    word_forms:
+      - form: lifestyles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lifetime
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: lift
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - Crime and punishment
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "lift"
+    word_forms:
+      - form: lifts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: light
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - definition: from the sun/a lamp
+            source_ids:
+              - oxford
+
+            id: light.1
+
+      - part_of_speech: adjective
+        senses:
+          - definition: from the sun/a lamp
+            source_ids:
+              - oxford
+
+            id: light.2
+          - definition: not heavy
+            source_ids:
+              - oxford
+
+            id: light.3
+
+      - part_of_speech: verb
+        senses:
+          - definition: from the sun/a lamp
+            source_ids:
+              - oxford
+
+            id: light.4
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Culture
+      - Literature and writing
+      - Food and drink
+      - Cooking and eating
+      - Homes and buildings
+      - Houses and homes
+      - Science and technology
+      - Physics and chemistry
+      - Work and business
+      - Working life
+
+  - headword: lighting
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: like
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+        senses:
+          - definition: similar
+            source_ids:
+              - oxford
+
+            id: like.1
+
+      - part_of_speech: verb
+        senses:
+          - definition: find sb/sth pleasant
+            source_ids:
+              - oxford
+
+            id: like.2
+
+      - part_of_speech: noun
+        senses:
+          - definition: find sb/sth pleasant
+            source_ids:
+              - oxford
+
+            id: like.3
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Functions
+      - Opinion and argument
+      - Preferences and decisions
+
+  - headword: likelihood
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: likely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: likewise
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: limb
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "lim"
+    word_forms:
+      - form: limbs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: limit
+    topics: []
+    ipa: "'limit"
+    word_forms:
+      - form: limits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: limitation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: limited
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: line
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by bus and train
+
+  - headword: line-up
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+      - Politics and society
+      - Crime and punishment
+
+  - headword: linear
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: linger
+    topics: []
+    ipa: "'liŋgә"
+    word_forms:
+      - form: lingered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lingers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lingered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lingering
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: link
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: lion
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+
+  - headword: lip
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "lip"
+    word_forms:
+      - form: lips
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: liquid
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Physics and chemistry
+      - Work and business
+      - Money
+
+    ipa: "'likwid"
+    word_forms:
+      - form: liquids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: list
+    topics:
+      - Leisure
+      - Shopping
+      - Travel
+      - Transport by water
+      - Work and business
+      - Business
+
+    ipa: "list"
+    word_forms:
+      - form: lists
+        kind: plural
+        part_of_speech: noun
+
+      - form: listed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: listed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lists
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: listing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: listen
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Music
+      - TV, radio and news
+
+  - headword: listener
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: listing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: literacy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+
+  - headword: literally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: literary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: literature
+    topics:
+      - Culture
+      - Literature and writing
+
+    ipa: "'litәrәtʃә"
+    word_forms:
+      - form: literatures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: litre
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Maths and measurement
+
+  - headword: litter
+    topics:
+      - Animals
+
+    ipa: "'litә"
+    word_forms:
+      - form: littered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: litters
+        kind: plural
+        part_of_speech: noun
+
+      - form: littered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: littering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: litters
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: little
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: live
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - Music
+      - TV, radio and news
+      - Health
+      - Healthcare
+      - Notions
+      - Danger
+      - Science and technology
+      - Engineering
+
+  - headword: lively
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'laivli"
+    word_forms:
+      - form: livelier
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: liveliest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: liver
+    topics:
+      - Appearance
+      - Body
+      - Food and drink
+      - Food
+
+    ipa: "'livә"
+    word_forms:
+      - form: livers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: living
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: load
+    topics:
+      - Science and technology
+      - Computers
+
+    ipa: "lәud"
+    word_forms:
+      - form: loads
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: loan
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - People
+      - Education
+      - Work and business
+      - Money
+
+  - headword: lobby
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - Politics
+      - Travel
+      - Holidays
+
+    ipa: "'lɒbi"
+    word_forms:
+      - form: lobbies
+        kind: plural
+        part_of_speech: noun
+
+      - form: lobbying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lobbied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: lobbied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lobbies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: local
+    topics:
+      - Travel
+      - Transport by bus and train
+
+    ipa: "'lәukәl"
+    word_forms:
+      - form: locals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: locate
+    topics: []
+    ipa: "'lәukeit"
+    word_forms:
+      - form: located
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: located
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: locating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: locates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: located
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: location
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Computers
+
+  - headword: lock
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Functions
+      - Opinion and argument
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by car or lorry
+
+  - headword: logic
+    topics:
+      - Science and technology
+      - Computers
+
+    ipa: "'lɒdʒik"
+    word_forms:
+      - form: logics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: logical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: logo
+    topics: []
+    ipa: "'lәugәu"
+    word_forms:
+      - form: logos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lonely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: long
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Appearance
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: long-standing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: long-term
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: long-time
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: look
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: loom
+    topics: []
+    ipa: "lu:m"
+    word_forms:
+      - form: loomed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: looms
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: looming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: looms
+        kind: plural
+        part_of_speech: noun
+
+      - form: loomed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: loop
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by bus and train
+
+  - headword: loose
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - People
+      - Personal qualities
+
+  - headword: lord
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "lɒ:d"
+    word_forms:
+      - form: lording
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: lorded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: lords
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: lorded
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: lorry
+    topics: []
+    ipa: "'lɒri"
+    word_forms:
+      - form: lorries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: lose
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Leisure
+      - Games and toys
+      - Notions
+      - Difficulty and failure
+      - Work and business
+      - Money
+
+  - headword: loss
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "lɒs"
+    word_forms:
+      - form: losses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: lost
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: lot
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: determiner
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: lottery
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: loud
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Colours and Shapes
+      - People
+      - Personal qualities
+
+  - headword: loudly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: love
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Preferences and decisions
+      - People
+      - Family and relationships
+      - Feelings
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: lovely
+    topics:
+      - Appearance
+      - People
+      - Personal qualities
+
+    ipa: "'lʌvli"
+    word_forms:
+      - form: loveliest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: lovelier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: low
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - The natural world
+      - Weather
+
+  - headword: lower
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: loyal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: loyalty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: luck
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: lucky
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: lunch
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: lung
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "lʌŋ"
+    word_forms:
+      - form: lungs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: luxury
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "'lʌkʃәri"
+    word_forms:
+      - form: luxuries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: B1
+
+    source_ids:
+      - oxford
+
+  - headword: lyric
+    topics:
+      - Culture
+      - Music
+
+    ipa: "'lirik"
+    word_forms:
+      - form: lyrics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    source_ids:
+      - oxford

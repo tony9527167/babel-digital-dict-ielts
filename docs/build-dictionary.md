@@ -22,30 +22,33 @@ python data_sources/oxford/fetch.py
 python data_sources/oxford/parser.py
 ```
 
-The parser writes JSON and DDDF YAML beside downloaded PDFs and AWL HTML,
-marking actual list
+The parser removes trademark symbols from headwords and writes JSON and DDDF
+YAML beside downloaded PDFs and AWL HTML, marking actual list
 membership with `vocabulary_lists`. See the
 [Oxford guide](../data_sources/oxford/README.md) for import details.
 
-## 3. Merge entries
+## 3. Merge vocabulary sources
 
 ```sh
-python tools/merge_data_sources.py "data_sources/oxford/*.yaml" --dry-run
-python tools/merge_data_sources.py "data_sources/oxford/*.yaml"
+python tools/merge_data_sources.py --dry-run
+python tools/merge_data_sources.py
 ```
 
-This merges Oxford DDDF YAML into existing `entries/words.[a-z].yaml` files,
-creating missing files. The pattern includes all Oxford lists; pass the two
-3000/5000 YAML paths instead to use only those lists. Omit source arguments to
-read all YAML under `data_sources/` recursively.
-Use `--entries build/entries` to build separately from the maintained dictionary.
+The merger adds source content to `entries/` while preserving existing values.
+Review the diff before building.
 
 ## 4. Complete content
 
-Use ECDICT and ChatGPT to add pronunciations, inflections, definitions,
-translations and a natural example for every sense. This step is editorial.
+Add attributed definitions, translations and examples to the appropriate
+`data_sources/` provider files. This step is editorial.
 Follow the [DDDF rules](digital-dict-data-format.md) for UK spellings, US references,
 CEFR levels and source attribution. Omit unavailable fields.
+
+ChatGPT samples under `data_sources/chatgpt/` retain their original definitions,
+examples, translations and attribution for matching against another dictionary.
+Directory imports skip these samples. Match senses by meaning and part of speech
+before importing reviewed individual files explicitly; sense order and IDs from
+different dictionaries do not establish a match.
 
 ## 5. Validate
 

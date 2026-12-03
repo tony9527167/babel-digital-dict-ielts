@@ -1,0 +1,2750 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: habit
+    topics: []
+    ipa: "'hæbit"
+    word_forms:
+      - form: habits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: habitat
+    topics:
+      - Animals
+      - The natural world
+      - The environment
+
+    ipa: "'hæbitæt"
+    word_forms:
+      - form: habitats
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hack
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - TV, radio and news
+      - Leisure
+      - Hobbies
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Computers
+
+  - headword: hail
+    topics:
+      - The natural world
+      - Weather
+      - Travel
+      - Transport by bus and train
+
+    ipa: "heil"
+    word_forms:
+      - form: hailed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hailed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hailing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hails
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hails
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hair
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+
+  - headword: half
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: halfway
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: hall
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Education
+
+  - headword: halt
+    topics:
+      - Travel
+      - Transport by bus and train
+
+    ipa: "hɒ:lt"
+    word_forms:
+      - form: halted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: halted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: halts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: halting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: halts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C2
+        senses:
+          - id: halt.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hammer
+    topics:
+      - Appearance
+      - Body
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'hæmә"
+    word_forms:
+      - form: hammers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hand
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Body
+      - Leisure
+      - Games and toys
+      - The natural world
+      - Farming
+      - Travel
+      - Transport by water
+
+  - headword: handful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: handle
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "hændl"
+    word_forms:
+      - form: handled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: handling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: handled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: handles
+        kind: plural
+        part_of_speech: noun
+
+      - form: handles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: handling
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+  - headword: handy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+
+  - headword: hang
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "hæŋ"
+    word_forms:
+      - form: hanging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hung
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hung
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hangs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: happen
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Change, cause and effect
+
+    ipa: "'hæpәn"
+    word_forms:
+      - form: happened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: happens
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: happened
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: happening
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: happily
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: happiness
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'hæpinis"
+    word_forms:
+      - form: happinesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: happy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Success
+      - People
+      - Feelings
+
+  - headword: harassment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: harbour
+    topics:
+      - Travel
+      - Transport by water
+
+    ipa: "'hɑ:bә"
+    word_forms:
+      - form: harbouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harbours
+        kind: plural
+        part_of_speech: noun
+
+      - form: harboured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harbours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: harboured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harboring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harbored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harbors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: harbored
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harbors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hard
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Communication
+      - Language
+      - Notions
+      - Difficulty and failure
+      - The natural world
+      - Weather
+      - Work and business
+      - Working life
+
+  - headword: hardly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: hardware
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - Science and technology
+      - Computers
+
+  - headword: harm
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Health
+      - Health problems
+
+  - headword: harmful
+    topics: []
+    ipa: "'hɑ:mful"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: harmony
+    topics:
+      - Culture
+      - Art
+      - Music
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Social issues
+
+    ipa: "'hɑ:mәni"
+    word_forms:
+      - form: harmonies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: harsh
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: harvest
+    topics:
+      - The natural world
+      - Farming
+
+    ipa: "'hɑ:vist"
+    word_forms:
+      - form: harvested
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: harvesting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: harvests
+        kind: plural
+        part_of_speech: noun
+
+      - form: harvested
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: harvests
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hat
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "hæt"
+    word_forms:
+      - form: hats
+        kind: plural
+        part_of_speech: noun
+
+      - form: hatted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hatting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hats
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hatted
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hate
+    topics:
+      - Functions
+      - Preferences and decisions
+      - People
+      - Feelings
+
+    ipa: "heit"
+    word_forms:
+      - form: hated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hatred
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'heitrid"
+    word_forms:
+      - form: hatreds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: haunt
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "hɒ:nt"
+    word_forms:
+      - form: haunted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: haunts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: haunts
+        kind: plural
+        part_of_speech: noun
+
+      - form: haunted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: haunting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: have
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: auxiliary verb
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Health
+      - Health problems
+
+  - headword: hazard
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Suggestions and advice
+      - Notions
+      - Danger
+
+    ipa: "'hæzәd"
+    word_forms:
+      - form: hazards
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: he
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: head
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Body
+      - Functions
+      - Preferences and decisions
+      - People
+      - Education
+      - Politics and society
+      - People in society
+      - Sport
+      - 'Sports: ball and racket sports'
+      - The natural world
+      - Geography
+      - Work and business
+      - Jobs
+
+  - headword: headache
+    topics:
+      - Health
+      - Health problems
+
+    ipa: "'hedeik"
+    word_forms:
+      - form: headaches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: headline
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+      - part_of_speech: adjective
+        cefr: B1
+
+    topics:
+      - Culture
+      - Music
+      - TV, radio and news
+
+  - headword: headquarters
+    topics:
+      - Work and business
+      - Business
+
+    ipa: "hed'kwɒ:tәz"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: heal
+    topics:
+      - Health
+      - Health problems
+      - Healthcare
+
+    ipa: "hi:l"
+    word_forms:
+      - form: healed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: healing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: healed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: heals
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: health
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Health and Fitness
+      - Notions
+      - Success
+
+  - headword: healthcare
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: healthy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Health
+      - Health and Fitness
+      - Notions
+      - Success
+
+  - headword: hear
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: hearing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Law and justice
+
+  - headword: heart
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Body
+      - Functions
+      - Preferences and decisions
+      - Leisure
+      - Games and toys
+      - People
+      - Feelings
+
+  - headword: heat
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Physics and chemistry
+      - Sport
+      - 'Sports: other sports'
+      - The natural world
+      - Weather
+
+  - headword: heating
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "'hi:tiŋ"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: heaven
+    topics:
+      - People
+      - Feelings
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'hevn"
+    word_forms:
+      - form: heavens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: heavily
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: heavy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Culture
+      - Literature and writing
+      - Science and technology
+      - Physics and chemistry
+      - Travel
+      - Transport by car or lorry
+      - Transport by water
+
+  - headword: heel
+    topics:
+      - Appearance
+      - Body
+      - Clothes and Fashion
+
+    ipa: "hi:l"
+    word_forms:
+      - form: heels
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: height
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Science and technology
+      - Maths and measurement
+
+  - headword: heighten
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: helicopter
+    topics:
+      - Travel
+      - Transport by air
+
+    ipa: "'helikɒptә"
+    word_forms:
+      - form: helicopters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hell
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "hel"
+    word_forms:
+      - form: hells
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hello
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: noun
+
+  - headword: helmet
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'helmit"
+    word_forms:
+      - form: helmets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: help
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Notions
+      - Danger
+      - Politics and society
+      - Social issues
+
+  - headword: helpful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Leisure
+      - Shopping
+      - People
+      - Personal qualities
+
+  - headword: hence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: her
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: determiner
+
+  - headword: herb
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "hә:b"
+    word_forms:
+      - form: herbs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: here
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: heritage
+    topics:
+      - People
+      - Family and relationships
+      - Time and space
+      - History
+
+    ipa: "'heritidʒ"
+    word_forms:
+      - form: heritages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hero
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - People
+      - Personal qualities
+
+    ipa: "'hiәrәu"
+    word_forms:
+      - form: heroes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hers
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: herself
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: hesitate
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+    ipa: "'heziteit"
+    word_forms:
+      - form: hesitated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hesitating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hesitates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hesitated
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hey
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: adjective
+
+  - headword: hi
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: noun
+
+  - headword: hidden
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: hide
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: A2
+
+    topics:
+      - Animals
+      - Leisure
+      - Hobbies
+
+  - headword: hierarchy
+    topics: []
+    ipa: "'haiәrɑ:ki"
+    word_forms:
+      - form: hierarchies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: high
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Success
+      - The natural world
+      - Weather
+
+  - headword: high-profile
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: highlight
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Appearance
+
+  - headword: highly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: highway
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'haiwei"
+    word_forms:
+      - form: highways
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hike
+    topics:
+      - Leisure
+      - Hobbies
+
+    ipa: "haik"
+    word_forms:
+      - form: hikes
+        kind: plural
+        part_of_speech: noun
+
+      - form: hiking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hiked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hiked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hikes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hilarious
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: hill
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - The natural world
+      - Geography
+
+  - headword: him
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: himself
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: hint
+    topics:
+      - Functions
+      - Suggestions and advice
+
+    ipa: "hint"
+    word_forms:
+      - form: hints
+        kind: plural
+        part_of_speech: noun
+
+      - form: hinted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hinted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hinting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hints
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hip
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Body
+      - Clothes and Fashion
+
+  - headword: hire
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "haiә"
+    word_forms:
+      - form: hired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hires
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: his
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+  - headword: historian
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Time and space
+      - History
+
+  - headword: historic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Time and space
+      - History
+
+  - headword: historical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Time and space
+      - History
+
+  - headword: history
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - People
+      - Education
+      - Time and space
+      - History
+
+    ipa: "'histәri"
+    word_forms:
+      - form: histories
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: hit
+    topics:
+      - Culture
+      - Music
+      - Health
+      - Health problems
+      - Notions
+      - Success
+
+    ipa: "hit"
+    word_forms:
+      - form: hitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: hits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hit.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hobby
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Hobbies
+
+  - headword: hockey
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: other sports'
+
+    ipa: "'hɒki"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hold
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Success
+      - Politics and society
+      - Crime and punishment
+      - Sport
+      - 'Sports: other sports'
+      - Travel
+      - Transport by air
+      - Transport by car or lorry
+      - Transport by water
+      - Work and business
+      - Working life
+
+  - headword: hole
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: holiday
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Religion and festivals
+      - Travel
+      - Holidays
+
+  - headword: hollow
+    topics: []
+    ipa: "'hɒlәu"
+    word_forms:
+      - form: hollows
+        kind: plural
+        part_of_speech: noun
+
+      - form: hollowed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hollowed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hollowing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hollows
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: holy
+    topics:
+      - People
+      - Personal qualities
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'hәuli"
+    word_forms:
+      - form: holiest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: holier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: home
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Family and relationships
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: homeland
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: homeless
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B2
+
+    topics:
+      - Politics and society
+      - People in society
+      - Social issues
+
+  - headword: homework
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+
+  - headword: honest
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: honesty
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'ɒnisti"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: honour
+    topics:
+      - Functions
+      - Discussion and agreement
+      - People
+      - Education
+      - Feelings
+      - Personal qualities
+
+    ipa: "'ɒnә"
+    word_forms:
+      - form: honours
+        kind: plural
+        part_of_speech: noun
+
+      - form: honoured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: honouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: honoured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: honours
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: honors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: honour.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hook
+    topics:
+      - People
+      - Feelings
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "huk"
+    word_forms:
+      - form: hooks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hope
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: hopeful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: hopefully
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: horizon
+    topics:
+      - The natural world
+      - Geography
+      - Weather
+
+    ipa: "hә'raizәn"
+    word_forms:
+      - form: horizons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: horn
+    topics:
+      - Animals
+      - Culture
+      - Music
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "hɒ:n"
+    word_forms:
+      - form: horns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: horrible
+    topics:
+      - People
+      - Personal qualities
+      - The natural world
+      - Weather
+
+    ipa: "'hɒrәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: horror
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - People
+      - Feelings
+
+  - headword: horse
+    topics:
+      - Animals
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "hɒ:s"
+    word_forms:
+      - form: horses
+        kind: plural
+        part_of_speech: noun
+
+      - form: horsing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: horsed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: horses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: horsed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hospital
+    topics:
+      - Health
+      - Healthcare
+      - Homes and buildings
+      - Buildings
+
+    ipa: "'hɒspitәl"
+    word_forms:
+      - form: hospitals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hospitality
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: host
+    topics:
+      - Culture
+      - TV, radio and news
+      - Food and drink
+      - Cooking and eating
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "hәust"
+    word_forms:
+      - form: hosts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hostage
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+
+    ipa: "'hɒstidʒ"
+    word_forms:
+      - form: hostages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hostile
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Difficulty and failure
+      - People
+      - Feelings
+      - Politics and society
+      - War and conflict
+      - Work and business
+      - Business
+
+    ipa: "'hɒstail"
+    word_forms:
+      - form: hostiles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hot
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Functions
+      - Doubt, guessing and certainty
+      - Notions
+      - Danger
+      - Success
+      - People
+      - Feelings
+      - The natural world
+      - Geography
+      - Weather
+
+  - headword: hotel
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Travel
+      - Holidays
+
+  - headword: hour
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: house
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Education
+
+  - headword: household
+    topics: []
+    ipa: "'haushәuld"
+    word_forms:
+      - form: households
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: housing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: how
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: however
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: conjunction
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: hub
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by air
+
+  - headword: hug
+    topics:
+      - People
+      - Family and relationships
+
+    ipa: "hʌg"
+    word_forms:
+      - form: hugged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hugging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hugs
+        kind: plural
+        part_of_speech: noun
+
+      - form: hugged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hugs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: huge
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Success
+
+  - headword: human
+    topics: []
+    ipa: "'hju:mәn"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: humanitarian
+    topics: []
+    ipa: "hju:.mæni'tєәriәn"
+    word_forms:
+      - form: humanitarians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: humanitarian.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: humanity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Personal qualities
+
+  - headword: humble
+    topics: []
+    ipa: "'hʌmbl"
+    word_forms:
+      - form: humbled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: humbled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: humbles
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: humbling
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: humorous
+    topics: []
+    ipa: "'hju:mәrәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: humour
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Functions
+      - Discussion and agreement
+
+  - headword: hundred
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: hunger
+    topics:
+      - People
+      - Feelings
+      - Politics and society
+      - Social issues
+
+    ipa: "'hʌŋgә"
+    word_forms:
+      - form: hungers
+        kind: plural
+        part_of_speech: noun
+
+      - form: hungered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hungering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hungered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hungers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hungry
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: hunt
+    topics:
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "hʌnt"
+    word_forms:
+      - form: hunts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: hunting
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: hurricane
+    topics:
+      - The natural world
+      - The environment
+      - Weather
+
+    ipa: "'hә:rikәn"
+    word_forms:
+      - form: hurricanes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hurry
+    topics: []
+    ipa: "'hʌri"
+    word_forms:
+      - form: hurried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: hurrying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hurried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: hurries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: hurry.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hurt
+    topics:
+      - Health
+      - Health problems
+      - People
+      - Feelings
+
+    ipa: "hә:t"
+    word_forms:
+      - form: hurting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: hurts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: husband
+    topics:
+      - People
+      - Family and relationships
+
+    ipa: "'hʌzbәnd"
+    word_forms:
+      - form: husbands
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hybrid
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Biology
+
+  - headword: hydrogen
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'haidrәdʒәn"
+    word_forms:
+      - form: hydrogens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: hypothesis
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Science and technology
+      - Scientific research
+
+    ipa: "hai'pɒθәsis"
+    word_forms:
+      - form: hypotheses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000

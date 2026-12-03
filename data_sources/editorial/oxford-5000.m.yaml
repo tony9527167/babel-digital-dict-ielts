@@ -1,0 +1,4206 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: machine
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Science and technology
+      - Engineering
+
+  - headword: machinery
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Engineering
+      - Work and business
+      - Business
+
+  - headword: mad
+    topics:
+      - Functions
+      - Preferences and decisions
+      - People
+      - Feelings
+
+    ipa: "mæd"
+    word_forms:
+      - form: madder
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: maddest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: magazine
+    topics:
+      - Culture
+      - Literature and writing
+      - TV, radio and news
+
+    ipa: ".mægә'zi:n"
+    word_forms:
+      - form: magazines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: magic
+    topics: []
+    ipa: "'mædʒik"
+    word_forms:
+      - form: magics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: magical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: magistrate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+      - Work and business
+      - Jobs
+
+  - headword: magnetic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: magnificent
+    topics: []
+    ipa: "mæg'nifisnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: magnitude
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - The natural world
+      - The environment
+
+  - headword: mail
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "meil"
+    word_forms:
+      - form: mails
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: main
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: mainland
+    topics: []
+    ipa: "'meinlәnd"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mainly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: mainstream
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Politics
+
+  - headword: maintain
+    topics:
+      - Functions
+      - Opinion and argument
+      - Homes and buildings
+      - Buildings
+
+    ipa: "mein'tein"
+    word_forms:
+      - form: maintained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: maintaining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: maintained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: maintains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: maintenance
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: major
+    topics:
+      - Culture
+      - Music
+      - People
+      - Education
+      - Politics and society
+      - War and conflict
+
+    ipa: "'meidʒә"
+    word_forms:
+      - form: majors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: major.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+      - oxford-5000
+
+  - headword: majority
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Politics
+      - Social issues
+
+  - headword: make
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Money
+
+  - headword: make-up
+    topics:
+      - Appearance
+      - Culture
+      - Film and theatre
+      - People
+      - Education
+
+    ipa: "'meikʌp"
+    word_forms:
+      - form: make-ups
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: making
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: male
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - People in society
+      - Science and technology
+      - Biology
+
+  - headword: mall
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Leisure
+      - Shopping
+
+    ipa: "mɔ:l"
+    word_forms:
+      - form: malls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: man
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+      - Personal qualities
+      - Politics and society
+      - People in society
+
+  - headword: manage
+    topics:
+      - Notions
+      - Success
+      - Work and business
+      - Business
+      - Working life
+
+    ipa: "'mænidʒ"
+    word_forms:
+      - form: managed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: managed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: manages
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: managing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: management
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+      - Work and business
+      - Business
+
+  - headword: manager
+    topics:
+      - Culture
+      - Film and theatre
+      - Leisure
+      - Shopping
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "'mænidʒә"
+    word_forms:
+      - form: managers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mandate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: mandatory
+    topics: []
+    ipa: "'mændәtәri"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: manifest
+    topics:
+      - Travel
+      - Transport by water
+
+    ipa: "'mænifest"
+    word_forms:
+      - form: manifested
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: manifests
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: manifested
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: manifesting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: manipulate
+    topics: []
+    ipa: "mә'nipjuleit"
+    word_forms:
+      - form: manipulated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: manipulating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: manipulated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: manipulates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: manipulation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: manner
+    topics: []
+    ipa: "'mænә"
+    word_forms:
+      - form: manners
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: manufacture
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: B2
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: manufacturing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: many
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: map
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - The natural world
+      - Geography
+
+  - headword: marathon
+    topics:
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'mærәθәn"
+    word_forms:
+      - form: marathons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: March
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Music
+      - Politics and society
+      - Social issues
+      - Time and space
+      - Time
+
+  - headword: margin
+    topics:
+      - Culture
+      - Literature and writing
+      - Work and business
+      - Business
+
+    ipa: "'mɑ:dʒin"
+    word_forms:
+      - form: margins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: marginal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Politics and society
+      - Politics
+      - The natural world
+      - Farming
+
+  - headword: marine
+    topics:
+      - Politics and society
+      - War and conflict
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by water
+
+    ipa: "mә'ri:n"
+    word_forms:
+      - form: marines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: mark
+    topics:
+      - People
+      - Education
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Money
+
+    ipa: "mɑ:k"
+    word_forms:
+      - form: marks
+        kind: plural
+        part_of_speech: noun
+
+      - form: marked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: marking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: marks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: marked
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: mark.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: marker
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: market
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "'mɑ:kit"
+    word_forms:
+      - form: markets
+        kind: plural
+        part_of_speech: noun
+
+      - form: marketed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: marketed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: marketing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: markets
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: marketing
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "'mɑ:kitiŋ"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: marketplace
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: marriage
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Law and justice
+      - Religion and festivals
+
+  - headword: married
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: marry
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "'mæri"
+    word_forms:
+      - form: married
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: married
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: marrying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: marries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: mask
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Health
+      - Healthcare
+      - Sport
+      - 'Sports: water sports'
+
+  - headword: mass
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Politics
+      - Religion and festivals
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: massacre
+    topics: []
+    ipa: "'mæsәkә"
+    word_forms:
+      - form: massacres
+        kind: plural
+        part_of_speech: noun
+
+      - form: massacres
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: massacring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: massacred
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: massacred
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: massacre.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: massive
+    topics: []
+    ipa: "'mæsiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: master
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Art
+      - Film and theatre
+      - People
+      - Education
+
+    ipa: "'mɑ:stә. 'mæstә"
+    word_forms:
+      - form: masters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: match
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Colours and Shapes
+      - Functions
+      - Opinion and argument
+      - People
+      - Life stages
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "mætʃ"
+    word_forms:
+      - form: matches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        senses:
+          - definition: contest/correspond
+            source_ids:
+              - oxford
+
+            id: match.2
+
+    source_ids:
+      - oxford
+
+  - headword: matching
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: mate
+    topics:
+      - Animals
+      - Birds
+      - People
+      - Family and relationships
+      - Travel
+      - Transport by water
+
+    ipa: "meit"
+    word_forms:
+      - form: mates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: material
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "mә'tiәriәl"
+    word_forms:
+      - form: materials
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: mathematical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: mathematics
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Maths and measurement
+
+    ipa: ".mæθә'mætiks"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: maths
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "mæθs"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: matter
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'mætә"
+    word_forms:
+      - form: matters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: mature
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Life stages
+      - Personal qualities
+
+    ipa: "mә'tjuә"
+    word_forms:
+      - form: matures
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: matured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: maturing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: matured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: maturer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: verb
+        cefr: C1
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: maximize
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: maximum
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'mæksimәn"
+    word_forms:
+      - form: maxima
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: maximum.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: may
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: modal verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+      - Time and space
+      - Time
+
+  - headword: maybe
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+      - Suggestions and advice
+
+  - headword: mayor
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "'mєә"
+    word_forms:
+      - form: mayors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: me
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: meal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Food
+      - The natural world
+      - Farming
+
+  - headword: mean
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Success
+      - People
+      - Personal qualities
+      - Science and technology
+      - Maths and measurement
+      - Work and business
+      - Money
+
+    ipa: "mi:n"
+    word_forms:
+      - form: means
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: meant
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: meant
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: meaning
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: meaning
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: meaningful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: means
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Work and business
+      - Money
+
+  - headword: meantime
+    topics: []
+    ipa: "'mi:ntaim"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: meanwhile
+    topics: []
+    ipa: "'mi:nhwail"
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: measure
+    topics:
+      - Culture
+      - Music
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'meʒә"
+    word_forms:
+      - form: measures
+        kind: plural
+        part_of_speech: noun
+
+      - form: measured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: measuring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: measured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: measures
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: measure.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: measurement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: meat
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Food
+
+  - headword: mechanic
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - Travel
+      - Transport by car or lorry
+      - Work and business
+      - Jobs
+
+    ipa: "mi'kænik"
+    word_forms:
+      - form: mechanics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: mechanic.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: mechanical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Engineering
+      - Physics and chemistry
+
+  - headword: mechanism
+    topics:
+      - Science and technology
+      - Engineering
+
+    ipa: "'mekәnizm"
+    word_forms:
+      - form: mechanisms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: medal
+    topics:
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'medl"
+    word_forms:
+      - form: medals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: media
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: medical
+    topics:
+      - Health
+      - Healthcare
+      - Work and business
+      - Jobs
+
+    ipa: "'medikl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: medication
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: medicine
+    topics:
+      - Health
+      - Healthcare
+      - Science and technology
+      - Scientific research
+
+    ipa: "'medisin"
+    word_forms:
+      - form: medicines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: medieval
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Time and space
+      - History
+
+    ipa: ".medi'i:vl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: meditation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: medium
+    topics:
+      - Culture
+      - Art
+      - Science and technology
+      - Biology
+      - Computers
+
+    ipa: "'mi:diәm"
+    word_forms:
+      - form: mediums
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: meet
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    topics:
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Working life
+
+  - headword: meeting
+    topics:
+      - Politics and society
+      - Religion and festivals
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Business
+      - Working life
+
+    ipa: "'mi:tiŋ"
+    word_forms:
+      - form: meetings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: melody
+    topics:
+      - Culture
+      - Music
+
+    ipa: "'melәdi"
+    word_forms:
+      - form: melodies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: melt
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - Weather
+
+    ipa: "melt"
+    word_forms:
+      - form: melted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: melted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: melting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: melts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: member
+    topics: []
+    ipa: "'membә"
+    word_forms:
+      - form: members
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: membership
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: memo
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: memoir
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: memorable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: memorial
+    topics: []
+    ipa: "mi'mɒ:riәl"
+    word_forms:
+      - form: memorials
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: memory
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: mental
+    topics:
+      - Health
+      - Mental health
+
+    ipa: "'mentl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: mention
+    topics: []
+    ipa: "'menʃәn"
+    word_forms:
+      - form: mentioned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mentioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mentioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mentions
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: mentions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: mentor
+    topics:
+      - Functions
+      - Suggestions and advice
+
+    ipa: "'mentɔ:"
+    word_forms:
+      - form: mentors
+        kind: plural
+        part_of_speech: noun
+
+      - form: mentoring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mentored
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mentors
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: mentored
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: menu
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Computers
+
+    ipa: "'menju:"
+    word_forms:
+      - form: menus
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: merchant
+    topics:
+      - Work and business
+      - Jobs
+
+    ipa: "'mә:tʃәnt"
+    word_forms:
+      - form: merchants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mercy
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'mә:si"
+    word_forms:
+      - form: mercies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mere
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: merely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: merge
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: merger
+    topics:
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "'mә:dʒә"
+    word_forms:
+      - form: mergers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: merit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+
+  - headword: mess
+    topics: []
+    ipa: "mes"
+    word_forms:
+      - form: messes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: message
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - Literature and writing
+      - TV, radio and news
+
+  - headword: metal
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'metәl"
+    word_forms:
+      - form: metals
+        kind: plural
+        part_of_speech: noun
+
+      - form: metaling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: metaled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: metals
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: metaled
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: metal.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: metaphor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Literature and writing
+
+  - headword: method
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "'meθәd"
+    word_forms:
+      - form: methods
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: methodology
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: metre
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Science and technology
+      - Maths and measurement
+
+  - headword: middle
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: midnight
+    topics:
+      - Time and space
+      - Time
+
+    ipa: "'midnait"
+    word_forms:
+      - form: midnights
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: midst
+    topics: []
+    ipa: "midst"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: might
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Suggestions and advice
+
+    ipa: "mait"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: modal verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: migrant
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: migration
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Animals
+      - Birds
+      - Politics and society
+      - Social issues
+
+  - headword: mild
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - People
+      - Personal qualities
+      - The natural world
+      - Weather
+
+    ipa: "maild"
+    word_forms:
+      - form: milder
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: mildest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: mile
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: milestone
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: militant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: military
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "'militәri"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: militia
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: milk
+    topics:
+      - Food and drink
+      - Drinks
+      - The natural world
+      - Farming
+
+    ipa: "milk"
+    word_forms:
+      - form: milks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: mill
+    topics:
+      - Homes and buildings
+      - Buildings
+      - The natural world
+      - Farming
+      - Work and business
+      - Business
+
+    ipa: "mil"
+    word_forms:
+      - form: mills
+        kind: plural
+        part_of_speech: noun
+
+      - form: milling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: milled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: milled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mills
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: million
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'miljәn"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: number
+
+    source_ids:
+      - oxford
+
+  - headword: mind
+    topics:
+      - Notions
+      - Danger
+
+    ipa: "maind"
+    word_forms:
+      - form: minds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: mindset
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: mine
+    topics:
+      - Politics and society
+      - War and conflict
+      - Science and technology
+      - Computers
+      - Work and business
+      - Money
+
+    ipa: "main"
+    word_forms:
+      - form: mines
+        kind: plural
+        part_of_speech: noun
+
+      - form: mining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mined
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mined
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mines
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+      - part_of_speech: pronoun
+        senses:
+          - definition: belongs to me
+            source_ids:
+              - oxford
+
+            id: mine.1
+
+    source_ids:
+      - oxford
+
+  - headword: miner
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Jobs
+
+  - headword: mineral
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'minәrәl"
+    word_forms:
+      - form: minerals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: minimal
+    topics: []
+    ipa: "'miniml"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: minimize
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: minimum
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'minimәm"
+    word_forms:
+      - form: minima
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: minimum.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: mining
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+      - Work and business
+      - Money
+
+  - headword: minister
+    topics:
+      - Politics and society
+      - Politics
+      - Religion and festivals
+      - Work and business
+      - Jobs
+
+    ipa: "'ministә"
+    word_forms:
+      - form: ministers
+        kind: plural
+        part_of_speech: noun
+
+      - form: ministering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ministered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: ministers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: ministered
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: ministry
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+      - Religion and festivals
+
+  - headword: minor
+    topics:
+      - Culture
+      - Music
+      - People
+      - Education
+      - Life stages
+
+    ipa: "'mainә"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: minority
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - People in society
+      - Social issues
+
+  - headword: minute
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - Time and space
+      - Time
+      - Work and business
+      - Working life
+
+    ipa: "'minit. mai'nju:t"
+    word_forms:
+      - form: minutes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: miracle
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: mirror
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: miserable
+    topics:
+      - People
+      - Feelings
+      - Personal qualities
+      - The natural world
+      - Weather
+
+    ipa: "'mizәrәbl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: misery
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: misleading
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: miss
+    topics:
+      - Notions
+      - Difficulty and failure
+
+    ipa: "mis"
+    word_forms:
+      - form: missed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: missed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: missing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: misses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: misses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: missile
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "'misail"
+    word_forms:
+      - form: missiles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: missing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: mission
+    topics:
+      - Politics and society
+      - Religion and festivals
+      - Time and space
+      - Space
+
+    ipa: "'miʃәn"
+    word_forms:
+      - form: missions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mistake
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Difficulty and failure
+
+    ipa: "mis'teik"
+    word_forms:
+      - form: mistakes
+        kind: plural
+        part_of_speech: noun
+
+      - form: mistaken
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mistaking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mistook
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mistakes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: mitigate
+    topics: []
+    ipa: "'mitigeit"
+    word_forms:
+      - form: mitigated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mitigating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mitigated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mitigates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: mix
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Music
+      - Food and drink
+      - Cooking and eating
+
+  - headword: mixed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Education
+      - Family and relationships
+      - Politics and society
+      - People in society
+
+  - headword: mixture
+    topics: []
+    ipa: "'mikstʃә"
+    word_forms:
+      - form: mixtures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mob
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+
+  - headword: mobile
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "'mәubil"
+    word_forms:
+      - form: mobiles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: mobility
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Health
+      - Disability
+
+  - headword: mobilize
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: mode
+    topics: []
+    ipa: "mәud"
+    word_forms:
+      - form: modes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: model
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Culture
+      - Art
+      - Science and technology
+      - Scientific research
+      - Work and business
+      - Jobs
+
+    ipa: "'mɒdәl"
+    word_forms:
+      - form: models
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: moderate
+    topics:
+      - Functions
+      - Opinion and argument
+      - People
+      - Education
+      - Politics and society
+      - Politics
+
+    ipa: "'mɒdәrәt"
+    word_forms:
+      - form: moderated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: moderated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: moderating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: moderates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C2
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: modern
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Time and space
+      - History
+
+    ipa: "'mɒdәn"
+    word_forms:
+      - form: moderns
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: modest
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'mɒdist"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: modification
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: modify
+    topics: []
+    ipa: "'mɒdifai"
+    word_forms:
+      - form: modified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: modifying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: modified
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: modifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: moment
+    topics:
+      - Time and space
+      - Time
+
+    ipa: "'mәumәnt"
+    word_forms:
+      - form: moments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: momentum
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: Monday
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: money
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: monitor
+    topics:
+      - Animals
+      - Culture
+      - TV, radio and news
+      - Health
+      - Healthcare
+      - People
+      - Education
+      - Science and technology
+      - Computers
+      - Work and business
+      - Jobs
+
+    ipa: "'mɒnitә"
+    word_forms:
+      - form: monitors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: monkey
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+
+  - headword: monopoly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Games and toys
+      - Work and business
+      - Money
+
+  - headword: monster
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: month
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: monthly
+    topics:
+      - Time and space
+      - Time
+
+    ipa: "'mʌnθli"
+    word_forms:
+      - form: monthlies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adverb
+        cefr: B2
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: monument
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Time and space
+      - History
+
+    ipa: "'mɒnjumәnt"
+    word_forms:
+      - form: monuments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mood
+    topics:
+      - Communication
+      - Language
+      - People
+      - Feelings
+
+    ipa: "mu:d"
+    word_forms:
+      - form: moods
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: moon
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Space
+
+  - headword: moral
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'mɒrәl"
+    word_forms:
+      - form: morals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: more
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: moreover
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: morning
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: mortgage
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Work and business
+      - Money
+
+    ipa: "'mɒ:gidʒ"
+    word_forms:
+      - form: mortgages
+        kind: plural
+        part_of_speech: noun
+
+      - form: mortgaged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mortgaging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mortgaged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mortgages
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: mosque
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - Religion and festivals
+
+  - headword: most
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: mostly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: mother
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+
+  - headword: motion
+    topics:
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'mәuʃәn"
+    word_forms:
+      - form: motions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: motivate
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'mәutiveit"
+    word_forms:
+      - form: motivated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: motivates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: motivating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: motivated
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: motivation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: motive
+    topics: []
+    ipa: "'mәutiv"
+    word_forms:
+      - form: motives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: motive.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: motor
+    topics:
+      - Appearance
+      - Body
+      - Science and technology
+      - Engineering
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'mәutә"
+    word_forms:
+      - form: motors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: motorcycle
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+  - headword: motorist
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+  - headword: mount
+    topics:
+      - Notions
+      - Change, cause and effect
+      - The natural world
+      - Geography
+
+    ipa: "maunt"
+    word_forms:
+      - form: mounted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: mounting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: mounted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mounts
+        kind: plural
+        part_of_speech: noun
+
+      - form: mounts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: mountain
+    topics:
+      - The natural world
+      - Geography
+
+    ipa: "'mauntin"
+    word_forms:
+      - form: mountains
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: mouse
+    topics:
+      - Animals
+      - Science and technology
+      - Computers
+
+    ipa: "maus"
+    word_forms:
+      - form: mice
+        kind: plural
+        part_of_speech: noun
+
+      - form: mousing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: moused
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: mouses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: moused
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: mouth
+    topics:
+      - Appearance
+      - Body
+      - The natural world
+      - Geography
+
+    ipa: "mauθ"
+    word_forms:
+      - form: mouths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: move
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Homes and buildings
+      - Houses and homes
+      - Leisure
+      - Games and toys
+
+  - headword: movement
+    topics:
+      - Culture
+      - Music
+      - Politics and society
+      - Politics
+      - Social issues
+
+    ipa: "'mu:vmәnt"
+    word_forms:
+      - form: movements
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: movie
+    topics:
+      - Culture
+      - Film and theatre
+
+    ipa: "'mu:vi"
+    word_forms:
+      - form: movies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: moving
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: much
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: mud
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Leisure
+      - Games and toys
+      - The natural world
+      - Geography
+
+  - headword: multiple
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'mʌltipl"
+    word_forms:
+      - form: multiples
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: multiply
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'mʌltiplai"
+    word_forms:
+      - form: multiplied
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: multiplying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: multiplied
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: multiplies
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: mum
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: municipal
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "mju:'nisipl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: murder
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "'mә:dә"
+    word_forms:
+      - form: murdered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: murders
+        kind: plural
+        part_of_speech: noun
+
+      - form: murdered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: murdering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: murders
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: muscle
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "'mʌsl"
+    word_forms:
+      - form: muscles
+        kind: plural
+        part_of_speech: noun
+
+      - form: muscled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: muscling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: muscled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: muscles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: museum
+    topics:
+      - Homes and buildings
+      - Buildings
+
+    ipa: "mju:'ziәm"
+    word_forms:
+      - form: museums
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: music
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+      - Leisure
+      - Hobbies
+      - Shopping
+      - People
+      - Education
+
+  - headword: musical
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+      - People
+      - Personal qualities
+
+    ipa: "'mju:zikl"
+    word_forms:
+      - form: musicals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: musician
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+      - Work and business
+      - Jobs
+
+  - headword: must
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: modal verb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Permission and obligation
+      - Suggestions and advice
+
+  - headword: mutual
+    topics: []
+    ipa: "'mju:tʃuәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: my
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: adjective
+
+  - headword: myself
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+  - headword: mysterious
+    topics: []
+    ipa: "mis'tiәriәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: mystery
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Politics and society
+      - Crime and punishment
+
+  - headword: myth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Time and space
+      - History

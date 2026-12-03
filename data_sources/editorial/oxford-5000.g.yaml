@@ -1,0 +1,2236 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: gain
+    topics:
+      - Notions
+      - Change, cause and effect
+
+    ipa: "gein"
+    word_forms:
+      - form: gained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gains
+        kind: plural
+        part_of_speech: noun
+
+      - form: gained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gaining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: gallery
+    topics:
+      - Culture
+      - Art
+      - Film and theatre
+      - Homes and buildings
+      - Buildings
+
+    ipa: "'gælәri"
+    word_forms:
+      - form: galleries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: gallon
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: gambling
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: game
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    topics:
+      - Animals
+      - Birds
+      - Leisure
+      - Games and toys
+      - Shopping
+      - Notions
+      - Danger
+      - Success
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: gaming
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: gang
+    topics:
+      - People
+      - Family and relationships
+
+    ipa: "gæŋ"
+    word_forms:
+      - form: gangs
+        kind: plural
+        part_of_speech: noun
+
+      - form: ganging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ganged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: ganged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gangs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: gap
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "gæp"
+    word_forms:
+      - form: gaps
+        kind: plural
+        part_of_speech: noun
+
+      - form: gapping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gapped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gaps
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gapped
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: garage
+    topics:
+      - Culture
+      - Music
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "gә'rɑ:ʒ. 'gærɑ:ʒ"
+    word_forms:
+      - form: garages
+        kind: plural
+        part_of_speech: noun
+
+      - form: garaging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: garaged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: garaged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: garages
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: garden
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: A1
+
+    topics:
+      - Homes and buildings
+      - Gardens
+
+  - headword: gas
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - The environment
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "gæs"
+    word_forms:
+      - form: gases
+        kind: plural
+        part_of_speech: noun
+
+      - form: gassing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gassed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gasses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gassed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: gate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Travel
+      - Transport by air
+
+  - headword: gather
+    topics: []
+    ipa: "'gæðә"
+    word_forms:
+      - form: gathered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gathered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gathering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gathers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: gathering
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: gay
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "gei"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: gaze
+    topics: []
+    ipa: "geiz"
+    word_forms:
+      - form: gazed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gazing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gazes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: gazed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gazes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: gear
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "giә"
+    word_forms:
+      - form: geared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gears
+        kind: plural
+        part_of_speech: noun
+
+      - form: geared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gearing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gears
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: gender
+    topics:
+      - Communication
+      - Language
+      - Politics and society
+      - People in society
+
+    ipa: "'dʒendә"
+    word_forms:
+      - form: genders
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: gene
+    topics:
+      - Science and technology
+      - Biology
+
+    ipa: "dʒi:n"
+    word_forms:
+      - form: genes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: general
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "'dʒenәrәl"
+    word_forms:
+      - form: generals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: generally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: generate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Computers
+      - The natural world
+      - The environment
+
+  - headword: generation
+    topics:
+      - People
+      - Family and relationships
+      - Politics and society
+      - People in society
+      - Science and technology
+      - Engineering
+      - The natural world
+      - The environment
+      - Time and space
+      - History
+
+    ipa: ".dʒenә'reiʃәn"
+    word_forms:
+      - form: generations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: generic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: generous
+    topics:
+      - People
+      - Personal qualities
+      - Work and business
+      - Money
+
+    ipa: "'dʒenәrәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: genetic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Health problems
+      - Science and technology
+      - Biology
+
+  - headword: genius
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'dʒi:njәs"
+    word_forms:
+      - form: geniuses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: genocide
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: genre
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: gentle
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'dʒentl"
+    word_forms:
+      - form: gentled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: gentling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gentled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: gentles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: genuine
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'dʒenjuin"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: genuinely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: geography
+    topics:
+      - People
+      - Education
+      - The natural world
+      - Geography
+
+    ipa: "dʒi'ɒgrәfi"
+    word_forms:
+      - form: geographies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: gesture
+    topics: []
+    ipa: "'dʒestʃә"
+    word_forms:
+      - form: gestures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: get
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Health
+      - Health problems
+      - Travel
+      - Transport by bus and train
+
+  - headword: ghost
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: giant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: gift
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+
+  - headword: gig
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Culture
+      - Music
+
+  - headword: girl
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: girlfriend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: give
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Health
+      - Health problems
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: glad
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: glance
+    topics: []
+    ipa: "'glɑ:ns"
+    word_forms:
+      - form: glanced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glancing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glances
+        kind: plural
+        part_of_speech: noun
+
+      - form: glances
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: glanced
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: glass
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Food and drink
+      - Cooking and eating
+      - Homes and buildings
+      - Buildings
+
+    ipa: "glɑ:s"
+    word_forms:
+      - form: glasses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: glimpse
+    topics: []
+    ipa: "glimps"
+    word_forms:
+      - form: glimpses
+        kind: plural
+        part_of_speech: noun
+
+      - form: glimpsed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: glimpsed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: glimpsing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: glimpses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: global
+    topics:
+      - Politics and society
+      - People in society
+      - Work and business
+      - Money
+
+    ipa: "'glәubl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: globalization
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+      - Money
+
+  - headword: globe
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "glәub"
+    word_forms:
+      - form: globes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: glorious
+    topics:
+      - Notions
+      - Success
+      - The natural world
+      - Weather
+
+    ipa: "'glɒ:riәs"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: glory
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: glove
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+    ipa: "glʌv"
+    word_forms:
+      - form: gloves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: go
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Leisure
+      - Games and toys
+      - Notions
+      - Success
+
+  - headword: goal
+    topics:
+      - Notions
+      - Success
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "gәul"
+    word_forms:
+      - form: goals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: god
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Politics and society
+      - Religion and festivals
+
+  - headword: gold
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Colours and Shapes
+      - Science and technology
+      - Physics and chemistry
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: golden
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+  - headword: golf
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "gɒlf"
+    word_forms:
+      - form: golfs
+        kind: plural
+        part_of_speech: noun
+
+      - form: golfing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: golfed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: golfs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: golfed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: good
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Health and Fitness
+      - People
+      - Personal qualities
+      - The natural world
+      - Weather
+
+  - headword: goodbye
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: exclamation
+
+      - part_of_speech: noun
+
+  - headword: goodness
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: goods
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Business
+
+    ipa: "guds"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: gorgeous
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+
+  - headword: govern
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: governance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: government
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "'gʌvәnmәnt"
+    word_forms:
+      - form: governments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: governor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Jobs
+
+  - headword: grab
+    topics:
+      - People
+      - Feelings
+
+    ipa: "græb"
+    word_forms:
+      - form: grabbed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grabbing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grabbed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grabs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: grabs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grace
+    topics:
+      - Appearance
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "greis"
+    word_forms:
+      - form: graces
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grade
+    topics:
+      - People
+      - Education
+
+    ipa: "greid"
+    word_forms:
+      - form: grades
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: gradually
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: graduate
+    topics:
+      - People
+      - Education
+
+    ipa: "'grædʒueit"
+    word_forms:
+      - form: graduates
+        kind: plural
+        part_of_speech: noun
+
+      - form: graduated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: graduating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: graduated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: graduates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: grain
+    topics:
+      - Food and drink
+      - Food
+      - The natural world
+      - Farming
+
+    ipa: "grein"
+    word_forms:
+      - form: grains
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grand
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Notions
+      - Success
+
+    ipa: "grænd"
+    word_forms:
+      - form: grander
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: grandest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: grandfather
+    topics:
+      - People
+      - Family and relationships
+
+    ipa: "'grændfɑ:ðә"
+    word_forms:
+      - form: grandfathers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grandmother
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: grandparent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: grant
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Law and justice
+      - Work and business
+      - Money
+
+    ipa: "grænt"
+    word_forms:
+      - form: grants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: graphic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: graphics
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+      - Science and technology
+      - Computers
+
+  - headword: grasp
+    topics:
+      - Notions
+      - Success
+
+    ipa: "græsp"
+    word_forms:
+      - form: grasped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grasped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grasping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grasps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: grass
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Politics and society
+      - Crime and punishment
+      - Social issues
+      - The natural world
+      - Plants and trees
+
+    ipa: "græs"
+    word_forms:
+      - form: grasses
+        kind: plural
+        part_of_speech: noun
+
+      - form: grassed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grassed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grassing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grasses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: grateful
+    topics:
+      - People
+      - Feelings
+      - Personal qualities
+
+    ipa: "'greitful"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: grave
+    topics:
+      - Communication
+      - Language
+      - People
+      - Feelings
+      - Life stages
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "greiv"
+    word_forms:
+      - form: graves
+        kind: plural
+        part_of_speech: noun
+
+      - form: gravest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: graver
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        senses:
+          - definition: serious
+            source_ids:
+              - oxford
+
+            id: grave.2
+
+    source_ids:
+      - oxford
+
+  - headword: gravity
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - Time and space
+      - Space
+
+    ipa: "'græviti"
+    word_forms:
+      - form: gravities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: great
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - Notions
+      - Success
+      - People
+      - Family and relationships
+
+  - headword: greatly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: green
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Food and drink
+      - Food
+      - Politics and society
+      - Politics
+      - Sport
+      - 'Sports: ball and racket sports'
+      - The natural world
+      - The environment
+
+  - headword: greenhouse
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Gardens
+      - The natural world
+      - Farming
+
+    ipa: "'gri:nhaus"
+    word_forms:
+      - form: greenhouses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: greet
+    topics: []
+    ipa: "gri:t"
+    word_forms:
+      - form: greeted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: greeted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: greeting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: greets
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: grey
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - People
+      - Life stages
+      - The natural world
+      - Weather
+
+    ipa: "grei"
+    word_forms:
+      - form: greys
+        kind: plural
+        part_of_speech: noun
+
+      - form: grays
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        senses:
+          - id: grey.5
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: grid
+    topics: []
+    ipa: "grid"
+    word_forms:
+      - form: grids
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grief
+    topics: []
+    ipa: "gri:f"
+    word_forms:
+      - form: griefs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grind
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "graind"
+    word_forms:
+      - form: ground
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: ground
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grinding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: grinds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: grinds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: grip
+    topics:
+      - Culture
+      - Film and theatre
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "grip"
+    word_forms:
+      - form: gripped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: grips
+        kind: plural
+        part_of_speech: noun
+
+      - form: gripping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: gripped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: grips
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: grocery
+    topics:
+      - Leisure
+      - Shopping
+
+    ipa: "'grәusәri"
+    word_forms:
+      - form: groceries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: ground
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - People
+      - Life stages
+      - Science and technology
+      - Engineering
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by water
+
+  - headword: group
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Music
+      - Politics and society
+      - People in society
+      - Work and business
+      - Business
+
+  - headword: grow
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Notions
+      - Change, cause and effect
+      - The natural world
+      - Farming
+      - Work and business
+      - Money
+
+  - headword: growth
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Work and business
+      - Money
+
+    ipa: "grәuθ"
+    word_forms:
+      - form: growths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: guarantee
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Notions
+      - Change, cause and effect
+
+    ipa: ".gærәn'ti:"
+    word_forms:
+      - form: guaranteed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: guarantees
+        kind: plural
+        part_of_speech: noun
+
+      - form: guarantees
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: guaranteeing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: guaranteed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: guard
+    topics:
+      - Notions
+      - Danger
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: other sports'
+      - Travel
+      - Transport by bus and train
+      - Work and business
+      - Jobs
+
+    ipa: "gɑ:d"
+    word_forms:
+      - form: guards
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: guess
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+
+  - headword: guest
+    topics:
+      - Culture
+      - TV, radio and news
+      - Travel
+      - Holidays
+
+    ipa: "gest"
+    word_forms:
+      - form: guests
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: guidance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Suggestions and advice
+
+  - headword: guide
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Suggestions and advice
+      - Travel
+      - Holidays
+
+  - headword: guideline
+    topics:
+      - Functions
+      - Permission and obligation
+
+    ipa: "'gaidlain"
+    word_forms:
+      - form: guidelines
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: guilt
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+      - Politics and society
+      - Law and justice
+
+  - headword: guilty
+    topics:
+      - People
+      - Feelings
+      - Politics and society
+      - Law and justice
+
+    ipa: "'gilti"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: guitar
+    topics:
+      - Culture
+      - Music
+
+    ipa: "gi'tɑ:"
+    word_forms:
+      - form: guitars
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: gun
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Politics and society
+      - War and conflict
+      - Sport
+      - 'Sports: other sports'
+      - Travel
+      - Transport by car or lorry
+
+  - headword: gut
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Body
+      - Homes and buildings
+      - Buildings
+      - People
+      - Personal qualities
+
+  - headword: guy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+      - Time and space
+      - History
+      - Travel
+      - Holidays
+
+  - headword: gym
+    topics:
+      - Health
+      - Health and Fitness
+      - People
+      - Education
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "dʒim"
+    word_forms:
+      - form: gyms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford

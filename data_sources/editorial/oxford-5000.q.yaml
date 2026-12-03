@@ -1,0 +1,406 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: qualification
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Working life
+
+  - headword: qualified
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Jobs
+      - Working life
+
+  - headword: qualify
+    topics:
+      - People
+      - Education
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "'kwɒlifai"
+    word_forms:
+      - form: qualified
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: qualified
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: qualifies
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: qualifying
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: quality
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'kwɒlәti"
+    word_forms:
+      - form: qualities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: quantity
+    topics: []
+    ipa: "'kwɒntәti"
+    word_forms:
+      - form: quantities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: quarter
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Time and space
+      - Time
+      - Work and business
+      - Money
+
+  - headword: queen
+    topics:
+      - Animals
+      - Insects, worms, etc.
+      - Leisure
+      - Games and toys
+      - Politics and society
+      - People in society
+      - Politics
+      - Time and space
+      - History
+
+    ipa: "'kwi:n"
+    word_forms:
+      - form: queens
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: query
+    topics: []
+    ipa: "'kwiәri"
+    word_forms:
+      - form: queries
+        kind: plural
+        part_of_speech: noun
+
+      - form: queried
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: queried
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: querying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: queries
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: quest
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: question
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Work and business
+      - Working life
+
+  - headword: questionnaire
+    topics: []
+    ipa: "kwestʃә'nєә"
+    word_forms:
+      - form: questionnaires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: queue
+    topics:
+      - Leisure
+      - Shopping
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "kju:"
+    word_forms:
+      - form: queues
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: quick
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: quickly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: quiet
+    topics: []
+    ipa: "'kwaiәt"
+    word_forms:
+      - form: quieter
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: quietest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: quietly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: quit
+    topics:
+      - Health
+      - Mental health
+      - Politics and society
+      - Social issues
+      - Science and technology
+      - Computers
+
+    ipa: "kwit"
+    word_forms:
+      - form: quitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: quite
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: quota
+    topics: []
+    ipa: "'kwәutә"
+    word_forms:
+      - form: quotas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: quotation
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Work and business
+      - Money
+
+  - headword: quote
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Literature and writing
+      - Work and business
+      - Money
+
+    ipa: "kwәut"
+    word_forms:
+      - form: quoted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: quoted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: quoting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: quotes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000

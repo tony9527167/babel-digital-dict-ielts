@@ -27,6 +27,7 @@ import data_sources.oxford.headwords
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_ENTRIES = PATH_BASE / "entries"
 PATH_SOURCES = PATH_BASE / "data_sources"
+PATH_SAMPLES = PATH_SOURCES / "chatgpt"
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
 DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")
@@ -225,6 +226,7 @@ def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typin
       file
       for path in expanded_paths
       for file in (list(path.rglob("*.yaml")) + list(path.rglob("*.yml")) if path.is_dir() else [path])
+      if not file.resolve().is_relative_to(PATH_SAMPLES.resolve()) or file in expanded_paths
   })
 
   if not files:

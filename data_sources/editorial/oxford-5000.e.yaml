@@ -1,0 +1,4869 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: e-commerce
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: each
+    topics: []
+    ipa: "i:tʃ"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+    source_ids:
+      - oxford
+
+  - headword: eager
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'i:gә"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: ear
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - The natural world
+      - Farming
+
+  - headword: early
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: earn
+    topics:
+      - Work and business
+      - Money
+
+    ipa: "ә:n"
+    word_forms:
+      - form: earning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: earned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: earned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: earns
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: earnings
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: earth
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Science and technology
+      - Engineering
+      - The natural world
+      - Farming
+      - Time and space
+      - Space
+
+  - headword: earthquake
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "'ә:θkweik"
+    word_forms:
+      - form: earthquakes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: ease
+    topics: []
+    ipa: "i:z"
+    word_forms:
+      - form: eased
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: easing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: eased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: eases
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: easily
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: east
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - The natural world
+      - Geography
+      - Weather
+
+  - headword: eastern
+    topics:
+      - The natural world
+      - Geography
+
+    ipa: "'i:stәn"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: easy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+      - Work and business
+      - Working life
+
+  - headword: eat
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: echo
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "'ekәu"
+    word_forms:
+      - form: echoes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: ecological
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - The natural world
+      - The environment
+
+  - headword: economic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: economics
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Money
+
+    ipa: ".i:kә'nɒmiks"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: economist
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Jobs
+      - Money
+
+  - headword: economy
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Money
+
+    ipa: "i'kɒnәmi"
+    word_forms:
+      - form: economies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: ecosystem
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "'i:kәu.sistәm"
+    word_forms:
+      - form: ecosystems
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: edge
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Notions
+      - Change, cause and effect
+
+    ipa: "edʒ"
+    word_forms:
+      - form: edges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: edit
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - TV, radio and news
+      - Science and technology
+      - Computers
+
+  - headword: edition
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - TV, radio and news
+
+  - headword: editor
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - TV, radio and news
+      - Work and business
+      - Jobs
+
+    ipa: "'editә"
+    word_forms:
+      - form: editors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: editorial
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: B2
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Functions
+      - Opinion and argument
+
+  - headword: educate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Education
+
+  - headword: educated
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Education
+
+  - headword: education
+    topics:
+      - People
+      - Education
+
+    ipa: ".edju'keiʃәn"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: educational
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Education
+
+  - headword: educator
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Education
+
+  - headword: effect
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: effective
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Success
+
+    ipa: "i'fektiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: effectively
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Success
+
+  - headword: effectiveness
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Success
+
+  - headword: efficiency
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: efficient
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "i'fiʃәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: efficiently
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: effort
+    topics:
+      - Notions
+      - Success
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "'efәt"
+    word_forms:
+      - form: efforts
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: egg
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Animals
+      - Birds
+      - Fish and shellfish
+      - Insects, worms, etc.
+      - Food and drink
+      - Food
+      - Science and technology
+      - Biology
+
+  - headword: ego
+    topics: []
+    ipa: "'egәu. 'i:gәu"
+    word_forms:
+      - form: egos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: eight
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: adjective
+
+    topics:
+      - Sport
+      - 'Sports: water sports'
+
+  - headword: eighteen
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: eighty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: either
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: elaborate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: elbow
+    topics:
+      - Appearance
+      - Body
+
+    ipa: "'elbәu"
+    word_forms:
+      - form: elbows
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: elderly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: elect
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "i'lekt"
+    word_forms:
+      - form: elected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: elected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: electing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: elects
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: election
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: electoral
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: electric
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    topics:
+      - People
+      - Feelings
+      - Science and technology
+      - Engineering
+      - Physics and chemistry
+      - Travel
+      - Transport by car or lorry
+
+  - headword: electrical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Leisure
+      - Shopping
+      - Science and technology
+      - Engineering
+      - Physics and chemistry
+
+  - headword: electricity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Engineering
+      - Physics and chemistry
+      - The natural world
+      - The environment
+
+  - headword: electronic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Science and technology
+      - Engineering
+
+  - headword: electronics
+    topics:
+      - Science and technology
+      - Engineering
+
+    ipa: ".ilek'trɒniks"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: elegant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+  - headword: element
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - Weather
+
+    ipa: "'elimәnt"
+    word_forms:
+      - form: elements
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: elementary
+    topics: []
+    ipa: ".eli'mentәri"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: elephant
+    topics:
+      - Animals
+
+    ipa: "'elifәnt"
+    word_forms:
+      - form: elephants
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: elevate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: eleven
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: number
+
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: eligible
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: eliminate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: elite
+    topics:
+      - Politics and society
+      - Social issues
+
+    ipa: "ei'li:t"
+    word_forms:
+      - form: elites
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: else
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: adjective
+
+  - headword: elsewhere
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: email
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+  - headword: embark
+    topics:
+      - Travel
+      - Transport by water
+
+    ipa: "im'bɑ:k"
+    word_forms:
+      - form: embarking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: embarked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: embarked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: embarks
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: embarrassed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: embarrassing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: embarrassment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: embassy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - Politics
+
+  - headword: embed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: embody
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: embrace
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Family and relationships
+
+  - headword: emerge
+    topics: []
+    ipa: "i'mә:dʒ"
+    word_forms:
+      - form: emerged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: emerged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: emerges
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: emerging
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: emergence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: emergency
+    topics:
+      - Notions
+      - Danger
+
+    ipa: "i'mә:dʒәnsi"
+    word_forms:
+      - form: emergencies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: emission
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - The environment
+
+    ipa: "i'miʃәn"
+    word_forms:
+      - form: emissions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: emotion
+    topics:
+      - People
+      - Feelings
+
+    ipa: "i'mәuʃәn"
+    word_forms:
+      - form: emotions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: emotional
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: emphasis
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: emphasise
+    topics: []
+    word_forms:
+      - form: emphasised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: emphasised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: emphasises
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: emphasising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: emphasized
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: emphasized
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: emphasizes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: emphasizing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: emphasize
+    ref: emphasise
+
+  - headword: empire
+    topics:
+      - Time and space
+      - History
+      - Work and business
+      - Business
+
+    ipa: "'empaiә"
+    word_forms:
+      - form: empires
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: employ
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "im'plɒi"
+    word_forms:
+      - form: employed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: employs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: employed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: employing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: employee
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Working life
+
+  - headword: employer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+      - Working life
+
+  - headword: employment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Jobs
+      - Money
+
+  - headword: empower
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: empty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: enable
+    topics: []
+    ipa: "i'neibl"
+    word_forms:
+      - form: enables
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: enabled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: enabling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enabled
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: enact
+    topics:
+      - Culture
+      - Film and theatre
+
+    ipa: "i'nækt"
+    word_forms:
+      - form: enacted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: enacted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: enacting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enacts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: encompass
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: encounter
+    topics: []
+    ipa: "in'kauntә"
+    word_forms:
+      - form: encountered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: encounters
+        kind: plural
+        part_of_speech: noun
+
+      - form: encountered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: encounters
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: encountering
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: encounter.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: encourage
+    topics:
+      - Functions
+      - Discussion and agreement
+
+    ipa: "in'kʌridʒ"
+    word_forms:
+      - form: encouraged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: encouraged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: encourages
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: encouraging
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: encouragement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: encouraging
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: end
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: endeavour
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: ending
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Film and theatre
+      - Literature and writing
+
+  - headword: endless
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: endorse
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: endorsement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Work and business
+      - Business
+
+  - headword: endure
+    topics: []
+    ipa: "in'djuә"
+    word_forms:
+      - form: endured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: endured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: endures
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: enduring
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: enemy
+    topics:
+      - Functions
+      - Preferences and decisions
+      - Notions
+      - Difficulty and failure
+      - Politics and society
+      - War and conflict
+
+    ipa: "'enimi"
+    word_forms:
+      - form: enemies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: energy
+    topics:
+      - Health
+      - Health and Fitness
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - The environment
+
+    ipa: "'enәdʒi"
+    word_forms:
+      - form: energies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: enforce
+    topics:
+      - Functions
+      - Permission and obligation
+      - Politics and society
+      - Law and justice
+
+    ipa: "in'fɒ:s"
+    word_forms:
+      - form: enforced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: enforcing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enforced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: enforces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: enforcement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: engage
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: engaged
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - People
+      - Life stages
+
+  - headword: engagement
+    topics:
+      - People
+      - Life stages
+      - Politics and society
+      - War and conflict
+
+    ipa: "in'geidʒdmәnt"
+    word_forms:
+      - form: engagements
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: engaging
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: engine
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by bus and train
+      - Transport by car or lorry
+
+  - headword: engineer
+    topics:
+      - Science and technology
+      - Biology
+      - Engineering
+      - Travel
+      - Transport by air
+      - Transport by water
+      - Work and business
+      - Jobs
+
+    ipa: ".endʒi'niә"
+    word_forms:
+      - form: engineers
+        kind: plural
+        part_of_speech: noun
+
+      - form: engineered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: engineered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: engineering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: engineers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: engineering
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Engineering
+      - Scientific research
+      - Work and business
+      - Jobs
+
+    ipa: ".endʒi'niәriŋ"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: enhance
+    topics: []
+    ipa: "in'hæns"
+    word_forms:
+      - form: enhanced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: enhancing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enhances
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: enhanced
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: enjoy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: enjoyable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: enormous
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: enough
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: pronoun
+
+      - part_of_speech: adverb
+
+      - part_of_speech: noun
+
+  - headword: enquire
+    topics: []
+    ipa: "in'kwaiә"
+    word_forms:
+      - form: enquired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: enquiring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enquired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: enquires
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: enquiry
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: enrich
+    topics: []
+    ipa: "in'ritʃ"
+    word_forms:
+      - form: enriched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: enriching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enriches
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: enriched
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: enrol
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Politics
+
+    ipa: "in'rәul"
+    word_forms:
+      - form: enrolled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: enrolled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: enrolling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enrols
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: ensue
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: ensure
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: enter
+    topics:
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'entә"
+    word_forms:
+      - form: entered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: entered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: entering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: enters
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: enterprise
+    topics:
+      - Notions
+      - Success
+      - Work and business
+      - Business
+
+    ipa: "'entәpraiz"
+    word_forms:
+      - form: enterprises
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: entertain
+    topics: []
+    ipa: ".entә'tein"
+    word_forms:
+      - form: entertained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: entertained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: entertaining
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: entertains
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: entertaining
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: entertainment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: enthusiasm
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: enthusiast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: enthusiastic
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "in.θju:zi'æstik"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: entire
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: entirely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: entitle
+    topics: []
+    ipa: "in'taitl"
+    word_forms:
+      - form: entitled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: entitles
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: entitled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: entitling
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: entity
+    topics: []
+    ipa: "'entiti"
+    word_forms:
+      - form: entities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: entrance
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Education
+
+    ipa: "'entrәns"
+    word_forms:
+      - form: entrances
+        kind: plural
+        part_of_speech: noun
+
+      - form: entranced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: entranced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: entrancing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: entrances
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: entrepreneur
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: entry
+    topics:
+      - Culture
+      - Literature and writing
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "'entri"
+    word_forms:
+      - form: entries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: envelope
+    topics: []
+    ipa: "'envәlәup"
+    word_forms:
+      - form: envelopes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: environment
+    topics:
+      - Science and technology
+      - Computers
+      - The natural world
+      - The environment
+
+    ipa: "in'vairәnmәnt"
+    word_forms:
+      - form: environments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: environmental
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - The natural world
+      - The environment
+
+  - headword: epidemic
+    topics:
+      - Health
+      - Health problems
+
+    ipa: ".epi'demik"
+    word_forms:
+      - form: epidemics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: episode
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+      - TV, radio and news
+      - Health
+      - Health problems
+
+  - headword: equal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+      - part_of_speech: linking verb
+        cefr: B1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Success
+      - Politics and society
+      - Social issues
+      - Science and technology
+      - Maths and measurement
+
+  - headword: equality
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: equally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: equation
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "i'kweiʃәn"
+    word_forms:
+      - form: equations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: equip
+    topics: []
+    ipa: "i'kwip"
+    word_forms:
+      - form: equipped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: equipping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: equipped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: equips
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: equipment
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Science and technology
+      - Scientific research
+
+    ipa: "i'kwipmәnt"
+    word_forms:
+      - form: equipments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: equity
+    topics:
+      - Politics and society
+      - Law and justice
+      - Work and business
+      - Money
+
+    ipa: "'ekwiti"
+    word_forms:
+      - form: equities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: equivalent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: era
+    topics:
+      - Time and space
+      - History
+      - Time
+
+    ipa: "'iәrә"
+    word_forms:
+      - form: eras
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: erect
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    topics:
+      - Appearance
+      - Homes and buildings
+      - Buildings
+
+  - headword: error
+    topics: []
+    ipa: "'erә"
+    word_forms:
+      - form: errors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: erupt
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "i'rʌpt"
+    word_forms:
+      - form: erupted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: erupted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: erupts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: erupting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: escalate
+    topics: []
+    ipa: "'eskәleit"
+    word_forms:
+      - form: escalated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: escalates
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: escalated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: escalating
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: escape
+    topics:
+      - Notions
+      - Danger
+      - Science and technology
+      - Computers
+
+    ipa: "i'skeip"
+    word_forms:
+      - form: escapes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: especially
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: essay
+    topics:
+      - People
+      - Education
+
+    ipa: "'esei. e'sei"
+    word_forms:
+      - form: essays
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: essence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: essential
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: essentially
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: establish
+    topics:
+      - Notions
+      - Success
+
+    ipa: "i'stæbliʃ"
+    word_forms:
+      - form: established
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: establishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: established
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: establishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: establishment
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: estate
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "i'steit"
+    word_forms:
+      - form: estates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: estimate
+    topics:
+      - Functions
+      - Opinion and argument
+
+    ipa: "'estimeit"
+    word_forms:
+      - form: estimates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: ethic
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'eθik"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: ethical
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'eθikәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: ethnic
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "'eθnik"
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: ethnic.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: euro
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: evacuate
+    topics:
+      - Notions
+      - Danger
+      - Politics and society
+      - War and conflict
+
+    ipa: "i'vækjueit"
+    word_forms:
+      - form: evacuated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: evacuating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: evacuated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: evacuates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: evaluate
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Scientific research
+
+    ipa: "i'væljueit"
+    word_forms:
+      - form: evaluated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: evaluating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: evaluated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: evaluates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: evaluation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Scientific research
+
+  - headword: even
+    topics: []
+    ipa: "'i:vәn"
+    word_forms:
+      - form: evening
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: evened
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: evens
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: evened
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: evening
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: event
+    topics:
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "i'vent"
+    word_forms:
+      - form: events
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: eventually
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Time and space
+      - Time
+
+  - headword: ever
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: every
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: determiner
+
+      - part_of_speech: adjective
+
+  - headword: everybody
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: everyday
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: everyone
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: everything
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: everywhere
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: evidence
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+      - Science and technology
+      - Scientific research
+
+    ipa: "'evidәns"
+    word_forms:
+      - form: evidences
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: evident
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: evil
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "'i:vl"
+    word_forms:
+      - form: evils
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: evoke
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: evolution
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Science and technology
+      - Biology
+
+  - headword: evolutionary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Science and technology
+      - Biology
+
+  - headword: evolve
+    topics:
+      - Science and technology
+      - Biology
+
+    ipa: "i'vɒlv"
+    word_forms:
+      - form: evolved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: evolved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: evolving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: evolves
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: exact
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: exactly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: exaggerate
+    topics: []
+    ipa: "ig'zædʒәreit"
+    word_forms:
+      - form: exaggerated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exaggerating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exaggerated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: exaggerates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: exam
+    topics:
+      - People
+      - Education
+
+    ipa: "ig'zæm"
+    word_forms:
+      - form: exams
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: examination
+    topics:
+      - Functions
+      - Opinion and argument
+      - Health
+      - Healthcare
+      - People
+      - Education
+
+    ipa: "ig.zæmi'neiʃәn"
+    word_forms:
+      - form: examinations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: examine
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Health
+      - Healthcare
+
+  - headword: example
+    topics: []
+    ipa: "ig'zæmpl"
+    word_forms:
+      - form: examples
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: exceed
+    topics: []
+    ipa: "ik'si:d"
+    word_forms:
+      - form: exceeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: exceeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exceeded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exceeded
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: excellence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: excellent
+    topics: []
+    ipa: "'ekslәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: except
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+      - part_of_speech: conjunction
+
+      - part_of_speech: verb
+
+  - headword: exception
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: exceptional
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: excess
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: excessive
+    topics: []
+    ipa: "ik'sesiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: exchange
+    topics:
+      - Functions
+      - Opinion and argument
+      - Homes and buildings
+      - Houses and homes
+      - People
+      - Education
+      - Travel
+      - Holidays
+      - Work and business
+      - Money
+
+    ipa: "iks'tʃeindʒ"
+    word_forms:
+      - form: exchanges
+        kind: plural
+        part_of_speech: noun
+
+      - form: exchanged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exchanged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: exchanging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exchanges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: exchange.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: excited
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: excitement
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: exciting
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "ik'saitiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: exclude
+    topics:
+      - People
+      - Education
+
+    ipa: "iks'klu:d"
+    word_forms:
+      - form: excluded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: excluding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: excludes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: excluded
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: exclusion
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - People
+      - Education
+
+  - headword: exclusive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Homes and buildings
+      - Buildings
+
+  - headword: exclusively
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: excuse
+    topics: []
+    ipa: "ik'skju:z"
+    word_forms:
+      - form: excuses
+        kind: plural
+        part_of_speech: noun
+
+      - form: excused
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: excused
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: excusing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: excuses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: execute
+    topics:
+      - Culture
+      - Art
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+
+    ipa: "'eksikju:t"
+    word_forms:
+      - form: executed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: executed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: executing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: executes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: execution
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - War and conflict
+
+  - headword: executive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: exercise
+    topics:
+      - Health
+      - Health and Fitness
+      - Notions
+      - Success
+      - People
+      - Education
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "'eksәsaiz"
+    word_forms:
+      - form: exercises
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: exhibit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+      - Time and space
+      - History
+
+  - headword: exhibition
+    topics:
+      - Culture
+      - Art
+
+    ipa: ".eksi'biʃәn"
+    word_forms:
+      - form: exhibitions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: exile
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Politics
+
+  - headword: exist
+    topics: []
+    ipa: "ig'zist"
+    word_forms:
+      - form: exists
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: existed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: existed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: existing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: existence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: exit
+    topics:
+      - Culture
+      - Film and theatre
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Computers
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'eksit"
+    word_forms:
+      - form: exits
+        kind: plural
+        part_of_speech: noun
+
+      - form: exiting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: exited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: exotic
+    topics: []
+    ipa: "ig'zɒtik"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: expand
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Physics and chemistry
+      - Work and business
+      - Business
+      - Money
+
+    ipa: "ik'spænd"
+    word_forms:
+      - form: expanded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: expanding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: expands
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: expanded
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: expansion
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Change, cause and effect
+
+  - headword: expect
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+    ipa: "iks'pekt"
+    word_forms:
+      - form: expected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: expecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: expected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: expects
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: expectation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: expected
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: expedition
+    topics: []
+    ipa: ".ekspi'diʃәn"
+    word_forms:
+      - form: expeditions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: expenditure
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: expense
+    topics:
+      - Work and business
+      - Money
+
+    ipa: "ik'spens"
+    word_forms:
+      - form: expenses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: expensive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+  - headword: experience
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "ik'spiәriәns"
+    word_forms:
+      - form: experiences
+        kind: plural
+        part_of_speech: noun
+
+      - form: experienced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: experiencing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: experienced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: experiences
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: experienced
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: experiment
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "ik'sperimәnt"
+    word_forms:
+      - form: experiments
+        kind: plural
+        part_of_speech: noun
+
+      - form: experimenting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: experimented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: experimented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: experiments
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: experimental
+    topics:
+      - Science and technology
+      - Scientific research
+
+    ipa: "ik.speri'mentәl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: expert
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: expertise
+    topics: []
+    ipa: ".ekspә:'ti:z"
+    word_forms:
+      - form: expertises
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: expire
+    topics:
+      - Functions
+      - Discussion and agreement
+
+    ipa: "ik'spaiә"
+    word_forms:
+      - form: expired
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: expires
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: expired
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: expiring
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: explain
+    topics: []
+    ipa: "ik'splein"
+    word_forms:
+      - form: explained
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: explained
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: explains
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: explaining
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: explanation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: explicit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: explode
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Danger
+      - People
+      - Feelings
+      - Politics and society
+      - War and conflict
+
+  - headword: exploit
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "'eksplɒit"
+    word_forms:
+      - form: exploited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exploiting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exploited
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: exploits
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: exploitation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: exploration
+    topics: []
+    ipa: ".eksplә'reiʃәn"
+    word_forms:
+      - form: explorations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: explore
+    topics:
+      - Leisure
+      - Hobbies
+      - Travel
+      - Holidays
+
+    ipa: "ik'splɒ:"
+    word_forms:
+      - form: exploring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: explored
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: explores
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: explored
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: explosion
+    topics:
+      - Politics and society
+      - War and conflict
+
+    ipa: "ik'splәuʒәn"
+    word_forms:
+      - form: explosions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: explosive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Feelings
+      - Politics and society
+      - War and conflict
+
+  - headword: export
+    topics:
+      - Science and technology
+      - Computers
+      - Work and business
+      - Money
+
+    ipa: "ik'spɒ:t"
+    word_forms:
+      - form: exports
+        kind: plural
+        part_of_speech: noun
+
+      - form: exported
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exports
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: exporting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exported
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: expose
+    topics: []
+    ipa: "ik'spәuz"
+    word_forms:
+      - form: exposed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: exposing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: exposed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: exposes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: exposure
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Health problems
+
+  - headword: express
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Maths and measurement
+      - Travel
+      - Transport by bus and train
+
+    ipa: "ik'spres"
+    word_forms:
+      - form: expressed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: expressing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: expressed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: expresses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: B1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: expression
+    topics:
+      - Appearance
+      - Communication
+      - Language
+      - Functions
+      - Opinion and argument
+
+    ipa: "ik'spreʃәn"
+    word_forms:
+      - form: expressions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: extend
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: extension
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - People
+      - Education
+      - Science and technology
+      - Computers
+
+  - headword: extensive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: extent
+    topics: []
+    ipa: "ik'stent"
+    word_forms:
+      - form: extents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: external
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Computers
+
+    ipa: "ik'stә:nl"
+    word_forms:
+      - form: externals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: extra
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: adverb
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: extract
+    topics: []
+    ipa: "ik'strækt"
+    word_forms:
+      - form: extracts
+        kind: plural
+        part_of_speech: noun
+
+      - form: extracted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: extracting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: extracted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: extracts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: extract.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: extraordinary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: extreme
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: extremely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: extremist
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C1
+
+    topics:
+      - Politics and society
+      - Politics
+      - War and conflict
+
+  - headword: eye
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Body
+      - The natural world
+      - The environment

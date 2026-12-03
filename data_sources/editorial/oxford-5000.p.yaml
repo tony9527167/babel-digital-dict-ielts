@@ -1,0 +1,7720 @@
+format: DDDF
+version: 1
+language: en
+translations:
+  - zh-CN
+
+sources:
+  - id: default
+    name: analysis of Cambridge English IELTS material
+    url: https://github.com/tony9527167/babel-digital-dict
+    attribution: babel-digital-dict contributors
+
+  - id: oxford
+    name: Oxford Learner's Dictionary
+    url: https://www.oxfordlearnersdictionaries.com/wordlists/
+    license: Proprietary
+    attribution: (c) Oxford University Press
+
+  - id: chatgpt-6_1-sol
+    name: ChatGPT 6.1 Sol generated content
+    license: Public Domain
+
+entries:
+  - headword: pace
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Maths and measurement
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "peis"
+    word_forms:
+      - form: paces
+        kind: plural
+        part_of_speech: noun
+
+      - form: pacing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: paced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: paces
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: paced
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+      - part_of_speech: preposition
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: pack
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - Health
+      - Healthcare
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: other sports'
+      - Travel
+      - Holidays
+
+  - headword: package
+    topics: []
+    ipa: "'pækidʒ"
+    word_forms:
+      - form: packages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: packet
+    topics: []
+    ipa: "'pækit"
+    word_forms:
+      - form: packets
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pad
+    topics:
+      - Animals
+      - Sport
+      - 'Sports: ball and racket sports'
+
+    ipa: "pæd"
+    word_forms:
+      - form: pads
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: page
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - Literature and writing
+      - Time and space
+      - History
+
+  - headword: pain
+    topics:
+      - Health
+      - Health problems
+      - People
+      - Feelings
+      - Personal qualities
+
+    ipa: "pein"
+    word_forms:
+      - form: pains
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: painful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Health problems
+      - People
+      - Feelings
+
+  - headword: paint
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: painter
+    topics:
+      - Culture
+      - Art
+      - Work and business
+      - Jobs
+
+    ipa: "'peintә"
+    word_forms:
+      - form: painters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: painting
+    topics:
+      - Culture
+      - Art
+      - Leisure
+      - Hobbies
+
+    ipa: "'peintiŋ"
+    word_forms:
+      - form: paintings
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pair
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Science and technology
+      - Computers
+
+  - headword: palace
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - Time and space
+      - History
+
+  - headword: pale
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Health
+      - Health problems
+
+  - headword: palm
+    topics:
+      - Appearance
+      - Body
+      - The natural world
+      - Plants and trees
+
+    ipa: "pɑ:m"
+    word_forms:
+      - form: palms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pan
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "pæn"
+    word_forms:
+      - form: pans
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pandemic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Health problems
+
+  - headword: panel
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+
+  - headword: panic
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'pænik"
+    word_forms:
+      - form: panicking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: panics
+        kind: plural
+        part_of_speech: noun
+
+      - form: panics
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: panicked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: panicked
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        cefr: B2
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pants
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+
+  - headword: paper
+    topics:
+      - Culture
+      - Literature and writing
+
+    ipa: "'peipә"
+    word_forms:
+      - form: papers
+        kind: plural
+        part_of_speech: noun
+
+      - form: papered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: papering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: papered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: papers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: parade
+    topics:
+      - Politics and society
+      - Religion and festivals
+      - War and conflict
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "pә'reid"
+    word_forms:
+      - form: parades
+        kind: plural
+        part_of_speech: noun
+
+      - form: parading
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: paraded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: paraded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: parades
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: paragraph
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Communication
+      - Language
+
+  - headword: parallel
+    topics:
+      - Appearance
+      - Colours and Shapes
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'pærәlel"
+    word_forms:
+      - form: parallels
+        kind: plural
+        part_of_speech: noun
+
+      - form: parallels
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: paralleling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: parallelled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: parallelled
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: parameter
+    topics: []
+    ipa: "pә'ræmitә"
+    word_forms:
+      - form: parameters
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: parent
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+
+  - headword: parental
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: parish
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: park
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by car or lorry
+
+  - headword: parking
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+  - headword: parliament
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "'pɑ:lәmәnt"
+    word_forms:
+      - form: parliaments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: parliamentary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: part
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Appearance
+      - Culture
+      - Film and theatre
+      - People
+      - Family and relationships
+
+  - headword: part-time
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    topics:
+      - Work and business
+      - Jobs
+
+  - headword: partial
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: partially
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: participant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: participate
+    topics: []
+    ipa: "pɑ:'tisipeit"
+    word_forms:
+      - form: participating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: participated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: participated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: participates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: participation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: particular
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: particularly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: partly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: partner
+    topics:
+      - People
+      - Family and relationships
+      - Life stages
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "'pɑ:tnә"
+    word_forms:
+      - form: partners
+        kind: plural
+        part_of_speech: noun
+
+      - form: partnering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: partnered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: partnered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: partners
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: partnership
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: party
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Opinion and argument
+      - People
+      - Family and relationships
+      - Politics and society
+      - Law and justice
+      - Politics
+
+  - headword: pass
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Permission and obligation
+      - People
+      - Education
+      - Politics and society
+      - Politics
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by bus and train
+      - Transport by car or lorry
+
+  - headword: passage
+    topics:
+      - Culture
+      - Literature and writing
+      - Music
+      - Homes and buildings
+      - Buildings
+      - Houses and homes
+      - Politics and society
+      - Politics
+      - Travel
+      - Transport by water
+
+    ipa: "'pæsidʒ"
+    word_forms:
+      - form: passages
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: passenger
+    topics:
+      - Travel
+      - Transport by air
+      - Transport by bus and train
+      - Transport by car or lorry
+      - Transport by water
+
+    ipa: "'pæsindʒә"
+    word_forms:
+      - form: passengers
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: passing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C1
+
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Politics
+
+  - headword: passion
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Preferences and decisions
+      - People
+      - Family and relationships
+      - Feelings
+
+  - headword: passionate
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Family and relationships
+      - Feelings
+      - Personal qualities
+
+  - headword: passive
+    topics:
+      - Communication
+      - Language
+
+    ipa: "'pæsiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+        cefr: B1
+
+      - part_of_speech: noun
+        cefr: B1
+
+    source_ids:
+      - oxford
+
+  - headword: passport
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Notions
+      - Success
+      - Politics and society
+      - Law and justice
+      - Travel
+      - Holidays
+      - Transport by air
+
+  - headword: password
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: past
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: preposition
+
+      - part_of_speech: adverb
+
+    topics:
+      - Communication
+      - Language
+      - Time and space
+      - History
+      - Time
+
+  - headword: pastor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: patch
+    topics:
+      - Homes and buildings
+      - Gardens
+      - Politics and society
+      - Social issues
+      - Science and technology
+      - Computers
+
+    ipa: "pætʃ"
+    word_forms:
+      - form: patches
+        kind: plural
+        part_of_speech: noun
+
+      - form: patched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: patching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: patched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: patches
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: patent
+    topics:
+      - Work and business
+      - Business
+
+    ipa: "'pætnt. 'peitnt"
+    word_forms:
+      - form: patents
+        kind: plural
+        part_of_speech: noun
+
+      - form: patented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: patented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: patenting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: patents
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: path
+    topics:
+      - Homes and buildings
+      - Gardens
+
+    ipa: "pɑ:θ"
+    word_forms:
+      - form: paths
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pathway
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: patience
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: patient
+    topics:
+      - Health
+      - Healthcare
+      - People
+      - Personal qualities
+
+    ipa: "'peiʃәnt"
+    word_forms:
+      - form: patients
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: patrol
+    topics:
+      - Politics and society
+      - Law and justice
+      - War and conflict
+
+    ipa: "pә'trәul"
+    word_forms:
+      - form: patrols
+        kind: plural
+        part_of_speech: noun
+
+      - form: patrolling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: patrolled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: patrolled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: patrols
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: patron
+    topics:
+      - Culture
+      - Art
+      - Politics and society
+      - Social issues
+
+    ipa: "'peitrәn"
+    word_forms:
+      - form: patrons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pattern
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "'pætәn"
+    word_forms:
+      - form: patterns
+        kind: plural
+        part_of_speech: noun
+
+      - form: patterning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: patterned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: patterns
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: patterned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: pause
+    topics: []
+    ipa: "pɒ:z"
+    word_forms:
+      - form: paused
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pausing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pauses
+        kind: plural
+        part_of_speech: noun
+
+      - form: pauses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: paused
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pay
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+      - Working life
+
+  - headword: payment
+    topics:
+      - Leisure
+      - Shopping
+      - Work and business
+      - Money
+
+    ipa: "'peimәnt"
+    word_forms:
+      - form: payments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: peace
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - War and conflict
+
+  - headword: peaceful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: peak
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Notions
+      - Success
+      - The natural world
+      - Geography
+      - Work and business
+      - Money
+
+    ipa: "pi:k"
+    word_forms:
+      - form: peaks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+      - part_of_speech: adjective
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: peer
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "piә"
+    word_forms:
+      - form: peers
+        kind: plural
+        part_of_speech: noun
+
+      - form: peered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: peering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: peered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: peers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pen
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    topics:
+      - Culture
+      - Literature and writing
+      - Sport
+      - 'Sports: ball and racket sports'
+      - The natural world
+      - Farming
+
+  - headword: penalty
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Work and business
+      - Money
+
+    ipa: "'penәlti"
+    word_forms:
+      - form: penalties
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pencil
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: penny
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Money
+
+  - headword: pension
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Life stages
+      - Travel
+      - Holidays
+      - Work and business
+      - Money
+      - Working life
+
+  - headword: people
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: pepper
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "'pepә"
+    word_forms:
+      - form: peppers
+        kind: plural
+        part_of_speech: noun
+
+      - form: peppered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: peppered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: peppering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: peppers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: per
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: preposition
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: perceive
+    topics: []
+    ipa: "pә'si:v"
+    word_forms:
+      - form: perceived
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: perceived
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: perceives
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: perceiving
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: percentage
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+
+  - headword: perception
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: perfect
+    topics:
+      - Communication
+      - Language
+
+    ipa: "'pә:fikt"
+    word_forms:
+      - form: perfected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: perfecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: perfected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: perfects
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+        cefr: C1
+
+      - part_of_speech: noun
+        cefr: A2
+
+    source_ids:
+      - oxford
+
+  - headword: perfectly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: perform
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+
+    ipa: "pә'fɒ:m"
+    word_forms:
+      - form: performed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: performing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: performed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: performs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: performance
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+
+  - headword: perhaps
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+      - Suggestions and advice
+
+  - headword: period
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: C2
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Communication
+      - Language
+      - People
+      - Education
+      - Time and space
+      - History
+      - Time
+
+  - headword: permanent
+    topics:
+      - Work and business
+      - Jobs
+
+    ipa: "'pә:mәnәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: permanently
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: permission
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Permission and obligation
+
+  - headword: permit
+    topics:
+      - Functions
+      - Permission and obligation
+
+    ipa: "pә'mit"
+    word_forms:
+      - form: permitted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: permits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: permitting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: permitted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: permits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: persist
+    topics: []
+    ipa: "pә'sist"
+    word_forms:
+      - form: persisted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: persists
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: persisted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: persisting
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: persistent
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: person
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Communication
+      - Language
+
+  - headword: personal
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: personality
+    topics: []
+    ipa: ".pә:sә'næliti"
+    word_forms:
+      - form: personalities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: personally
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: personnel
+    topics:
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: ".pә:sә'nel"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: perspective
+    topics:
+      - Culture
+      - Art
+
+    ipa: "pә'spektiv"
+    word_forms:
+      - form: perspectives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: persuade
+    topics:
+      - Functions
+      - Discussion and agreement
+
+    ipa: "pә'sweid"
+    word_forms:
+      - form: persuaded
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: persuaded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: persuading
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: persuades
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pet
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Animals
+      - People
+      - Education
+      - The natural world
+      - The environment
+
+  - headword: petition
+    topics: []
+    ipa: "pi'tiʃәn"
+    word_forms:
+      - form: petitioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: petitioned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: petitioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: petitions
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: petrol
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - The environment
+      - Travel
+      - Transport by car or lorry
+
+    ipa: "'petrәl"
+    word_forms:
+      - form: petrols
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pharmaceutical
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: pharmacy
+    topics:
+      - Health
+      - Healthcare
+      - Leisure
+      - Shopping
+
+    ipa: "'fɑ:mәsi"
+    word_forms:
+      - form: pharmacies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: phase
+    topics: []
+    ipa: "feiz"
+    word_forms:
+      - form: phases
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: phenomenon
+    topics:
+      - Notions
+      - Success
+
+    ipa: "fi'nɒminәn"
+    word_forms:
+      - form: phenomena
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: philosopher
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: philosophy
+    topics:
+      - People
+      - Education
+
+    ipa: "fi'lɒsәfi"
+    word_forms:
+      - form: philosophies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: phone
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "fәun"
+    word_forms:
+      - form: phones
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: photo
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: photograph
+    topics: []
+    ipa: "'fәutәgrɑ:f"
+    word_forms:
+      - form: photographs
+        kind: plural
+        part_of_speech: noun
+
+      - form: photographed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: photographed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: photographing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: photographs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: photographer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Culture
+      - TV, radio and news
+      - Work and business
+      - Jobs
+
+  - headword: photography
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Hobbies
+
+  - headword: phrase
+    topics:
+      - Communication
+      - Language
+
+    ipa: "freiz"
+    word_forms:
+      - form: phrases
+        kind: plural
+        part_of_speech: noun
+
+      - form: phrased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: phrased
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: phrasing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: phrases
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: physical
+    topics:
+      - Appearance
+      - Body
+      - Science and technology
+      - Physics and chemistry
+      - Work and business
+      - Working life
+
+    ipa: "'fizikl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: physician
+    topics:
+      - Health
+      - Healthcare
+
+    ipa: "fi'ziʃәn"
+    word_forms:
+      - form: physicians
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: physics
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Physics and chemistry
+      - Scientific research
+
+    ipa: "'fiziks"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: piano
+    topics:
+      - Culture
+      - Music
+
+    ipa: "pi'ɑ:nәu"
+    word_forms:
+      - form: pianos
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: pick
+    topics:
+      - Culture
+      - Music
+      - Functions
+      - Preferences and decisions
+      - The natural world
+      - Farming
+
+    ipa: "pik"
+    word_forms:
+      - form: picked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: picking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: picked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: picks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: picks
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: pick.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: picture
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: piece
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+      - TV, radio and news
+      - Leisure
+      - Games and toys
+
+  - headword: pig
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    topics:
+      - Animals
+      - People
+      - Feelings
+
+  - headword: pile
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Houses and homes
+
+  - headword: pill
+    topics:
+      - Health
+      - Healthcare
+
+    ipa: "pil"
+    word_forms:
+      - form: pills
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pilot
+    topics:
+      - Culture
+      - TV, radio and news
+      - Travel
+      - Transport by air
+      - Transport by water
+      - Work and business
+      - Jobs
+
+    ipa: "'pailәt"
+    word_forms:
+      - form: pilots
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pin
+    topics:
+      - Work and business
+      - Money
+
+    ipa: "pin"
+    word_forms:
+      - form: pins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pink
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+    ipa: "piŋk"
+    word_forms:
+      - form: pinks
+        kind: plural
+        part_of_speech: noun
+
+      - form: pinker
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: pinking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pinked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pinks
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: pinked
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: pink.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pioneer
+    topics: []
+    ipa: ".paiә'niә"
+    word_forms:
+      - form: pioneers
+        kind: plural
+        part_of_speech: noun
+
+      - form: pioneered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pioneered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pioneering
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pioneers
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pipe
+    topics:
+      - Culture
+      - Music
+
+    ipa: "paip"
+    word_forms:
+      - form: pipes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pipeline
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: pirate
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Science and technology
+      - Computers
+      - Travel
+      - Transport by water
+
+    ipa: "'paiәrәt"
+    word_forms:
+      - form: pirates
+        kind: plural
+        part_of_speech: noun
+
+      - form: pirated
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pirating
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pirated
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pirates
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: pit
+    topics:
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "pit"
+    word_forms:
+      - form: pits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pitch
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Music
+      - Functions
+      - Opinion and argument
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Holidays
+      - Transport by water
+
+    ipa: "pitʃ"
+    word_forms:
+      - form: pitches
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: pity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B2
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: pizza
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "'pi:tsә"
+    word_forms:
+      - form: pizzas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: place
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Maths and measurement
+
+  - headword: placement
+    topics:
+      - Work and business
+      - Jobs
+      - Working life
+
+    ipa: "'pleismәnt"
+    word_forms:
+      - form: placements
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: plain
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Homes and buildings
+      - Houses and homes
+      - People
+      - Personal qualities
+      - The natural world
+      - Geography
+
+    ipa: "plein"
+    word_forms:
+      - form: plains
+        kind: plural
+        part_of_speech: noun
+
+      - form: plainer
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: plainest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: plan
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Work and business
+      - Business
+
+  - headword: plane
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Maths and measurement
+      - Travel
+      - Transport by air
+
+  - headword: planet
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Time and space
+      - Space
+
+  - headword: planning
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: plant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Homes and buildings
+      - Gardens
+      - The natural world
+      - Farming
+      - Plants and trees
+      - Work and business
+      - Business
+
+  - headword: plastic
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - The environment
+
+    ipa: "'plæstik"
+    word_forms:
+      - form: plastics
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: plate
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Time and space
+      - Space
+
+    ipa: "pleit"
+    word_forms:
+      - form: plates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: platform
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Politics
+      - Science and technology
+      - Computers
+      - Travel
+      - Transport by bus and train
+
+    ipa: "'plætfɒ:m"
+    word_forms:
+      - form: platforms
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: play
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+      - TV, radio and news
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: player
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: ball and racket sports'
+
+  - headword: plea
+    topics:
+      - Politics and society
+      - Law and justice
+
+    ipa: "pli:"
+    word_forms:
+      - form: pleas
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: plead
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Law and justice
+
+  - headword: pleasant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: please
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "pli:z"
+    word_forms:
+      - form: pleased
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pleases
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: pleased
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pleasing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+      - part_of_speech: verb
+
+      - part_of_speech: exclamation
+
+    source_ids:
+      - oxford
+
+  - headword: pleased
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: pleasure
+    topics:
+      - People
+      - Feelings
+
+    ipa: "'pleʒә"
+    word_forms:
+      - form: pleasures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pledge
+    topics: []
+    ipa: "pledʒ"
+    word_forms:
+      - form: pledged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pledged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pledges
+        kind: plural
+        part_of_speech: noun
+
+      - form: pledging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pledges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: plenty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: pronoun
+
+      - part_of_speech: noun
+
+  - headword: plot
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Literature and writing
+      - Homes and buildings
+      - Buildings
+
+  - headword: plug
+    topics:
+      - Culture
+      - Film and theatre
+      - Homes and buildings
+      - Houses and homes
+
+    ipa: "plʌg"
+    word_forms:
+      - form: plugged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: plugs
+        kind: plural
+        part_of_speech: noun
+
+      - form: plugging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: plugs
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: plugged
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: plunge
+    topics:
+      - Notions
+      - Change, cause and effect
+      - Sport
+      - 'Sports: water sports'
+
+    ipa: "plʌndʒ"
+    word_forms:
+      - form: plunged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: plunged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: plunging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: plunges
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: plunges
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+        cefr: C1
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: plus
+    topics:
+      - People
+      - Education
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "plʌs"
+    parts_of_speech:
+      - part_of_speech: preposition
+        senses:
+          - id: plus.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+      - part_of_speech: conjunction
+
+    source_ids:
+      - oxford
+
+  - headword: pocket
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Sport
+      - 'Sports: other sports'
+
+  - headword: podcast
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - TV, radio and news
+
+  - headword: poem
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: poet
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: poetry
+    topics:
+      - Culture
+      - Literature and writing
+      - Leisure
+      - Hobbies
+
+    ipa: "'pәuitri"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: point
+    topics:
+      - Communication
+      - Language
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Maths and measurement
+      - Sport
+      - 'Sports: ball and racket sports'
+      - Travel
+      - Transport by bus and train
+
+    ipa: "pɒint"
+    word_forms:
+      - form: points
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: pointed
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: poison
+    topics: []
+    ipa: "'pɒizn"
+    word_forms:
+      - form: poisons
+        kind: plural
+        part_of_speech: noun
+
+      - form: poisoned
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: poisoning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: poisoned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: poisons
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: poisonous
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Animals
+      - Insects, worms, etc.
+      - The natural world
+      - The environment
+
+  - headword: pole
+    topics:
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - Geography
+
+    ipa: "pәul"
+    word_forms:
+      - form: poles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: police
+    topics:
+      - Functions
+      - Permission and obligation
+      - Politics and society
+      - Law and justice
+
+    ipa: "pә'li:s"
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: policy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Politics
+
+  - headword: polite
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "pә'lait"
+    word_forms:
+      - form: politest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: politer
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: political
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: "pә'litikl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: politician
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Politics
+      - Work and business
+      - Jobs
+
+  - headword: politics
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Politics
+
+    ipa: "'pɒlitiks"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: poll
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Politics
+
+    ipa: "pәul"
+    word_forms:
+      - form: polls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pollution
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "pә'lu:ʃәn"
+    word_forms:
+      - form: pollutions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pond
+    topics:
+      - Homes and buildings
+      - Gardens
+      - The natural world
+      - Geography
+
+    ipa: "pɒnd"
+    word_forms:
+      - form: ponds
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pool
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Leisure
+      - Games and toys
+      - Sport
+      - 'Sports: ball and racket sports'
+      - 'Sports: other sports'
+      - The natural world
+      - Geography
+      - Travel
+      - Holidays
+
+  - headword: poor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Health
+      - Health problems
+      - Politics and society
+      - People in society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: pop
+    topics:
+      - Culture
+      - Music
+      - People
+      - Feelings
+      - Politics and society
+      - Social issues
+
+    ipa: "pɒp"
+    word_forms:
+      - form: popped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: popping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pops
+        kind: plural
+        part_of_speech: noun
+
+      - form: pops
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: popped
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: popular
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: popularity
+    topics: []
+    ipa: ".pɒpju'læriti"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: population
+    topics: []
+    ipa: ".pɒpju'leiʃәn"
+    word_forms:
+      - form: populations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: port
+    topics:
+      - Food and drink
+      - Drinks
+      - Science and technology
+      - Computers
+      - Sport
+      - 'Sports: water sports'
+      - The natural world
+      - Geography
+      - Travel
+      - Transport by water
+
+    ipa: "pɒ:t"
+    word_forms:
+      - form: ports
+        kind: plural
+        part_of_speech: noun
+
+      - form: ported
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: porting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: ported
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: ports
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: portfolio
+    topics:
+      - Work and business
+      - Money
+
+    ipa: "pɒ:t'fәuliәu"
+    word_forms:
+      - form: portfolios
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: portion
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+  - headword: portrait
+    topics:
+      - Culture
+      - Art
+      - Science and technology
+      - Computers
+
+    ipa: "'pɒ:treit"
+    word_forms:
+      - form: portraits
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: portray
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Film and theatre
+
+  - headword: pose
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C1
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Art
+
+  - headword: position
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Work and business
+      - Working life
+
+  - headword: positive
+    topics:
+      - Communication
+      - Language
+      - Functions
+      - Doubt, guessing and certainty
+      - Opinion and argument
+      - Notions
+      - Success
+      - People
+      - Personal qualities
+      - Science and technology
+      - Maths and measurement
+      - Scientific research
+
+    ipa: "'pɒzitiv"
+    word_forms:
+      - form: positives
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: possess
+    topics: []
+    ipa: "pә'zes"
+    word_forms:
+      - form: possessed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: possessed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: possesses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: possessing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: possession
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: possibility
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: possible
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: possibly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: post
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Homes and buildings
+      - Gardens
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Working life
+
+  - headword: poster
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: postpone
+    topics:
+      - Work and business
+      - Working life
+
+    ipa: "pәust'pәun"
+    word_forms:
+      - form: postponed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: postponed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: postpones
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: postponing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pot
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Homes and buildings
+      - Gardens
+      - Politics and society
+      - Social issues
+      - Sport
+      - 'Sports: other sports'
+
+    ipa: "pɒt"
+    word_forms:
+      - form: pots
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: potato
+    topics:
+      - Food and drink
+      - Food
+
+    ipa: "pә'teitәu"
+    word_forms:
+      - form: potatoes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: potential
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "pә'tenʃәl"
+    word_forms:
+      - form: potentials
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: potentially
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: pound
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Maths and measurement
+      - Work and business
+      - Money
+
+  - headword: pour
+    topics:
+      - Food and drink
+      - Drinks
+      - The natural world
+      - Weather
+
+    ipa: "pɒ:"
+    word_forms:
+      - form: poured
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pouring
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: poured
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pours
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: poverty
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Social issues
+      - Work and business
+      - Money
+
+  - headword: powder
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - The natural world
+      - Weather
+
+  - headword: power
+    topics:
+      - Politics and society
+      - Politics
+      - Science and technology
+      - Maths and measurement
+      - The natural world
+      - The environment
+
+    ipa: "'pauә"
+    word_forms:
+      - form: powers
+        kind: plural
+        part_of_speech: noun
+
+      - form: powered
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: powered
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: powers
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: powering
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: powerful
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: practical
+    topics:
+      - Notions
+      - Success
+      - People
+      - Education
+      - Personal qualities
+
+    ipa: "'præktikl"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: practice
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Music
+      - Health
+      - Healthcare
+      - Work and business
+      - Jobs
+
+  - headword: practise
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - Music
+      - People
+      - Education
+      - Work and business
+      - Jobs
+
+  - headword: practitioner
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Health
+      - Healthcare
+      - Work and business
+      - Jobs
+
+  - headword: praise
+    topics: []
+    ipa: "preiz"
+    word_forms:
+      - form: praised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: praised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: praising
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: praises
+        kind: plural
+        part_of_speech: noun
+
+      - form: praises
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pray
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: prayer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+  - headword: precede
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: precedent
+    topics: []
+    ipa: "'presidәnt"
+    word_forms:
+      - form: precedents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: precious
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+  - headword: precise
+    topics: []
+    ipa: "pri'sais"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: precisely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: precision
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: predator
+    topics:
+      - Animals
+
+    ipa: "'predәtә"
+    word_forms:
+      - form: predators
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: predecessor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: predict
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+    ipa: "pri'dikt"
+    word_forms:
+      - form: predicted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: predicted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: predicting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: predicts
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: predictable
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: prediction
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: predominantly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: prefer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Functions
+      - Preferences and decisions
+
+  - headword: preference
+    topics:
+      - Functions
+      - Preferences and decisions
+
+    ipa: "'prefәrәns"
+    word_forms:
+      - form: preferences
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: pregnancy
+    topics:
+      - People
+      - Life stages
+
+    ipa: "'preɡnәnsi"
+    word_forms:
+      - form: pregnancies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pregnant
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Life stages
+
+  - headword: prejudice
+    topics:
+      - Functions
+      - Opinion and argument
+      - Preferences and decisions
+      - Politics and society
+      - Social issues
+
+    ipa: "'predʒudis"
+    word_forms:
+      - form: prejudices
+        kind: plural
+        part_of_speech: noun
+
+      - form: prejudiced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prejudicing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prejudiced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prejudices
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+        senses:
+          - id: prejudice.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+  - headword: preliminary
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+  - headword: premise
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Functions
+      - Opinion and argument
+
+  - headword: premium
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+  - headword: preparation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: prepare
+    topics:
+      - Food and drink
+      - Cooking and eating
+
+    ipa: "pri'pєә"
+    word_forms:
+      - form: prepared
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: preparing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prepared
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prepares
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: prepared
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: prescribe
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Health
+      - Healthcare
+
+  - headword: prescription
+    topics:
+      - Health
+      - Healthcare
+
+    ipa: "pri'skripʃәn"
+    word_forms:
+      - form: prescriptions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: presence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: present
+    topics:
+      - Communication
+      - Language
+      - Culture
+      - TV, radio and news
+      - Health
+      - Health problems
+      - Time and space
+      - Time
+
+    ipa: "'preznt"
+    word_forms:
+      - form: presented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: presented
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: presents
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: presenting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: presents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: present.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: presentation
+    topics: []
+    ipa: ".prezәn'teiʃәn"
+    word_forms:
+      - form: presentations
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: presently
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: preservation
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: preserve
+    topics:
+      - Food and drink
+      - Food
+      - Homes and buildings
+      - Buildings
+
+    ipa: "pri'zә:v"
+    word_forms:
+      - form: preserved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: preserving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: preserves
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: preserved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: preserves
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: preside
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: presidency
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: president
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - People in society
+      - Politics
+      - Work and business
+      - Jobs
+
+    ipa: "'prezidәnt"
+    word_forms:
+      - form: presidents
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: presidential
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: press
+    topics:
+      - Culture
+      - TV, radio and news
+      - Food and drink
+      - Cooking and eating
+      - Functions
+      - Discussion and agreement
+      - Science and technology
+      - Engineering
+
+    ipa: "pres"
+    word_forms:
+      - form: presses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pressure
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Science and technology
+      - Physics and chemistry
+      - The natural world
+      - Weather
+      - Work and business
+      - Business
+
+    ipa: "'preʃә"
+    word_forms:
+      - form: pressures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C1
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: prestigious
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: presumably
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: presume
+    topics: []
+    ipa: "pri'zu:m"
+    word_forms:
+      - form: presumed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: presumed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: presumes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: presuming
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: pretend
+    topics:
+      - People
+      - Personal qualities
+
+    ipa: "pri'tend"
+    word_forms:
+      - form: pretending
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pretended
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pretends
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: pretended
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pretty
+    topics:
+      - Appearance
+
+    ipa: "'priti"
+    word_forms:
+      - form: prettiest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: prettier
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: adverb
+
+    source_ids:
+      - oxford
+
+  - headword: prevail
+    topics:
+      - Notions
+      - Success
+
+    ipa: "pri'veil"
+    word_forms:
+      - form: prevails
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: prevailed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prevailed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prevailing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: prevalence
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: prevent
+    topics: []
+    ipa: "pri'vent"
+    word_forms:
+      - form: preventing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prevented
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prevents
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: prevented
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: prevention
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: preview
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+
+    ipa: "'pri:vju:"
+    word_forms:
+      - form: previews
+        kind: plural
+        part_of_speech: noun
+
+      - form: previewed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: previewing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: previewed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: previews
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: previous
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: previously
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: prey
+    topics:
+      - Animals
+      - Birds
+
+    ipa: "prei"
+    word_forms:
+      - form: preyed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: preying
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: preyed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: preys
+        kind: plural
+        part_of_speech: noun
+
+      - form: preys
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: price
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Leisure
+      - Shopping
+      - Sport
+      - 'Sports: other sports'
+      - Work and business
+      - Business
+      - Money
+
+  - headword: pride
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Animals
+      - People
+      - Personal qualities
+
+  - headword: priest
+    topics:
+      - Politics and society
+      - Religion and festivals
+
+    ipa: "pri:st"
+    word_forms:
+      - form: priests
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: primarily
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: primary
+    topics:
+      - People
+      - Education
+      - Politics and society
+      - Politics
+
+    ipa: "'praimәri"
+    word_forms:
+      - form: primaries
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: prime
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+
+    topics:
+      - Notions
+      - Success
+
+  - headword: prince
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "prins"
+    word_forms:
+      - form: princes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: princess
+    topics:
+      - Politics and society
+      - People in society
+
+    ipa: "'prinsis"
+    word_forms:
+      - form: princesses
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: principal
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Jobs
+
+    ipa: "'prinsipәl"
+    word_forms:
+      - form: principals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: principle
+    topics:
+      - People
+      - Personal qualities
+      - Science and technology
+      - Scientific research
+
+    ipa: "'prinsipl"
+    word_forms:
+      - form: principles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: print
+    topics:
+      - Culture
+      - Art
+      - Literature and writing
+      - Science and technology
+      - Computers
+
+    ipa: "print"
+    word_forms:
+      - form: printed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prints
+        kind: plural
+        part_of_speech: noun
+
+      - form: printing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: printed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prints
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: print.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: printer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: printing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Art
+
+  - headword: prior
+    topics: []
+    ipa: "'praiә"
+    word_forms:
+      - form: priors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: prior.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: prioritize
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: priority
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Travel
+      - Transport by car or lorry
+
+  - headword: prison
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "'prizn"
+    word_forms:
+      - form: prisons
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: prisoner
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: privacy
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: private
+    topics:
+      - Health
+      - Healthcare
+      - Homes and buildings
+      - Buildings
+      - Politics and society
+      - War and conflict
+
+    ipa: "'praivit"
+    word_forms:
+      - form: privates
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: privilege
+    topics: []
+    ipa: "'privilidʒ"
+    word_forms:
+      - form: privileges
+        kind: plural
+        part_of_speech: noun
+
+      - form: privileging
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: privileged
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: privileged
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: privileges
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: prize
+    topics: []
+    ipa: "praiz"
+    word_forms:
+      - form: prizes
+        kind: plural
+        part_of_speech: noun
+
+      - form: prized
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prized
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prizes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: prizing
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: probability
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+      - Science and technology
+      - Maths and measurement
+
+  - headword: probable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: probably
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+    topics:
+      - Functions
+      - Doubt, guessing and certainty
+
+  - headword: probe
+    topics:
+      - Health
+      - Healthcare
+      - Science and technology
+      - Engineering
+      - Time and space
+      - Space
+
+    ipa: "prәub"
+    word_forms:
+      - form: probes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: C2
+
+    source_ids:
+      - oxford
+
+  - headword: problem
+    topics:
+      - Notions
+      - Difficulty and failure
+      - Politics and society
+      - Social issues
+      - Science and technology
+      - Maths and measurement
+
+    ipa: "'prɒblәm"
+    word_forms:
+      - form: problems
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: problematic
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Notions
+      - Difficulty and failure
+
+  - headword: procedure
+    topics:
+      - Health
+      - Healthcare
+      - Science and technology
+      - Scientific research
+
+    ipa: "prә'si:dʒә"
+    word_forms:
+      - form: procedures
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: proceed
+    topics: []
+    ipa: "prәu'si:d"
+    word_forms:
+      - form: proceeded
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: proceeding
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: proceeds
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: proceeded
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: proceedings
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: proceeds
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+  - headword: process
+    topics:
+      - Politics and society
+      - Law and justice
+      - Science and technology
+      - Computers
+
+    ipa: "'prɒses"
+    word_forms:
+      - form: processes
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: processing
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: processor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Computers
+
+  - headword: proclaim
+    topics: []
+    ipa: "prә'kleim"
+    word_forms:
+      - form: proclaimed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: proclaiming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: proclaimed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: proclaims
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: produce
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Music
+      - Notions
+      - Change, cause and effect
+      - The natural world
+      - Farming
+
+  - headword: producer
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Film and theatre
+      - TV, radio and news
+      - The natural world
+      - Farming
+      - Work and business
+      - Jobs
+
+  - headword: product
+    topics:
+      - Appearance
+      - Leisure
+      - Shopping
+      - Notions
+      - Change, cause and effect
+      - Science and technology
+      - Maths and measurement
+      - Physics and chemistry
+      - Work and business
+      - Business
+
+    ipa: "'prɒdʌkt"
+    word_forms:
+      - form: products
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: production
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Culture
+      - Film and theatre
+      - Work and business
+      - Business
+
+  - headword: productive
+    topics:
+      - Notions
+      - Success
+      - The natural world
+      - Farming
+
+    ipa: "prә'dʌktiv"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+  - headword: productivity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: profession
+    topics:
+      - Work and business
+      - Jobs
+
+    ipa: "prә'feʃәn"
+    word_forms:
+      - form: professions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: professional
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - People
+      - Personal qualities
+      - Work and business
+      - Jobs
+      - Working life
+
+  - headword: professor
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Jobs
+
+    ipa: "prә'fesә"
+    word_forms:
+      - form: professors
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: profile
+    topics:
+      - Communication
+      - Phones, email and the internet
+
+    ipa: "'prәufail"
+    word_forms:
+      - form: profiles
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: profit
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+        cefr: B1
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: profitable
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: profound
+    topics: []
+    ipa: "prә'faund"
+    word_forms:
+      - form: profoundest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: profounder
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: program
+    topics:
+      - Science and technology
+      - Computers
+
+    ipa: "'prәugræm"
+    word_forms:
+      - form: programs
+        kind: plural
+        part_of_speech: noun
+
+      - form: programmed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: programmed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: programming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: programs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: programme
+    topics:
+      - Culture
+      - TV, radio and news
+      - People
+      - Education
+
+    ipa: "'prәugræm"
+    word_forms:
+      - form: programmes
+        kind: plural
+        part_of_speech: noun
+
+      - form: programmed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: programmed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: programming
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: programs
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: programming
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - TV, radio and news
+      - Science and technology
+      - Computers
+
+  - headword: progress
+    topics:
+      - Notions
+      - Success
+
+    ipa: "'prәugres"
+    word_forms:
+      - form: progressing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: progressed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: progresses
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: progressed
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: progressive
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        cefr: B1
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Communication
+      - Language
+      - Work and business
+      - Money
+
+  - headword: prohibit
+    topics:
+      - Functions
+      - Permission and obligation
+      - Politics and society
+      - Law and justice
+
+    ipa: "prә'hibit"
+    word_forms:
+      - form: prohibited
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prohibiting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prohibits
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: prohibited
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+  - headword: project
+    topics:
+      - People
+      - Education
+      - Work and business
+      - Business
+
+    ipa: "'prɒdʒekt"
+    word_forms:
+      - form: projects
+        kind: plural
+        part_of_speech: noun
+
+      - form: projected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: projecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: projects
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: projected
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: projection
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Work and business
+      - Business
+
+  - headword: prominent
+    topics: []
+    ipa: "'prɒminәnt"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: promise
+    topics:
+      - Notions
+      - Success
+
+    ipa: "'prɒmis"
+    word_forms:
+      - form: promised
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: promised
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: promises
+        kind: plural
+        part_of_speech: noun
+
+      - form: promises
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: promising
+        kind: present_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: promising
+    topics:
+      - Notions
+      - Success
+
+    ipa: "'prɒmisiŋ"
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: promote
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+    topics:
+      - Notions
+      - Success
+      - Work and business
+      - Business
+      - Jobs
+
+  - headword: promotion
+    topics:
+      - Leisure
+      - Shopping
+      - Notions
+      - Success
+      - Work and business
+      - Business
+      - Jobs
+
+    ipa: "prәu'mәuʃәn"
+    word_forms:
+      - form: promotions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: prompt
+    topics:
+      - Culture
+      - Film and theatre
+      - Functions
+      - Suggestions and advice
+      - Science and technology
+      - Computers
+
+    ipa: "prɒmpt"
+    word_forms:
+      - form: prompted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prompted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prompting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prompts
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: prompts
+        kind: plural
+        part_of_speech: noun
+
+      - form: prompter
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: prompt.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+        cefr: C2
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pronounce
+    topics: []
+    ipa: "prә'nauns"
+    word_forms:
+      - form: pronounced
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pronounced
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pronouncing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pronounces
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pronounced
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: verb
+
+  - headword: proof
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Maths and measurement
+      - Physics and chemistry
+      - Scientific research
+
+    ipa: "pru:f"
+    word_forms:
+      - form: proofs
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: adjective
+        cefr: B2
+
+    source_ids:
+      - oxford
+
+  - headword: propaganda
+    topics:
+      - Politics and society
+      - Politics
+
+    ipa: ".prɒpә'gændә"
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: proper
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Personal qualities
+
+  - headword: properly
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: property
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+      - Science and technology
+      - Physics and chemistry
+
+  - headword: proportion
+    topics: []
+    ipa: "prә'pɒ:ʃәn"
+    word_forms:
+      - form: proportions
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: proposal
+    topics:
+      - Functions
+      - Suggestions and advice
+      - People
+      - Life stages
+      - Work and business
+      - Business
+
+    ipa: "prә'pәuzl"
+    word_forms:
+      - form: proposals
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: propose
+    topics:
+      - Functions
+      - Suggestions and advice
+      - People
+      - Life stages
+
+    ipa: "prә'pәuz"
+    word_forms:
+      - form: proposed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: proposed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: proposing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: proposes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: proposition
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-5000
+
+    topics:
+      - Functions
+      - Opinion and argument
+      - Suggestions and advice
+      - Politics and society
+      - Politics
+
+  - headword: prosecute
+    topics:
+      - Politics and society
+      - Law and justice
+
+    ipa: "'prɒsikju:t"
+    word_forms:
+      - form: prosecuted
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: prosecuting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prosecuted
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prosecutes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: prosecution
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: prosecutor
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Law and justice
+
+  - headword: prospect
+    topics:
+      - Notions
+      - Success
+
+    ipa: "'prɒspekt"
+    word_forms:
+      - form: prospects
+        kind: plural
+        part_of_speech: noun
+
+      - form: prospecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: prospected
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: prospects
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: prospected
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: prospective
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+  - headword: prosperity
+    topics:
+      - Notions
+      - Success
+
+    ipa: "prɒs'periti"
+    word_forms:
+      - form: prosperities
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: protect
+    topics:
+      - The natural world
+      - The environment
+
+    ipa: "prә'tekt"
+    word_forms:
+      - form: protected
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: protecting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: protects
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: protected
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: protection
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - The natural world
+      - The environment
+
+  - headword: protective
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    topics:
+      - People
+      - Feelings
+
+  - headword: protein
+    topics:
+      - Food and drink
+      - Cooking and eating
+      - Science and technology
+      - Biology
+
+    ipa: "'prәuti:in"
+    word_forms:
+      - form: proteins
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: protest
+    topics:
+      - Functions
+      - Opinion and argument
+      - Politics and society
+      - Social issues
+
+    ipa: "prә'test"
+    word_forms:
+      - form: protests
+        kind: plural
+        part_of_speech: noun
+
+      - form: protested
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: protesting
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: protested
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: protests
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: protester
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Social issues
+
+  - headword: protocol
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Science and technology
+      - Scientific research
+
+    ipa: "'prәutәkɒl"
+    word_forms:
+      - form: protocols
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+  - headword: proud
+    topics:
+      - People
+      - Feelings
+      - Personal qualities
+
+    ipa: "praud"
+    word_forms:
+      - form: proudest
+        kind: superlative
+        part_of_speech: adjective
+
+      - form: prouder
+        kind: comparative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    source_ids:
+      - oxford
+
+  - headword: prove
+    topics:
+      - Functions
+      - Opinion and argument
+      - Science and technology
+      - Scientific research
+
+    ipa: "pru:v"
+    word_forms:
+      - form: proved
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: proved
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: proving
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: proves
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: provide
+    topics:
+      - Functions
+      - Permission and obligation
+
+    ipa: "prә'vaid"
+    word_forms:
+      - form: provided
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: provides
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: providing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: provided
+        kind: past_tense
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: province
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: provincial
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    topics:
+      - Homes and buildings
+      - Buildings
+
+  - headword: provision
+    topics:
+      - Politics and society
+      - Law and justice
+
+    ipa: "prә'viʒәn"
+    word_forms:
+      - form: provisions
+        kind: plural
+        part_of_speech: noun
+
+      - form: provisioning
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: provisioned
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: provisions
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: provisioned
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: provoke
+    topics:
+      - Functions
+      - Opinion and argument
+      - Notions
+      - Change, cause and effect
+      - People
+      - Feelings
+
+    ipa: "prә'vәuk"
+    word_forms:
+      - form: provoked
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: provoked
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: provoking
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: provokes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: psychological
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-5000
+
+    topics:
+      - Science and technology
+      - Scientific research
+
+  - headword: psychologist
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Science and technology
+      - Scientific research
+      - Work and business
+      - Jobs
+
+  - headword: psychology
+    topics:
+      - People
+      - Education
+
+    ipa: "sai'kɒlәdʒi"
+    word_forms:
+      - form: psychologies
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: pub
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Food and drink
+      - Drinks
+      - Homes and buildings
+      - Buildings
+
+  - headword: public
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+      - part_of_speech: noun
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+    topics:
+      - Politics and society
+      - People in society
+
+  - headword: publication
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: publicity
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+  - headword: publish
+    topics:
+      - Communication
+      - Phones, email and the internet
+      - Culture
+      - Literature and writing
+      - TV, radio and news
+
+    ipa: "'pʌbliʃ"
+    word_forms:
+      - form: published
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: published
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: publishing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: publishes
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-awl
+      - oxford-3000
+
+  - headword: publishing
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    topics:
+      - Culture
+      - Literature and writing
+
+  - headword: pull
+    topics:
+      - Health
+      - Health problems
+      - People
+      - Feelings
+      - Science and technology
+      - Physics and chemistry
+
+    ipa: "pul"
+    word_forms:
+      - form: pulled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pulling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pulled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pulls
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: pulls
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: verb
+        senses:
+          - id: pull.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: pulse
+    topics:
+      - Appearance
+      - Body
+      - Food and drink
+      - Food
+      - The natural world
+      - Farming
+
+    ipa: "pʌls"
+    word_forms:
+      - form: pulses
+        kind: plural
+        part_of_speech: noun
+
+      - form: pulsed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pulsing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pulsed
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pulses
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pump
+    topics:
+      - Appearance
+      - Clothes and Fashion
+      - Science and technology
+      - Engineering
+
+    ipa: "pʌmp"
+    word_forms:
+      - form: pumps
+        kind: plural
+        part_of_speech: noun
+
+      - form: pumped
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pumping
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pumped
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pumps
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: punch
+    topics:
+      - Food and drink
+      - Drinks
+
+    ipa: "pʌntʃ"
+    word_forms:
+      - form: punched
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: punches
+        kind: plural
+        part_of_speech: noun
+
+      - form: punching
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: punched
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: punches
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: punish
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+  - headword: punishment
+    topics:
+      - Politics and society
+      - Crime and punishment
+
+    ipa: "'pʌniʃmәnt"
+    word_forms:
+      - form: punishments
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: punk
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Culture
+      - Music
+
+  - headword: pupil
+    topics:
+      - Appearance
+      - Body
+      - People
+      - Education
+
+    ipa: "'pju:pl"
+    word_forms:
+      - form: pupils
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    source_ids:
+      - oxford
+
+  - headword: purchase
+    topics:
+      - Homes and buildings
+      - Houses and homes
+      - Leisure
+      - Shopping
+
+    ipa: "'pә:tʃәs"
+    word_forms:
+      - form: purchases
+        kind: plural
+        part_of_speech: noun
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: pure
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adjective
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: purely
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: adverb
+
+  - headword: purple
+    topics:
+      - Appearance
+      - Colours and Shapes
+
+    ipa: "'pә:pl"
+    word_forms:
+      - form: purples
+        kind: plural
+        part_of_speech: noun
+
+      - form: purpled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: purpling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: purpled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: purples
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: purpler
+        kind: comparative
+        part_of_speech: adjective
+
+      - form: purplest
+        kind: superlative
+        part_of_speech: adjective
+
+    parts_of_speech:
+      - part_of_speech: adjective
+        senses:
+          - id: purple.1
+            source_ids:
+              - chatgpt-6_1-sol
+
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+  - headword: purpose
+    topics: []
+    ipa: "'pә:pәs"
+    word_forms:
+      - form: purposes
+        kind: plural
+        part_of_speech: noun
+
+      - form: purposing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: purposed
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: purposes
+        kind: third_person_singular
+        part_of_speech: verb
+
+      - form: purposed
+        kind: past_participle
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-opal
+      - oxford-3000
+
+  - headword: pursue
+    topics:
+      - Notions
+      - Success
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+
+    ipa: "pә'sju:"
+    word_forms:
+      - form: pursued
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: pursuing
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: pursued
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: pursues
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-3000
+
+  - headword: pursuit
+    source_ids:
+      - oxford
+
+    vocabulary_lists:
+      - oxford-awl
+      - oxford-5000
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+    topics:
+      - Politics and society
+      - Crime and punishment
+      - Law and justice
+
+  - headword: push
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+      - part_of_speech: noun
+
+    topics:
+      - Functions
+      - Discussion and agreement
+      - Notions
+      - Success
+      - People
+      - Feelings
+      - Politics and society
+      - Crime and punishment
+
+  - headword: put
+    source_ids:
+      - oxford
+
+    parts_of_speech:
+      - part_of_speech: verb
+
+  - headword: puzzle
+    topics:
+      - Leisure
+      - Games and toys
+
+    ipa: "'pʌzl"
+    word_forms:
+      - form: puzzles
+        kind: plural
+        part_of_speech: noun
+
+      - form: puzzling
+        kind: present_participle
+        part_of_speech: verb
+
+      - form: puzzled
+        kind: past_tense
+        part_of_speech: verb
+
+      - form: puzzled
+        kind: past_participle
+        part_of_speech: verb
+
+      - form: puzzles
+        kind: third_person_singular
+        part_of_speech: verb
+
+    parts_of_speech:
+      - part_of_speech: noun
+
+      - part_of_speech: verb
+
+    source_ids:
+      - oxford

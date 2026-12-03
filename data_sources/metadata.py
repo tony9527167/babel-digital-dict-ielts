@@ -1,9 +1,8 @@
-# cSpell:ignore ecdict
 """Shared dictionary source definitions and presentation order."""
 
 import typing
 
-SOURCES_ORDER = ["default", "oxford", "chatgpt", "doubao", "ecdict"]
+SOURCES_ORDER = ["default", "oxford", "chatgpt", "doubao"]
 SOURCES = {
     "default": {
         "id": "default",
@@ -27,12 +26,6 @@ SOURCES = {
         "id": "doubao",
         "name": "Doubao generated content",
         "license": "Public Domain",
-    },
-    "ecdict": {
-        "id": "ecdict",
-        "name": "ECDICT English definitions",
-        "license": "MIT",
-        "url": "https://github.com/skywind3000/ECDICT",
     },
 }
 
