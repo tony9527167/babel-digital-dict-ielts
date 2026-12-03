@@ -4,12 +4,11 @@ DDDF is a way to describe digital dictionary data in two forms:
 
 - **Source format:** human-readable, editable UTF-8 YAML. It is the source of
   truth for maintaining English definitions and other dictionary content.
-- **Runtime format:** a compact representation generated from the source for
-  program lookup on the device. It may include search indexes and compression;
-  its binary layout, index structure and compression method are not decided yet.
-  It must support efficient prefix lookup and entry retrieval without loading
-  the entire dictionary into RAM. Compression, if used, should allow individual
-  entries or bounded blocks to be decoded independently.
+- **Runtime format:** DDDC Compact v1, generated from source with a search index
+  and independently encoded MessagePack entries. Its layout is specified below;
+  version 1 uses no compression. Offsets allow readers to retrieve individual
+  entries without loading the entire dictionary, although the current Python
+  query tool loads the file into RAM.
 
 The workflow is: edit YAML source, validate and convert it, then deploy the
 generated runtime data to the device. Runtime files are regenerated from source
@@ -21,7 +20,7 @@ attributes such as a headword, pronunciations, word forms, and senses grouped by
 part of speech. Additional attributes may be introduced as the format evolves.
 Examples and usage notes belong to individual senses so their meanings stay clear.
 
-This document proposes version 1 of the source structure.
+This document specifies version 1 of the source and compact structures.
 
 ## Source format v1
 
@@ -173,10 +172,11 @@ Omit fields with no content instead of writing empty values or `null`.
 | `translations`                   | At document level, available languages; inside a sense or example, translated text keyed by language, such as `zh-CN`.                   |
 | `sources`, `source_ids`          | Source declarations and provenance ID lists on entries or senses. A sense uses `default` when declared unless overridden.                |
 | `headword`, `ipa`, `topics`      | Unique word or phrase, pronunciation and topic tags. Use UK spelling for full entries.                                                   |
-| `vocabulary_lists` | Optional, unique vocabulary-list identifiers for this entry, such as `oxford-3000` and `oxford-opal`. |
+| `vocabulary_lists`               | Optional, unique vocabulary-list identifiers for this entry, such as `oxford-3000` and `oxford-opal`.                                    |
 | `ref`                            | Target headword for a spelling-only reference entry; omit all fields except `headword` and `ref`.                                        |
 | `word_forms`                     | Inflections, identified by `form`, `kind` and `part_of_speech`; alternatives such as `dreamed` and `dreamt` use separate items.          |
-| `parts_of_speech`, `senses`      | Optional meanings grouped by full part-of-speech names, such as `noun` and `verb`. When present, each group contains at least one sense. |
+| `parts_of_speech`, `senses`      | Optional meanings grouped by full part-of-speech names, such as `noun` and `verb`. Imported groups may omit senses until completed.      |
+| `cefr`                           | Level directly below `part_of_speech`; retain the earliest source level for that part of speech.                                         |
 | Sense `id`, `definition`         | Unique meaning ID and English definition. Number across all parts of speech: `dream.1`–`dream.3`. Keep IDs stable when reordering.       |
 | `codes`, `labels`, `usage_notes` | Grammar codes, register/domain labels and usage guidance for that sense.                                                                 |
 | `examples`                       | Sentences under `text`, with optional translations.                                                                                      |
@@ -312,8 +312,10 @@ Index reference headwords as aliases of their targets. Resolve a reference befor
 retrieving content, show the UK headword, and deduplicate results by target headword.
 
 Show the headword and, when available, a first-sense preview in results; show all senses in order
-in details, with scrolling or paging for long entries. Runtime encoding, index
-layout and storage paths remain to be defined.
+in details, with scrolling or paging for long entries. The Python query tool
+prints up to three senses per entry for prefix matches, and all senses with
+available IPA, Chinese translations and examples for exact matches. It reads
+`build/output.dddc`; the compact layout is specified below.
 
 ### Parts of speech
 
@@ -369,17 +371,17 @@ The header occupies 40 bytes.
 | magic                   | 4 bytes | ASCII `DDDC`      |
 | version                 | uint32  | 1                 |
 | compression             | uint32  | 0, no compression |
-| entry_count             | uint32  |
-| search_count            | uint32  |
-| metadata_offset         | uint32  |
-| search_directory_offset | uint32  |
-| search keys_offset      | uint32  |
-| entry_directory_offset  | uint32  |
-| entry_data_offset       | uint32  |
+| entry_count             | uint32  |                   |
+| search_count            | uint32  |                   |
+| metadata_offset         | uint32  |                   |
+| search_directory_offset | uint32  |                   |
+| search_keys_offset      | uint32  |                   |
+| entry_directory_offset  | uint32  |                   |
+| entry_data_offset       | uint32  |                   |
 
 ### Metadata
 
-One MessagePack map occupied the bytes between metadata_offset and search_directory_offset.
+One MessagePack map occupies the bytes between `metadata_offset` and `search_directory_offset`.
 It preserves the source language, translation languages and source attribution.
 
 The metadata map contains a `docs` list, in source filename order.
@@ -396,7 +398,7 @@ Each search record occupies 12 bytes:
 | key_length | uint32 | search key length in bytes        |
 | entry_id   | uint32 | zero-based full-entry ID          |
 
-eys are lowercase headwords, reference headwords and word forms.
+Keys are lowercase headwords, reference headwords and word forms.
 Keys have no terminating NUL byte.
 
 Records are sorted by UTF-8 key bytes, then target headword bytes.

@@ -25,7 +25,12 @@ python data_sources/oxford/parser.py
 The parser removes trademark symbols from headwords and writes JSON and DDDF
 YAML beside downloaded PDFs and AWL HTML, marking actual list
 membership with `vocabulary_lists`. See the
-[Oxford guide](../data_sources/oxford/README.md) for import details.
+[Oxford guide](../data_sources/oxford/README.md) for import details and current
+HTML filename limitations. Downloads and generated files live in
+`data_sources/oxford/assets/`.
+
+To supplement existing vocabulary with definitions and examples, follow the
+[Wiktionary guide](../data_sources/wiktionary/README.md).
 
 ## 3. Merge vocabulary sources
 
@@ -57,12 +62,15 @@ Run the [validation checks](validation.md) and review content completeness.
 ## 6. Build and query the compact file
 
 ```sh
-python tools/dddf_convert.py --src entries --output build/ielts.dddc
+python tools/dddf_convert.py
 python tools/querier.py abandon
 python tools/querier.py aba
 ```
 
-The converter creates `build/`. Queries support exact and prefix matches,
-including spelling references and inflections. Change `--src` for a separate build.
+The converter reads `entries/` and creates `build/output.dddc`, which the query
+tool reads. Queries support exact and prefix matches, including spelling references
+and inflections. Use `--src DIRECTORY` and `--output FILE` for a separate build;
+the query tool currently has no input-path option. CI explicitly builds
+`build/ielts.dddc` for its downloadable artifact.
 
 For later changes, see [Update sources and entries](update-dictionary.md).

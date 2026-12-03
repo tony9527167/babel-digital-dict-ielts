@@ -25,18 +25,26 @@ DEFAULT_LANGUAGE = "en"
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_SOURCE_DEFAULT = os.path.join(PATH_BASE, "entries")
 
+PATH_OUTPUT_DEFAULT = os.path.join(PATH_BASE, "build", "output.dddc")
+
 MAX_FILE_SIZE_IN_BYTES = 2**32 - 1  # uint32 max value, 4 GB
 
 
 def parse_arguments() -> argparse.Namespace:
   parser = argparse.ArgumentParser(description=__doc__)
 
-  parser.add_argument("--src", type=pathlib.Path, default=PATH_SOURCE_DEFAULT, help="directory containing *.yaml files")
-
-  parser.add_argument("--output",
-                      type=pathlib.Path,
-                      required=True,
-                      help="output file path, such as path/to/my-dict.dddc")
+  parser.add_argument(
+      "--src",
+      type=pathlib.Path,
+      default=PATH_SOURCE_DEFAULT,
+      help="directory containing *.yaml files",
+  )
+  parser.add_argument(
+      "--output",
+      type=pathlib.Path,
+      default=PATH_OUTPUT_DEFAULT,
+      help="output file path, such as path/to/my-dict.dddc",
+  )
   return parser.parse_args()
 
 
@@ -237,10 +245,6 @@ def main() -> None:
   search_idx = build_search_idx(full_entries=full_entries, entry_ids=entry_ids)
   search_idx_count = len(search_idx)
   print(f"Search indices={search_idx_count}")
-
-  for key, entry_id in search_idx[:10]:
-    headword = full_entries[entry_id]["headword"]
-    print(f"  {key.decode('utf-8')}: {headword}")
 
   encoded_entries = encode_entries(full_entries)
   total_bytes = sum(len(data) for data in encoded_entries)

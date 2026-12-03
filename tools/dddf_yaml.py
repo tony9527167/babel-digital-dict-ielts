@@ -1,9 +1,12 @@
 """Apply DDDF layout to YAML containers before serialization."""
 
 import collections.abc
+import io
+import re
 import typing
 
 import ruamel.yaml.comments
+import ruamel.yaml.emitter
 import ruamel.yaml.tokens
 
 ENTITY_KEYS = {
@@ -15,6 +18,21 @@ ENTITY_KEYS = {
     "examples": ("text", ),
 }
 DOCUMENT_CONTENT_KEYS = ("sources", "entries")
+
+
+class DictionaryEmitter(ruamel.yaml.emitter.RoundTripEmitter):
+  """Remove wrapping spaces from plain scalars without changing block or quoted text."""
+
+  def write_plain(self, text: typing.Any, split: typing.Any = True) -> None:
+    destination = self.stream
+    buffer = io.StringIO()
+    try:
+      self.stream = buffer
+      super().write_plain(text, split)
+    finally:
+      self.stream = destination
+
+    destination.write(re.sub(r"[ \t]+(?=\r?\n)", "", buffer.getvalue()))
 
 
 def clean_comment_spacing(value: typing.Any) -> typing.Any:

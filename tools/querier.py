@@ -17,7 +17,7 @@ import tools.dddf_pos
 HEADER = struct.Struct("<4s9I")
 SEARCH_RECORD = struct.Struct("<3I")
 ENTRY_RECORD = struct.Struct("<2I")
-PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent.parent / "build" / "ielts.dddc"
+PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent.parent / "build" / "output.dddc"
 POS_ABBREVIATIONS = {
     "adjective": tools.dddf_pos.POS_ADJECTIVE,
     "adverb": tools.dddf_pos.POS_ADVERB,
@@ -143,6 +143,10 @@ def main() -> int:
 
     for entry_id in entry_ids:
       print_entry(dictionary.entry(entry_id), detailed)
+
+  except FileNotFoundError:
+    print(f"Error: Dictionary file not found: {PATH_DICTIONARY}", file=sys.stderr)
+    return 1
 
   except (OSError, ValueError, KeyError, TypeError, msgpack.UnpackException) as error:
     print(f"Error: {error}", file=sys.stderr)

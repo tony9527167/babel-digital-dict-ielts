@@ -11,7 +11,10 @@ python data_sources/oxford/parser.py
 
 Install [dependencies](build-dictionary.md#1-install-dependencies) first.
 Parsing overwrites generated JSON/YAML, so keep curated edits in `entries/`.
-See the [Oxford guide](../data_sources/oxford/README.md) for selected inputs and options.
+Existing downloads are skipped; remove a snapshot to download it again.
+See the [Oxford guide](../data_sources/oxford/README.md) for selected inputs and
+current HTML filename limitations. Use the
+[Wiktionary guide](../data_sources/wiktionary/README.md) to refresh its exports.
 For other sources, add attributed DDDF YAML under `data_sources/`.
 
 ## 2. Preview and merge
@@ -64,10 +67,11 @@ identify the service and model. Keep existing attribution when supplementing a
 sense from another source; `source_ids` lists contributors to the sense rather
 than tracking each field separately.
 
-Edit `entries/words.[a-z].yaml` using the [DDDF rules](digital-dict-data-format.md),
+Edit `entries/words.*.yaml` using the [DDDF rules](digital-dict-data-format.md),
 or prepare attributed DDDF YAML under `data_sources/` and merge it with
 `tools/merge_data_sources.py`. Add missing definitions, translations,
-pronunciations, inflections and optional examples; keep sense IDs stable.
+pronunciations and inflections; give each completed sense at least one natural
+example and keep sense IDs stable.
 Imported skeletons may lack senses, and phrases may also lack parts of speech.
 Leave unavailable fields absent.
 

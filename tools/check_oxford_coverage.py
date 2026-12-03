@@ -12,12 +12,20 @@ import yaml
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 
+if not __package__:
+  sys.path.insert(0, str(PATH_BASE))
+
+import tools.timing
+
 # The Oxford PDFs print trade marks and typographic apostrophes that entries spell plainly.
 TRADE_MARKS = str.maketrans("", "", "\u2122\u00ae")
 # A part of speech sometimes survives in the headword, as in "per cent noun.,".
 TRAILING_POS = re.compile(r"\s+(?:indefinite article|definite article|infinitive marker|auxiliary v|modal v|"
                           r"phrasal v|noun|adjective|adverb|verb|preposition|pronoun|conjunction|determiner|"
                           r"number|exclam|pron|prep|conj|adj|adv|det|n|v)\.$")
+
+PATH_OXFORD_SOURCE = PATH_BASE / "data_sources" / "oxford" / "assets"
+PATH_ENTRIES = PATH_BASE / "entries"
 
 
 def normalize_headword(headword: str) -> str:
@@ -39,6 +47,7 @@ class Vocabulary:
     }
 
 
+@tools.timing.time_it
 def load_dictionary_vocabulary(directory: pathlib.Path) -> Vocabulary:
   paths = sorted(directory.glob("words.*.yaml"))
   if not paths:
@@ -58,6 +67,7 @@ def load_dictionary_vocabulary(directory: pathlib.Path) -> Vocabulary:
   return vocabulary
 
 
+@tools.timing.time_it
 def load_oxford_vocabulary(path: pathlib.Path) -> Vocabulary:
   entries = json.loads(path.read_text(encoding="utf-8"))
   # Oxford combines alternatives such as "a, an" in one source record.
@@ -102,8 +112,8 @@ def check_coverage(entries_directory: pathlib.Path, oxford_directory: pathlib.Pa
 def main() -> None:
   sys.stdout.reconfigure(encoding="utf-8")
   arguments = argparse.ArgumentParser(description=__doc__)
-  arguments.add_argument("--entries", type=pathlib.Path, default=PATH_BASE / "entries")
-  arguments.add_argument("--oxford", type=pathlib.Path, default=PATH_BASE / "data_sources" / "oxford")
+  arguments.add_argument("--entries", type=pathlib.Path, default=PATH_ENTRIES)
+  arguments.add_argument("--oxford", type=pathlib.Path, default=PATH_OXFORD_SOURCE)
   arguments.add_argument("--json", action="store_true", help="Print the full report as JSON")
   arguments.add_argument("--verbose", action="store_true", help="Print headwords exclusive to either side")
   options = arguments.parse_args()

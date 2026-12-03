@@ -1,10 +1,13 @@
 """Check tool imports, entry points, and repository-relative default paths."""
 
 import pathlib
+import contextlib
+import io
 import subprocess
 import sys
 import tempfile
 import unittest
+import unittest.mock
 
 import tools.merge_data_sources
 import tools.check_oxford_coverage
@@ -16,6 +19,18 @@ PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 class ToolPathTests(unittest.TestCase):
+
+  def test_querier_reports_missing_dictionary(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      path = pathlib.Path(directory) / "missing.dddc"
+      stderr = io.StringIO()
+      with unittest.mock.patch.object(tools.querier, "PATH_DICTIONARY", path), \
+          unittest.mock.patch.object(sys, "argv", ["querier.py", "example"]), \
+          contextlib.redirect_stderr(stderr):
+        result = tools.querier.main()
+
+      self.assertEqual(result, 1)
+      self.assertEqual(stderr.getvalue(), f"Error: Dictionary file not found: {path}\n")
 
   def test_defaults_point_to_repository_data(self) -> None:
     self.assertEqual(tools.merge_data_sources.PATH_ENTRIES, PATH_ROOT / "entries")

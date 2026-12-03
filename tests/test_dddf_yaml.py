@@ -1,3 +1,4 @@
+# cSpell:ignore scalarstring
 """Regression coverage for structural DDDF layout and preserved YAML content."""
 
 import copy
@@ -5,12 +6,59 @@ import pathlib
 import tempfile
 import unittest
 
+import ruamel.yaml.scalarstring
+
 import tools.merge_data_sources
 
 HEADER = "format: DDDF\nversion: 1\nlanguage: en\n"
 
 
 class DictionaryLayoutTests(unittest.TestCase):
+
+  def test_wrapped_plain_scalars_have_no_trailing_whitespace(self) -> None:
+    sentences = [
+        "Many teens abandon all chances of a successful future when they drop out of school.",
+        "When you abolish something, you end it by making it invalid or illegal. You stop it.",
+        "Words with  repeated spaces and Unicode punctuation — including 中文 — keep their content. " * 3,
+        "A sentence with " + "lengthy" * 30 + " in the middle.",
+    ]
+    for sentence in sentences:
+      with self.subTest(sentence=sentence):
+        document = {
+            "format": "DDDF",
+            "version": 1,
+            "language": "en",
+            "entries": [{
+                "headword": "example",
+                "definition": sentence,
+                "examples": [{
+                    "text": sentence
+                }]
+            }],
+        }
+        original = copy.deepcopy(document)
+
+        rendered = tools.merge_data_sources.render(document)
+        restored = tools.merge_data_sources.yaml_codec().load(rendered)
+
+        self.assertTrue(all(line == line.rstrip(" \t") for line in rendered.splitlines()), rendered)
+        self.assertEqual(restored, original)
+        self.assertEqual(tools.merge_data_sources.render(restored), rendered)
+
+  def test_preserves_meaningful_whitespace_in_quoted_and_block_scalars(self) -> None:
+    for scalar_type in (ruamel.yaml.scalarstring.LiteralScalarString, ruamel.yaml.scalarstring.FoldedScalarString,
+                        ruamel.yaml.scalarstring.SingleQuotedScalarString,
+                        ruamel.yaml.scalarstring.DoubleQuotedScalarString):
+      with self.subTest(scalar_type=scalar_type):
+        value = "First line with trailing spaces.  \nSecond line. \n"
+        document = {"format": "DDDF", "version": 1, "entries": [{"headword": "example", "note": scalar_type(value)}]}
+        original = copy.deepcopy(document)
+
+        rendered = tools.merge_data_sources.render(document)
+        restored = tools.merge_data_sources.yaml_codec().load(rendered)
+
+        self.assertEqual(restored, original)
+        self.assertEqual(tools.merge_data_sources.render(restored), rendered)
 
   def assert_stable_content(self, text: str) -> str:
     codec = tools.merge_data_sources.yaml_codec()

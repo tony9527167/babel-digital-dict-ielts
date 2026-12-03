@@ -15,19 +15,30 @@ python data_sources/oxford/test_parser.py
 python -m unittest discover -s tests
 python tools/count_entries.py
 python tools/check_oxford_coverage.py
+python tools/check_wiktionary_coverage.py
 npm run spell:check
 git diff --check
 ```
 
 - Entry counts include unfinished skeletons.
-- Coverage compares headwords, including references, against Oxford JSON.
+- Oxford coverage compares headwords, including references, against JSON in
+  `data_sources/oxford/assets/`.
   It ignores case and normalises source notation; it does not check meanings or
   inflections. Missing vocabulary is reported without failing the command.
 - Use `--verbose` for unmatched headwords, or `--entries` and `--oxford` for
   other input directories. For JSON output, create `build/` first, then run
   `python tools/check_oxford_coverage.py --json > build/oxford-coverage.json`.
-- CSpell excludes entry YAML and generated Oxford JSON/YAML. Husky checks
-  spelling and staged whitespace errors before commits.
+- Wiktionary coverage checks headword presence in its JSONL snapshot, ignoring
+  case and surrounding whitespace. It exits with 1 for missing words and 2 for
+  input errors; it does not verify sense content or parser export coverage.
+- Husky checks spelling and staged whitespace errors before commits.
+  CSpell excludes entry YAML, but its Oxford exclusions still target the old
+  directory and do not cover the new Wiktionary assets.
+
+Current checks are not all green: Oxford tests still use old downloader arguments
+and snapshot paths, and the query-path test expects `ielts.dddc` instead of
+`output.dddc`. Generated assets also cause spelling failures. These need code,
+test and configuration fixes; a successful conversion alone does not validate them.
 
 ## Build and CI
 

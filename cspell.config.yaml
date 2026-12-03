@@ -21,11 +21,12 @@ ignorePaths:
   - dictionaries/**
   - entries/**.yaml
   - tests/fixtures/oxford-*.html
-  - data_sources/oxford/*.html
-  - data_sources/oxford/*.json
-  - data_sources/oxford/*.yaml
+  - data_sources/oxford/assets/*.html
+  - data_sources/oxford/assets/*.json
+  - data_sources/oxford/assets/*.yaml
+  - data_sources/wiktionary/assets/*.yaml
+  - data_sources/wiktionary/assets/*.jsonl
   - data_sources/chatgpt/**/*.yaml
-  - data_sources/editorial/*.yaml
 
 overrides:
   - filename: "entries/*.yaml"

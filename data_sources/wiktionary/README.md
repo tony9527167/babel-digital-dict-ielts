@@ -1,0 +1,29 @@
+# Simple English Wiktionary
+
+<!-- cspell:ignore Kaikki -->
+
+Download the Kaikki JSONL snapshot, export selected vocabulary to DDDF, then merge:
+
+```sh
+python data_sources/wiktionary/fetch.py
+python data_sources/wiktionary/parser.py --headwords-from entries/
+python tools/merge_data_sources.py "data_sources/wiktionary/assets/words.*.yaml" --dry-run
+python tools/merge_data_sources.py "data_sources/wiktionary/assets/words.*.yaml"
+python tools/check_wiktionary_coverage.py
+```
+
+- Files default to `data_sources/wiktionary/assets/`. Existing downloads are skipped.
+- `--headwords-from` accepts a YAML file, directory or quoted glob; repeat it to
+  combine inputs. Matching is case-sensitive; spelling references stay references.
+- The parser imports definitions, available examples, labels and UK IPA. Parsing
+  and merging work offline.
+- Parser `--source FILE` selects the JSONL; exports default to its directory.
+  Both downloader and parser accept `--output DIRECTORY`.
+- Exports replace `words.*.yaml` in the output directory. Keep previous exports
+  to preserve sense IDs; keep handwritten edits in `entries/`.
+- Review duplicate meanings and missing examples before merging. Add
+  `--with-phrases` to merge phrases. Coverage checks raw headword presence,
+  ignoring case; it does not check exported senses.
+
+Source: [Simple English Wiktionary via Kaikki](https://kaikki.org/simplewiktionary/).
+Licence: CC-BY-SA and GFDL; attribution is included in exports.

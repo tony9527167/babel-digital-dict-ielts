@@ -22,6 +22,7 @@ if not __package__:
 
 import data_sources.metadata
 import data_sources.oxford.headwords
+import tools.timing
 import tools.dddf_yaml
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
@@ -36,6 +37,7 @@ DOCUMENT_CONTENT_KEYS = tools.dddf_yaml.DOCUMENT_CONTENT_KEYS
 
 def yaml_codec() -> ruamel.yaml.YAML:
   codec = ruamel.yaml.YAML()
+  codec.Emitter = tools.dddf_yaml.DictionaryEmitter
   codec.preserve_quotes = True
   codec.indent(mapping=2, sequence=4, offset=2)
   codec.width = 100
@@ -165,6 +167,7 @@ def render(document: typing.Any) -> str:
   return stream.getvalue()
 
 
+@tools.timing.time_it
 def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typing.Any:
   combined = yaml_codec().load("format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
   expanded_paths = []
@@ -215,6 +218,7 @@ def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typin
   return combined
 
 
+@tools.timing.time_it
 def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None:
   incoming = yaml_codec().load("entries: []\n")
 

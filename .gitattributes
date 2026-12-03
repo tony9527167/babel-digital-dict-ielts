@@ -2,6 +2,7 @@
 /build/** -diff linguist-generated=true
 *.pdf -diff linguist-generated=true
 *.json -diff linguist-generated=true
+*.jsonl -diff linguist-generated=true
 # Preserve downloaded HTML and recorded fixtures exactly as received.
 data_sources/oxford/*.html -text !eol -whitespace
 tests/fixtures/*.html -text !eol -whitespace
