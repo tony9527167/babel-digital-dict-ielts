@@ -10,7 +10,8 @@ import tools.timing
 class TimingTests(unittest.TestCase):
 
   def test_human_readable_durations(self):
-    for seconds, expected in [(0, "0 ms"), (1.341, "1341 ms"), (59.999, "59999 ms"), (60, "1 mins 0 secs"),
+    for seconds, expected in [(0, "0 ms"), (0.999, "999 ms"), (1, "1 secs"), (1.341, "1.341 secs"),
+                              (59.999, "59.999 secs"), (60, "1 mins 0 secs"),
                               (123, "2 mins 3 secs")]:
       with self.subTest(seconds=seconds):
         self.assertEqual(tools.timing.format_duration(seconds), expected)
@@ -30,7 +31,7 @@ class TimingTests(unittest.TestCase):
     self.assertEqual(result, 5)
     self.assertEqual(add.__name__, "add")
     self.assertEqual(add.__doc__, "Add two numbers.")
-    self.assertEqual(output.getvalue(), "add 1341 ms\n")
+    self.assertEqual(output.getvalue(), "add 1.341 secs\n")
 
   def test_exceptions_are_preserved_and_timed(self):
 

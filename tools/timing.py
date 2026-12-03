@@ -13,8 +13,11 @@ RESULT = typing.TypeVar("RESULT")
 
 def format_duration(seconds: float) -> str:
   milliseconds = round(seconds * MILLISECONDS_PER_SECOND)
-  if milliseconds < SECONDS_PER_MINUTE * MILLISECONDS_PER_SECOND:
+  if milliseconds < MILLISECONDS_PER_SECOND:
     return f"{milliseconds} ms"
+
+  if milliseconds < SECONDS_PER_MINUTE * MILLISECONDS_PER_SECOND:
+    return f"{milliseconds / MILLISECONDS_PER_SECOND:g} secs"
 
   minutes, remainder = divmod(milliseconds // MILLISECONDS_PER_SECOND, SECONDS_PER_MINUTE)
   return f"{minutes} mins {remainder} secs"
