@@ -21,8 +21,11 @@ import data_sources.oxford.awl
 import data_sources.oxford.topics
 import tools.merge_data_sources
 
-PATH_PDFS = pathlib.Path(__file__).resolve().parent
+PATH_BASE = pathlib.Path(__file__).resolve().parent
+PATH_PDFS = PATH_BASE / "assets"
+
 OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
+
 BLACKLISTED_HEADWORDS = frozenset({"18"})
 
 
@@ -162,9 +165,15 @@ def main() -> int:
   paths = sorted({
       pdf
       for path in options.paths or [PATH_PDFS]
-      for pdf in (list(path.glob("*.pdf")) + list(path.glob("*.Oxford-AWL-*.html")) +
-                  list(path.glob("*.Oxford-Topic-*.html")) +
-                  list(path.glob("*.topic.*.*.html")) if path.is_dir() else [path])
+      for pdf in (
+          #
+          list(path.glob("*.pdf")) +
+          #
+          list(path.glob("*.Oxford-AWL-*.html")) +
+          #
+          list(path.glob("*.topic.*.*.html"))
+          #
+          if path.is_dir() else [path])
   })
   if not paths:
     arguments.error("No Oxford PDF or AWL HTML files found")

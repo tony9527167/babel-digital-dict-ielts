@@ -4,6 +4,7 @@ import argparse
 import datetime
 import pathlib
 import sys
+import os.path
 import tempfile
 import urllib.error
 import urllib.parse
@@ -26,7 +27,10 @@ PDF_PATHS = (
     "opal/OPAL_written%20single%20words.pdf",
     "oxford-phrase-list/Oxford%20Phrase%20List.pdf",
 )
-PATH_OUTPUT = pathlib.Path(__file__).resolve().parent
+
+PATH_BASE = pathlib.Path(__file__).resolve().parent
+PATH_OUTPUT = os.path.join(PATH_BASE, "assets")
+
 DOWNLOAD_TIMEOUT_SECONDS = 60
 SHANGHAI_TIMEZONE = datetime.timezone(datetime.timedelta(hours=8))
 
@@ -67,7 +71,7 @@ def download_pdf(url: str, destination: pathlib.Path) -> None:
   replace_download(content, destination)
 
 
-def fetch_awl(directory: pathlib.Path, date: datetime.date) -> None:
+def fetch_awl(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
   pending = [(data_sources.oxford.awl.AWL_URL, 1, 1)]
   visited = set()
@@ -78,7 +82,7 @@ def fetch_awl(directory: pathlib.Path, date: datetime.date) -> None:
     if identity in visited:
       continue
 
-    destination = directory / f"{date.isoformat()}.Oxford-AWL-sublist{sublist:02}-page{page_number:02}.html"
+    destination = directory / f"Oxford-AWL-sublist{sublist:02}-page{page_number:02}.html"
     if destination.exists():
       page = data_sources.oxford.awl.read_page(destination.read_text(encoding="utf-8"))
       print(f"Skipped {destination.name}")
@@ -95,7 +99,7 @@ def fetch_awl(directory: pathlib.Path, date: datetime.date) -> None:
     raise ValueError("Incomplete Academic Word List download: expected all sublists")
 
 
-def fetch_topics(directory: pathlib.Path, date: datetime.date) -> None:
+def fetch_topics(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
   index = data_sources.oxford.topics.read_page(download_content(data_sources.oxford.topics.TOPICS_URL).decode("utf-8"))
   visited: set[tuple[str, str]] = set()
@@ -118,7 +122,7 @@ def fetch_topics(directory: pathlib.Path, date: datetime.date) -> None:
 
       visited.add(identity)
       topic_slug = urllib.parse.urlsplit(topic_url).path.rsplit("/", 1)[1]
-      destination = directory / f"{date:%Y.%m.%d}.topic.{category_slug}.{topic_slug}.html"
+      destination = directory / f"topic.{category_slug}.{topic_slug}.html"
       if destination.exists():
         print(f"Skipped {destination.name}")
         continue
@@ -132,12 +136,12 @@ def fetch_topics(directory: pathlib.Path, date: datetime.date) -> None:
       print(f"Downloaded {destination.name}")
 
 
-def fetch_pdfs(directory: pathlib.Path, date: datetime.date) -> None:
+def fetch_pdfs(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
 
   for relative_url in PDF_PATHS:
     filename = urllib.parse.unquote(relative_url.rsplit("/", 1)[1]).replace(" ", "-")
-    destination = directory / f"{date.isoformat()}.{filename}"
+    destination = directory / f"{filename}"
     if destination.exists():
       print(f"Skipped {destination.name}")
       continue
@@ -149,16 +153,12 @@ def fetch_pdfs(directory: pathlib.Path, date: datetime.date) -> None:
 def main() -> int:
   parser = argparse.ArgumentParser(description=__doc__)
   parser.add_argument("--output", type=pathlib.Path, default=PATH_OUTPUT, help="Destination directory")
-  parser.add_argument("--date",
-                      type=datetime.date.fromisoformat,
-                      default=datetime.datetime.now(SHANGHAI_TIMEZONE).date(),
-                      help="Filename date: YYYY-MM-DD (default: today in Shanghai)")
   options = parser.parse_args()
 
   try:
-    fetch_pdfs(options.output, options.date)
-    fetch_awl(options.output, options.date)
-    fetch_topics(options.output, options.date)
+    fetch_pdfs(directory=options.output)
+    fetch_awl(directory=options.output)
+    fetch_topics(directory=options.output)
   except (OSError, ValueError, urllib.error.URLError) as error:
     print(f"Download failed: {error}", file=sys.stderr)
     return 1
