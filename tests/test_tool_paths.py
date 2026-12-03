@@ -11,7 +11,7 @@ import unittest.mock
 
 import tools.merge_data_sources
 import tools.check_oxford_coverage
-import tools.count_entries
+import tools.analyse
 import tools.dddf_convert
 import tools.querier
 
@@ -36,7 +36,7 @@ class ToolPathTests(unittest.TestCase):
     self.assertEqual(tools.merge_data_sources.PATH_ENTRIES, PATH_ROOT / "entries")
     self.assertEqual(tools.merge_data_sources.PATH_SOURCES, PATH_ROOT / "data_sources")
     self.assertEqual(tools.check_oxford_coverage.PATH_BASE, PATH_ROOT)
-    self.assertEqual(tools.count_entries.PATH_BASE, PATH_ROOT / "entries")
+    self.assertEqual(tools.analyse.PATH_BASE, PATH_ROOT / "entries")
     self.assertEqual(pathlib.Path(tools.dddf_convert.PATH_SOURCE_DEFAULT), PATH_ROOT / "entries")
     self.assertEqual(tools.querier.PATH_DICTIONARY, PATH_ROOT / "build" / "ielts.dddc")
 

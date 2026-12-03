@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-"""Count full entries, unique headwords, and cumulative sense coverage (requires PyYAML)."""
+"""Analyse dictionary headwords, entries, CEFR levels, and content coverage."""
 
 import dataclasses
 import pathlib
@@ -8,6 +7,7 @@ import typing
 import yaml
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent / "entries"
+CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2", "Other")
 
 
 @dataclasses.dataclass
@@ -16,7 +16,7 @@ class EntryCounts:
   headwords: set[str] = dataclasses.field(default_factory=set)
   definitions: set[str] = dataclasses.field(default_factory=set)
   examples: set[str] = dataclasses.field(default_factory=set)
-  translations: set[str] = dataclasses.field(default_factory=set)
+  cefr: dict[str, str] = dataclasses.field(default_factory=dict)
 
   def add(self, entry: dict[str, typing.Any]) -> None:
     headword = entry["headword"]
@@ -25,18 +25,26 @@ class EntryCounts:
       return
 
     self.entries += 1
+    level = self.cefr.get(headword, "Other")
     for part in entry.get("parts_of_speech") or []:
+      candidate = part.get("cefr", "Other")
+      if candidate in CEFR_LEVELS and CEFR_LEVELS.index(candidate) < CEFR_LEVELS.index(level):
+        level = candidate
+      if not (part.get("part_of_speech") or "").strip():
+        continue
+
       for sense in part.get("senses") or []:
         if not (sense.get("definition") or "").strip():
           continue
 
         self.definitions.add(headword)
-        if not any((example.get("text") or "").strip() for example in sense.get("examples") or []):
+        if not (entry.get("ipa") or "").strip():
           continue
 
-        self.examples.add(headword)
-        if any((value or "").strip() for value in (sense.get("translations") or {}).values()):
-          self.translations.add(headword)
+        if any((example.get("text") or "").strip() for example in sense.get("examples") or []):
+          self.examples.add(headword)
+
+    self.cefr[headword] = level
 
 
 def count_entries(directory: pathlib.Path) -> EntryCounts:
@@ -57,11 +65,14 @@ def count_entries(directory: pathlib.Path) -> EntryCounts:
 
 def main() -> None:
   counts = count_entries(PATH_BASE)
-  print(f"Entries (excluding references): {counts.entries:,}")
-  print(f"Headwords (unique, including references): {len(counts.headwords):,}")
-  print(f"Headwords with definition: {len(counts.definitions):,}")
-  print(f"Headwords with definition + examples: {len(counts.examples):,}")
-  print(f"Headwords with definition + examples + translations: {len(counts.translations):,}")
+  print(f"headword: {len(counts.headwords):,}")
+  print(f"entry: {counts.entries:,}")
+  print("\nCEFR:")
+  for level in CEFR_LEVELS:
+    print(f"  {level}: {sum(value == level for value in counts.cefr.values()):,}")
+
+  print(f"\nheadword (POS + definition(s)): {len(counts.definitions):,}")
+  print(f"headword (IPA + POS + definition(s) + example(s)): {len(counts.examples):,}")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Tests for dictionary entry and cumulative headword counts."""
+"""Tests for dictionary analysis and cumulative headword coverage."""
 
 import pathlib
 import tempfile
@@ -6,17 +6,57 @@ import unittest
 
 import yaml
 
-import tools.count_entries
+import tools.analyse
 
 
 class CountEntriesTests(unittest.TestCase):
 
+  def test_cefr_uses_earliest_level_and_coverage_requires_pos_and_ipa(self) -> None:
+    counts = tools.analyse.EntryCounts()
+    entry = {
+        "headword": "sample",
+        "parts_of_speech": [
+            {
+                "cefr": "C1",
+                "senses": [{
+                    "definition": "a specimen",
+                    "examples": [{
+                        "text": "A sample."
+                    }]
+                }]
+            },
+            {
+                "part_of_speech": "verb",
+                "cefr": "B2"
+            },
+        ],
+    }
+
+    counts.add(entry)
+
+    self.assertEqual(counts.cefr, {"sample": "B2"})
+    self.assertEqual(counts.definitions, set())
+    self.assertEqual(counts.examples, set())
+
+    entry["parts_of_speech"][0]["part_of_speech"] = "noun"
+    counts.add(entry)
+
+    self.assertEqual(counts.definitions, {"sample"})
+    self.assertEqual(counts.examples, set())
+
+    entry["ipa"] = "sample"
+    counts.add(entry)
+    counts.add({"headword": "sample", "parts_of_speech": [{"cefr": "A2"}]})
+    counts.add({"headword": "unknown", "parts_of_speech": [{"cefr": "invalid"}]})
+
+    self.assertEqual(counts.examples, {"sample"})
+    self.assertEqual(counts.cefr, {"sample": "A2", "unknown": "Other"})
+
   def test_counts_unique_headwords_and_requires_fields_in_same_sense(self) -> None:
-    counts = tools.count_entries.EntryCounts()
+    counts = tools.analyse.EntryCounts()
     entries = [
         {
-            "headword":
-            "colour",
+            "headword": "colour",
             "parts_of_speech": [{
                 "senses": [{
                     "definition": "a shade",
@@ -39,8 +79,7 @@ class CountEntriesTests(unittest.TestCase):
             "ref": "colour"
         },
         {
-            "headword":
-            "split",
+            "headword": "split",
             "parts_of_speech": [{
                 "senses": [{
                     "definition": "divide"
@@ -55,8 +94,7 @@ class CountEntriesTests(unittest.TestCase):
             }]
         },
         {
-            "headword":
-            "sample",
+            "headword": "sample",
             "parts_of_speech": [{
                 "senses": [{
                     "definition": "an instance",
@@ -71,8 +109,7 @@ class CountEntriesTests(unittest.TestCase):
             }]
         },
         {
-            "headword":
-            "empty",
+            "headword": "empty",
             "parts_of_speech": [{
                 "senses": [{
                     "definition": " ",
@@ -91,8 +128,7 @@ class CountEntriesTests(unittest.TestCase):
             }]
         },
         {
-            "headword":
-            "blank",
+            "headword": "blank",
             "parts_of_speech": [{
                 "senses": [{
                     "definition": "unmarked",
@@ -108,13 +144,16 @@ class CountEntriesTests(unittest.TestCase):
     ]
 
     for entry in entries:
+      entry["ipa"] = "sample"
+      for part in entry.get("parts_of_speech", []):
+        part["part_of_speech"] = "noun"
       counts.add(entry)
 
     self.assertEqual(counts.entries, 6)
     self.assertEqual(counts.headwords, {"colour", "color", "split", "sample", "empty", "blank"})
     self.assertEqual(counts.definitions, {"colour", "split", "sample", "empty", "blank"})
     self.assertEqual(counts.examples, {"colour", "sample", "blank"})
-    self.assertEqual(counts.translations, {"colour"})
+    self.assertEqual(counts.cefr, dict.fromkeys({"colour", "split", "sample", "empty", "blank"}, "Other"))
 
   def test_reads_other_bucket_and_empty_entries(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
@@ -122,7 +161,7 @@ class CountEntriesTests(unittest.TestCase):
       (root / "words.other.yaml").write_text(yaml.safe_dump({"entries": [{"headword": "18"}]}), encoding="utf-8")
       (root / "words.a.yaml").write_text("entries: []\n", encoding="utf-8")
 
-      counts = tools.count_entries.count_entries(root)
+      counts = tools.analyse.count_entries(root)
 
       self.assertEqual(counts.entries, 1)
       self.assertEqual(counts.headwords, {"18"})
@@ -130,7 +169,7 @@ class CountEntriesTests(unittest.TestCase):
   def test_missing_files_has_clear_error(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
       with self.assertRaisesRegex(SystemExit, "No words"):
-        tools.count_entries.count_entries(pathlib.Path(directory))
+        tools.analyse.count_entries(pathlib.Path(directory))
 
 
 if __name__ == "__main__":
