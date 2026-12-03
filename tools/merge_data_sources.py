@@ -17,19 +17,23 @@ import ruamel.yaml
 import ruamel.yaml.comments
 import ruamel.yaml.scalarstring
 
+PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
+
 if not __package__:
-  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+  sys.path.insert(0, str(PATH_BASE))
 
 import data_sources.metadata
 import data_sources.oxford.headwords
 import tools.timing
 import tools.dddf_yaml
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_ENTRIES = PATH_BASE / "entries"
 PATH_SOURCES = PATH_BASE / "data_sources"
+
 PATH_SAMPLES = PATH_SOURCES / "chatgpt"
+
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
 DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")
 DOCUMENT_CONTENT_KEYS = tools.dddf_yaml.DOCUMENT_CONTENT_KEYS
