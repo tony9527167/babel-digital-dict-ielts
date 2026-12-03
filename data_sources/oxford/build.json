@@ -1,0 +1,3 @@
+{
+  "parser.py": ["--phrase-list", "--opal", "--awl"]
+}

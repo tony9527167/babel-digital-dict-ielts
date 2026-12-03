@@ -1,0 +1,6 @@
+{
+  "parser.py": [
+    "--headwords-from", "data_sources/oxford/assets/",
+    "--headwords-from", "entries/"
+  ]
+}

@@ -9,6 +9,21 @@ python -m pip install -r requirements.txt
 npm install
 ```
 
+To fetch and parse all supported sources, merge entries, and build
+`build/ielts.dddc` in one command:
+
+```sh
+python tools/build.py
+```
+
+Existing downloads are reused. The merge keeps its default single-word scope
+and excludes unreviewed ChatGPT samples. The build stops if any step fails.
+The builder scans source directories alphabetically and runs each available
+`fetch.py` followed by `parser.py`. Optional arguments are supplied by the
+source's `build.json`, keyed by script filename. Sources containing only data
+are included by the merge step.
+The individual steps are described below.
+
 ## 2. Prepare vocabulary
 
 Prepare an initial word list by either analysing Cambridge English IELTS books

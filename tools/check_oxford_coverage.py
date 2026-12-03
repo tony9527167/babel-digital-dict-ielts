@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Compare dictionary and Oxford word counts and exclusive headwords."""
 
 import argparse

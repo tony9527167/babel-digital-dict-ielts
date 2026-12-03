@@ -85,7 +85,11 @@ def convert(word: str, records: list[dict[str, typing.Any]], existing: list[dict
   for old in existing:
     for part in old.get("parts_of_speech", []):
       for sense in part.get("senses", []):
+        if not sense.get("id"):
+          continue
         used.add(sense["id"])
+        if not sense.get("definition"):
+          continue
         known[sense_identity(part["part_of_speech"], sense["definition"])] = sense["id"]
 
   groups: dict[str, dict] = {}

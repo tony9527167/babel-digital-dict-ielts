@@ -6,7 +6,11 @@ Download the Kaikki JSONL snapshot, export selected vocabulary to DDDF, then mer
 
 ```sh
 python data_sources/wiktionary/fetch.py
+
+python data_sources/wiktionary/parser.py --headwords-from data_sources/oxford/assets/
+# or
 python data_sources/wiktionary/parser.py --headwords-from entries/
+
 python tools/merge_data_sources.py "data_sources/wiktionary/assets/words.*.yaml" --dry-run
 python tools/merge_data_sources.py "data_sources/wiktionary/assets/words.*.yaml"
 python tools/check_wiktionary_coverage.py
@@ -27,3 +31,13 @@ python tools/check_wiktionary_coverage.py
 
 Source: [Simple English Wiktionary via Kaikki](https://kaikki.org/simplewiktionary/).
 Licence: CC-BY-SA and GFDL; attribution is included in exports.
+
+Query the raw snapshot with the same output format as `tools/querier.py`:
+
+```sh
+python tools/query_wiktionary.py dictionary
+python tools/query_wiktionary.py dict
+```
+
+Matching ignores case. Exact matches show all definitions and examples; prefixes
+show up to three definitions per headword. Use `--source FILE` for another JSONL.

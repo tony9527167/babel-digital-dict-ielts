@@ -1,0 +1,37 @@
+"""Fetch and parse all supported sources, merge entries, and build the dictionary."""
+
+import json
+import pathlib
+import subprocess
+import sys
+
+PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def main() -> int:
+  steps: list[list[str]] = []
+  sources = sorted(path for path in (PATH_ROOT / "data_sources").iterdir() if path.is_dir())
+  for source in sources:
+    path_config = source / "build.json"
+    arguments = json.loads(path_config.read_text(encoding="utf-8")) if path_config.is_file() else {}
+    for name in ("fetch.py", "parser.py"):
+      script = source / name
+      if script.is_file():
+        steps.append([str(script.relative_to(PATH_ROOT)), *arguments.get(name, [])])
+
+  steps.extend([
+      ["tools/merge_data_sources.py"],
+      ["tools/dddf_convert.py", "--output", "build/ielts.dddc"],
+  ])
+
+  for step in steps:
+    print(f"\nRunning: {sys.executable} {' '.join(step)}", flush=True)
+    result = subprocess.run([sys.executable, *step], cwd=PATH_ROOT, check=False)
+    if result.returncode:
+      return result.returncode
+
+  return 0
+
+
+if __name__ == "__main__":
+  sys.exit(main())
