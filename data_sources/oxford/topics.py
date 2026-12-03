@@ -12,7 +12,8 @@ import data_sources.oxford.headwords
 TOPICS_URL = "https://www.oxfordlearnersdictionaries.com/topic/"
 TOPIC_PATH = re.compile(r"/topic/(?:category/)?[a-z0-9]+(?:[-_][a-z0-9]+)*/?")
 PAGE_FILENAME = re.compile(r"Oxford-Topic-[a-z0-9_-]+\.html$")
-HIERARCHY_FILENAME = re.compile(r"\d{4}\.\d{2}\.\d{2}\.topic\.(?P<category>[a-z0-9-]+)\.(?P<topic>[a-z0-9_-]+)\.html$")
+HIERARCHY_FILENAME = re.compile(
+    r"(?:\d{4}\.\d{2}\.\d{2}\.)?topic\.(?P<category>[a-z0-9-]+)\.(?P<topic>[a-z0-9_-]+)\.html$")
 
 
 class TopicPage(html.parser.HTMLParser):
@@ -45,17 +46,12 @@ class TopicPage(html.parser.HTMLParser):
           if key.startswith("data-") and value and value.upper() in data_sources.oxford.vocabulary.CEFR_LEVELS
       ]
       self.current = {
-          "headword":
-          data_sources.oxford.headwords.remove_trademarks(attributes["data-hw"] or ""),
-          "level":
-          min(levels, key=data_sources.oxford.vocabulary.CEFR_LEVELS.index) if levels else None,
+          "headword": data_sources.oxford.headwords.remove_trademarks(attributes["data-hw"] or ""),
+          "level": min(levels, key=data_sources.oxford.vocabulary.CEFR_LEVELS.index) if levels else None,
           "pos": [],
-          "homograph":
-          None,
-          "gloss":
-          None,
-          "page":
-          1,
+          "homograph": None,
+          "gloss": None,
+          "page": 1,
           "topics": [data_sources.oxford.vocabulary.TOPIC_CATEGORIES[identity[1]]],
           "subtopics": [
               key.removeprefix("data-").removesuffix("_t") for key, _ in attrs

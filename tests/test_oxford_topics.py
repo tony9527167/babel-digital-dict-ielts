@@ -35,6 +35,24 @@ class TopicTests(unittest.TestCase):
       with self.assertRaisesRegex(ValueError, "does not match page category"):
         data_sources.oxford.topics.parse_topic(wrong)
 
+  def test_undated_topic_filename_supports_default_directory_parsing(self) -> None:
+    with tempfile.TemporaryDirectory() as directory:
+      path = pathlib.Path(directory) / "topic.animals.animals.html"
+      path.write_text('<h1>Animals</h1><li id="l2:animals:animals_example" data-hw="example"></li>', encoding="utf-8")
+
+      with unittest.mock.patch.object(data_sources.oxford.parser, "PATH_PDFS", pathlib.Path(directory)):
+        with unittest.mock.patch("sys.argv", ["parser.py"]):
+          self.assertEqual(data_sources.oxford.parser.main(), 0)
+      document = yaml.safe_load(path.with_suffix(".yaml").read_text(encoding="utf-8"))
+
+      self.assertEqual(document["entries"][0]["topics"], ["Animals"])
+      self.assertNotIn("vocabulary_lists", document["entries"][0])
+      self.assertTrue(path.with_suffix(".json").is_file())
+      wrong = path.with_name("topic.culture.animals.html")
+      wrong.write_bytes(path.read_bytes())
+      with self.assertRaisesRegex(ValueError, "does not match page category"):
+        data_sources.oxford.topics.parse_topic(wrong)
+
   def test_real_birds_page_exports_parent_and_child_topics(self) -> None:
     page = data_sources.oxford.topics.read_page((FIXTURES / "oxford-topic-birds.html").read_text(encoding="utf-8"),
                                                 require_entries=True)
