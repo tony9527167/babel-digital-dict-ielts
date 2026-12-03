@@ -13,9 +13,11 @@
 - Group related state in small structs and update consistent fields together.
 - Prefer guard clauses over deep nesting, and switches or named helpers over nested ternaries.
 - Use descriptive names, include units in duration names, and remove unused includes.
+- Never add test code for scripts intended for one-time use. Validate their results directly instead.
 
 ## DDDF YAML style
 
+- Keep top-level blocks in this order: `format`, `version`, `language`, optional `translations`; then `sources`; then `entries`. Separate the three blocks with one blank line. Generate and rewrite DDDF YAML through `tools/merge_data_sources.py`'s shared `render()` function.
 - Keep YAML keys directly adjacent to their values or child items; do not insert blank lines immediately after `translations:`, `sources:`, or `entries:` at any nesting level.
 - Use one blank line between completed blocks (for example, between `translations` and `sources`) and between entities (sources, entries, word forms, parts of speech, senses, and examples).
 - Use UK spellings for full entries. Equivalent US spellings contain only `headword` and `ref`; keep distinct UK meanings separate and preserve searchable inflections.
