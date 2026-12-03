@@ -60,10 +60,8 @@ def parse_entry(text: str, level: str | None, page_number: int, *, require_level
     raise ValueError(f"Page {page_number}: invalid headword {raw_head!r}")
 
   return {
-      "headword":
-      data_sources.oxford.headwords.remove_trademarks(head["word"]),
-      "level":
-      level,
+      "headword": data_sources.oxford.headwords.remove_trademarks(head["word"]),
+      "level": level,
       "pos": [
           part if part in data_sources.oxford.vocabulary.POS_NAMES else part + "."
           for part in re.split(r"\s*[,/]\s*", match["pos"])
@@ -73,17 +71,14 @@ def parse_entry(text: str, level: str | None, page_number: int, *, require_level
       # The PDF also prints "last1 (taking time) v." with the same number.
       # Preserve the source number; do not infer it from the meaning or POS.
       # No number -> None.
-      "homograph":
-      int(head["homograph"]) if head["homograph"] else None,
+      "homograph": int(head["homograph"]) if head["homograph"] else None,
       # A gloss is a short meaning hint in parentheses, not a full definition.
       # "last1 (final) det." -> gloss "final": "the last bus".
       # "last1 (final) adv., n." also has gloss "final": "I arrived last".
       # "last1 (taking time) v." -> gloss "taking time": "The lesson lasts an hour".
       # Parentheses are removed from the stored gloss; no hint -> None.
-      "gloss":
-      head["gloss"],
-      "page":
-      page_number,
+      "gloss": head["gloss"],
+      "page": page_number,
   }
 
 
