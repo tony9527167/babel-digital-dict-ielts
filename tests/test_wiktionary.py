@@ -87,6 +87,46 @@ class WiktionaryTests(unittest.TestCase):
       self.assertEqual(len(entry["parts_of_speech"]), 2)
       self.assertEqual(entry["parts_of_speech"][1]["senses"][0]["id"], "cat.3")
 
+  def test_examples_keep_first_two_after_duplicate_senses_merge(self):
+    records = [{
+        "pos": "noun",
+        "senses": [{
+            "glosses": ["A small animal."],
+            "examples": [{
+                "text": " "
+            }, {
+                "text": " The cat sleeps. "
+            }, {
+                "text": None
+            }]
+        }, {
+            "glosses": ["Another meaning."],
+            "examples": [{
+                "text": "One example."
+            }, {
+                "text": "Second example."
+            }, {
+                "text": "Third example."
+            }]
+        }]
+    }, {
+        "pos": "noun",
+        "senses": [{
+            "glosses": ["A small animal."],
+            "examples": [{
+                "text": "The cat eats."
+            }, {
+                "text": "The cat plays."
+            }]
+        }]
+    }]
+
+    entry = data_sources.wiktionary.parser.convert("cat", records, [])
+
+    senses = entry["parts_of_speech"][0]["senses"]
+    self.assertEqual(senses[0]["examples"], [{"text": "The cat sleeps."}, {"text": "The cat eats."}])
+    self.assertEqual(senses[1]["examples"], [{"text": "One example."}, {"text": "Second example."}])
+
   def test_existing_sense_ids_do_not_collide(self):
     existing = [{
         "parts_of_speech": [{

@@ -6,6 +6,7 @@
 
 # Python temporary files
 __pycache__/
+.mypy_cache/
 
 # Temporary files
 .DS_Store

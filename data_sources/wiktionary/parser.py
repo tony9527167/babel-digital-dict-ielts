@@ -17,6 +17,7 @@ import tools.merge_data_sources
 import tools.timing
 
 SOURCE_ID = "wiktionary-simple"
+MAX_EXAMPLES_PER_SENSE = 2
 
 SOURCE = {
     "id": SOURCE_ID,
@@ -127,6 +128,11 @@ def convert(word: str, records: list[dict[str, typing.Any]], existing: list[dict
     for sound in record.get("sounds", []):
       if sound.get("ipa") and "UK" in sound.get("tags", []):
         entry.setdefault("ipa", sound["ipa"].strip("/[]"))
+
+  for group in groups.values():
+    for sense in group["senses"]:
+      if "examples" in sense:
+        sense["examples"] = sense["examples"][:MAX_EXAMPLES_PER_SENSE]
 
   if groups:
     entry["parts_of_speech"] = list(groups.values())
