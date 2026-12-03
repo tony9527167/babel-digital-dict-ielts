@@ -21,11 +21,14 @@ git diff --check
 ```
 
 - Entry counts include unfinished skeletons.
-- `analyse.py` counts unique headwords including references, and entries excluding
-  references. CEFR counts full headwords once at their earliest recognised level;
+- `analyse.py` counts unique headwords including references but excluding phrases,
+  and entries excluding references (including phrases). Oxford CEFR counts only
+  Oxford 3000/5000 full headwords once at their earliest recognised level;
   missing or unrecognised levels count as `Other`. Content coverage requires at
   least one definition under a named part of speech; the fuller count also
   requires entry IPA and an example in the same sense as the definition.
+  Oxford Topics counts unique non-phrase headwords per top-level category;
+  a headword can belong to multiple categories. Content coverage excludes phrases.
 - Oxford coverage compares headwords, including references, against JSON in
   `data_sources/oxford/assets/`.
   It ignores case and normalises source notation; it does not check meanings or

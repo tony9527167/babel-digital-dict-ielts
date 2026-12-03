@@ -1,7 +1,6 @@
-"""Download Oxford vocabulary PDFs, Academic Word List and topic HTML pages."""
+"""Download Oxford vocabulary and topic HTML pages."""
 
 import argparse
-import datetime
 import pathlib
 import sys
 import os.path
@@ -13,31 +12,20 @@ import urllib.request
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
+import data_sources.oxford.wordlist
 import data_sources.oxford.awl
 import data_sources.oxford.topics
 import data_sources.oxford.vocabulary
 import tools.timing
 
-URL_BASE = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/"
-PDF_PATHS = (
-    "oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
-    "oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
-    "opal/OPAL_spoken%20phrases.pdf",
-    "opal/OPAL_written%20phrases.pdf",
-    "opal/OPAL_spoken%20single%20words.pdf",
-    "opal/OPAL_written%20single%20words.pdf",
-    "oxford-phrase-list/Oxford%20Phrase%20List.pdf",
-)
-
 PATH_BASE = pathlib.Path(__file__).resolve().parent
 PATH_OUTPUT = os.path.join(PATH_BASE, "assets")
 
 DOWNLOAD_TIMEOUT_SECONDS = 60
-SHANGHAI_TIMEZONE = datetime.timezone(datetime.timedelta(hours=8))
 
 
 def download_content(url: str) -> bytes:
-  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/pdf,text/html"})
+  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "text/html"})
 
   with urllib.request.urlopen(request, timeout=DOWNLOAD_TIMEOUT_SECONDS) as response:
     content = response.read()
@@ -64,12 +52,19 @@ def replace_download(content: bytes, destination: pathlib.Path) -> None:
       temporary_path.unlink(missing_ok=True)
 
 
-def download_pdf(url: str, destination: pathlib.Path) -> None:
-  content = download_content(url)
-  if not content.startswith(b"%PDF-"):
-    raise ValueError(f"{url}: response is not a PDF")
+@tools.timing.time_it
+def fetch_wordlist(directory: pathlib.Path, filename: str = data_sources.oxford.wordlist.WORDLIST_FILENAME) -> None:
+  directory.mkdir(parents=True, exist_ok=True)
+  destination = directory / filename
+  if destination.exists():
+    data_sources.oxford.wordlist.parse_wordlist(destination)
+    print(f"Skipped {destination.name}")
+    return
 
+  content = download_content(data_sources.oxford.wordlist.HTML_LISTS[filename])
+  data_sources.oxford.wordlist.read_page(content.decode("utf-8"), filename)
   replace_download(content, destination)
+  print(f"Downloaded {destination.name}")
 
 
 @tools.timing.time_it
@@ -101,14 +96,31 @@ def fetch_awl(directory: pathlib.Path) -> None:
     raise ValueError("Incomplete Academic Word List download: expected all sublists")
 
 
+def read_topic_navigation(url: str, destination: pathlib.Path) -> data_sources.oxford.topics.TopicPage:
+  """Load cached navigation or validate and save a missing page."""
+  if destination.exists():
+    page = data_sources.oxford.topics.read_page(destination.read_text(encoding="utf-8"))
+    print(f"Skipped {destination.name}")
+    return page
+
+  content = download_content(url)
+  page = data_sources.oxford.topics.read_page(content.decode("utf-8"))
+  destination.parent.mkdir(parents=True, exist_ok=True)
+  replace_download(content, destination)
+  print(f"Downloaded {destination.name}")
+  return page
+
+
 @tools.timing.time_it
 def fetch_topics(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
-  index = data_sources.oxford.topics.read_page(download_content(data_sources.oxford.topics.TOPICS_URL).decode("utf-8"))
+  navigation = directory / "navigation"
+  index = read_topic_navigation(data_sources.oxford.topics.TOPICS_URL, navigation / "topics.html")
   visited: set[tuple[str, str]] = set()
 
   for category_url in data_sources.oxford.topics.navigation_pages(index):
-    category_page = data_sources.oxford.topics.read_page(download_content(category_url).decode("utf-8"))
+    category_name = urllib.parse.urlsplit(category_url).path.rsplit("/", 1)[1]
+    category_page = read_topic_navigation(category_url, navigation / f"category.{category_name}.html")
     category_label = " ".join("".join(category_page.title).split())
     category_key = category_label.lower().replace(" ", "_")
     if category_key not in data_sources.oxford.vocabulary.TOPIC_CATEGORIES:
@@ -132,26 +144,11 @@ def fetch_topics(directory: pathlib.Path) -> None:
 
       content = download_content(topic_url)
       page = data_sources.oxford.topics.read_page(content.decode("utf-8"), require_entries=True)
-      if any(entry.get("topics", [None])[0] != category_label for entry in page.entries):
+      if any(entry.get("topics", [""])[0].partition(" - ")[0] != category_label for entry in page.entries):
         raise ValueError(f"Oxford topic page does not match category {category_label}: {topic_url}")
 
       replace_download(content, destination)
       print(f"Downloaded {destination.name}")
-
-
-@tools.timing.time_it
-def fetch_pdfs(directory: pathlib.Path) -> None:
-  directory.mkdir(parents=True, exist_ok=True)
-
-  for relative_url in PDF_PATHS:
-    filename = urllib.parse.unquote(relative_url.rsplit("/", 1)[1]).replace(" ", "-")
-    destination = directory / f"{filename}"
-    if destination.exists():
-      print(f"Skipped {destination.name}")
-      continue
-
-    download_pdf(URL_BASE + relative_url, destination)
-    print(f"Downloaded {destination.name}")
 
 
 def main() -> int:
@@ -160,7 +157,9 @@ def main() -> int:
   options = parser.parse_args()
 
   try:
-    fetch_pdfs(directory=options.output)
+    fetch_wordlist(directory=options.output, filename="oxford3000-5000.html")
+    fetch_wordlist(directory=options.output, filename="opal.html")
+    fetch_wordlist(directory=options.output, filename="oxford-phrase-list.html")
     fetch_awl(directory=options.output)
     fetch_topics(directory=options.output)
   except (OSError, ValueError, urllib.error.URLError) as error:

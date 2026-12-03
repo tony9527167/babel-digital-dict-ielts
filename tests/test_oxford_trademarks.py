@@ -8,19 +8,21 @@ import unittest
 import yaml
 
 import data_sources.oxford.awl
-import data_sources.oxford.cefr
+import data_sources.oxford.wordlist
 import data_sources.oxford.parser
 import data_sources.oxford.topics
 
 
 class TrademarkTests(unittest.TestCase):
 
-  def test_cefr_removes_marks_without_changing_case_or_hyphens(self) -> None:
-    for text, expected in [("zumba™ n.", "zumba"), ("Wi-Fi™ n.", "Wi-Fi"), ("Example® n.", "Example")]:
+  def test_wordlist_export_removes_marks_without_changing_case_or_hyphens(self) -> None:
+    for text, expected in [("zumba™", "zumba"), ("Wi-Fi™", "Wi-Fi"), ("Example®", "Example")]:
       with self.subTest(text=text):
-        entry = data_sources.oxford.cefr.parse_entry(text, "B1", 1)
+        entries = data_sources.oxford.wordlist.read_page(
+            f'<li data-hw="{text}" data-ox3000="b1" data-ox5000="b1"><span class="pos">noun</span></li>')
+        document = data_sources.oxford.parser.build_source(entries)
 
-        self.assertEqual(entry["headword"], expected)
+        self.assertEqual(document["entries"][0]["headword"], expected)
 
   def test_topic_and_academic_html_clean_the_parsed_headword(self) -> None:
     topic = data_sources.oxford.topics.read_page(
@@ -33,10 +35,11 @@ class TrademarkTests(unittest.TestCase):
     self.assertEqual(academic.headwords, ["Wi-Fi"])
 
   def test_json_and_yaml_exports_clean_cached_records_without_mutating_them(self) -> None:
-    record = data_sources.oxford.cefr.parse_entry("Wi-Fi n.", "A2", 1)
+    record = data_sources.oxford.wordlist.read_page(
+        '<li data-hw="Wi-Fi" data-ox3000="a2" data-ox5000="a2"><span class="pos">noun</span></li>')[0]
     record["headword"] = "Wi-Fi™"
     with tempfile.TemporaryDirectory() as directory:
-      path = pathlib.Path(directory) / "The_Oxford_3000_by_CEFR_level.pdf"
+      path = pathlib.Path(directory) / "oxford3000-5000.html"
 
       data_sources.oxford.parser.write_results(path, [record])
       parsed = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))

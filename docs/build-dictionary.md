@@ -16,7 +16,7 @@ To fetch and parse all supported sources, merge entries, and build
 python tools/build.py
 ```
 
-Existing downloads are reused. The merge keeps its default single-word scope
+Existing downloads are reused. The full build merges words and phrases
 and excludes unreviewed ChatGPT samples. The build stops if any step fails.
 The builder scans source directories alphabetically and runs each available
 `fetch.py` followed by `parser.py`. Optional arguments are supplied by the

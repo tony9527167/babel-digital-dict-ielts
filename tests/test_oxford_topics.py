@@ -1,6 +1,5 @@
 """Regression coverage for Oxford topic discovery, download and DDDF export."""
 
-import datetime
 import pathlib
 import tempfile
 import unittest
@@ -20,7 +19,7 @@ class TopicTests(unittest.TestCase):
 
   def test_hierarchy_filename_supports_directory_parsing_without_category_snapshot(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
-      path = pathlib.Path(directory) / "2026.12.02.topic.animals.birds.html"
+      path = pathlib.Path(directory) / "topic.animals.birds.html"
       path.write_bytes((FIXTURES / "oxford-topic-birds.html").read_bytes())
 
       with unittest.mock.patch("sys.argv", ["parser.py", directory]):
@@ -40,7 +39,7 @@ class TopicTests(unittest.TestCase):
       path = pathlib.Path(directory) / "topic.animals.animals.html"
       path.write_text('<h1>Animals</h1><li id="l2:animals:animals_example" data-hw="example"></li>', encoding="utf-8")
 
-      with unittest.mock.patch.object(data_sources.oxford.parser, "PATH_PDFS", pathlib.Path(directory)):
+      with unittest.mock.patch.object(data_sources.oxford.parser, "PATH_ASSETS", pathlib.Path(directory)):
         with unittest.mock.patch("sys.argv", ["parser.py"]):
           self.assertEqual(data_sources.oxford.parser.main(), 0)
       document = yaml.safe_load(path.with_suffix(".yaml").read_text(encoding="utf-8"))
@@ -115,7 +114,7 @@ class TopicTests(unittest.TestCase):
     self.assertIn(data_sources.oxford.topics.TOPICS_URL + "category/food-and-drink",
                   data_sources.oxford.topics.navigation_pages(index))
 
-  def test_fetch_follows_navigation_once_and_preserves_invalid_snapshot(self) -> None:
+  def test_fetch_follows_navigation_once_and_rejects_invalid_download(self) -> None:
     root = data_sources.oxford.topics.TOPICS_URL
     pages = {
         root: b'<a href="/topic/category/food-and-drink">Food</a>',
@@ -125,22 +124,22 @@ class TopicTests(unittest.TestCase):
     }
     with tempfile.TemporaryDirectory() as directory:
       output = pathlib.Path(directory)
-      date = datetime.date(2026, 12, 2)
       with unittest.mock.patch.object(data_sources.oxford.fetch, "download_content",
                                       side_effect=pages.__getitem__) as get:
-        data_sources.oxford.fetch.fetch_topics(output, date)
+        data_sources.oxford.fetch.fetch_topics(output)
 
       self.assertEqual(get.call_count, 3)
       self.assertEqual(len(list(output.glob("*.html"))), 1)
-      snapshot = output / "2026.12.02.topic.food-and-drink.cooking-and-eating.html"
-      original = snapshot.read_bytes()
+      snapshot = output / "topic.food-and-drink.cooking-and-eating.html"
+      self.assertTrue(snapshot.read_bytes())
+      snapshot.unlink()
       pages[root + "cooking-and-eating"] = b"<html>Access denied</html>"
 
       with unittest.mock.patch.object(data_sources.oxford.fetch, "download_content", side_effect=pages.__getitem__):
         with self.assertRaises(ValueError):
-          data_sources.oxford.fetch.fetch_topics(output, date + datetime.timedelta(days=1))
+          data_sources.oxford.fetch.fetch_topics(output)
 
-      self.assertEqual(snapshot.read_bytes(), original)
+      self.assertFalse(snapshot.exists())
 
   def test_fetch_skips_existing_topic_before_downloading(self) -> None:
     root = data_sources.oxford.topics.TOPICS_URL
@@ -150,15 +149,21 @@ class TopicTests(unittest.TestCase):
     }
     with tempfile.TemporaryDirectory() as directory:
       output = pathlib.Path(directory)
-      path = output / "2026.12.02.topic.animals.birds.html"
+      path = output / "topic.animals.birds.html"
       path.write_bytes((FIXTURES / "oxford-topic-birds.html").read_bytes())
 
       with unittest.mock.patch.object(data_sources.oxford.fetch, "download_content",
                                       side_effect=pages.__getitem__) as get:
-        data_sources.oxford.fetch.fetch_topics(output, datetime.date(2026, 12, 2))
+        data_sources.oxford.fetch.fetch_topics(output)
 
       self.assertEqual(get.call_count, 2)
-      self.assertEqual(list(output.iterdir()), [path])
+      self.assertEqual(list(output.glob("*.html")), [path])
+      self.assertEqual(len(list((output / "navigation").glob("*.html"))), 2)
+
+      with unittest.mock.patch.object(data_sources.oxford.fetch,
+                                      "download_content",
+                                      side_effect=AssertionError("Unexpected network request")):
+        data_sources.oxford.fetch.fetch_topics(output)
 
   def test_rejects_invalid_topic_pages(self) -> None:
     with self.assertRaises(ValueError):

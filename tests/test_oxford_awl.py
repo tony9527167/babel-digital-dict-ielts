@@ -1,6 +1,5 @@
 """Regression tests for saved Oxford Academic Word List pages."""
 
-import datetime
 import io
 import json
 import pathlib
@@ -38,7 +37,7 @@ class AcademicWordListTests(unittest.TestCase):
 
   def test_real_page_preserves_labels_sublist_and_export_membership(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
-      path = pathlib.Path(directory) / "2026-12-02.Oxford-AWL-sublist01-page01.html"
+      path = pathlib.Path(directory) / "Oxford-AWL-sublist01-page01.html"
       path.write_bytes(FIXTURE.read_bytes())
       entries = data_sources.oxford.awl.parse_awl(path)
 
@@ -55,7 +54,7 @@ class AcademicWordListTests(unittest.TestCase):
         self.assertEqual(entry["vocabulary_lists"], ["oxford-awl"])
 
       with unittest.mock.patch.object(data_sources.oxford.parser,
-                                      "PATH_PDFS", pathlib.Path(directory)), unittest.mock.patch(
+                                      "PATH_ASSETS", pathlib.Path(directory)), unittest.mock.patch(
                                           "sys.argv", ["parser.py"]), unittest.mock.patch("sys.stdout",
                                                                                           new_callable=io.StringIO):
         self.assertEqual(data_sources.oxford.parser.main(), 0)
@@ -83,11 +82,11 @@ class AcademicWordListTests(unittest.TestCase):
       with unittest.mock.patch.object(data_sources.oxford.fetch, "download_content",
                                       return_value=text.encode("utf-8")) as downloaded, unittest.mock.patch.object(
                                           data_sources.oxford.awl, "navigation_pages", return_value=links):
-        data_sources.oxford.fetch.fetch_awl(output, datetime.date(2026, 12, 2))
+        data_sources.oxford.fetch.fetch_awl(output)
 
       self.assertEqual(downloaded.call_count, 11)
       self.assertEqual(len(list(output.glob("*.html"))), 11)
-      first = output / "2026-12-02.Oxford-AWL-sublist01-page01.html"
+      first = output / "Oxford-AWL-sublist01-page01.html"
       before = first.read_bytes()
 
       with unittest.mock.patch.object(
@@ -95,10 +94,10 @@ class AcademicWordListTests(unittest.TestCase):
           return_value=b"<html>Access denied</html>") as downloaded, unittest.mock.patch.object(data_sources.oxford.awl,
                                                                                                 "navigation_pages",
                                                                                                 return_value=links):
-        data_sources.oxford.fetch.fetch_awl(output, datetime.date(2026, 12, 2))
+        data_sources.oxford.fetch.fetch_awl(output)
 
       downloaded.assert_not_called()
-      missing = output / "2026-12-02.Oxford-AWL-sublist10-page01.html"
+      missing = output / "Oxford-AWL-sublist10-page01.html"
       missing.unlink()
 
       with unittest.mock.patch.object(data_sources.oxford.fetch,
@@ -106,7 +105,7 @@ class AcademicWordListTests(unittest.TestCase):
                                       return_value=b"<html>Access denied</html>"), unittest.mock.patch.object(
                                           data_sources.oxford.awl, "navigation_pages", return_value=links):
         with self.assertRaisesRegex(ValueError, "No Academic Word List entries"):
-          data_sources.oxford.fetch.fetch_awl(output, datetime.date(2026, 12, 2))
+          data_sources.oxford.fetch.fetch_awl(output)
 
       self.assertEqual(first.read_bytes(), before)
       self.assertFalse(missing.exists())

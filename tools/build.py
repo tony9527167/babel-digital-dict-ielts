@@ -20,7 +20,7 @@ def main() -> int:
         steps.append([str(script.relative_to(PATH_ROOT)), *arguments.get(name, [])])
 
   steps.extend([
-      ["tools/merge_data_sources.py"],
+      ["tools/merge_data_sources.py", "--phrase-list"],
       ["tools/dddf_convert.py", "--output", "build/ielts.dddc"],
   ])
 

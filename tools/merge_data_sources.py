@@ -174,7 +174,7 @@ def render(document: typing.Any) -> str:
 
 
 @tools.timing.time_it
-def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typing.Any:
+def load_sources(paths: list[pathlib.Path], phrase_list: bool = False) -> typing.Any:
   combined = yaml_codec().load("format: DDDF\nversion: 1\nlanguage: en\nentries: []\n")
   expanded_paths = []
   print("Finding source YAML files...", file=sys.stderr, flush=True)
@@ -211,7 +211,7 @@ def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typin
         clone = copy.deepcopy(entry)
         clone["headword"] = label.strip()
 
-        if not clone["headword"] or (not with_phrases and len(clone["headword"].split()) > 1):
+        if not clone["headword"] or (not phrase_list and len(clone["headword"].split()) > 1):
           continue
 
         expanded.append(clone)
@@ -276,12 +276,12 @@ def main() -> int:
                       help="DDDF YAML files, glob patterns or directories (recursive)")
   parser.add_argument("--entries", type=pathlib.Path, default=PATH_ENTRIES)
   parser.add_argument("--dry-run", action="store_true", help="Report changes without writing files")
-  parser.add_argument("--with-phrases", action="store_true", help="Merge both words and phrases (default: words only)")
+  parser.add_argument("--phrase-list", action="store_true", help="Merge both words and phrases (default: words only)")
   options = parser.parse_args()
 
   merge_started = time.perf_counter()
   try:
-    source = load_sources(options.sources or [PATH_SOURCES], with_phrases=options.with_phrases)
+    source = load_sources(options.sources or [PATH_SOURCES], phrase_list=options.phrase_list)
     pending = []
     elapsed_seconds: dict[pathlib.Path, float] = {}
     letters = sorted({headword_bucket(entry["headword"]) for entry in source["entries"]})

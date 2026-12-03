@@ -26,7 +26,7 @@ class OxfordBlacklistTests(unittest.TestCase):
 
     with tempfile.TemporaryDirectory() as directory:
       for filename in [
-          "Oxford-Topic-film-and-theatre.html", "The_Oxford_3000_by_CEFR_level.pdf", "Oxford-AWL-sublist01-page01.html"
+          "Oxford-Topic-film-and-theatre.html", "oxford3000-5000.html", "Oxford-AWL-sublist01-page01.html"
       ]:
         with self.subTest(filename=filename):
           path = pathlib.Path(directory) / filename

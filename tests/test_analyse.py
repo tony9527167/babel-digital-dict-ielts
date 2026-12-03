@@ -11,10 +11,31 @@ import tools.analyse
 
 class CountEntriesTests(unittest.TestCase):
 
+  def test_excludes_phrases_and_counts_unique_category_membership(self) -> None:
+    counts = tools.analyse.EntryCounts()
+    entry = {
+        "headword": "aardvark",
+        "topics": ["Animals", "Animals - Mammals", "The natural world - Wildlife"],
+        "parts_of_speech": [{
+            "part_of_speech": "noun",
+            "cefr": "C2"
+        }],
+    }
+
+    counts.add(entry)
+    counts.add(entry)
+    counts.add({"headword": "afghan hound", "topics": ["Animals"], "vocabulary_lists": ["oxford-5000"]})
+
+    self.assertEqual(counts.entries, 3)
+    self.assertEqual(counts.headwords, {"aardvark"})
+    self.assertEqual(counts.cefr, {})
+    self.assertEqual(counts.topics, {"Animals": {"aardvark"}, "The natural world": {"aardvark"}})
+
   def test_cefr_uses_earliest_level_and_coverage_requires_pos_and_ipa(self) -> None:
     counts = tools.analyse.EntryCounts()
     entry = {
         "headword": "sample",
+        "vocabulary_lists": ["oxford-5000"],
         "parts_of_speech": [
             {
                 "cefr": "C1",
@@ -47,7 +68,7 @@ class CountEntriesTests(unittest.TestCase):
     entry["ipa"] = "sample"
     counts.add(entry)
     counts.add({"headword": "sample", "parts_of_speech": [{"cefr": "A2"}]})
-    counts.add({"headword": "unknown", "parts_of_speech": [{"cefr": "invalid"}]})
+    counts.add({"headword": "unknown", "vocabulary_lists": ["oxford-3000"], "parts_of_speech": [{"cefr": "invalid"}]})
 
     self.assertEqual(counts.examples, {"sample"})
     self.assertEqual(counts.cefr, {"sample": "A2", "unknown": "Other"})
@@ -153,7 +174,7 @@ class CountEntriesTests(unittest.TestCase):
     self.assertEqual(counts.headwords, {"colour", "color", "split", "sample", "empty", "blank"})
     self.assertEqual(counts.definitions, {"colour", "split", "sample", "empty", "blank"})
     self.assertEqual(counts.examples, {"colour", "sample", "blank"})
-    self.assertEqual(counts.cefr, dict.fromkeys({"colour", "split", "sample", "empty", "blank"}, "Other"))
+    self.assertEqual(counts.cefr, {})
 
   def test_reads_other_bucket_and_empty_entries(self) -> None:
     with tempfile.TemporaryDirectory() as directory:

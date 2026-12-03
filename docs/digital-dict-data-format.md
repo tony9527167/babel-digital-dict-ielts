@@ -187,6 +187,9 @@ without brackets: `C` = countable, `U` = uncountable or singular, `I` = intransi
 `T` = transitive. Listing `I` and `T` allows either use. Keep usage labels such as
 `informal` or `legal` in `labels`.
 
+Optional entry fields `uk_ipa_url` and `us_ipa_url` contain absolute URLs to
+UK and US pronunciation MP3 files respectively.
+
 The `ipa` field always contains the UK International Phonetic Alphabet (IPA)
 representation in DDDF v1 and compact DDDC v1.
 
