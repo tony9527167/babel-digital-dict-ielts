@@ -7,7 +7,6 @@ import copy
 import glob
 import io
 import pathlib
-import re
 import sys
 import time
 import collections.abc
@@ -23,6 +22,7 @@ if not __package__:
 
 import data_sources.metadata
 import data_sources.oxford.headwords
+import tools.dddf_yaml
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_ENTRIES = PATH_BASE / "entries"
@@ -31,15 +31,7 @@ PATH_SAMPLES = PATH_SOURCES / "chatgpt"
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
 DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")
-DOCUMENT_CONTENT_KEYS = ("sources", "entries")
-ENTITY_KEYS = {
-    "entries": ("headword", ),
-    "sources": ("id", ),
-    "parts_of_speech": ("part_of_speech", ),
-    "word_forms": ("form", "kind", "part_of_speech"),
-    "senses": ("id", ),
-    "examples": ("text", ),
-}
+DOCUMENT_CONTENT_KEYS = tools.dddf_yaml.DOCUMENT_CONTENT_KEYS
 
 
 def yaml_codec() -> ruamel.yaml.YAML:
@@ -73,7 +65,7 @@ def identity(value: typing.Any, field: str) -> typing.Any:
   if not isinstance(value, collections.abc.MutableMapping):
     return value
 
-  keys = ENTITY_KEYS.get(field)
+  keys = tools.dddf_yaml.ENTITY_KEYS.get(field)
   if keys is None or any(key not in value for key in keys):
     return value
 
@@ -130,9 +122,15 @@ def prepare_style(value: typing.Any) -> None:
     if "ipa" in value:
       value["ipa"] = ruamel.yaml.scalarstring.DoubleQuotedScalarString(value["ipa"])
 
-    if "cefr" in value and "part_of_speech" in value and isinstance(value, ruamel.yaml.comments.CommentedMap):
+    if "cefr" in value and "part_of_speech" in value:
       level = value.pop("cefr")
-      value.insert(list(value).index("part_of_speech") + 1, "cefr", level)
+      if isinstance(value, ruamel.yaml.comments.CommentedMap):
+        value.insert(list(value).index("part_of_speech") + 1, "cefr", level)
+      else:
+        items = list(value.items())
+        items.insert(list(value).index("part_of_speech") + 1, ("cefr", level))
+        value.clear()
+        value.update(items)
 
     for child in value.values():
       prepare_style(child)
@@ -161,50 +159,10 @@ def render(document: typing.Any) -> str:
   order_document_blocks(document)
   data_sources.metadata.prepare_sources(document)
   prepare_style(document)
+  document = tools.dddf_yaml.prepare_layout(document)
   stream = io.StringIO()
   yaml_codec().dump(document, stream)
-  lines = stream.getvalue().splitlines()
-  result: list[str] = []
-  previous = ""
-  scalar_indent: int | None = None
-
-  for line in lines:
-    indent = len(line) - len(line.lstrip())
-    if scalar_indent is not None:
-      if not line.strip() or indent > scalar_indent:
-        result.append(line)
-        continue
-
-      scalar_indent = None
-
-    if not line.strip():
-      if result and result[-1]:
-        result.append("")
-      continue
-
-    previous_indent = len(previous) - len(previous.lstrip())
-    entity = re.match(r"\s*- (headword|id|form|part_of_speech|text):", line)
-    completed_block = previous_indent > indent and not line.lstrip().startswith("-")
-    top_level_key = line.partition(":")[0] if indent == 0 else ""
-
-    if result and result[-1] == "" and (previous.rstrip().endswith(":") or top_level_key in DOCUMENT_HEADER_KEYS):
-      result.pop()
-
-    if result and result[-1] and (top_level_key in DOCUMENT_CONTENT_KEYS or (not previous.rstrip().endswith(":") and
-                                                                             (entity or completed_block))):
-      result.append("")
-
-    if (result and result[-1] == "" and line.lstrip().startswith("- ") and previous.lstrip().startswith("- ")
-        and previous_indent == indent and not entity):
-      result.pop()
-
-    result.append(line.rstrip())
-    previous = line
-
-    if re.search(r": [|>][-+0-9]*\s*(?:#.*)?$", line):
-      scalar_indent = indent
-
-  return "\n".join(result) + "\n"
+  return stream.getvalue()
 
 
 def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typing.Any:
@@ -288,12 +246,12 @@ def prepare_letter(path: pathlib.Path, source: typing.Any, letter: str) -> str |
   print(f"  Merging entries for {letter}...", file=sys.stderr, flush=True)
   merged = copy.deepcopy(original)
   merge_documents(merged, source, letter)
-  if merged == original:
+  print("  Rendering updated YAML...", file=sys.stderr, flush=True)
+  text = render(merged)
+  if path.exists() and text == path.read_text(encoding="utf-8"):
     print("  Unchanged.", file=sys.stderr, flush=True)
     return None
 
-  print("  Rendering updated YAML...", file=sys.stderr, flush=True)
-  text = render(merged)
   print("  Update prepared.", file=sys.stderr, flush=True)
   return text
 
