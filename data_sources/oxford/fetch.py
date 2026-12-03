@@ -16,6 +16,7 @@ if not __package__:
 import data_sources.oxford.awl
 import data_sources.oxford.topics
 import data_sources.oxford.vocabulary
+import tools.timing
 
 URL_BASE = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/"
 PDF_PATHS = (
@@ -71,6 +72,7 @@ def download_pdf(url: str, destination: pathlib.Path) -> None:
   replace_download(content, destination)
 
 
+@tools.timing.time_it
 def fetch_awl(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
   pending = [(data_sources.oxford.awl.AWL_URL, 1, 1)]
@@ -99,6 +101,7 @@ def fetch_awl(directory: pathlib.Path) -> None:
     raise ValueError("Incomplete Academic Word List download: expected all sublists")
 
 
+@tools.timing.time_it
 def fetch_topics(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
   index = data_sources.oxford.topics.read_page(download_content(data_sources.oxford.topics.TOPICS_URL).decode("utf-8"))
@@ -136,6 +139,7 @@ def fetch_topics(directory: pathlib.Path) -> None:
       print(f"Downloaded {destination.name}")
 
 
+@tools.timing.time_it
 def fetch_pdfs(directory: pathlib.Path) -> None:
   directory.mkdir(parents=True, exist_ok=True)
 
