@@ -34,6 +34,8 @@ PATH_SAMPLES = PATH_SOURCES / "chatgpt"
 
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 
+EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) <= 3
+
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
 DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")
 DOCUMENT_CONTENT_KEYS = tools.dddf_yaml.DOCUMENT_CONTENT_KEYS
@@ -224,6 +226,7 @@ def load_sources(paths: list[pathlib.Path], with_phrases: bool = False) -> typin
 
 @tools.timing.time_it
 def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None:
+  target["entries"] = [entry for entry in target["entries"] if not EXCLUDE_HEADWORD(normalize(entry["headword"]))]
   incoming = yaml_codec().load("entries: []\n")
 
   for key, value in source.items():
@@ -231,7 +234,8 @@ def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None
       incoming[key] = copy.deepcopy(value)
 
   incoming["entries"] = [
-      copy.deepcopy(entry) for entry in source["entries"] if headword_bucket(entry["headword"]) == letter
+      copy.deepcopy(entry) for entry in source["entries"]
+      if headword_bucket(entry["headword"]) == letter and not EXCLUDE_HEADWORD(normalize(entry["headword"]))
   ]
   if not incoming["entries"]:
     data_sources.metadata.prepare_sources(target)
