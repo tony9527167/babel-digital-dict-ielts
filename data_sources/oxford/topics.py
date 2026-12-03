@@ -7,6 +7,7 @@ import urllib.parse
 
 import data_sources.oxford.cefr
 import data_sources.oxford.vocabulary
+import data_sources.oxford.headwords
 
 TOPICS_URL = "https://www.oxfordlearnersdictionaries.com/topic/"
 TOPIC_PATH = re.compile(r"/topic/(?:category/)?[a-z0-9]+(?:[-_][a-z0-9]+)*/?")
@@ -45,7 +46,7 @@ class TopicPage(html.parser.HTMLParser):
       ]
       self.current = {
           "headword":
-          attributes["data-hw"] or "",
+          data_sources.oxford.headwords.remove_trademarks(attributes["data-hw"] or ""),
           "level":
           min(levels, key=data_sources.oxford.vocabulary.CEFR_LEVELS.index) if levels else None,
           "pos": [],

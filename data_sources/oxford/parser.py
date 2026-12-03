@@ -83,6 +83,8 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
   words: dict[str, dict[str, typing.Any]] = {}
 
   for entry in entries:
+    entry = copy.deepcopy(entry)
+    entry["headword"] = data_sources.oxford.headwords.remove_trademarks(entry["headword"])
     if is_excluded_headword(entry["headword"]):
       continue
 
@@ -157,6 +159,10 @@ def render_source(document: dict[str, typing.Any]) -> str:
 
 
 def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Entry]) -> None:
+  entries = copy.deepcopy(entries)
+  for entry in entries:
+    entry["headword"] = data_sources.oxford.headwords.remove_trademarks(entry["headword"])
+
   entries = [entry for entry in entries if not is_excluded_headword(entry["headword"])]
   document = build_source(entries, vocabulary_list_for_path(path))
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",

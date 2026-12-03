@@ -6,6 +6,7 @@ import html.parser
 import urllib.parse
 
 import data_sources.oxford.cefr
+import data_sources.oxford.headwords
 
 AWL_URL = "https://www.oxfordlearnersdictionaries.com/wordlist/american_english/academic/"
 AWL_SUBLIST_COUNT = 10
@@ -40,7 +41,7 @@ class AcademicWordListPage(html.parser.HTMLParser):
 
   def handle_endtag(self, tag: str) -> None:
     if tag == "a" and self.anchor_text is not None:
-      headword = " ".join("".join(self.anchor_text).split())
+      headword = data_sources.oxford.headwords.remove_trademarks(" ".join("".join(self.anchor_text).split()))
       if headword:
         self.headwords.append(headword)
 

@@ -9,6 +9,7 @@ import pdfplumber
 import pdfplumber.pdf
 
 import data_sources.oxford.vocabulary
+import data_sources.oxford.headwords
 
 
 class EntryDetails(typing.TypedDict, total=False):
@@ -60,7 +61,7 @@ def parse_entry(text: str, level: str | None, page_number: int, *, require_level
 
   return {
       "headword":
-      head["word"],
+      data_sources.oxford.headwords.remove_trademarks(head["word"]),
       "level":
       level,
       "pos": [
