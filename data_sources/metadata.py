@@ -2,7 +2,7 @@
 
 import typing
 
-SOURCES_ORDER = ["default", "oxford", "chatgpt", "doubao"]
+SOURCES_ORDER = ["default", "oxford", "chatgpt"]
 SOURCES = {
     "default": {
         "id": "default",
@@ -20,11 +20,6 @@ SOURCES = {
     "chatgpt-6_1-sol": {
         "id": "chatgpt-6_1-sol",
         "name": "ChatGPT 6.1 Sol generated content",
-        "license": "Public Domain",
-    },
-    "doubao": {
-        "id": "doubao",
-        "name": "Doubao generated content",
         "license": "Public Domain",
     },
 }
