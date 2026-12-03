@@ -101,7 +101,8 @@ def read_page(text: str, require_entries: bool = False) -> TopicPage:
     if not title or not page.entries:
       raise ValueError("No Oxford topic entries or heading found in HTML")
     for entry in page.entries:
-      entry["topics"] = list(dict.fromkeys([*entry.get("topics", []), title]))
+      category = entry["topics"][0]
+      entry["topics"] = [category if category == title else f"{category} - {title}"]
   elif not navigation_pages(page):
     raise ValueError("No Oxford topic navigation found in HTML")
 
@@ -117,9 +118,8 @@ def parse_topic(path: pathlib.Path) -> list[data_sources.oxford.cefr.Entry]:
   if hierarchy is not None:
     category = data_sources.oxford.vocabulary.TOPIC_CATEGORIES.get(hierarchy["category"].replace("-", "_"))
     title = " ".join("".join(page.title).split())
-    if category is None or any(entry.get("topics", [None])[0] != category for entry in page.entries):
+    topic = category if category == title else f"{category} - {title}"
+    if category is None or any(entry.get("topics") != [topic] for entry in page.entries):
       raise ValueError(f"Oxford topic filename does not match page category: {path.name}")
-    for entry in page.entries:
-      entry["topics"] = list(dict.fromkeys([category, title]))
 
   return page.entries

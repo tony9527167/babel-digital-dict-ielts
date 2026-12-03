@@ -28,7 +28,7 @@ class TopicTests(unittest.TestCase):
       document = yaml.safe_load(path.with_suffix(".yaml").read_text(encoding="utf-8"))
 
       albatross = next(entry for entry in document["entries"] if entry["headword"] == "albatross")
-      self.assertEqual(albatross["topics"], ["Animals", "Birds"])
+      self.assertEqual(albatross["topics"], ["Animals - Birds"])
       self.assertNotIn("vocabulary_lists", albatross)
       wrong = path.with_name("2026.12.02.topic.culture.birds.html")
       wrong.write_bytes(path.read_bytes())
@@ -60,8 +60,8 @@ class TopicTests(unittest.TestCase):
     document = data_sources.oxford.parser.build_source(page.entries)
     albatross = next(entry for entry in document["entries"] if entry["headword"] == "albatross")
 
-    self.assertEqual(albatross["topics"], ["Animals", "Birds"])
-    self.assertTrue(all(entry["topics"] == ["Animals", "Birds"] for entry in document["entries"]))
+    self.assertEqual(albatross["topics"], ["Animals - Birds"])
+    self.assertTrue(all(entry["topics"] == ["Animals - Birds"] for entry in document["entries"]))
 
   def test_index_includes_all_eighteen_categories_and_animals_children(self) -> None:
     index = data_sources.oxford.topics.read_page((FIXTURES / "oxford-topics.html").read_text(encoding="utf-8"))
@@ -96,10 +96,10 @@ class TopicTests(unittest.TestCase):
       self.assertEqual(entries[0].get("subtopics"), ["diet"])
       word = document["entries"][0]
       self.assertEqual(word["headword"], "abstain")
-      self.assertEqual(word["topics"], ["Food and drink", "Cooking and eating"])
+      self.assertEqual(word["topics"], ["Food and drink - Cooking and eating"])
       self.assertEqual(word["parts_of_speech"], [{"part_of_speech": "verb", "cefr": "C2"}])
       self.assertNotIn("vocabulary_lists", word)
-      self.assertTrue(all(word["topics"] == ["Food and drink", "Cooking and eating"] for word in document["entries"]))
+      self.assertTrue(all(word["topics"] == ["Food and drink - Cooking and eating"] for word in document["entries"]))
 
       with unittest.mock.patch("sys.argv", ["parser.py", directory]):
         self.assertEqual(data_sources.oxford.parser.main(), 0)
@@ -175,5 +175,5 @@ class TopicTests(unittest.TestCase):
     self.assertEqual(page.entries[0].get("word_class"), "abbreviation")
     self.assertEqual(page.entries[0]["pos"], [])
     word = data_sources.oxford.parser.build_source(page.entries)["entries"][0]
-    self.assertEqual(word["topics"], ["Communication", "Language"])
+    self.assertEqual(word["topics"], ["Communication - Language"])
     self.assertNotIn("parts_of_speech", word)
