@@ -1,4 +1,3 @@
-# cSpell:ignore indentless
 """Parse downloaded Oxford vocabulary PDFs, AWL and topic HTML into JSON and DDDF YAML."""
 
 import argparse
@@ -8,8 +7,6 @@ import json
 import pathlib
 import sys
 import typing
-
-import yaml
 
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
@@ -22,6 +19,7 @@ import data_sources.oxford.headwords
 import data_sources.oxford.vocabulary
 import data_sources.oxford.awl
 import data_sources.oxford.topics
+import tools.merge_data_sources
 
 PATH_PDFS = pathlib.Path(__file__).resolve().parent
 OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
@@ -50,13 +48,6 @@ def parse_pdf(path: str | pathlib.Path) -> list[data_sources.oxford.cefr.Entry]:
     return data_sources.oxford.phrases.parse_phrase_list(path)
 
   raise ValueError(f"Unsupported Oxford PDF filename: {path.name}")
-
-
-class SourceDumper(yaml.SafeDumper):
-  """Indent sequence items to match the repository's DDDF source files."""
-
-  def increase_indent(self, flow: bool = False, indentless: bool = False) -> None:
-    return super().increase_indent(flow, False)
 
 
 def vocabulary_list_for_path(path: pathlib.Path) -> str | None:
@@ -145,17 +136,7 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
 
 
 def render_source(document: dict[str, typing.Any]) -> str:
-  text = yaml.dump(document, Dumper=SourceDumper, allow_unicode=True, sort_keys=False, width=120)
-  lines: list[str] = []
-
-  for line in text.splitlines():
-    entity = line.lstrip().startswith(("- headword:", "- id:", "- part_of_speech:", "- definition:"))
-    if lines and (line in ("sources:", "entries:") or (entity and not lines[-1].endswith(":"))):
-      lines.append("")
-
-    lines.append(line)
-
-  return "\n".join(lines) + "\n"
+  return tools.merge_data_sources.render(document)
 
 
 def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Entry]) -> None:

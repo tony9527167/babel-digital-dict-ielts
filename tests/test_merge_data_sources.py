@@ -271,6 +271,17 @@ class MergeTests(unittest.TestCase):
     self.assertIn('ipa: "sample"', once)
     self.assertIn('part_of_speech: verb\n        cefr: B1', once)
 
+  def test_scalar_list_items_stay_adjacent(self) -> None:
+    text = HEADER + "  - headword: apple\n    vocabulary_lists:\n      - oxford-opal\n\n      - oxford-5000\n"
+    codec = tools.merge_data_sources.yaml_codec()
+    document = codec.load(text)
+
+    rendered = tools.merge_data_sources.render(document)
+
+    self.assertIn("vocabulary_lists:\n      - oxford-opal\n      - oxford-5000", rendered)
+    self.assertEqual(codec.load(rendered), document)
+    self.assertEqual(tools.merge_data_sources.render(codec.load(rendered)), rendered)
+
   def test_preserves_comments_references_and_multiline_values(self) -> None:
     codec = tools.merge_data_sources.yaml_codec()
     text = HEADER + '''  - headword: analyzer # spelling reference

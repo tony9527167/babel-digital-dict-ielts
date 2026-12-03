@@ -22,11 +22,15 @@ if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 import data_sources.metadata
+import data_sources.oxford.headwords
 
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 PATH_ENTRIES = PATH_BASE / "entries"
 PATH_SOURCES = PATH_BASE / "data_sources"
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
+DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")
+DOCUMENT_CONTENT_KEYS = ("sources", "entries")
 ENTITY_KEYS = {
     "entries": ("headword", ),
     "sources": ("id", ),
@@ -42,11 +46,18 @@ def yaml_codec() -> ruamel.yaml.YAML:
   codec.preserve_quotes = True
   codec.indent(mapping=2, sequence=4, offset=2)
   codec.width = 100
+  codec.representer.add_representer(str, represent_yaml_string)
   return codec
 
 
+def represent_yaml_string(representer: typing.Any, value: str) -> typing.Any:
+  """Keep ordinary English words readable by both YAML 1.1 and YAML 1.2 consumers."""
+  style = '"' if value.casefold() in LEGACY_YAML_BOOLEANS else None
+  return representer.represent_scalar("tag:yaml.org,2002:str", value, style=style)
+
+
 def normalize(label: str) -> str:
-  return " ".join(label.replace("’", "'").replace("™", "").replace("®", "").split()).casefold()
+  return " ".join(data_sources.oxford.headwords.remove_trademarks(label).replace("’", "'").split()).casefold()
 
 
 def headword_bucket(headword: str) -> str:
@@ -130,7 +141,23 @@ def prepare_style(value: typing.Any) -> None:
       prepare_style(child)
 
 
+def order_document_blocks(document: typing.Any) -> None:
+  """Keep the header, source declarations and entries in their canonical blocks."""
+  known = DOCUMENT_HEADER_KEYS + DOCUMENT_CONTENT_KEYS
+  keys = [key for key in DOCUMENT_HEADER_KEYS if key in document]
+  keys.extend(key for key in document if key not in known)
+  keys.extend(key for key in DOCUMENT_CONTENT_KEYS if key in document)
+  if isinstance(document, ruamel.yaml.comments.CommentedMap):
+    for key in keys:
+      document.move_to_end(key)
+  else:
+    ordered = {key: document[key] for key in keys}
+    document.clear()
+    document.update(ordered)
+
+
 def render(document: typing.Any) -> str:
+  order_document_blocks(document)
   data_sources.metadata.prepare_sources(document)
   prepare_style(document)
   stream = io.StringIO()
@@ -157,9 +184,18 @@ def render(document: typing.Any) -> str:
     previous_indent = len(previous) - len(previous.lstrip())
     entity = re.match(r"\s*- (headword|id|form|part_of_speech|text):", line)
     completed_block = previous_indent > indent and not line.lstrip().startswith("-")
+    top_level_key = line.partition(":")[0] if indent == 0 else ""
 
-    if result and result[-1] and not previous.rstrip().endswith(":") and (entity or completed_block):
+    if result and result[-1] == "" and (previous.rstrip().endswith(":") or top_level_key in DOCUMENT_HEADER_KEYS):
+      result.pop()
+
+    if result and result[-1] and (top_level_key in DOCUMENT_CONTENT_KEYS or (not previous.rstrip().endswith(":") and
+                                                                             (entity or completed_block))):
       result.append("")
+
+    if (result and result[-1] == "" and line.lstrip().startswith("- ") and previous.lstrip().startswith("- ")
+        and previous_indent == indent and not entity):
+      result.pop()
 
     result.append(line.rstrip())
     previous = line
