@@ -30,9 +30,14 @@ The parser writes JSON and DDDF YAML beside each PDF, AWL or topic word-list HTM
 previous output. Pass files or directories to limit parsing. Keep curated edits
 in `entries/`; pass selected YAML files to the merger to exclude older snapshots.
 
-Current limitation: directory parsing still expects dated AWL and topic filenames,
-so it skips newly downloaded HTML. An AWL file can be parsed explicitly, for example
-`python data_sources/oxford/parser.py data_sources/oxford/assets/Oxford-AWL-sublist01-page01.html`.
+Oxford Phrase List, OPAL and AWL parsing are opt-in, including for explicit file
+paths. Enable them independently with `--phrase-list`, `--opal` and `--awl`, or
+combine all three to parse every supported list:
+
+```sh
+python data_sources/oxford/parser.py --phrase-list --opal --awl
+```
+
 New topic filenames also fail the topic recogniser; topic import needs a code fix.
 
 The merger preserves headword spelling when choosing entry files: leading

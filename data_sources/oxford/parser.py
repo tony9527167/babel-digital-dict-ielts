@@ -161,6 +161,9 @@ def main() -> int:
                          nargs="*",
                          type=pathlib.Path,
                          help="PDF/HTML files or directories (default: this directory)")
+  arguments.add_argument("--phrase-list", action="store_true", help="Include the Oxford Phrase List")
+  arguments.add_argument("--opal", action="store_true", help="Include Oxford OPAL words and phrases")
+  arguments.add_argument("--awl", action="store_true", help="Include the Oxford Academic Word List")
   options = arguments.parse_args()
   paths = sorted({
       pdf
@@ -169,7 +172,7 @@ def main() -> int:
           #
           list(path.glob("*.pdf")) +
           #
-          list(path.glob("*.Oxford-AWL-*.html")) +
+          list(path.glob("*Oxford-AWL-*.html")) +
           #
           list(path.glob("topic.*.*.html")) + list(path.glob("*.topic.*.*.html")) +
           list(path.glob("*Oxford-Topic-*.html"))
@@ -178,6 +181,13 @@ def main() -> int:
   })
   if not paths:
     arguments.error("No Oxford PDF or AWL HTML files found")
+
+  optional_lists = (
+      ("Oxford-Phrase-List", options.phrase_list),
+      ("OPAL_", options.opal),
+      ("Oxford-AWL-", options.awl),
+  )
+  paths = [path for path in paths if all(enabled or marker not in path.name for marker, enabled in optional_lists)]
 
   try:
     for path in paths:
