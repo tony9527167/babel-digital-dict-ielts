@@ -46,6 +46,6 @@ class BuildMetadataTests(unittest.TestCase):
           result = tools.querier.main()
 
         self.assertEqual(result, 0)
-        self.assertEqual(output.getvalue(), f"Dictionary: {path}\nEntries: 1\nBuilt at: {expected}\n")
+        self.assertEqual(output.getvalue(), f"Dictionary: {path}\nEntries: 1\nBuilt at: {expected}\nSize: 0.00 MB\n")
         dictionary = tools.querier.load_dictionary(path)
         self.assertEqual(tools.querier.find_matches(dictionary, "whim"), ([0], True))

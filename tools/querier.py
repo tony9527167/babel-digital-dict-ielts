@@ -2,7 +2,6 @@
 """Query build/output.dddc by exact word or prefix."""
 import argparse
 import datetime
-import os
 import pathlib
 import sys
 import dataclasses
@@ -19,6 +18,7 @@ import tools.dddc
 
 PATH_DICTIONARY = tools.paths.PATH_BUILD_OUTPUT
 MAX_RESULTS = 10
+BYTES_PER_MEGABYTE = 1024 * 1024
 POS_ABBREVIATIONS = {
     "adjective": tools.dddf_pos.POS_ADJECTIVE,
     "adverb": tools.dddf_pos.POS_ADVERB,
@@ -145,17 +145,14 @@ def print_info(dictionary: Dictionary, path: pathlib.Path) -> None:
   built_at = dictionary.metadata.get("built_at")
   if built_at is None:
     print("Built at: unknown")
-    return
+  else:
+    if type(built_at) is not int:
+      raise ValueError("Invalid built_at: expected an integer Unix timestamp")
 
-  if type(built_at) is not int:
-    raise ValueError("Invalid built_at: expected an integer Unix timestamp")
+    timestamp = datetime.datetime.fromtimestamp(built_at, datetime.timezone.utc)
+    print(f"Built at: {timestamp:%Y-%m-%d %H:%M UTC}")
 
-  timestamp = datetime.datetime.fromtimestamp(built_at, datetime.timezone.utc)
-  print(f"Built at: {timestamp:%Y-%m-%d %H:%M UTC}")
-
-  st = os.stat(path)
-  size_in_human = f"{st.st_size / (1024 * 1024):.2f}"
-  print(f"Size: {size_in_human} MB")
+  print(f"Size: {len(dictionary.data) / BYTES_PER_MEGABYTE:.2f} MB")
 
 
 def main() -> int:

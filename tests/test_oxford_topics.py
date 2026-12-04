@@ -100,6 +100,10 @@ class TopicTests(unittest.TestCase):
       self.assertNotIn("vocabulary_lists", word)
       self.assertTrue(all(word["topics"] == ["Food and drink - Cooking and eating"] for word in document["entries"]))
 
+      with unittest.mock.patch("sys.argv", ["parser.py", str(path)]):
+        self.assertEqual(data_sources.oxford.parser.main(), 0)
+
+      path.rename(path.with_name("topic.food-and-drink.cooking-and-eating.html"))
       with unittest.mock.patch("sys.argv", ["parser.py", directory]):
         self.assertEqual(data_sources.oxford.parser.main(), 0)
 
