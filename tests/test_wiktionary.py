@@ -1,3 +1,4 @@
+# cspell:ignore wiktextract
 """Tests for Simple English Wiktionary download and conversion."""
 
 import io
@@ -215,6 +216,22 @@ class WiktionaryTests(unittest.TestCase):
 
     self.assertEqual(result, 0)
     parse.assert_called_once_with(expected, ["entries/"], expected.parent)
+
+  def test_parser_output_directory_with_external_source(self):
+    source = pathlib.Path("downloads/raw-wiktextract-data.jsonl")
+    default_output = pathlib.Path(__file__).resolve().parents[1] / "data_sources/wiktionary/assets"
+    for output in (None, pathlib.Path("custom-output")):
+      with self.subTest(output=output):
+        arguments = ["parser.py", "--source", str(source), "--headwords-from", "entries/"]
+        if output is not None:
+          arguments.extend(["--output", str(output)])
+
+        with unittest.mock.patch("sys.argv", arguments):
+          with unittest.mock.patch("data_sources.wiktionary.parser.parse", return_value={}) as parse:
+            result = data_sources.wiktionary.parser.main()
+
+        self.assertEqual(result, 0)
+        parse.assert_called_once_with(source, ["entries/"], output or default_output)
 
   def test_parser_prints_only_brief_statistics(self):
     report = {"requested": 3, "found": 2, "exported": 2, "missing": ["missing-word"], "incomplete": ["unfinished-word"]}

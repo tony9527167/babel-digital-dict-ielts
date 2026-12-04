@@ -2,6 +2,7 @@
 """Query build/output.dddc by exact word or prefix."""
 import argparse
 import datetime
+import os
 import pathlib
 import sys
 import dataclasses
@@ -138,8 +139,8 @@ def print_entry(entry: dict[str, typing.Any], detailed: bool) -> None:
     print("")
 
 
-def print_info(dictionary: Dictionary) -> None:
-  print(f"Dictionary: {PATH_DICTIONARY}")
+def print_info(dictionary: Dictionary, path: pathlib.Path) -> None:
+  print(f"Dictionary: {path}")
   print(f"Entries: {len(dictionary.entry_records)}")
   built_at = dictionary.metadata.get("built_at")
   if built_at is None:
@@ -151,6 +152,10 @@ def print_info(dictionary: Dictionary) -> None:
 
   timestamp = datetime.datetime.fromtimestamp(built_at, datetime.timezone.utc)
   print(f"Built at: {timestamp:%Y-%m-%d %H:%M UTC}")
+
+  st = os.stat(path)
+  size_in_human = f"{st.st_size / (1024 * 1024):.2f}"
+  print(f"Size: {size_in_human} MB")
 
 
 def main() -> int:
@@ -165,7 +170,7 @@ def main() -> int:
   try:
     dictionary = load_dictionary(PATH_DICTIONARY)
     if args.info:
-      print_info(dictionary)
+      print_info(dictionary, path=PATH_DICTIONARY)
       if not query:
         return 0
 

@@ -1,7 +1,9 @@
-"""Download validated Simple English Wiktionary JSONL snapshots."""
+# cSpell:ignore wiktextract
+"""Download validated English and Simple English Wiktionary JSONL snapshots."""
 
 import argparse
 import collections.abc
+import gzip
 import json
 import pathlib
 import sys
@@ -15,12 +17,17 @@ import data_sources.downloads
 import tools.paths
 
 URL_SIMPLE_ENGLISH = "https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl"
+URL_ENGLISH = "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+PATH_FULL_SOURCE = tools.paths.PATH_WIKTIONARY_ASSETS / "full" / "raw-wiktextract-data.jsonl.gz"
 PATH_ASSETS = tools.paths.PATH_WIKTIONARY_ASSETS
 
 
 def records(path: pathlib.Path, *, english_only: bool = False) -> collections.abc.Iterator[dict[str, typing.Any]]:
   """Stream word records, skipping whitespace entries and hard redirects."""
-  with path.open(encoding="utf-8") as source:
+  with path.open("rb") as probe:
+    compressed = probe.read(2) == b"\x1f\x8b"
+  source_file = gzip.open(path, "rt", encoding="utf-8") if compressed else path.open(encoding="utf-8")
+  with source_file as source:
     for number, line in enumerate(source, 1):
       if not line.strip():
         continue
@@ -43,14 +50,14 @@ def records(path: pathlib.Path, *, english_only: bool = False) -> collections.ab
         raise ValueError(f"{path}:{number}: {error}") from error
 
 
-def download(destination: pathlib.Path) -> bool:
+def download(destination: pathlib.Path, url: str = URL_SIMPLE_ENGLISH) -> bool:
   if destination.exists():
     print(f"Skipped existing snapshot: {destination}", flush=True)
     return False
 
   destination.parent.mkdir(parents=True, exist_ok=True)
   with data_sources.downloads.snapshot(destination) as temporary_path:
-    request = urllib.request.Request(URL_SIMPLE_ENGLISH, headers={"User-Agent": "babel-digital-dict"})
+    request = urllib.request.Request(url, headers={"User-Agent": "babel-digital-dict"})
     with urllib.request.urlopen(request, timeout=data_sources.downloads.DOWNLOAD_TIMEOUT_SECONDS) as response:
       with temporary_path.open("wb") as output:
         size = data_sources.downloads.copy_response(response, output)
@@ -65,10 +72,16 @@ def download(destination: pathlib.Path) -> bool:
 
 def main() -> int:
   parser = argparse.ArgumentParser(description=__doc__)
-  parser.add_argument("--output", type=pathlib.Path, default=PATH_ASSETS)
+  parser.add_argument("--output", type=pathlib.Path)
+  parser.add_argument("--edition", choices=("simple", "full"), default="simple")
   args = parser.parse_args()
   try:
-    download(args.output / tools.paths.PATH_WIKTIONARY_SOURCE.name)
+    source = PATH_FULL_SOURCE if args.edition == "full" else tools.paths.PATH_WIKTIONARY_SOURCE
+    destination = (args.output or source.parent) / source.name
+    if args.edition == "full":
+      download(destination, URL_ENGLISH)
+    else:
+      download(destination)
   except (OSError, ValueError) as error:
     print(f"Error: {error}", file=sys.stderr)
     return 1

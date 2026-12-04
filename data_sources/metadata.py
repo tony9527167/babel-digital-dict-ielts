@@ -5,6 +5,7 @@ import typing
 SOURCE_ID_DEFAULT = "default"
 SOURCE_ID_OXFORD = "oxford"
 SOURCE_ID_MY_NEW_WORD = "my-new-word"
+SOURCE_ID_WIKTIONARY = "wiktionary"
 SOURCE_ID_WIKTIONARY_SIMPLE = "wiktionary-simple"
 SOURCE_ID_CHATGPT = "chatgpt"
 
@@ -13,6 +14,7 @@ SOURCES_ORDER = [
     SOURCE_ID_OXFORD,
     SOURCE_ID_MY_NEW_WORD,
     SOURCE_ID_WIKTIONARY_SIMPLE,
+    SOURCE_ID_WIKTIONARY,
     SOURCE_ID_CHATGPT,
 ]
 
@@ -38,6 +40,12 @@ SOURCES = {
         "id": SOURCE_ID_WIKTIONARY_SIMPLE,
         "name": "Simple English Wiktionary",
         "url": "https://simple.wiktionary.org/",
+        "license": "CC-BY-SA and GFDL",
+    },
+    SOURCE_ID_WIKTIONARY: {
+        "id": SOURCE_ID_WIKTIONARY,
+        "name": "English Wiktionary",
+        "url": "https://en.wiktionary.org/",
         "license": "CC-BY-SA and GFDL",
     },
     SOURCE_ID_CHATGPT: {

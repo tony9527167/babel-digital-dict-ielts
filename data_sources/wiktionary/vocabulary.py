@@ -11,11 +11,13 @@ POS_ABBREVIATIONS = {
     "adj": tools.dddf_pos.POS_ADJECTIVE,
     "adv": tools.dddf_pos.POS_ADVERB,
     "name": tools.dddf_pos.POS_NOUN,
+    #
     "pron": tools.dddf_pos.POS_PRONOUN,
     "det": tools.dddf_pos.POS_DETERMINER,
     "prep": tools.dddf_pos.POS_PREPOSITION,
     "conj": tools.dddf_pos.POS_CONJUNCTION,
     "intj": tools.dddf_pos.POS_EXCLAMATION,
+    #
     "num": tools.dddf_pos.POS_NUMBER,
     "article": tools.dddf_pos.POS_ARTICLE,
 }

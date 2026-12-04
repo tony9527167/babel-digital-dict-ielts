@@ -25,8 +25,8 @@ ignorePaths:
   - data_sources/oxford/assets/*.json
   - data_sources/oxford/assets/*.yaml
   - data_sources/oxford/assets/navigation/*.html
-  - data_sources/wiktionary/assets/*.yaml
-  - data_sources/wiktionary/assets/*.jsonl
+  - data_sources/wiktionary/assets/**/*.yaml
+  - data_sources/wiktionary/assets/**/*.jsonl
   - data_sources/chatgpt/**/*.yaml
 
 files:
