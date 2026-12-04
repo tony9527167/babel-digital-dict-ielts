@@ -19,3 +19,23 @@ TODO.*
 
 # Build
 build/
+
+# Downloaded sources and parser output
+/data_sources/oxford/assets/
+/data_sources/wiktionary/assets/
+/data_sources/oxford/*.html
+/data_sources/oxford/*.pdf
+/data_sources/oxford/*.yaml
+/data_sources/oxford/*.json
+!/data_sources/oxford/build.json
+/data_sources/my-new-word/assets/*.yaml
+
+# Compiled dictionaries and other build output
+*.dddc
+dist/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Merged dictionary output
+/entries/
