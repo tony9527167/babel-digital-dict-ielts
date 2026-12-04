@@ -10,6 +10,7 @@ import unicodedata
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
+import data_sources.metadata
 import data_sources.wiktionary.fetch
 import data_sources.wiktionary.vocabulary
 import tools.paths
@@ -18,15 +19,10 @@ import tools.merge_data_sources
 import tools.vocabulary
 import tools.timing
 
-SOURCE_ID = "wiktionary-simple"
 MAX_EXAMPLES_PER_SENSE = 2
 
-SOURCE = {
-    "id": SOURCE_ID,
-    "name": "Simple English Wiktionary",
-    "url": "https://simple.wiktionary.org/",
-    "license": "CC-BY-SA and GFDL",
-}
+SOURCE_ID = data_sources.metadata.SOURCE_ID_WIKTIONARY_SIMPLE
+SOURCE = data_sources.metadata.SOURCES[SOURCE_ID]
 
 POS_ABBREVIATIONS = data_sources.wiktionary.vocabulary.POS_ABBREVIATIONS
 

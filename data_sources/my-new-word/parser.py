@@ -8,17 +8,13 @@ import typing
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
+import data_sources.metadata
 import tools.merge_data_sources
 
 PATH_ASSETS = pathlib.Path(__file__).resolve().parent / "assets"
 
-SOURCE_ID = "my-new-word"
-SOURCE = {
-    "id": SOURCE_ID,
-    "name": "My new word vocabulary",
-    "url": "https://github.com/tony9527167/babel-digital-dict-ielts",
-    "license": "Public Domain",
-}
+SOURCE_ID = data_sources.metadata.SOURCE_ID_MY_NEW_WORD
+SOURCE = data_sources.metadata.SOURCES[SOURCE_ID]
 
 
 def parse(path: pathlib.Path) -> dict[str, typing.Any]:
@@ -28,7 +24,7 @@ def parse(path: pathlib.Path) -> dict[str, typing.Any]:
       "format": "DDDF",
       "version": 1,
       "language": "en",
-      "sources": [SOURCE],
+      "sources": [dict(SOURCE)],
       "entries": [{
           "headword": headword,
           "source_ids": [SOURCE_ID]

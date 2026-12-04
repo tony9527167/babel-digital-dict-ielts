@@ -24,7 +24,8 @@ import tools.vocabulary
 
 PATH_ASSETS = tools.paths.PATH_OXFORD_ASSETS
 
-OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
+SOURCE_ID = data_sources.metadata.SOURCE_ID_OXFORD
+OXFORD_SOURCE = data_sources.metadata.SOURCES[SOURCE_ID]
 
 
 def vocabulary_list_for_path(path: pathlib.Path) -> str | None:
