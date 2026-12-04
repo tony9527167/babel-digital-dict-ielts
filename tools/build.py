@@ -17,6 +17,9 @@ def main() -> int:
   steps: list[list[str]] = []
   sources = sorted(path for path in (PATH_ROOT / "data_sources").iterdir() if path.is_dir())
   for source in sources:
+    if source.name == "wiktionary":
+      steps.append(["tools/merge_data_sources.py", "data_sources/my-new-word/assets/", "--phrase-list"])
+
     path_config = source / "build.json"
     arguments = json.loads(path_config.read_text(encoding="utf-8")) if path_config.is_file() else {}
     for name in ("fetch.py", "parser.py"):
