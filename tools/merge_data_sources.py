@@ -35,6 +35,7 @@ PATH_SAMPLES = PATH_SOURCES / "chatgpt"
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 
 EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
+EXCLUDE_FIELDS = frozenset({"entries.uk_ipa_url", "entries.us_ipa_url"})
 
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
 DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")
@@ -108,6 +109,21 @@ def merge_value(target: typing.Any, incoming: typing.Any, field: str = "") -> No
           indexed[key] = target[-1]
       else:
         merge_value(match, value, field)
+
+
+def exclude_fields(value: typing.Any, path: str = "") -> None:
+  """Remove configured dot-separated field paths, applying paths to every list item."""
+  if isinstance(value, collections.abc.MutableMapping):
+    for key in list(value):
+      field_path = f"{path}.{key}" if path else str(key)
+      if field_path in EXCLUDE_FIELDS:
+        del value[key]
+      else:
+        exclude_fields(value[key], field_path)
+
+  elif isinstance(value, collections.abc.MutableSequence):
+    for child in value:
+      exclude_fields(child, path)
 
 
 def load_document(path: pathlib.Path) -> typing.Any:
@@ -204,6 +220,7 @@ def load_sources(paths: list[pathlib.Path], phrase_list: bool = False) -> typing
   for index, path in enumerate(files, start=1):
     print(f"Source [{index}/{len(files)}] Loading {path}", file=sys.stderr, flush=True)
     document = load_document(path)
+    exclude_fields(document)
     expanded = []
 
     for entry in document["entries"]:
@@ -226,6 +243,7 @@ def load_sources(paths: list[pathlib.Path], phrase_list: bool = False) -> typing
 
 @tools.timing.time_it
 def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None:
+  exclude_fields(target)
   target["entries"] = [entry for entry in target["entries"] if not EXCLUDE_HEADWORD(normalize(entry["headword"]))]
   incoming = yaml_codec().load("entries: []\n")
 
@@ -237,6 +255,7 @@ def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None
       copy.deepcopy(entry) for entry in source["entries"]
       if headword_bucket(entry["headword"]) == letter and not EXCLUDE_HEADWORD(normalize(entry["headword"]))
   ]
+  exclude_fields(incoming)
   if not incoming["entries"]:
     data_sources.metadata.prepare_sources(target)
     return
