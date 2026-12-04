@@ -18,6 +18,13 @@ Sample output:
     Animals:
     ...
 
+  POS
+    Noun:
+    Verb:
+    Adjective:
+    Adverb:
+    ...
+
   headword (POS + definition(s)):
   headword (IPA + POS + definition(s) + example(s)):
 """
@@ -25,10 +32,15 @@ Sample output:
 import dataclasses
 import pathlib
 import typing
+import os.path
 
 import yaml
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent.parent / "entries"
+PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+PATH_ENTRIES = PATH_ROOT / "entries"
+PATH_BUILD_OUTPUT = os.path.join(PATH_ROOT, "build", "output.dddc")
+
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2", "Other")
 
 
@@ -40,6 +52,7 @@ class EntryCounts:
   examples: set[str] = dataclasses.field(default_factory=set)
   cefr: dict[str, str] = dataclasses.field(default_factory=dict)
   topics: dict[str, set[str]] = dataclasses.field(default_factory=dict)
+  pos: dict[str, set[str]] = dataclasses.field(default_factory=dict)
 
   def add(self, entry: dict[str, typing.Any]) -> None:
     headword = entry["headword"]
@@ -62,9 +75,11 @@ class EntryCounts:
       candidate = part.get("cefr", "Other")
       if candidate in CEFR_LEVELS and CEFR_LEVELS.index(candidate) < CEFR_LEVELS.index(level):
         level = candidate
-      if not (part.get("part_of_speech") or "").strip():
+      part_of_speech = (part.get("part_of_speech") or "").strip()
+      if not part_of_speech:
         continue
 
+      self.pos.setdefault(part_of_speech, set()).add(headword)
       for sense in part.get("senses") or []:
         if not (sense.get("definition") or "").strip():
           continue
@@ -97,8 +112,8 @@ def count_entries(directory: pathlib.Path) -> EntryCounts:
 
 
 def main() -> None:
-  counts = count_entries(PATH_BASE)
-  print(f"headword(exclude phrases): {len(counts.headwords):,}")
+  counts = count_entries(PATH_ENTRIES)
+  print(f"\nheadword(exclude phrases): {len(counts.headwords):,}")
   print(f"entry: {counts.entries:,}")
   print("\nOxford CEFR")
   for level in CEFR_LEVELS:
@@ -108,8 +123,20 @@ def main() -> None:
   for category, headwords in sorted(counts.topics.items()):
     print(f"  {category}: {len(headwords):,}")
 
+  print("\nPOS")
+  for part_of_speech, headwords in sorted(counts.pos.items()):
+    print(f"  {part_of_speech.capitalize()}: {len(headwords):,}")
+
   print(f"\nheadword (POS + definition(s)): {len(counts.definitions):,}")
   print(f"headword (IPA + POS + definition(s) + example(s)): {len(counts.examples):,}")
+
+  if os.path.exists(PATH_BUILD_OUTPUT):
+    print(f"\nBuild output file exists: {PATH_BUILD_OUTPUT}")
+    st = os.stat(PATH_BUILD_OUTPUT)
+    size_in_human = f"{st.st_size / (1024 * 1024):.2f} MB"
+    print(f"  Size: {size_in_human}")
+
+  print("")
 
 
 if __name__ == "__main__":

@@ -11,6 +11,22 @@ import tools.analyse
 
 class CountEntriesTests(unittest.TestCase):
 
+  def test_pos_counts_unique_headwords_without_phrases_or_references(self) -> None:
+    counts = tools.analyse.EntryCounts()
+    entry = {
+        "headword": "sample",
+        "parts_of_speech": [{"part_of_speech": "noun"}, {"part_of_speech": "verb"},
+                            {"part_of_speech": " "}, {}],
+    }
+
+    counts.add(entry)
+    counts.add(entry)
+    counts.add({"headword": "specimen", "parts_of_speech": [{"part_of_speech": "noun"}]})
+    counts.add({"headword": "sample size", "parts_of_speech": [{"part_of_speech": "noun"}]})
+    counts.add({"headword": "samples", "ref": "sample", "parts_of_speech": [{"part_of_speech": "noun"}]})
+
+    self.assertEqual(counts.pos, {"noun": {"sample", "specimen"}, "verb": {"sample"}})
+
   def test_excludes_phrases_and_counts_unique_category_membership(self) -> None:
     counts = tools.analyse.EntryCounts()
     entry = {

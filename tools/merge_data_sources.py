@@ -34,7 +34,7 @@ PATH_SAMPLES = PATH_SOURCES / "chatgpt"
 
 CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 
-EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) <= 3
+EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
 
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
 DOCUMENT_HEADER_KEYS = ("format", "version", "language", "translations")

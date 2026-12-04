@@ -2,6 +2,7 @@
 """Convert selected Simple English Wiktionary records into DDDF source files."""
 
 import argparse
+import collections.abc
 import glob
 import pathlib
 import sys
@@ -15,6 +16,8 @@ import data_sources.wiktionary.fetch
 import tools.dddf_pos
 import tools.merge_data_sources
 import tools.timing
+
+EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
 
 SOURCE_ID = "wiktionary-simple"
 MAX_EXAMPLES_PER_SENSE = 2
@@ -151,6 +154,10 @@ def parse(source: pathlib.Path, inputs: list[str], output: pathlib.Path) -> dict
   selected: dict[str, list[dict]] = {}
   for record in data_sources.wiktionary.fetch.records(source):
     word = normalize(record["word"])
+
+    if EXCLUDE_HEADWORD(word):
+      continue
+
     if record.get("lang_code") == "en" and word in vocabulary:
       selected.setdefault(word, []).append(record)
 
@@ -168,6 +175,7 @@ def parse(source: pathlib.Path, inputs: list[str], output: pathlib.Path) -> dict
     if "parts_of_speech" not in entry:
       incomplete.append(word)
       continue
+
     if any(not sense.get("examples") for part in entry["parts_of_speech"] for sense in part["senses"]):
       incomplete.append(word)
     buckets.setdefault(tools.merge_data_sources.headword_bucket(word), []).append(entry)

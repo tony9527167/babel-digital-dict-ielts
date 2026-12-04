@@ -2,6 +2,7 @@
 
 import argparse
 import collections
+import collections.abc
 import copy
 import json
 import pathlib
@@ -25,12 +26,7 @@ PATH_ASSETS = PATH_BASE / "assets"
 
 OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
 
-BLACKLISTED_HEADWORDS = frozenset({"18"})
-
-
-def is_excluded_headword(headword: str) -> bool:
-  """Exclude blacklisted words and bound forms such as suffixes."""
-  return headword in BLACKLISTED_HEADWORDS or headword.startswith("-")
+EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
 
 
 def vocabulary_list_for_path(path: pathlib.Path) -> str | None:
@@ -55,7 +51,8 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
   for entry in entries:
     entry = copy.deepcopy(entry)
     entry["headword"] = data_sources.oxford.headwords.remove_trademarks(entry["headword"])
-    if is_excluded_headword(entry["headword"]):
+
+    if EXCLUDE_HEADWORD(entry["headword"]):
       continue
 
     if entry.get("topics"):
@@ -67,7 +64,7 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
 
     if not entry["pos"]:
       for headword in data_sources.oxford.headwords.expand_phrase_headwords(entry["headword"]):
-        if is_excluded_headword(headword):
+        if EXCLUDE_HEADWORD(headword):
           continue
 
         word = words.setdefault(headword, {"headword": headword, "source_ids": [OXFORD_SOURCE["id"]]})
@@ -78,7 +75,8 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
 
         if entry.get("vocabulary_lists"):
           memberships = word.setdefault("vocabulary_lists", [])
-          memberships.extend(identifier for identifier in entry.get("vocabulary_lists", []) if identifier not in memberships)
+          memberships.extend(identifier for identifier in entry.get("vocabulary_lists", [])
+                             if identifier not in memberships)
       continue
 
     word = words.setdefault(entry["headword"], {"headword": entry["headword"], "source_ids": [OXFORD_SOURCE["id"]]})
@@ -89,7 +87,8 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
 
     if entry.get("vocabulary_lists"):
       memberships = word.setdefault("vocabulary_lists", [])
-      memberships.extend(identifier for identifier in entry.get("vocabulary_lists", []) if identifier not in memberships)
+      memberships.extend(identifier for identifier in entry.get("vocabulary_lists", [])
+                         if identifier not in memberships)
 
     parts = word.setdefault("parts_of_speech", [])
 
@@ -140,7 +139,7 @@ def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Ent
   for entry in entries:
     entry["headword"] = data_sources.oxford.headwords.remove_trademarks(entry["headword"])
 
-  entries = [entry for entry in entries if not is_excluded_headword(entry["headword"])]
+  entries = [entry for entry in entries if not EXCLUDE_HEADWORD(entry["headword"])]
   document = build_source(entries, vocabulary_list_for_path(path))
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                                        encoding="utf-8",

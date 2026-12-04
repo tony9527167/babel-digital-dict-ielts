@@ -18,7 +18,7 @@ FIXTURE = pathlib.Path(__file__).parent / "fixtures" / "oxford-awl.html"
 
 class AcademicWordListTests(unittest.TestCase):
 
-  def test_bound_forms_are_excluded_from_exports(self) -> None:
+  def test_bound_forms_are_preserved_in_exports(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
       path = pathlib.Path(directory) / "2026-12-02.Oxford-AWL-sublist04-page01.html"
       path.write_text('''<ul class="wordlist-oxford3000">
@@ -32,8 +32,8 @@ class AcademicWordListTests(unittest.TestCase):
       data_sources.oxford.parser.write_results(path, entries)
       exported = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
 
-      self.assertEqual([entry["headword"] for entry in source["entries"]], ["dimension"])
-      self.assertEqual([entry["headword"] for entry in exported], ["dimension"])
+      self.assertEqual([entry["headword"] for entry in source["entries"]], ["-dimensional", "dimension"])
+      self.assertEqual([entry["headword"] for entry in exported], ["-dimensional", "dimension"])
 
   def test_real_page_preserves_labels_sublist_and_export_membership(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
