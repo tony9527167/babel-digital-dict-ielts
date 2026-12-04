@@ -24,15 +24,10 @@ ignorePaths:
   - data_sources/oxford/assets/*.html
   - data_sources/oxford/assets/*.json
   - data_sources/oxford/assets/*.yaml
+  - data_sources/oxford/assets/navigation/*.html
   - data_sources/wiktionary/assets/*.yaml
   - data_sources/wiktionary/assets/*.jsonl
   - data_sources/chatgpt/**/*.yaml
-
-overrides:
-  - filename: "entries/*.yaml"
-    # Phonetic transcriptions are not English prose.
-    ignoreRegExpList:
-      - '/^\s*ipa:.*$/gm'
 
 files:
   - "**/*.{py,md,json,yaml,yml}"

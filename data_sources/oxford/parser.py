@@ -129,10 +129,6 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
   }
 
 
-def render_source(document: dict[str, typing.Any]) -> str:
-  return tools.merge_data_sources.render(document)
-
-
 def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Entry]) -> None:
   entries = copy.deepcopy(entries)
   for entry in entries:
@@ -143,7 +139,7 @@ def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Ent
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                                        encoding="utf-8",
                                        newline="\n")
-  path.with_suffix(".yaml").write_text(render_source(document), encoding="utf-8", newline="\n")
+  path.with_suffix(".yaml").write_text(tools.merge_data_sources.render(document), encoding="utf-8", newline="\n")
 
 
 def main() -> int:

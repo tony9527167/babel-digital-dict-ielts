@@ -12,8 +12,6 @@ class EntryDetails(typing.TypedDict, total=False):
   subtopics: list[str]
   word_class: str
   sublist: int
-  functional_area: str
-  illustrations: list[str]
 
 
 class Entry(EntryDetails):

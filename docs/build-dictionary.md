@@ -38,10 +38,10 @@ python data_sources/oxford/parser.py
 ```
 
 The parser removes trademark symbols from headwords and writes JSON and DDDF
-YAML beside downloaded PDFs and AWL HTML, marking actual list
+YAML beside downloaded vocabulary and topic HTML, marking actual list
 membership with `vocabulary_lists`. See the
-[Oxford guide](../data_sources/oxford/README.md) for import details and current
-HTML filename limitations. Downloads and generated files live in
+[Oxford guide](../data_sources/oxford/README.md) for import details and supported
+HTML filenames. Downloads and generated files live in
 `data_sources/oxford/assets/`.
 
 To supplement existing vocabulary with definitions and examples, follow the
