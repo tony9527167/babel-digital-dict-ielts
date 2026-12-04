@@ -62,7 +62,7 @@ def main() -> int:
       print(f"No matches for {query!r}.", file=sys.stderr)
       return 1
 
-    for entry in entries:
+    for entry in entries[:tools.querier.MAX_RESULTS]:
       tools.querier.print_entry(entry, detailed)
 
   except (OSError, ValueError, KeyError, TypeError) as error:

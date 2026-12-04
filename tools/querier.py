@@ -18,6 +18,7 @@ HEADER = struct.Struct("<4s9I")
 SEARCH_RECORD = struct.Struct("<3I")
 ENTRY_RECORD = struct.Struct("<2I")
 PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent.parent / "build" / "output.dddc"
+MAX_RESULTS = 10
 POS_ABBREVIATIONS = {
     "adjective": tools.dddf_pos.POS_ADJECTIVE,
     "adverb": tools.dddf_pos.POS_ADVERB,
@@ -141,7 +142,7 @@ def main() -> int:
       print(f"No matches for {query!r}.", file=sys.stderr)
       return 1
 
-    for entry_id in entry_ids:
+    for entry_id in entry_ids[:MAX_RESULTS]:
       print_entry(dictionary.entry(entry_id), detailed)
 
   except FileNotFoundError:
