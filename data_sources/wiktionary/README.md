@@ -19,6 +19,7 @@ python tools/check_wiktionary_coverage.py
 - Files default to `data_sources/wiktionary/assets/`. Existing downloads are skipped.
 - `--headwords-from` accepts a YAML file, directory or quoted glob; repeat it to
   combine inputs. Matching is case-sensitive; spelling references stay references.
+  Empty directories are skipped; the combined inputs must contain DDDF files.
 - The parser imports definitions, available examples, labels and UK IPA. Parsing
   and merging work offline.
 - Parser `--source FILE` selects the JSONL; exports default to its directory.

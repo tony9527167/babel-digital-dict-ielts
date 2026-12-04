@@ -24,7 +24,6 @@ SOURCE = {
     "name": "Simple English Wiktionary",
     "url": "https://simple.wiktionary.org/",
     "license": "CC-BY-SA and GFDL",
-    "attribution": "Simple English Wiktionary contributors",
 }
 
 POS_ABBREVIATIONS = {
@@ -54,9 +53,13 @@ def input_files(inputs: list[str]) -> list[pathlib.Path]:
     matches = sorted(path.rglob("*.yaml")) + sorted(path.rglob("*.yml")) if path.is_dir() else [
         pathlib.Path(match) for match in glob.glob(value)
     ]
-    if not matches:
+    if not matches and not path.is_dir():
       raise ValueError(f"No DDDF files match: {value}")
     files.update(matches)
+
+  if not files:
+    raise ValueError("No DDDF files found in the supplied inputs")
+
   return sorted(files)
 
 

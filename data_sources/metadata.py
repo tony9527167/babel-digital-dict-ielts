@@ -8,14 +8,12 @@ SOURCES = {
         "id": "default",
         "name": "analysis of Cambridge English IELTS material",
         "url": "https://github.com/tony9527167/babel-digital-dict",
-        "attribution": "babel-digital-dict contributors",
     },
     "oxford": {
         "id": "oxford",
         "name": "Oxford Learner's Dictionary",
         "url": "https://www.oxfordlearnersdictionaries.com/wordlists/",
         "license": "Proprietary",
-        "attribution": "(c) Oxford University Press",
     },
     "chatgpt-6_1-sol": {
         "id": "chatgpt-6_1-sol",

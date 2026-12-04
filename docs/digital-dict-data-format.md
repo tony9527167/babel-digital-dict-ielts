@@ -72,7 +72,6 @@ sources:
   - id: default # Used when a sense omits source_ids.
     name: Project-authored example content
     license: MIT
-    attribution: babel-digital-dict contributors
     url: "https://github.com/tony9527167/babel-digital-dict"
 
   - id: chatgpt-6_1-sol
