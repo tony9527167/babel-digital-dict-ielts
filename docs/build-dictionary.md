@@ -78,6 +78,7 @@ Run the [validation checks](validation.md) and review content completeness.
 
 ```sh
 python tools/dddf_convert.py
+python tools/querier.py --info
 python tools/querier.py abandon
 python tools/querier.py aba
 ```
@@ -87,5 +88,10 @@ tool reads. Queries support exact and prefix matches, including spelling referen
 and inflections. Use `--src DIRECTORY` and `--output FILE` for a separate build;
 the query tool currently has no input-path option. CI explicitly builds
 `build/output.dddc` for its downloadable artifact.
+
+Each build records `built_at` as Unix seconds in its metadata. `--info` shows
+the dictionary path, entry count and build time in UTC; older files show an
+unknown build time. Add `--built-at SECONDS` to the converter for reproducible
+builds with a fixed timestamp, for example `--built-at 0`.
 
 For later changes, see [Update sources and entries](update-dictionary.md).

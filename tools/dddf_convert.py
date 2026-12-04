@@ -4,6 +4,7 @@ import argparse
 import pathlib
 import typing
 import sys
+import time
 
 import yaml
 import msgpack
@@ -36,6 +37,7 @@ def parse_arguments() -> argparse.Namespace:
       default=PATH_OUTPUT_DEFAULT,
       help="output file path, such as path/to/my-dict.dddc",
   )
+  parser.add_argument("--built-at", type=int, help="fixed build Unix timestamp in seconds for reproducible output")
   return parser.parse_args()
 
 
@@ -152,8 +154,9 @@ def encode_entries(full_entries: list[dict[str, typing.Any]]) -> list[bytes]:
   return [typing.cast(bytes, msgpack.packb(entry, use_bin_type=True)) for entry in full_entries]
 
 
-def encode_metadata(docs: list[dict[str, typing.Any]]) -> bytes:
+def encode_metadata(docs: list[dict[str, typing.Any]], built_at: int | None = None) -> bytes:
   meta = {
+      "built_at": int(time.time()) if built_at is None else built_at,
       "docs": [{
           "language": doc.get("language", DEFAULT_LANGUAGE),
           "translations": doc.get("translations", []),
@@ -243,7 +246,7 @@ def main() -> None:
   print(f"Encoded entries bytes={total_bytes}")
   print(f"  Largest entry bytes={largest_bytes}")
 
-  encoded_metadata = encode_metadata(docs)
+  encoded_metadata = encode_metadata(docs, built_at=args.built_at)
   print(f"Encoded metadata bytes={len(encoded_metadata)}")
 
   compact_data = build_compact(encoded_metadata=encoded_metadata,

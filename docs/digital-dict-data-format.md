@@ -390,6 +390,10 @@ The metadata map contains a `docs` list, in source filename order.
 Each item preserves that document's language, translation languages,
 and source declarations.
 
+The optional `built_at` field is an integer Unix timestamp in seconds recording
+when the compact file was generated. Older files may omit it. A fixed timestamp
+may be supplied for reproducible builds. This field does not change the v1 header.
+
 ### Search directory and keys
 
 Each search record occupies 12 bytes:

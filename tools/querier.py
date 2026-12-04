@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Query build/output.dddc by exact word or prefix."""
 import argparse
+import datetime
 import pathlib
 import sys
 import dataclasses
@@ -31,6 +32,7 @@ class Dictionary:
   data: bytes
   search_records: list[tuple[bytes, int]]
   entry_records: list[tuple[int, int]]
+  metadata: dict[str, typing.Any] = dataclasses.field(default_factory=dict)
 
   def entry(self, entry_id: int) -> dict[str, typing.Any]:
     offset, size = self.entry_records[entry_id]
@@ -59,6 +61,10 @@ def load_dictionary(path: pathlib.Path) -> Dictionary:
       or entries_offset + entry_count * tools.dddc.ENTRY_RECORD.size != data_offset):
     raise ValueError("Invalid directory sizes")
 
+  metadata = msgpack.unpackb(data[metadata_offset:search_offset], raw=False)
+  if not isinstance(metadata, dict):
+    raise ValueError("Invalid metadata: expected a mapping")
+
   search_records: list[tuple[bytes, int]] = []
 
   for index in range(search_count):
@@ -78,7 +84,7 @@ def load_dictionary(path: pathlib.Path) -> Dictionary:
 
     entry_records.append((offset, size))
 
-  return Dictionary(data, search_records, entry_records)
+  return Dictionary(data, search_records, entry_records, metadata)
 
 
 def find_matches(dictionary: Dictionary, query: str) -> tuple[list[int], bool]:
@@ -132,16 +138,37 @@ def print_entry(entry: dict[str, typing.Any], detailed: bool) -> None:
     print("")
 
 
+def print_info(dictionary: Dictionary) -> None:
+  print(f"Dictionary: {PATH_DICTIONARY}")
+  print(f"Entries: {len(dictionary.entry_records)}")
+  built_at = dictionary.metadata.get("built_at")
+  if built_at is None:
+    print("Built at: unknown")
+    return
+
+  if type(built_at) is not int:
+    raise ValueError("Invalid built_at: expected an integer Unix timestamp")
+
+  timestamp = datetime.datetime.fromtimestamp(built_at, datetime.timezone.utc)
+  print(f"Built at: {timestamp:%Y-%m-%d %H:%M UTC}")
+
+
 def main() -> int:
   parser = argparse.ArgumentParser(description=__doc__)
-  parser.add_argument("word", help="exact word or word prefix (case-insensitive)")
+  parser.add_argument("--info", action="store_true", help="show dictionary path, entry count and build time")
+  parser.add_argument("word", nargs="?", help="exact word or word prefix (case-insensitive)")
   args = parser.parse_args()
-  query = args.word.strip()
-  if not query:
+  query = args.word.strip() if args.word is not None else ""
+  if not query and not args.info:
     parser.error("word must not be empty")
 
   try:
     dictionary = load_dictionary(PATH_DICTIONARY)
+    if args.info:
+      print_info(dictionary)
+      if not query:
+        return 0
+
     entry_ids, detailed = find_matches(dictionary, query)
     if not entry_ids:
       print(f"No matches for {query!r}.", file=sys.stderr)
@@ -154,7 +181,7 @@ def main() -> int:
     print(f"Error: Dictionary file not found: {PATH_DICTIONARY}", file=sys.stderr)
     return 1
 
-  except (OSError, ValueError, KeyError, TypeError, msgpack.UnpackException) as error:
+  except (OSError, OverflowError, ValueError, KeyError, TypeError, msgpack.UnpackException) as error:
     print(f"Error: {error}", file=sys.stderr)
     return 1
 
