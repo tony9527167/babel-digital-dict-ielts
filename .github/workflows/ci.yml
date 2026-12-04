@@ -36,9 +36,9 @@ jobs:
       - run: python data_sources/oxford/parser.py --phrase-list --opal --awl
       - run: python data_sources/wiktionary/parser.py --headwords-from data_sources/oxford/assets/
       - run: python tools/merge_data_sources.py
-      - run: python tools/dddf_convert.py --src entries --output build/ielts.dddc
+      - run: python tools/dddf_convert.py --src entries --output build/output.dddc
       - uses: actions/upload-artifact@v4
         with:
           name: ielts-dddc
-          path: build/ielts.dddc
+          path: build/output.dddc
           if-no-files-found: error

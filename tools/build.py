@@ -21,7 +21,7 @@ def main() -> int:
 
   steps.extend([
       ["tools/merge_data_sources.py", "--phrase-list"],
-      ["tools/dddf_convert.py", "--output", "build/ielts.dddc"],
+      ["tools/dddf_convert.py", "--output", "build/output.dddc"],
   ])
 
   for step in steps:

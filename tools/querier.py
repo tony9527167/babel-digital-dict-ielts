@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Query build/ielts.dddc by exact word or prefix."""
+"""Query build/output.dddc by exact word or prefix."""
 import argparse
 import pathlib
 import struct

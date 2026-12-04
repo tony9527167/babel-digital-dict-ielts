@@ -10,7 +10,7 @@ npm install
 ```
 
 To fetch and parse all supported sources, merge entries, and build
-`build/ielts.dddc` in one command:
+`build/output.dddc` in one command:
 
 ```sh
 python tools/build.py
@@ -86,6 +86,6 @@ The converter reads `entries/` and creates `build/output.dddc`, which the query
 tool reads. Queries support exact and prefix matches, including spelling references
 and inflections. Use `--src DIRECTORY` and `--output FILE` for a separate build;
 the query tool currently has no input-path option. CI explicitly builds
-`build/ielts.dddc` for its downloadable artifact.
+`build/output.dddc` for its downloadable artifact.
 
 For later changes, see [Update sources and entries](update-dictionary.md).
