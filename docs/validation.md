@@ -22,9 +22,10 @@ git diff --check
 
 - Entry counts include unfinished skeletons.
 - `analyse.py` counts unique headwords including references but excluding phrases,
-  and entries excluding references (including phrases). Oxford CEFR counts only
-  Oxford 3000/5000 full headwords once at their earliest recognised level;
-  missing or unrecognised levels count as `Other`. Content coverage requires at
+  and entries excluding references (including phrases). Oxford CEFR counts full
+  headwords with recorded CEFR levels, including Oxford Topics words, once at
+  their earliest recognised level. Oxford 3000/5000 headwords with missing or
+  unrecognised levels count as `Other`. Content coverage requires at
   least one definition under a named part of speech; the fuller count also
   requires entry IPA and an example in the same sense as the definition.
   Oxford Topics counts unique non-phrase headwords per top-level category;
@@ -44,7 +45,7 @@ git diff --check
   directory and do not cover the new Wiktionary assets.
 
 Current checks are not all green: Oxford tests still use old downloader arguments
-and snapshot paths, and the query-path test expects `ielts.dddc` instead of
+and snapshot paths, and the query-path test expects `output.dddc` instead of
 `output.dddc`. Generated assets also cause spelling failures. These need code,
 test and configuration fixes; a successful conversion alone does not validate them.
 

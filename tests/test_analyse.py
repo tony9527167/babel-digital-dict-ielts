@@ -28,8 +28,24 @@ class CountEntriesTests(unittest.TestCase):
 
     self.assertEqual(counts.entries, 3)
     self.assertEqual(counts.headwords, {"aardvark"})
-    self.assertEqual(counts.cefr, {})
+    self.assertEqual(counts.cefr, {"aardvark": "C2"})
     self.assertEqual(counts.topics, {"Animals": {"aardvark"}, "The natural world": {"aardvark"}})
+
+  def test_topic_cefr_uses_earliest_level_across_records(self) -> None:
+    counts = tools.analyse.EntryCounts()
+
+    counts.add({
+        "headword": "sample",
+        "topics": ["Science and technology"],
+        "parts_of_speech": [{
+            "part_of_speech": "noun",
+            "cefr": "C2"
+        }]
+    })
+    counts.add({"headword": "sample", "parts_of_speech": [{"part_of_speech": "verb", "cefr": "B2"}]})
+    counts.add({"headword": "unlabelled", "topics": ["Animals"]})
+
+    self.assertEqual(counts.cefr, {"sample": "B2"})
 
   def test_cefr_uses_earliest_level_and_coverage_requires_pos_and_ipa(self) -> None:
     counts = tools.analyse.EntryCounts()

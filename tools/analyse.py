@@ -76,7 +76,7 @@ class EntryCounts:
         if any((example.get("text") or "").strip() for example in sense.get("examples") or []):
           self.examples.add(headword)
 
-    if oxford_cefr or headword in self.cefr:
+    if level != "Other" or oxford_cefr or headword in self.cefr:
       self.cefr[headword] = level
 
 
