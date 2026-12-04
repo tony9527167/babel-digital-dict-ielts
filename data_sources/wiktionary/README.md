@@ -1,6 +1,6 @@
 # Simple English Wiktionary
 
-<!-- cspell:ignore Kaikki -->
+<!-- cspell:ignore Kaikki wiktextract -->
 
 Download the Kaikki JSONL snapshot, export selected vocabulary to DDDF, then merge:
 
@@ -32,6 +32,17 @@ python tools/check_wiktionary_coverage.py
 
 Source: [Simple English Wiktionary via Kaikki](https://kaikki.org/simplewiktionary/).
 Licence: CC-BY-SA and GFDL; attribution is included in exports.
+
+To use the full English Wiktionary instead of Simple English:
+
+```sh
+wget https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz
+7za x raw-wiktextract-data.jsonl.gz
+python data_sources/wiktionary/parser.py --source path/to/raw-wiktextract-data.jsonl --headwords-from entries/
+```
+
+Replace `path/to/` with the extraction directory. Correct the exported Simple
+English source metadata before merging.
 
 Query the raw snapshot with the same output format as `tools/querier.py`:
 
