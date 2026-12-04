@@ -47,8 +47,9 @@ unions `vocabulary_lists`, and selects the earliest CEFR level. Repeated runs le
 unchanged files alone.
 Source definitions and `SOURCES_ORDER` live in `data_sources/metadata.py`.
 Change that list to adjust the top-level source order on subsequent merges.
-The default order is `default`, `oxford`, `chatgpt`, `doubao`; `chatgpt-*` IDs
-belong to the `chatgpt` group. Other sources follow in their existing order.
+The default order is `default`, `oxford`, `my-new-word`, `wiktionary-simple`,
+`chatgpt`; `chatgpt-*` IDs belong to the `chatgpt` group. Other sources follow
+in their existing order.
 Existing metadata and source IDs are preserved; absent known metadata is filled
 from the shared definitions.
 

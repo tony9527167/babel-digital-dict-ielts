@@ -12,7 +12,7 @@ output in `build/`.
 
 ## Licence
 
-Project: [MIT](LICENSE). Content sources include ChatGPT and Doubao (recorded as
+Project: [MIT](LICENSE). Content sources include ChatGPT (recorded as
 public domain), [Oxford](data_sources/oxford/README.md) (proprietary), and
 [Simple English Wiktionary](data_sources/wiktionary/README.md) (recorded as
 CC-BY-SA and GFDL). Source licences still apply.
