@@ -25,6 +25,11 @@ class WiktionaryTests(unittest.TestCase):
       source = root / "snapshot.jsonl"
       records = [
           {
+              "word": "",
+              "lang_code": "fr",
+              "pos": "noun"
+          },
+          {
               "title": "cats",
               "redirect": "cat",
               "pos": "hard-redirect"
@@ -225,6 +230,34 @@ class WiktionaryTests(unittest.TestCase):
   def test_unmatched_inputs_fail(self):
     with self.assertRaises(ValueError):
       data_sources.wiktionary.parser.load_vocabulary(["no-such-vocabulary-*.yaml"])
+
+  def test_english_only_records_still_validate_english_words(self):
+    for word in (None, "", 123):
+      with self.subTest(word=word), tempfile.TemporaryDirectory() as directory:
+        source = pathlib.Path(directory) / "snapshot.jsonl"
+        source.write_text(json.dumps({"word": word, "lang_code": "en"}), encoding="utf-8")
+
+        with self.assertRaisesRegex(ValueError, "snapshot.jsonl:1: expected a non-empty word"):
+          list(data_sources.wiktionary.fetch.records(source, english_only=True))
+
+  def test_records_skip_whitespace_entries_and_continue(self):
+    records = [{
+        "word": word,
+        "lang_code": language,
+        "pos": "verb",
+        "original_title": "Unsupported titles/Space"
+    } for language in ("mul", "en") for word in (" ", "\t", "\u202f")]
+    expected = {"word": "cat", "lang_code": "en", "pos": "noun"}
+    records.append(expected)
+    with tempfile.TemporaryDirectory() as directory:
+      source = pathlib.Path(directory) / "snapshot.jsonl"
+      source.write_text("\n".join(json.dumps(record) for record in records), encoding="utf-8")
+
+      for english_only in (False, True):
+        with self.subTest(english_only=english_only):
+          result = list(data_sources.wiktionary.fetch.records(source, english_only=english_only))
+
+          self.assertEqual(result, [expected])
 
 
 if __name__ == "__main__":

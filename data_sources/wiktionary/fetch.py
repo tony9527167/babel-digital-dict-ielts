@@ -19,7 +19,7 @@ PATH_ASSETS = tools.paths.PATH_WIKTIONARY_ASSETS
 
 
 def records(path: pathlib.Path, *, english_only: bool = False) -> collections.abc.Iterator[dict[str, typing.Any]]:
-  """Stream JSON objects and reject malformed or non-object records."""
+  """Stream word records, skipping whitespace entries and hard redirects."""
   with path.open(encoding="utf-8") as source:
     for number, line in enumerate(source, 1):
       if not line.strip():
@@ -33,8 +33,11 @@ def records(path: pathlib.Path, *, english_only: bool = False) -> collections.ab
           continue
         if english_only and record.get("lang_code") != "en":
           continue
-        if not isinstance(record.get("word"), str) or not record["word"].strip():
+        if not isinstance(record.get("word"), str) or not record["word"]:
           raise ValueError("expected a non-empty word")
+        # Wiktionary has real entries for spaces (Unsupported titles/Space).
+        if not record["word"].strip():
+          continue
         yield record
       except ValueError as error:
         raise ValueError(f"{path}:{number}: {error}") from error

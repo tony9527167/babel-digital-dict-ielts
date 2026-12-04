@@ -133,7 +133,7 @@ def convert(word: str, records: list[dict[str, typing.Any]], existing: list[dict
 def parse(source: pathlib.Path, inputs: list[str], output: pathlib.Path) -> dict[str, typing.Any]:
   vocabulary = load_vocabulary(inputs)
   selected: dict[str, list[dict]] = {}
-  for record in data_sources.wiktionary.fetch.records(source):
+  for record in data_sources.wiktionary.fetch.records(source, english_only=True):
     word = normalize(record["word"])
 
     if tools.vocabulary.exclude_headword(word):
