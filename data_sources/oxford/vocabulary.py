@@ -1,8 +1,9 @@
 """Shared Oxford vocabulary labels and CEFR ordering."""
 
 import tools.dddf_pos
+import tools.vocabulary
 
-CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+CEFR_LEVELS = tools.vocabulary.CEFR_LEVELS
 
 TOPIC_CATEGORIES = {
     label.lower().replace(" ", "_"): label
@@ -55,3 +56,5 @@ POS_ABBREVIATIONS = {
 }
 
 POS_NAMES = {label: tools.dddf_pos.PARTS_OF_SPEECH[part] for label, part in POS_ABBREVIATIONS.items()}
+
+WORD_CLASSES = {name: label for label, name in POS_NAMES.items()}

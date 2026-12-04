@@ -10,10 +10,11 @@ if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 import data_sources.wiktionary.fetch
-import data_sources.wiktionary.parser
+import data_sources.wiktionary.vocabulary
+import tools.paths
 import tools.querier
 
-PATH_SOURCE = data_sources.wiktionary.fetch.PATH_ASSETS / "simple-extract.jsonl"
+PATH_SOURCE = tools.paths.PATH_WIKTIONARY_SOURCE
 
 
 def find_matches(path: pathlib.Path, query: str) -> tuple[list[dict[str, typing.Any]], bool]:
@@ -32,12 +33,12 @@ def find_matches(path: pathlib.Path, query: str) -> tuple[list[dict[str, typing.
 
     senses = []
     for original in record.get("senses", []):
-      definition = " ".join(text.strip() for text in original.get("glosses", []) if text.strip())
+      definition = data_sources.wiktionary.vocabulary.definition(original)
       if definition:
         senses.append({"definition": definition, "examples": original.get("examples", [])})
 
     pos = record.get("pos", "")
-    abbreviation = data_sources.wiktionary.parser.POS_ABBREVIATIONS.get(pos, pos)
+    abbreviation = data_sources.wiktionary.vocabulary.POS_ABBREVIATIONS.get(pos, pos)
     entry["parts_of_speech"].append({"part_of_speech": abbreviation, "senses": senses})
 
   exact = [entry for word, entry in matches.items() if word.lower() == key]

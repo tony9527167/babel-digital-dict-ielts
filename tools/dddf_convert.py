@@ -1,33 +1,24 @@
 #!/usr/bin/env python3
 """Convert DDDF YAML Source into Compact v1."""
 import argparse
-import os
 import pathlib
-import struct
 import typing
+import sys
+
 import yaml
 import msgpack
 
-MAGIC = b"DDDC"
-VERSION = 1
-COMPRESSION_NONE = 0
+if not __package__:
+  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
-# < => little-endian
-# 4s => one 4-byte magic value
-# 9I => nine unsigned 32-bit integers (40 bytes total).
-HEADER = struct.Struct("<4s9I")
-
-SEARCH_RECORD = struct.Struct("<3I")  # 12 bytes total
-ENTRY_RECORD = struct.Struct("<2I")  # 8 bytes total
+import tools.paths
+import tools.dddc
 
 DEFAULT_LANGUAGE = "en"
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
-PATH_SOURCE_DEFAULT = os.path.join(PATH_BASE, "entries")
+PATH_SOURCE_DEFAULT = tools.paths.PATH_ENTRIES
 
-PATH_OUTPUT_DEFAULT = os.path.join(PATH_BASE, "build", "output.dddc")
-
-MAX_FILE_SIZE_IN_BYTES = 2**32 - 1  # uint32 max value, 4 GB
+PATH_OUTPUT_DEFAULT = tools.paths.PATH_BUILD_OUTPUT
 
 
 def parse_arguments() -> argparse.Namespace:
@@ -69,8 +60,8 @@ def load_docs(path_src: pathlib.Path) -> list[dict[str, typing.Any]]:
         raise ValueError(f"{file_path}: expected format DDDF")
 
       version = doc.get('version')
-      if type(version) is not int or version != VERSION:
-        raise ValueError(f"{file_path}: expected version {VERSION}")
+      if type(version) is not int or version != tools.dddc.VERSION:
+        raise ValueError(f"{file_path}: expected version {tools.dddc.VERSION}")
 
       entries = doc.get('entries')
       if not isinstance(entries, list):
@@ -174,17 +165,17 @@ def encode_metadata(docs: list[dict[str, typing.Any]]) -> bytes:
 
 
 def build_compact(encoded_metadata: bytes, search_idx: list[tuple[bytes, int]], encoded_entries: list[bytes]) -> bytes:
-  metadata_offset = HEADER.size
+  metadata_offset = tools.dddc.HEADER.size
   search_directory_offset = metadata_offset + len(encoded_metadata)
   search_keys_offset = search_directory_offset + \
-      len(search_idx) * SEARCH_RECORD.size
+      len(search_idx) * tools.dddc.SEARCH_RECORD.size
 
   entry_directory_offset = (search_keys_offset + sum(len(key) for key, _ in search_idx))
 
-  entry_data_offset = (entry_directory_offset + len(encoded_entries) * ENTRY_RECORD.size)
+  entry_data_offset = (entry_directory_offset + len(encoded_entries) * tools.dddc.ENTRY_RECORD.size)
 
   file_size = entry_data_offset + sum(len(data) for data in encoded_entries)
-  if file_size > MAX_FILE_SIZE_IN_BYTES:
+  if file_size > tools.dddc.MAX_FILE_SIZE_IN_BYTES:
     raise ValueError("File size exceeds maximum allowed")
 
   search_directory = bytearray()
@@ -192,7 +183,7 @@ def build_compact(encoded_metadata: bytes, search_idx: list[tuple[bytes, int]], 
 
   for key, entry_id in search_idx:
     key_offset = search_keys_offset + len(search_keys)
-    search_directory.extend(SEARCH_RECORD.pack(key_offset, len(key), entry_id))
+    search_directory.extend(tools.dddc.SEARCH_RECORD.pack(key_offset, len(key), entry_id))
     search_keys.extend(key)
 
   entry_directory = bytearray()
@@ -200,13 +191,13 @@ def build_compact(encoded_metadata: bytes, search_idx: list[tuple[bytes, int]], 
 
   for data in encoded_entries:
     data_offset = entry_data_offset + len(entry_data)
-    entry_directory.extend(ENTRY_RECORD.pack(data_offset, len(data)))
+    entry_directory.extend(tools.dddc.ENTRY_RECORD.pack(data_offset, len(data)))
     entry_data.extend(data)
 
-  header = HEADER.pack(
-      MAGIC,
-      VERSION,
-      COMPRESSION_NONE,
+  header = tools.dddc.HEADER.pack(
+      tools.dddc.MAGIC,
+      tools.dddc.VERSION,
+      tools.dddc.COMPRESSION_NONE,
       len(encoded_entries),
       len(search_idx),
       metadata_offset,

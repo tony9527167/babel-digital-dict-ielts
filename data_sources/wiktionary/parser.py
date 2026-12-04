@@ -1,8 +1,6 @@
-# cSpell:ignore intj
 """Convert selected Simple English Wiktionary records into DDDF source files."""
 
 import argparse
-import collections.abc
 import glob
 import pathlib
 import sys
@@ -13,11 +11,12 @@ if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
 import data_sources.wiktionary.fetch
+import data_sources.wiktionary.vocabulary
+import tools.paths
 import tools.dddf_pos
 import tools.merge_data_sources
+import tools.vocabulary
 import tools.timing
-
-EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
 
 SOURCE_ID = "wiktionary-simple"
 MAX_EXAMPLES_PER_SENSE = 2
@@ -29,20 +28,7 @@ SOURCE = {
     "license": "CC-BY-SA and GFDL",
 }
 
-POS_ABBREVIATIONS = {
-    "noun": tools.dddf_pos.POS_NOUN,
-    "verb": tools.dddf_pos.POS_VERB,
-    "adj": tools.dddf_pos.POS_ADJECTIVE,
-    "adv": tools.dddf_pos.POS_ADVERB,
-    "name": tools.dddf_pos.POS_NOUN,
-    "pron": tools.dddf_pos.POS_PRONOUN,
-    "det": tools.dddf_pos.POS_DETERMINER,
-    "prep": tools.dddf_pos.POS_PREPOSITION,
-    "conj": tools.dddf_pos.POS_CONJUNCTION,
-    "intj": tools.dddf_pos.POS_EXCLAMATION,
-    "num": tools.dddf_pos.POS_NUMBER,
-    "article": tools.dddf_pos.POS_ARTICLE,
-}
+POS_ABBREVIATIONS = data_sources.wiktionary.vocabulary.POS_ABBREVIATIONS
 
 
 def normalize(word: str) -> str:
@@ -108,8 +94,7 @@ def convert(word: str, records: list[dict[str, typing.Any]], existing: list[dict
     part = tools.dddf_pos.PARTS_OF_SPEECH[abbreviation]
 
     for original in record.get("senses", []):
-      glosses = original.get("glosses", [])
-      definition = " ".join(text.strip() for text in glosses if isinstance(text, str) and text.strip())
+      definition = data_sources.wiktionary.vocabulary.definition(original)
       if not definition:
         continue
 
@@ -155,7 +140,7 @@ def parse(source: pathlib.Path, inputs: list[str], output: pathlib.Path) -> dict
   for record in data_sources.wiktionary.fetch.records(source):
     word = normalize(record["word"])
 
-    if EXCLUDE_HEADWORD(word):
+    if tools.vocabulary.exclude_headword(word):
       continue
 
     if record.get("lang_code") == "en" and word in vocabulary:
@@ -201,9 +186,7 @@ def parse(source: pathlib.Path, inputs: list[str], output: pathlib.Path) -> dict
 
 def main() -> int:
   parser = argparse.ArgumentParser(description=__doc__)
-  parser.add_argument("--source",
-                      type=pathlib.Path,
-                      default=data_sources.wiktionary.fetch.PATH_ASSETS / "simple-extract.jsonl")
+  parser.add_argument("--source", type=pathlib.Path, default=tools.paths.PATH_WIKTIONARY_SOURCE)
   parser.add_argument("--headwords-from", required=True, action="append", metavar="DDDF_PATH")
   parser.add_argument("--output", type=pathlib.Path)
   args = parser.parse_args()

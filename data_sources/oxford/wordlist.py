@@ -84,8 +84,9 @@ class WordListPage(html.parser.HTMLParser):
   def handle_endtag(self, tag: str) -> None:
     if tag == "span" and self.pos_text is not None and self.current is not None:
       label = " ".join("".join(self.pos_text).split())
-      names = {name: abbreviation for abbreviation, name in data_sources.oxford.vocabulary.POS_NAMES.items()}
-      names["ordinal number"] = "number"
+      names = data_sources.oxford.vocabulary.WORD_CLASSES
+      if label == "ordinal number":
+        label = "number"
       if label not in names:
         raise ValueError(f"Unknown Oxford word class: {label}")
 

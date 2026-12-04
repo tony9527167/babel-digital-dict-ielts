@@ -25,16 +25,17 @@ if not __package__:
 import data_sources.metadata
 import data_sources.oxford.headwords
 import tools.timing
+import tools.paths
 import tools.dddf_yaml
+import tools.vocabulary
 
-PATH_ENTRIES = PATH_BASE / "entries"
-PATH_SOURCES = PATH_BASE / "data_sources"
+PATH_ENTRIES = tools.paths.PATH_ENTRIES
+PATH_SOURCES = tools.paths.PATH_SOURCES
 
 PATH_SAMPLES = PATH_SOURCES / "chatgpt"
 
-CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+CEFR_LEVELS = tools.vocabulary.CEFR_LEVELS
 
-EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
 EXCLUDE_FIELDS = frozenset({"entries.uk_ipa_url", "entries.us_ipa_url"})
 
 LEGACY_YAML_BOOLEANS = frozenset({"y", "yes", "n", "no", "on", "off"})
@@ -244,7 +245,9 @@ def load_sources(paths: list[pathlib.Path], phrase_list: bool = False) -> typing
 @tools.timing.time_it
 def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None:
   exclude_fields(target)
-  target["entries"] = [entry for entry in target["entries"] if not EXCLUDE_HEADWORD(normalize(entry["headword"]))]
+  target["entries"] = [
+      entry for entry in target["entries"] if not tools.vocabulary.exclude_headword(normalize(entry["headword"]))
+  ]
   incoming = yaml_codec().load("entries: []\n")
 
   for key, value in source.items():
@@ -252,8 +255,8 @@ def merge_documents(target: typing.Any, source: typing.Any, letter: str) -> None
       incoming[key] = copy.deepcopy(value)
 
   incoming["entries"] = [
-      copy.deepcopy(entry) for entry in source["entries"]
-      if headword_bucket(entry["headword"]) == letter and not EXCLUDE_HEADWORD(normalize(entry["headword"]))
+      copy.deepcopy(entry) for entry in source["entries"] if headword_bucket(entry["headword"]) == letter
+      and not tools.vocabulary.exclude_headword(normalize(entry["headword"]))
   ]
   exclude_fields(incoming)
   if not incoming["entries"]:

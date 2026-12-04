@@ -5,7 +5,12 @@ import pathlib
 import subprocess
 import sys
 
-PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
+if not __package__:
+  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+
+import tools.paths
+
+PATH_ROOT = tools.paths.PATH_ROOT
 
 
 def main() -> int:

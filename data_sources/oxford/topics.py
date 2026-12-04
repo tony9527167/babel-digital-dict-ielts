@@ -73,7 +73,7 @@ class TopicPage(html.parser.HTMLParser):
       self.in_heading = False
     if tag == "span" and self.in_pos and self.current is not None:
       label = " ".join("".join(self.pos_text).split())
-      names = {name: abbreviation for abbreviation, name in data_sources.oxford.vocabulary.POS_NAMES.items()}
+      names = data_sources.oxford.vocabulary.WORD_CLASSES
       self.current["word_class"] = label
       self.current["pos"] = [names[label]] if label in names else []
       self.in_pos = False

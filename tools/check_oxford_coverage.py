@@ -7,24 +7,24 @@ import re
 import sys
 import dataclasses
 
-import yaml
-
 PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
 
 if not __package__:
   sys.path.insert(0, str(PATH_BASE))
 
 import tools.timing
+import tools.paths
+import tools.entry_files
 
-# The Oxford PDFs print trade marks and typographic apostrophes that entries spell plainly.
+# Oxford source labels can contain trade marks and typographic apostrophes.
 TRADE_MARKS = str.maketrans("", "", "\u2122\u00ae")
 # A part of speech sometimes survives in the headword, as in "per cent noun.,".
 TRAILING_POS = re.compile(r"\s+(?:indefinite article|definite article|infinitive marker|auxiliary v|modal v|"
                           r"phrasal v|noun|adjective|adverb|verb|preposition|pronoun|conjunction|determiner|"
                           r"number|exclam|pron|prep|conj|adj|adv|det|n|v)\.$")
 
-PATH_OXFORD_SOURCE = PATH_BASE / "data_sources" / "oxford" / "assets"
-PATH_ENTRIES = PATH_BASE / "entries"
+PATH_OXFORD_SOURCE = tools.paths.PATH_OXFORD_ASSETS
+PATH_ENTRIES = tools.paths.PATH_ENTRIES
 
 
 def normalize_headword(headword: str) -> str:
@@ -48,20 +48,13 @@ class Vocabulary:
 
 @tools.timing.time_it
 def load_dictionary_vocabulary(directory: pathlib.Path) -> Vocabulary:
-  paths = sorted(directory.glob("words.*.yaml"))
-  if not paths:
-    raise ValueError(f"No words.*.yaml files found in {directory}")
-
+  paths = tools.entry_files.word_files(directory)
   vocabulary = Vocabulary()
-
-  for path in paths:
-    document = yaml.safe_load(path.read_text(encoding="utf-8"))
-
-    for entry in document["entries"]:
-      headword = normalize_headword(entry["headword"])
-      vocabulary.headwords.add(headword)
-      if "ref" not in entry:
-        vocabulary.words.append({headword})
+  for _, entry in tools.entry_files.entries(paths):
+    headword = normalize_headword(entry["headword"])
+    vocabulary.headwords.add(headword)
+    if "ref" not in entry:
+      vocabulary.words.append({headword})
 
   return vocabulary
 

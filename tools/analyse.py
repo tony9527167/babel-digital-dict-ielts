@@ -33,15 +33,19 @@ import dataclasses
 import pathlib
 import typing
 import os.path
+import sys
 
-import yaml
+if not __package__:
+  sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
-PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
+import tools.paths
+import tools.entry_files
+import tools.vocabulary
 
-PATH_ENTRIES = PATH_ROOT / "entries"
-PATH_BUILD_OUTPUT = os.path.join(PATH_ROOT, "build", "output.dddc")
+PATH_ENTRIES = tools.paths.PATH_ENTRIES
+PATH_BUILD_OUTPUT = tools.paths.PATH_BUILD_OUTPUT
 
-CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2", "Other")
+CEFR_LEVELS = (*tools.vocabulary.CEFR_LEVELS, "Other")
 
 
 @dataclasses.dataclass
@@ -96,17 +100,14 @@ class EntryCounts:
 
 
 def count_entries(directory: pathlib.Path) -> EntryCounts:
-  files = sorted(directory.glob("words.*.yaml"))
-  if not files:
-    raise SystemExit(f"No words.*.yaml files found in {directory}.")
+  try:
+    files = tools.entry_files.word_files(directory)
+  except ValueError as error:
+    raise SystemExit(f"{error}.") from error
 
   counts = EntryCounts()
-  for path in files:
-    with path.open(encoding="utf-8") as source:
-      document = yaml.safe_load(source)
-
-    for entry in document.get("entries") or []:
-      counts.add(entry)
+  for _, entry in tools.entry_files.entries(files, allow_missing=True):
+    counts.add(entry)
 
   return counts
 

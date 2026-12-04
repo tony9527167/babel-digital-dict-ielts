@@ -3,8 +3,6 @@
 
 import argparse
 import io
-import json
-import os.path
 import pathlib
 import sys
 
@@ -13,59 +11,35 @@ import yaml
 if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
+import data_sources.wiktionary.fetch
 import tools.timing
+import tools.paths
+import tools.entry_files
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent.parent
-
-PATH_ENTRIES = PATH_BASE / "entries"
-PATH_SOURCE = os.path.join(PATH_BASE, "data_sources", "wiktionary", "assets", "simple-extract.jsonl")
+PATH_ENTRIES = tools.paths.PATH_ENTRIES
+PATH_SOURCE = tools.paths.PATH_WIKTIONARY_SOURCE
 
 
 @tools.timing.time_it
 def load_headwords(directory: pathlib.Path) -> dict[str, set[str]]:
-  paths = sorted(directory.glob("words.*.yaml"))
-  if not paths:
-    raise ValueError(f"No words.*.yaml files found in {directory}")
-
+  paths = tools.entry_files.word_files(directory)
   headwords: dict[str, set[str]] = {}
-  for path in paths:
-    with path.open(encoding="utf-8") as source:
-      document = yaml.safe_load(source)
+  for path, entry in tools.entry_files.entries(paths):
+    headword = entry["headword"]
+    if not isinstance(headword, str) or not headword.strip():
+      raise ValueError(f"Invalid headword in {path}")
 
-    for entry in document["entries"]:
-      headword = entry["headword"]
-      if not isinstance(headword, str) or not headword.strip():
-        raise ValueError(f"Invalid headword in {path}")
-
-      headwords.setdefault(headword.strip().casefold(), set()).add(headword)
+    headwords.setdefault(headword.strip().casefold(), set()).add(headword)
 
   return headwords
 
 
 def find_covered_headwords(path: pathlib.Path, headwords: set[str]) -> set[str]:
   found: set[str] = set()
-  with path.open(encoding="utf-8") as source:
-    for line_number, line in enumerate(source, start=1):
-      if not line.strip():
-        continue
-
-      try:
-        record = json.loads(line)
-        if not isinstance(record, dict):
-          raise ValueError("Expected a JSON object")
-        if record.get("lang_code") != "en":
-          continue
-
-        word = record["word"]
-        if not isinstance(word, str) or not word.strip():
-          raise ValueError("Expected a non-empty word string")
-
-        key = word.strip().casefold()
-        if key in headwords:
-          found.add(key)
-
-      except (ValueError, KeyError) as error:
-        raise ValueError(f"{path}:{line_number}: {error}") from error
+  for record in data_sources.wiktionary.fetch.records(path, english_only=True):
+    key = record["word"].strip().casefold()
+    if key in headwords:
+      found.add(key)
 
   return found
 

@@ -2,7 +2,6 @@
 
 import argparse
 import collections
-import collections.abc
 import copy
 import json
 import pathlib
@@ -19,14 +18,13 @@ import data_sources.oxford.headwords
 import data_sources.oxford.vocabulary
 import data_sources.oxford.awl
 import data_sources.oxford.topics
+import tools.paths
 import tools.merge_data_sources
+import tools.vocabulary
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent
-PATH_ASSETS = PATH_BASE / "assets"
+PATH_ASSETS = tools.paths.PATH_OXFORD_ASSETS
 
 OXFORD_SOURCE = data_sources.metadata.SOURCES["oxford"]
-
-EXCLUDE_HEADWORD: collections.abc.Callable[[str], bool] = lambda w: len(w) < 2
 
 
 def vocabulary_list_for_path(path: pathlib.Path) -> str | None:
@@ -52,7 +50,7 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
     entry = copy.deepcopy(entry)
     entry["headword"] = data_sources.oxford.headwords.remove_trademarks(entry["headword"])
 
-    if EXCLUDE_HEADWORD(entry["headword"]):
+    if tools.vocabulary.exclude_headword(entry["headword"]):
       continue
 
     if entry.get("topics"):
@@ -64,7 +62,7 @@ def build_source(entries: list[data_sources.oxford.cefr.Entry],
 
     if not entry["pos"]:
       for headword in data_sources.oxford.headwords.expand_phrase_headwords(entry["headword"]):
-        if EXCLUDE_HEADWORD(headword):
+        if tools.vocabulary.exclude_headword(headword):
           continue
 
         word = words.setdefault(headword, {"headword": headword, "source_ids": [OXFORD_SOURCE["id"]]})
@@ -139,7 +137,7 @@ def write_results(path: pathlib.Path, entries: list[data_sources.oxford.cefr.Ent
   for entry in entries:
     entry["headword"] = data_sources.oxford.headwords.remove_trademarks(entry["headword"])
 
-  entries = [entry for entry in entries if not EXCLUDE_HEADWORD(entry["headword"])]
+  entries = [entry for entry in entries if not tools.vocabulary.exclude_headword(entry["headword"])]
   document = build_source(entries, vocabulary_list_for_path(path))
   path.with_suffix(".json").write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                                        encoding="utf-8",

@@ -14,6 +14,12 @@ import tools.check_oxford_coverage
 import tools.analyse
 import tools.dddf_convert
 import tools.querier
+import tools.query_wiktionary
+import tools.check_wiktionary_coverage
+import data_sources.oxford.fetch
+import data_sources.oxford.parser
+import data_sources.wiktionary.fetch
+import data_sources.wiktionary.parser
 
 PATH_ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -42,7 +48,9 @@ class ToolPathTests(unittest.TestCase):
 
   def test_command_entry_points_from_another_directory(self) -> None:
     with tempfile.TemporaryDirectory() as directory:
-      for module in (tools.merge_data_sources, tools.check_oxford_coverage, tools.dddf_convert, tools.querier):
+      for module in (tools.merge_data_sources, tools.check_oxford_coverage, tools.check_wiktionary_coverage,
+                     tools.dddf_convert, tools.querier, tools.query_wiktionary, data_sources.oxford.fetch,
+                     data_sources.oxford.parser, data_sources.wiktionary.fetch, data_sources.wiktionary.parser):
         with self.subTest(module=module.__name__):
           assert module.__file__ is not None
           result = subprocess.run(

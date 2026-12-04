@@ -164,7 +164,7 @@ class MergeTests(unittest.TestCase):
 
       self.assertIn("words.a.yaml: writing took", words_only.stderr)
       self.assertFalse((entries / "words.b.yaml").exists())
-      command.append("--with-phrases")
+      command.append("--phrase-list")
       subprocess.run(command, capture_output=True, text=True, check=True)
       apple = tools.merge_data_sources.yaml_codec().load(existing.read_text(encoding="utf-8"))["entries"]
 
@@ -185,7 +185,7 @@ class MergeTests(unittest.TestCase):
       path.write_text(HEADER + "  - headword: apple, as a result\n  - headword: well-being\n", encoding="utf-8")
 
       words = tools.merge_data_sources.load_sources([path])
-      combined = tools.merge_data_sources.load_sources([path], with_phrases=True)
+      combined = tools.merge_data_sources.load_sources([path], phrase_list=True)
 
       self.assertEqual([entry["headword"] for entry in words["entries"]], ["apple", "well-being"])
       self.assertEqual([entry["headword"] for entry in combined["entries"]], ["apple", "as a result", "well-being"])

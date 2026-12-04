@@ -3,8 +3,7 @@
 import argparse
 import pathlib
 import sys
-import os.path
-import tempfile
+import io
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -16,40 +15,24 @@ import data_sources.oxford.wordlist
 import data_sources.oxford.awl
 import data_sources.oxford.topics
 import data_sources.oxford.vocabulary
+import data_sources.downloads
+import tools.paths
 import tools.timing
 
-PATH_BASE = pathlib.Path(__file__).resolve().parent
-PATH_OUTPUT = os.path.join(PATH_BASE, "assets")
-
-DOWNLOAD_TIMEOUT_SECONDS = 60
+PATH_OUTPUT = tools.paths.PATH_OXFORD_ASSETS
 
 
 def download_content(url: str) -> bytes:
   request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "text/html"})
 
-  with urllib.request.urlopen(request, timeout=DOWNLOAD_TIMEOUT_SECONDS) as response:
-    content = response.read()
-    expected_size = response.headers.get("Content-Length")
+  with urllib.request.urlopen(request, timeout=data_sources.downloads.DOWNLOAD_TIMEOUT_SECONDS) as response:
+    output = io.BytesIO()
+    try:
+      data_sources.downloads.copy_response(response, output)
+    except ValueError as error:
+      raise ValueError(f"{url}: {error}") from error
 
-  if expected_size is not None and len(content) != int(expected_size):
-    raise ValueError(f"{url}: incomplete download")
-
-  return content
-
-
-def replace_download(content: bytes, destination: pathlib.Path) -> None:
-  """Replace an existing snapshot only after validation succeeds."""
-  temporary_path: pathlib.Path | None = None
-
-  try:
-    with tempfile.NamedTemporaryFile(dir=destination.parent, suffix=".tmp", delete=False) as temporary:
-      temporary_path = pathlib.Path(temporary.name)
-      temporary.write(content)
-
-    temporary_path.replace(destination)
-  finally:
-    if temporary_path is not None:
-      temporary_path.unlink(missing_ok=True)
+  return output.getvalue()
 
 
 @tools.timing.time_it
@@ -63,7 +46,7 @@ def fetch_wordlist(directory: pathlib.Path, filename: str = data_sources.oxford.
 
   content = download_content(data_sources.oxford.wordlist.HTML_LISTS[filename])
   data_sources.oxford.wordlist.read_page(content.decode("utf-8"), filename)
-  replace_download(content, destination)
+  data_sources.downloads.replace_download(content, destination)
   print(f"Downloaded {destination.name}")
 
 
@@ -86,7 +69,7 @@ def fetch_awl(directory: pathlib.Path) -> None:
     else:
       content = download_content(url)
       page = data_sources.oxford.awl.read_page(content.decode("utf-8"))
-      replace_download(content, destination)
+      data_sources.downloads.replace_download(content, destination)
       print(f"Downloaded {destination.name}")
 
     visited.add(identity)
@@ -106,7 +89,7 @@ def read_topic_navigation(url: str, destination: pathlib.Path) -> data_sources.o
   content = download_content(url)
   page = data_sources.oxford.topics.read_page(content.decode("utf-8"))
   destination.parent.mkdir(parents=True, exist_ok=True)
-  replace_download(content, destination)
+  data_sources.downloads.replace_download(content, destination)
   print(f"Downloaded {destination.name}")
   return page
 
@@ -147,7 +130,7 @@ def fetch_topics(directory: pathlib.Path) -> None:
       if any(entry.get("topics", [""])[0].partition(" - ")[0] != category_label for entry in page.entries):
         raise ValueError(f"Oxford topic page does not match category {category_label}: {topic_url}")
 
-      replace_download(content, destination)
+      data_sources.downloads.replace_download(content, destination)
       print(f"Downloaded {destination.name}")
 
 

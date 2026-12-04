@@ -39,7 +39,7 @@ class SourceMetadataTests(unittest.TestCase):
     data_sources.metadata.prepare_sources(document)
 
     self.assertEqual([source["id"] for source in document["sources"]],
-                     ["default", "oxford", "chatgpt-6_1-sol", "doubao", "extra", "other"])
+                     ["default", "oxford", "chatgpt-6_1-sol", "extra", "doubao", "other"])
     self.assertEqual(document["sources"][1]["name"], "Custom Oxford name")
     self.assertEqual(document["sources"][1]["license"], "Proprietary")
     self.assertNotIn("license", document["sources"][-1])

@@ -2,7 +2,6 @@
 """Query build/output.dddc by exact word or prefix."""
 import argparse
 import pathlib
-import struct
 import sys
 import dataclasses
 import typing
@@ -13,11 +12,10 @@ if not __package__:
   sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 import tools.dddf_pos
+import tools.paths
+import tools.dddc
 
-HEADER = struct.Struct("<4s9I")
-SEARCH_RECORD = struct.Struct("<3I")
-ENTRY_RECORD = struct.Struct("<2I")
-PATH_DICTIONARY = pathlib.Path(__file__).resolve().parent.parent / "build" / "output.dddc"
+PATH_DICTIONARY = tools.paths.PATH_BUILD_OUTPUT
 MAX_RESULTS = 10
 POS_ABBREVIATIONS = {
     "adjective": tools.dddf_pos.POS_ADJECTIVE,
@@ -45,25 +43,27 @@ class Dictionary:
 
 def load_dictionary(path: pathlib.Path) -> Dictionary:
   data = path.read_bytes()
-  if len(data) < HEADER.size:
+  if len(data) < tools.dddc.HEADER.size:
     raise ValueError("Truncated Compact v1 header")
 
   (magic, version, compression, entry_count, search_count, metadata_offset, search_offset, keys_offset, entries_offset,
-   data_offset) = HEADER.unpack_from(data)
-  if magic != b"DDDC" or version != 1 or compression != 0:
+   data_offset) = tools.dddc.HEADER.unpack_from(data)
+  if magic != tools.dddc.MAGIC or version != tools.dddc.VERSION or compression != tools.dddc.COMPRESSION_NONE:
     raise ValueError("Expected an uncompressed DDDC Compact v1 file")
 
-  if not (HEADER.size == metadata_offset <= search_offset <= keys_offset <= entries_offset <= data_offset <= len(data)):
+  if not (tools.dddc.HEADER.size == metadata_offset <= search_offset <= keys_offset <= entries_offset <= data_offset <=
+          len(data)):
     raise ValueError("Invalid section offsets")
 
-  if (search_offset + search_count * SEARCH_RECORD.size != keys_offset
-      or entries_offset + entry_count * ENTRY_RECORD.size != data_offset):
+  if (search_offset + search_count * tools.dddc.SEARCH_RECORD.size != keys_offset
+      or entries_offset + entry_count * tools.dddc.ENTRY_RECORD.size != data_offset):
     raise ValueError("Invalid directory sizes")
 
   search_records: list[tuple[bytes, int]] = []
 
   for index in range(search_count):
-    offset, size, entry_id = SEARCH_RECORD.unpack_from(data, search_offset + index * SEARCH_RECORD.size)
+    offset, size, entry_id = tools.dddc.SEARCH_RECORD.unpack_from(data,
+                                                                  search_offset + index * tools.dddc.SEARCH_RECORD.size)
     if not (keys_offset <= offset <= offset + size <= entries_offset) or entry_id >= entry_count:
       raise ValueError("Invalid search record")
 
@@ -72,7 +72,7 @@ def load_dictionary(path: pathlib.Path) -> Dictionary:
   entry_records: list[tuple[int, int]] = []
 
   for index in range(entry_count):
-    offset, size = ENTRY_RECORD.unpack_from(data, entries_offset + index * ENTRY_RECORD.size)
+    offset, size = tools.dddc.ENTRY_RECORD.unpack_from(data, entries_offset + index * tools.dddc.ENTRY_RECORD.size)
     if not data_offset <= offset <= offset + size <= len(data):
       raise ValueError("Invalid entry record")
 
