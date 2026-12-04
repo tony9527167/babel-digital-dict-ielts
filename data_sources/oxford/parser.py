@@ -176,8 +176,7 @@ def main() -> int:
           #
           list(path.glob("*Oxford-AWL-*.html")) +
           #
-          list(path.glob("topic.*.*.html")) + list(path.glob("*.topic.*.*.html")) +
-          list(path.glob("*Oxford-Topic-*.html"))
+          list(path.glob("topic.*.*.html"))
           #
           if path.is_dir() else [path])
   })
