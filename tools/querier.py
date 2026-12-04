@@ -93,23 +93,28 @@ def find_matches(dictionary: Dictionary, query: str) -> tuple[list[int], bool]:
 
 def senses(entry: dict[str, typing.Any]) -> typing.Iterator[tuple[str, dict[str, typing.Any]]]:
   for part in entry.get("parts_of_speech", []):
-    for sense in part.get("senses", []):
+    for sense in part.get("senses") or [{}]:
       yield part["part_of_speech"], sense
 
 
 def print_entry(entry: dict[str, typing.Any], detailed: bool) -> None:
-  heading = entry["headword"]
+  chunks = [entry["headword"]]
   if detailed and entry.get("ipa"):
-    heading += f"  |  {entry['ipa']}"
+    chunks.append(entry["ipa"])
 
-  print("\n" + heading)
+  levels = list(dict.fromkeys(part["cefr"] for part in entry.get("parts_of_speech", []) if part.get("cefr")))
+  if detailed and levels:
+    chunks.append(", ".join(levels))
+
+  print("\n" + "  |  ".join(chunks))
 
   for index, (pos, sense) in enumerate(senses(entry)):
     if not detailed and index == 3:
       break
 
     pos = POS_ABBREVIATIONS.get(pos, pos)
-    print(f"  {pos} {sense['definition']}")
+    definition = sense.get("definition", "")
+    print(f"  {pos} {definition}".rstrip())
     if not detailed:
       continue
 
